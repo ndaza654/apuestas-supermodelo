@@ -23,7 +23,7 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 17 | Torino FC - SS Lazio | 69 | apto | apto (100 · 6) | apto (90 · 16) | apto (94 · 10) |  |
 | 18 | 1. FC Köln - SV Elversberg | 54 | apto | apto (100 · 2) | apto (90 · 19) | apto (98 · 10) |  |
 | 19 | Ipswich Town - Aston Villa | 54 | apto | apto (100 · 3) | apto (100 · 23) | apto (87 · 5) |  |
-| 20 | Palmeiras SP - Estudiantes de La Plata | 66 | apto | apto (100 · 5) | apto (98 · 22) | apto (82 · 4) |  |
+| 20 | Palmeiras SP - Estudiantes de La Plata | 66 | apto | apto (100 · 3) | apto (98 · 24) | apto (82 · 4) |  |
 | 21 | Al-Ahli SFC - Al Taawoun | 61 | apto | apto (100 · 3) | apto (80 · 21) | apto (90 · 6) |  |
 | 22 | Atlas FC - Deportivo Toluca FC | 74 | apto | apto (100 · 10) | apto (80 · 13) | apto (87 · 6) |  |
 | 23 | FC Cincinnati - Nashville SC | 66 | apto | apto (100 · 7) | apto (80 · 16) | apto (93 · 5) |  |
@@ -35,10 +35,11 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 29 | Cercle Brugge KSV - KV Mechelen | 72 | apto | apto (100 · 5) | apto (80 · 12) | apto (89 · 4) |  |
 | 30 | Lincoln City - Wolverhampton Wanderers | 61 | apto | apto (100 · 1) | apto (80 · 13) | apto (90 · 7) |  |
 | 31 | Botafogo RJ - EC Bahia BA | 51 | apto | apto (100 · 0) | apto (80 · 16) | apto (89 · 4) |  |
-| 32 | Los Angeles FC - St. Louis City SC | 66 | apto | apto (100 · 0) | apto (80 · 15) | apto (97 · 3) |  |
-| 33 | Le Mans UC 72 - Lille OSC | sin leer | reserva | reserva (100 · 8) | reserva (90 · 11) | reserva (90 · 15) | situación sin leer |
-| 34 | Motherwell FC - Hibernian FC | sin leer | reserva | reserva (100 · 6) | reserva (80 · 16) | reserva (95 · 4) | situación sin leer |
-| 35 | West Ham United - Stoke City | sin leer | reserva | reserva (100 · 3) | reserva (80 · 9) | reserva (90 · 7) | situación sin leer |
+| 32 | Los Angeles FC - St. Louis City SC | 66 | apto | apto (100 · 0) | apto (80 · 13) | apto (97 · 3) |  |
+| 33 | Independiente Santa Fe - Atletico Nacional | 81 | apto | apto (100 · 5) | no lo ofrece | apto (88 · 0) | partido: Betano no lo ofrece |
+| 34 | Le Mans UC 72 - Lille OSC | sin leer | reserva | reserva (100 · 8) | reserva (90 · 11) | reserva (90 · 15) | situación sin leer |
+| 35 | Motherwell FC - Hibernian FC | sin leer | reserva | reserva (100 · 6) | reserva (80 · 16) | reserva (95 · 4) | situación sin leer |
+| 36 | West Ham United - Stoke City | sin leer | reserva | reserva (100 · 3) | reserva (80 · 9) | reserva (90 · 7) | situación sin leer |
 
 ## Leeds United - Coventry City (Inglaterra Premier League)
 Datos 100 · Situación 67 · por mercado: {'Córners': 9, 'Fueras de juego': 6, 'Saques de meta': 6, 'Remates': 11, 'Tiros al arco': 4, 'Goles': 4, 'Tarjetas': 4}
@@ -174,11 +175,11 @@ Datos 100 · Situación 54 · por mercado: {'Córners': 3, 'Fueras de juego': 3,
 **Situación:** +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
 
 ## Palmeiras SP - Estudiantes de La Plata (Copa Libertadores Copa Libertadores)
-Datos 98 · Situación 66 · por mercado: {'Córners': 5, 'Faltas': 2, 'Fueras de juego': 2, 'Saques de banda': 1, 'Saques de meta': 3, 'Remates': 6, 'Tiros al arco': 4, 'Goles': 3, 'Tarjetas': 1}
+Datos 98 · Situación 66 · por mercado: {'Córners': 3, 'Faltas': 2, 'Fueras de juego': 2, 'Saques de banda': 1, 'Saques de meta': 3, 'Remates': 6, 'Tiros al arco': 4, 'Goles': 3, 'Tarjetas': 3}
 
-**Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 6/6 familias ofrecidas, muestra al 98% → 98 | Jugadores: 19 con línea, 66% con ≥7 partidos de historial, 100% titulares probables → 82 | Árbitro con promedio: +5; directos con estadística: 0 (0)
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 6/6 familias ofrecidas, muestra al 98% → 98 | Jugadores: 19 con línea, 66% con ≥7 partidos de historial, 100% titulares probables → 82 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 4 duda(s) abierta(s) en la ficha
 
 ## Al-Ahli SFC - Al Taawoun (Arabia Saudita Professional League)
 Datos 95 · Situación 61 · por mercado: {'Córners': 3, 'Remates': 15, 'Tiros al arco': 4, 'Goles': 2}
@@ -258,11 +259,18 @@ Datos 100 · Situación 51 · por mercado: {'Remates': 7, 'Tiros al arco': 2, 'G
 **Situación:** +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
 
 ## Los Angeles FC - St. Louis City SC (EE. UU. MLS)
-Datos 100 · Situación 66 · por mercado: {'Remates': 8, 'Tiros al arco': 4, 'Goles': 3}
+Datos 100 · Situación 66 · por mercado: {'Remates': 8, 'Tiros al arco': 4, 'Goles': 1}
 
 **Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: 20 con línea, 94% con ≥7 partidos de historial, 100% titulares probables → 97 | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
+
+## Independiente Santa Fe - Atletico Nacional (Colombia Categoría Primera A)
+Datos 100 · Situación 81 · por mercado: {'Córners': 5, 'Goles': 3}
+
+**Datos:** Córners: 12 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: 20 con línea, 75% con ≥7 partidos de historial, 100% titulares probables → 88 | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+
+**Situación:** +15 importancia alta; +10 derbi; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 4 duda(s) abierta(s) en la ficha
 
 ## Le Mans UC 72 - Lille OSC (Francia Ligue 1)
 Datos 98 · Situación sin leer · por mercado: {'Córners': 8, 'Fueras de juego': 2, 'Remates': 4, 'Tiros al arco': 3, 'Goles': 2}

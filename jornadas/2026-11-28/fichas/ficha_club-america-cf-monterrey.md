@@ -203,8 +203,8 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.8, visitante 1.55
 | 3.0 | @2.4 · col +0.3 · L 5 de 10 · V 4 de 10 · D 1 de 6 | @1.6 · col -0.3 · L 4 de 10 · V 5 de 10 · D 4 de 6 |
 | 3.25 | @2.7 · col +0.1 · L 5 de 10 · V 4 de 10 · D 1 de 6 | @1.5 · col -0.1 · L 4 de 10 · V 5 de 10 · D 4 de 6 |
 | 3.5 | @2.95 · col -0.1 · L 5 de 10 · V 4 de 10 · D 1 de 6 | @1.4 · col +0.1 · L 5 de 10 · V 6 de 10 · D 5 de 6 |
-| 4.5 | @5.3 · col -1.1 · L 3 de 10 · V 3 de 10 · D 1 de 6 | @1.16 · col +1.1 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ |
-| 5.5 | @9.5 · col -2.1 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.06 · col +2.1 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 4.5 | @5.3 · col -1.1 · L 3 de 10 · V 3 de 10 · D 0 de 6 | @1.16 · col +1.1 · L 7 de 10 · V 7 de 10 · D 6 de 6 ✓ |
+| 5.5 | @9.5 · col -2.1 · L 3 de 10 · V 2 de 10 · D 0 de 6 | @1.06 · col +2.1 · L 7 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 
 **local**
 
@@ -212,8 +212,8 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.8, visitante 1.55
 |---|---|---|
 | 0.5 | @1.2 · col +1.3 · L 8 de 10 · V 7 de 10 · D 4 de 6 ✓ | @4.2 · col -1.3 · L 2 de 10 · V 3 de 10 · D 2 de 6 |
 | 1.5 | @1.95 · col +0.3 · L 5 de 10 · V 3 de 10 · D 2 de 6 | @1.78 · col -0.3 · L 5 de 10 · V 7 de 10 · D 4 de 6 |
-| 2.5 | @3.95 · col -0.7 · L 3 de 10 · V 3 de 10 · D 1 de 6 | @1.22 · col +0.7 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ |
-| 3.5 | @7.9 · col -1.7 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.06 · col +1.7 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 2.5 | @3.95 · col -0.7 · L 3 de 10 · V 3 de 10 · D 0 de 6 | @1.22 · col +0.7 · L 7 de 10 · V 7 de 10 · D 6 de 6 ✓ |
+| 3.5 | @7.9 · col -1.7 · L 3 de 10 · V 2 de 10 · D 0 de 6 | @1.06 · col +1.7 · L 7 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 
 **visitante**
 
@@ -221,7 +221,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.8, visitante 1.55
 |---|---|---|
 | 0.5 | @1.35 · col +1.1 · L 9 de 10 · V 7 de 10 · D 4 de 6 ✓ | @3.05 · col -1.1 · L 1 de 10 · V 3 de 10 · D 2 de 6 |
 | 1.5 | @2.65 · col +0.1 · L 6 de 10 · V 5 de 10 · D 2 de 6 | @1.44 · col -0.1 · L 4 de 10 · V 5 de 10 · D 4 de 6 |
-| 2.5 | @6.1 · col -0.9 · L 1 de 10 · V 2 de 10 · D 1 de 6 | @1.1 · col +0.9 · L 9 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 2.5 | @6.1 · col -0.9 · L 1 de 10 · V 2 de 10 · D 0 de 6 | @1.1 · col +0.9 · L 9 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
@@ -266,11 +266,11 @@ Muestra: local 10, visitante 10, directos 6.
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
 | 1 | 2.15 | 3 de 10 | 3 de 10 | 2 de 6 |  |
-| X | 3.1 | 5 de 10 | 3 de 10 | 2 de 6 |  |
-| 2 | 3.65 | 2 de 10 | 4 de 10 | 2 de 6 |  |
-| 1X | 1.3 | 8 de 10 | 6 de 10 | 4 de 6 |  |
+| X | 3.1 | 5 de 10 | 3 de 10 | 3 de 6 |  |
+| 2 | 3.65 | 2 de 10 | 4 de 10 | 1 de 6 |  |
+| 1X | 1.3 | 8 de 10 | 6 de 10 | 5 de 6 |  |
 | X2 | 1.72 | 7 de 10 | 7 de 10 | 4 de 6 | ✓ |
-| 12 | 1.34 | 5 de 10 | 7 de 10 | 4 de 6 |  |
+| 12 | 1.34 | 5 de 10 | 7 de 10 | 3 de 6 |  |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)
 
@@ -319,4 +319,4 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Historial: sin casar con Betano → da Conceição Í., Chávez R., Medina S., Ruffin P., Đurđević U.', 'Alineación probable: sin casar con Betano → Medina S. (ambiguo: Stefan Medina / Sebastian Rodriguez Medina)']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Historial: sin casar con Betano → da Conceição Í., Chávez R., Medina S., Ruffin P., Đurđević U.', 'Alineación probable: sin casar con Betano → Medina S. (ambiguo: Sebastian Rodriguez Medina / Stefan Medina)']

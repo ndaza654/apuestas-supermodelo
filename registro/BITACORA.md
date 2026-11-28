@@ -514,3 +514,9 @@ Combinada M1: Man United–Brentford Córners Menos 12.0 @1,45 + Rangers Goles l
 
 ## 2026-11-28 09:50 — Misión: el usuario quería Bet Builder de un solo partido
 Rangers–Falkirk Goles Rangers Menos 3.5 + Tiros al arco Más 8.5, precio real 2,15 (p 45 %, conjunto 8 y 7 de 10); alternativa Man United–Brentford Córners Menos 11.5 + Tiros al arco Menos 10.5 a 2,07. `jornadas/2026-11-28/misiones/misiones.json`.
+
+## 2026-11-28 10:35 — BB Boost Palmeiras–Estudiantes (+50 %) y Santa Fe–Nacional (+25 %)
+- **Error corregido:** `sofascore_extraer.js` guardaba el marcador con prórroga y penales (`current`); ahora usa `normaltime` (90 minutos, como liquida Betano). Corregidos 10 partidos pasados en los JSON de la jornada 28-nov (Palmeiras–Fluminense 5-4 → 0-1, Vasco–Palmeiras 6-6 → 2-1, Estudiantes–Flamengo 3-2 → 0-0, Nacional–Once Caldas 5-6 → 2-2, entre otros). Las jornadas del 25 al 27-nov pueden tener el mismo error en partidos de copa: pendiente revisar.
+- Santa Fe–Nacional recolectado de nuevo (estaba en `descartados/`): Betano 10:11 (solo goles, córners y resultado), Sofascore 10+10+6 con marcador al descanso, árbitro Bismarks Santiago (ValueStats), notas.
+- Palmeiras: análisis con los 10 de liga y los 10 de Libertadores de cada equipo. BB principal: Faltas Menos 30.5 + Faltas Estudiantes Menos 17.5 + Tiros al arco Menos 9.5 + Fueras Palmeiras Menos 2.5, precio real 5,70 (modelo 12,4 %; patas sueltas 75–90 % en los datos; conjunto 4 de 9 y 2 de 8).
+- Santa Fe–Nacional: Gol 1T + Total 2–4 + Nacional o empate descanso/final + Córners Menos 9.5, precio real 6,30; solo 1 de 4 patas cumple: lotería.

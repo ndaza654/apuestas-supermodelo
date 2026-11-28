@@ -90,7 +90,8 @@
     const esLocal = ev.homeTeam.id === teamId;
     const C = W.__sfCache[ev.id] || (W.__sfCache[ev.id] = {});
     if (!C.st) C.st = await estadisticas(ev.id) || { all: {}, h1: {} };
-    const g = esLocal ? [ev.homeScore.current, ev.awayScore.current] : [ev.awayScore.current, ev.homeScore.current];
+    const nt = x => (x.normaltime ?? x.current);   // 90 minutos: sin prórroga ni penales (Betano liquida a 90')
+    const g = esLocal ? [nt(ev.homeScore), nt(ev.awayScore)] : [nt(ev.awayScore), nt(ev.homeScore)];
     return { e: { fecha: dia(ev.startTimestamp), rival: esLocal ? ev.awayTeam.name : ev.homeTeam.name, comp: (ev.tournament.uniqueTournament || ev.tournament).name, v: esLocal ? 'L' : 'V', mid: String(ev.id), g,
       stats: orienta(C.st.all, esLocal), stats_1t: orienta(C.st.h1, esLocal) }, esLocal };
   }
@@ -146,7 +147,7 @@
       const C = W.__sfCache[pe.id] || (W.__sfCache[pe.id] = {}); if (!C.st) C.st = await estadisticas(pe.id) || { all: {}, h1: {} };
       const eLocal = pe.homeTeam.id === ev.homeTeam.id;       // orientado a [local_actual, visitante_actual]
       out.h2h.push({ fecha: dia(pe.startTimestamp), comp: (pe.tournament.uniqueTournament || pe.tournament).name, mid: String(pe.id),
-        g: eLocal ? [pe.homeScore.current, pe.awayScore.current] : [pe.awayScore.current, pe.homeScore.current], stats: orienta(C.st.all, eLocal), stats_1t: orienta(C.st.h1, eLocal) });
+        g: eLocal ? [(pe.homeScore.normaltime ?? pe.homeScore.current), (pe.awayScore.normaltime ?? pe.awayScore.current)] : [(pe.awayScore.normaltime ?? pe.awayScore.current), (pe.homeScore.normaltime ?? pe.homeScore.current)], stats: orienta(C.st.all, eLocal), stats_1t: orienta(C.st.h1, eLocal) });
     }
     for (const lado of ['local', 'visitante']) for (const n in out.jugadores[lado]) out.jugadores[lado][n].p.sort((a, b) => b[1] < a[1] ? -1 : 1);
     out.seg = Math.round((Date.now() - t0) / 100) / 10;

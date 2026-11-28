@@ -14,10 +14,10 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Fueras de juego | local | Más 0.5 | 1.23 | +1.3 | 9 de 9 | 8 de 10 |
 | Fueras de juego | local | Más 1.5 | 2.02 | +0.3 | 7 de 9 | 7 de 10 |
 | Fueras de juego | visitante | Menos 3.5 | 1.22 | +1.5 | 7 de 9 | 9 de 10 |
-| Goles | local | Menos 2.5 | 1.44 | +0.8 | 8 de 10 | 8 de 10 |
-| Goles | total | Menos 4.5 | 1.24 | +1.5 | 7 de 10 | 7 de 10 |
-| Goles | total | Menos 3.75 | 1.45 | +0.8 | 7 de 10 | 7 de 10 |
-| Goles | total | Menos 3.5 | 1.57 | +0.5 | 7 de 10 | 7 de 10 |
+| Goles | local | Menos 2.5 | 1.44 | +0.9 | 9 de 10 | 8 de 10 |
+| Goles | total | Menos 4.5 | 1.24 | +1.7 | 8 de 10 | 8 de 10 |
+| Goles | total | Menos 3.75 | 1.45 | +0.9 | 7 de 10 | 8 de 10 |
+| Goles | total | Menos 3.5 | 1.57 | +0.7 | 7 de 10 | 8 de 10 |
 | Remates | local | Menos 21.5 | 1.27 | +6.0 | 7 de 10 | 9 de 10 |
 | Remates | local | Menos 20.5 | 1.39 | +5.0 | 7 de 10 | 9 de 10 |
 | Remates | local | Menos 19.5 | 1.57 | +4.0 | 7 de 10 | 9 de 10 |
@@ -238,42 +238,42 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 5.5, visitante 5.0,
 
 ### Goles
 _Los goles de la muestra son del partido completo (90 min + descuento); sin goles por tiempo no hay ficha de 1T/2T._
-Muestra: local 10, visitante 10, directos 6. Esperado: local 1.65, visitante 1.35, **total 3.0** (local 1.7 a favor / 1.3 en contra; visitante 1.4 / 1.6).
+Muestra: local 10, visitante 10, directos 6. Esperado: local 1.55, visitante 1.25, **total 2.8** (local 1.6 a favor / 1.3 en contra; visitante 1.2 / 1.5).
 
 **total**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.04 · col +2.5 · L 9 de 10 · V 10 de 10 · D 5 de 6 ✓ | @11.75 · col -2.5 · L 1 de 10 · V 0 de 10 · D 1 de 6 |
-| 1.5 | @1.19 · col +1.5 · L 8 de 10 · V 8 de 10 · D 4 de 6 ✓ | @4.7 · col -1.5 · L 2 de 10 · V 2 de 10 · D 2 de 6 |
-| 2.25 | @1.44 · col +0.8 · L 5 de 10 · V 6 de 10 · D 1 de 6 | @2.9 · col -0.8 · L 2 de 10 · V 2 de 10 · D 2 de 6 |
-| 2.5 | @1.6 · col +0.5 · L 5 de 10 · V 6 de 10 · D 1 de 6 | @2.37 · col -0.5 · L 5 de 10 · V 4 de 10 · D 5 de 6 |
-| 2.75 | @1.72 · col +0.2 · L 3 de 10 · V 3 de 10 · D 1 de 6 | @2.18 · col -0.2 · L 5 de 10 · V 4 de 10 · D 5 de 6 |
-| 3.0 | @1.95 · col +0.0 · L 3 de 10 · V 3 de 10 · D 1 de 6 | @1.9 · col +0.0 · L 5 de 10 · V 4 de 10 · D 5 de 6 |
-| 3.25 | @2.2 · col -0.2 · L 3 de 10 · V 3 de 10 · D 1 de 6 | @1.7 · col +0.2 · L 5 de 10 · V 4 de 10 · D 5 de 6 |
-| 3.5 | @2.42 · col -0.5 · L 3 de 10 · V 3 de 10 · D 1 de 6 | @1.57 · col +0.5 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ |
-| 3.75 | @2.87 · col -0.8 · L 3 de 10 · V 3 de 10 · D 0 de 6 | @1.45 · col +0.8 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ |
-| 4.5 | @4.15 · col -1.5 · L 3 de 10 · V 3 de 10 · D 0 de 6 | @1.24 · col +1.5 · L 7 de 10 · V 7 de 10 · D 6 de 6 ✓ |
-| 5.5 | @7.4 · col -2.5 · L 1 de 10 · V 0 de 10 · D 0 de 6 | @1.09 · col +2.5 · L 9 de 10 · V 10 de 10 · D 6 de 6 ✓ |
-| 6.5 | @12.0 · col -3.5 · L 1 de 10 · V 0 de 10 · D 0 de 6 | @1.03 · col +3.5 · L 9 de 10 · V 10 de 10 · D 6 de 6 ✓ |
+| 0.5 | @1.04 · col +2.3 · L 9 de 10 · V 10 de 10 · D 5 de 6 ✓ | @11.75 · col -2.3 · L 1 de 10 · V 0 de 10 · D 1 de 6 |
+| 1.5 | @1.19 · col +1.3 · L 8 de 10 · V 8 de 10 · D 4 de 6 ✓ | @4.7 · col -1.3 · L 2 de 10 · V 2 de 10 · D 2 de 6 |
+| 2.25 | @1.44 · col +0.6 · L 5 de 10 · V 5 de 10 · D 1 de 6 | @2.9 · col -0.6 · L 2 de 10 · V 2 de 10 · D 2 de 6 |
+| 2.5 | @1.6 · col +0.3 · L 5 de 10 · V 5 de 10 · D 1 de 6 | @2.37 · col -0.3 · L 5 de 10 · V 5 de 10 · D 5 de 6 |
+| 2.75 | @1.72 · col +0.1 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @2.18 · col -0.1 · L 5 de 10 · V 5 de 10 · D 5 de 6 |
+| 3.0 | @1.95 · col -0.2 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.9 · col +0.2 · L 5 de 10 · V 5 de 10 · D 5 de 6 |
+| 3.25 | @2.2 · col -0.5 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.7 · col +0.5 · L 5 de 10 · V 5 de 10 · D 5 de 6 |
+| 3.5 | @2.42 · col -0.7 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.57 · col +0.7 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 3.75 | @2.87 · col -0.9 · L 2 de 10 · V 2 de 10 · D 0 de 6 | @1.45 · col +0.9 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 4.5 | @4.15 · col -1.7 · L 2 de 10 · V 2 de 10 · D 0 de 6 | @1.24 · col +1.7 · L 8 de 10 · V 8 de 10 · D 6 de 6 ✓ |
+| 5.5 | @7.4 · col -2.7 · L 1 de 10 · V 0 de 10 · D 0 de 6 | @1.09 · col +2.7 · L 9 de 10 · V 10 de 10 · D 6 de 6 ✓ |
+| 6.5 | @12.0 · col -3.7 · L 1 de 10 · V 0 de 10 · D 0 de 6 | @1.03 · col +3.7 · L 9 de 10 · V 10 de 10 · D 6 de 6 ✓ |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
 | 0.5 | @1.12 · col +1.1 · L 9 de 10 · V 9 de 10 · D 4 de 6 ✓ | @5.6 · col -1.1 · L 1 de 10 · V 1 de 10 · D 2 de 6 |
-| 1.5 | @1.57 · col +0.1 · L 6 de 10 · V 4 de 10 · D 1 de 6 | @2.32 · col -0.1 · L 4 de 10 · V 6 de 10 · D 5 de 6 |
-| 2.5 | @2.67 · col -0.8 · L 2 de 10 · V 2 de 10 · D 0 de 6 | @1.44 · col +0.8 · L 8 de 10 · V 8 de 10 · D 6 de 6 ✓ |
+| 1.5 | @1.57 · col +0.1 · L 6 de 10 · V 3 de 10 · D 1 de 6 | @2.32 · col -0.1 · L 4 de 10 · V 7 de 10 · D 5 de 6 |
+| 2.5 | @2.67 · col -0.9 · L 1 de 10 · V 2 de 10 · D 0 de 6 | @1.44 · col +0.9 · L 9 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 | 3.5 | @5.0 · col -1.9 · L 0 de 10 · V 1 de 10 · D 0 de 6 | @1.15 · col +1.9 · L 10 de 10 · V 9 de 10 · D 6 de 6 ✓ |
-| 4.5 | @9.0 · col -2.9 · L 0 de 10 · V 0 de 10 · D 0 de 6 | @1.04 · col +2.9 · L 10 de 10 · V 10 de 10 · D 6 de 6 ✓ |
+| 4.5 | @9.0 · col -3.0 · L 0 de 10 · V 0 de 10 · D 0 de 6 | @1.04 · col +3.0 · L 10 de 10 · V 10 de 10 · D 6 de 6 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
 | 0.5 | @1.42 · col +0.8 · L 6 de 10 · V 7 de 10 · D 4 de 6 | @2.7 · col -0.8 · L 4 de 10 · V 3 de 10 · D 2 de 6 |
-| 1.5 | @2.92 · col -0.1 · L 4 de 10 · V 4 de 10 · D 2 de 6 | @1.37 · col +0.1 · L 6 de 10 · V 6 de 10 · D 4 de 6 |
-| 2.5 | @6.8 · col -1.1 · L 1 de 10 · V 3 de 10 · D 0 de 6 | @1.08 · col +1.1 · L 9 de 10 · V 7 de 10 · D 6 de 6 ✓ |
+| 1.5 | @2.92 · col -0.2 · L 4 de 10 · V 3 de 10 · D 2 de 6 | @1.37 · col +0.2 · L 6 de 10 · V 7 de 10 · D 4 de 6 |
+| 2.5 | @6.8 · col -1.2 · L 1 de 10 · V 2 de 10 · D 0 de 6 | @1.08 · col +1.2 · L 9 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
@@ -329,12 +329,12 @@ Muestra: local 10, visitante 10, directos 6.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 1.65 | 6 de 10 | 4 de 10 | 1 de 6 |  |
-| X | 4.2 | 2 de 10 | 2 de 10 | 4 de 6 |  |
-| 2 | 4.85 | 2 de 10 | 4 de 10 | 1 de 6 |  |
-| 1X | 1.2 | 8 de 10 | 6 de 10 | 5 de 6 |  |
-| X2 | 2.3 | 4 de 10 | 6 de 10 | 5 de 6 |  |
-| 12 | 1.22 | 8 de 10 | 8 de 10 | 2 de 6 | ✓ |
+| 1 | 1.65 | 5 de 10 | 4 de 10 | 1 de 6 |  |
+| X | 4.2 | 3 de 10 | 3 de 10 | 4 de 6 |  |
+| 2 | 4.85 | 2 de 10 | 3 de 10 | 1 de 6 |  |
+| 1X | 1.2 | 8 de 10 | 7 de 10 | 5 de 6 | ✓ |
+| X2 | 2.3 | 5 de 10 | 6 de 10 | 5 de 6 |  |
+| 12 | 1.22 | 7 de 10 | 7 de 10 | 2 de 6 | ✓ |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)
 

@@ -6283,15 +6283,15 @@
   "n_directos": 6,
   "nota": "Los goles de la muestra son del partido completo (90 min + descuento); sin goles por tiempo no hay ficha de 1T/2T.",
   "esperado": {
-   "local": 1.65,
-   "visitante": 1.35,
-   "total": 3.0
+   "local": 1.55,
+   "visitante": 1.25,
+   "total": 2.8
   },
   "promedios": {
-   "local_a_favor": 1.7,
+   "local_a_favor": 1.6,
    "local_en_contra": 1.3,
-   "visitante_a_favor": 1.4,
-   "visitante_en_contra": 1.6
+   "visitante_a_favor": 1.2,
+   "visitante_en_contra": 1.5
   },
   "series": {
    "local": [
@@ -6304,7 +6304,7 @@
      1.0
     ],
     [
-     3.0,
+     2.0,
      2.0
     ],
     [
@@ -6350,8 +6350,8 @@
      0.0
     ],
     [
-     3.0,
-     2.0
+     1.0,
+     1.0
     ],
     [
      0.0,
@@ -6530,10 +6530,10 @@
    {
     "ambito": "local",
     "linea": 0.5,
-    "esperado": 1.65,
+    "esperado": 1.55,
     "mas": {
      "cuota": 1.12,
-     "colchon": 1.15,
+     "colchon": 1.05,
      "reg_local": {
       "x": 9,
       "n": 10,
@@ -6556,7 +6556,7 @@
     },
     "menos": {
      "cuota": 5.6,
-     "colchon": -1.15,
+     "colchon": -1.05,
      "reg_local": {
       "x": 1,
       "n": 10,
@@ -6581,10 +6581,10 @@
    {
     "ambito": "local",
     "linea": 1.5,
-    "esperado": 1.65,
+    "esperado": 1.55,
     "mas": {
      "cuota": 1.57,
-     "colchon": 0.15,
+     "colchon": 0.05,
      "reg_local": {
       "x": 6,
       "n": 10,
@@ -6592,9 +6592,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 4,
+      "x": 3,
       "n": 10,
-      "txt": "4 de 10",
+      "txt": "3 de 10",
       "cumple": false
      },
      "directos": {
@@ -6607,7 +6607,7 @@
     },
     "menos": {
      "cuota": 2.32,
-     "colchon": -0.15,
+     "colchon": -0.05,
      "reg_local": {
       "x": 4,
       "n": 10,
@@ -6615,10 +6615,10 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 6,
+      "x": 7,
       "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
+      "txt": "7 de 10",
+      "cumple": true
      },
      "directos": {
       "x": 5,
@@ -6632,14 +6632,14 @@
    {
     "ambito": "local",
     "linea": 2.5,
-    "esperado": 1.65,
+    "esperado": 1.55,
     "mas": {
      "cuota": 2.67,
-     "colchon": -0.85,
+     "colchon": -0.95,
      "reg_local": {
-      "x": 2,
+      "x": 1,
       "n": 10,
-      "txt": "2 de 10",
+      "txt": "1 de 10",
       "cumple": false
      },
      "reg_visitante": {
@@ -6658,11 +6658,11 @@
     },
     "menos": {
      "cuota": 1.44,
-     "colchon": 0.85,
+     "colchon": 0.95,
      "reg_local": {
-      "x": 8,
+      "x": 9,
       "n": 10,
-      "txt": "8 de 10",
+      "txt": "9 de 10",
       "cumple": true
      },
      "reg_visitante": {
@@ -6683,10 +6683,10 @@
    {
     "ambito": "local",
     "linea": 3.5,
-    "esperado": 1.65,
+    "esperado": 1.55,
     "mas": {
      "cuota": 5.0,
-     "colchon": -1.85,
+     "colchon": -1.95,
      "reg_local": {
       "x": 0,
       "n": 10,
@@ -6709,7 +6709,7 @@
     },
     "menos": {
      "cuota": 1.15,
-     "colchon": 1.85,
+     "colchon": 1.95,
      "reg_local": {
       "x": 10,
       "n": 10,
@@ -6734,10 +6734,10 @@
    {
     "ambito": "local",
     "linea": 4.5,
-    "esperado": 1.65,
+    "esperado": 1.55,
     "mas": {
      "cuota": 9.0,
-     "colchon": -2.85,
+     "colchon": -2.95,
      "reg_local": {
       "x": 0,
       "n": 10,
@@ -6760,7 +6760,7 @@
     },
     "menos": {
      "cuota": 1.04,
-     "colchon": 2.85,
+     "colchon": 2.95,
      "reg_local": {
       "x": 10,
       "n": 10,
@@ -6785,10 +6785,10 @@
    {
     "ambito": "total",
     "linea": 0.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 1.04,
-     "colchon": 2.5,
+     "colchon": 2.3,
      "reg_local": {
       "x": 9,
       "n": 10,
@@ -6811,7 +6811,7 @@
     },
     "menos": {
      "cuota": 11.75,
-     "colchon": -2.5,
+     "colchon": -2.3,
      "reg_local": {
       "x": 1,
       "n": 10,
@@ -6836,10 +6836,10 @@
    {
     "ambito": "total",
     "linea": 1.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 1.19,
-     "colchon": 1.5,
+     "colchon": 1.3,
      "reg_local": {
       "x": 8,
       "n": 10,
@@ -6862,7 +6862,7 @@
     },
     "menos": {
      "cuota": 4.7,
-     "colchon": -1.5,
+     "colchon": -1.3,
      "reg_local": {
       "x": 2,
       "n": 10,
@@ -6887,10 +6887,10 @@
    {
     "ambito": "total",
     "linea": 2.25,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 1.44,
-     "colchon": 0.75,
+     "colchon": 0.55,
      "reg_local": {
       "x": 5,
       "n": 10,
@@ -6898,9 +6898,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 6,
+      "x": 5,
       "n": 10,
-      "txt": "6 de 10",
+      "txt": "5 de 10",
       "cumple": false
      },
      "directos": {
@@ -6913,7 +6913,7 @@
     },
     "menos": {
      "cuota": 2.9,
-     "colchon": -0.75,
+     "colchon": -0.55,
      "reg_local": {
       "x": 2,
       "n": 10,
@@ -6938,10 +6938,10 @@
    {
     "ambito": "total",
     "linea": 2.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 1.6,
-     "colchon": 0.5,
+     "colchon": 0.3,
      "reg_local": {
       "x": 5,
       "n": 10,
@@ -6949,9 +6949,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 6,
+      "x": 5,
       "n": 10,
-      "txt": "6 de 10",
+      "txt": "5 de 10",
       "cumple": false
      },
      "directos": {
@@ -6964,7 +6964,7 @@
     },
     "menos": {
      "cuota": 2.37,
-     "colchon": -0.5,
+     "colchon": -0.3,
      "reg_local": {
       "x": 5,
       "n": 10,
@@ -6972,9 +6972,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 4,
+      "x": 5,
       "n": 10,
-      "txt": "4 de 10",
+      "txt": "5 de 10",
       "cumple": false
      },
      "directos": {
@@ -6989,10 +6989,10 @@
    {
     "ambito": "total",
     "linea": 2.75,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 1.72,
-     "colchon": 0.25,
+     "colchon": 0.05,
      "reg_local": {
       "x": 3,
       "n": 10,
@@ -7000,9 +7000,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7015,7 +7015,7 @@
     },
     "menos": {
      "cuota": 2.18,
-     "colchon": -0.25,
+     "colchon": -0.05,
      "reg_local": {
       "x": 5,
       "n": 10,
@@ -7023,9 +7023,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 4,
+      "x": 5,
       "n": 10,
-      "txt": "4 de 10",
+      "txt": "5 de 10",
       "cumple": false
      },
      "directos": {
@@ -7040,10 +7040,10 @@
    {
     "ambito": "total",
     "linea": 3.0,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 1.95,
-     "colchon": 0.0,
+     "colchon": -0.2,
      "reg_local": {
       "x": 3,
       "n": 10,
@@ -7051,9 +7051,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7066,7 +7066,7 @@
     },
     "menos": {
      "cuota": 1.9,
-     "colchon": 0.0,
+     "colchon": 0.2,
      "reg_local": {
       "x": 5,
       "n": 10,
@@ -7074,9 +7074,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 4,
+      "x": 5,
       "n": 10,
-      "txt": "4 de 10",
+      "txt": "5 de 10",
       "cumple": false
      },
      "directos": {
@@ -7091,10 +7091,10 @@
    {
     "ambito": "total",
     "linea": 3.25,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 2.2,
-     "colchon": -0.25,
+     "colchon": -0.45,
      "reg_local": {
       "x": 3,
       "n": 10,
@@ -7102,9 +7102,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7117,7 +7117,7 @@
     },
     "menos": {
      "cuota": 1.7,
-     "colchon": 0.25,
+     "colchon": 0.45,
      "reg_local": {
       "x": 5,
       "n": 10,
@@ -7125,9 +7125,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 4,
+      "x": 5,
       "n": 10,
-      "txt": "4 de 10",
+      "txt": "5 de 10",
       "cumple": false
      },
      "directos": {
@@ -7142,10 +7142,10 @@
    {
     "ambito": "total",
     "linea": 3.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 2.42,
-     "colchon": -0.5,
+     "colchon": -0.7,
      "reg_local": {
       "x": 3,
       "n": 10,
@@ -7153,9 +7153,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7168,7 +7168,7 @@
     },
     "menos": {
      "cuota": 1.57,
-     "colchon": 0.5,
+     "colchon": 0.7,
      "reg_local": {
       "x": 7,
       "n": 10,
@@ -7176,9 +7176,9 @@
       "cumple": true
      },
      "reg_visitante": {
-      "x": 7,
+      "x": 8,
       "n": 10,
-      "txt": "7 de 10",
+      "txt": "8 de 10",
       "cumple": true
      },
      "directos": {
@@ -7193,20 +7193,20 @@
    {
     "ambito": "total",
     "linea": 3.75,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 2.87,
-     "colchon": -0.75,
+     "colchon": -0.95,
      "reg_local": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7219,7 +7219,7 @@
     },
     "menos": {
      "cuota": 1.45,
-     "colchon": 0.75,
+     "colchon": 0.95,
      "reg_local": {
       "x": 7,
       "n": 10,
@@ -7227,9 +7227,9 @@
       "cumple": true
      },
      "reg_visitante": {
-      "x": 7,
+      "x": 8,
       "n": 10,
-      "txt": "7 de 10",
+      "txt": "8 de 10",
       "cumple": true
      },
      "directos": {
@@ -7244,20 +7244,20 @@
    {
     "ambito": "total",
     "linea": 4.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 4.15,
-     "colchon": -1.5,
+     "colchon": -1.7,
      "reg_local": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7270,17 +7270,17 @@
     },
     "menos": {
      "cuota": 1.24,
-     "colchon": 1.5,
+     "colchon": 1.7,
      "reg_local": {
-      "x": 7,
+      "x": 8,
       "n": 10,
-      "txt": "7 de 10",
+      "txt": "8 de 10",
       "cumple": true
      },
      "reg_visitante": {
-      "x": 7,
+      "x": 8,
       "n": 10,
-      "txt": "7 de 10",
+      "txt": "8 de 10",
       "cumple": true
      },
      "directos": {
@@ -7295,10 +7295,10 @@
    {
     "ambito": "total",
     "linea": 5.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 7.4,
-     "colchon": -2.5,
+     "colchon": -2.7,
      "reg_local": {
       "x": 1,
       "n": 10,
@@ -7321,7 +7321,7 @@
     },
     "menos": {
      "cuota": 1.09,
-     "colchon": 2.5,
+     "colchon": 2.7,
      "reg_local": {
       "x": 9,
       "n": 10,
@@ -7346,10 +7346,10 @@
    {
     "ambito": "total",
     "linea": 6.5,
-    "esperado": 3.0,
+    "esperado": 2.8,
     "mas": {
      "cuota": 12.0,
-     "colchon": -3.5,
+     "colchon": -3.7,
      "reg_local": {
       "x": 1,
       "n": 10,
@@ -7372,7 +7372,7 @@
     },
     "menos": {
      "cuota": 1.03,
-     "colchon": 3.5,
+     "colchon": 3.7,
      "reg_local": {
       "x": 9,
       "n": 10,
@@ -7397,10 +7397,10 @@
    {
     "ambito": "visitante",
     "linea": 0.5,
-    "esperado": 1.35,
+    "esperado": 1.25,
     "mas": {
      "cuota": 1.42,
-     "colchon": 0.85,
+     "colchon": 0.75,
      "reg_local": {
       "x": 6,
       "n": 10,
@@ -7423,7 +7423,7 @@
     },
     "menos": {
      "cuota": 2.7,
-     "colchon": -0.85,
+     "colchon": -0.75,
      "reg_local": {
       "x": 4,
       "n": 10,
@@ -7448,10 +7448,10 @@
    {
     "ambito": "visitante",
     "linea": 1.5,
-    "esperado": 1.35,
+    "esperado": 1.25,
     "mas": {
      "cuota": 2.92,
-     "colchon": -0.15,
+     "colchon": -0.25,
      "reg_local": {
       "x": 4,
       "n": 10,
@@ -7459,9 +7459,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 4,
+      "x": 3,
       "n": 10,
-      "txt": "4 de 10",
+      "txt": "3 de 10",
       "cumple": false
      },
      "directos": {
@@ -7474,7 +7474,7 @@
     },
     "menos": {
      "cuota": 1.37,
-     "colchon": 0.15,
+     "colchon": 0.25,
      "reg_local": {
       "x": 6,
       "n": 10,
@@ -7482,10 +7482,10 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 6,
+      "x": 7,
       "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
+      "txt": "7 de 10",
+      "cumple": true
      },
      "directos": {
       "x": 4,
@@ -7499,10 +7499,10 @@
    {
     "ambito": "visitante",
     "linea": 2.5,
-    "esperado": 1.35,
+    "esperado": 1.25,
     "mas": {
      "cuota": 6.8,
-     "colchon": -1.15,
+     "colchon": -1.25,
      "reg_local": {
       "x": 1,
       "n": 10,
@@ -7510,9 +7510,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
+      "x": 2,
       "n": 10,
-      "txt": "3 de 10",
+      "txt": "2 de 10",
       "cumple": false
      },
      "directos": {
@@ -7525,7 +7525,7 @@
     },
     "menos": {
      "cuota": 1.08,
-     "colchon": 1.15,
+     "colchon": 1.25,
      "reg_local": {
       "x": 9,
       "n": 10,
@@ -7533,9 +7533,9 @@
       "cumple": true
      },
      "reg_visitante": {
-      "x": 7,
+      "x": 8,
       "n": 10,
-      "txt": "7 de 10",
+      "txt": "8 de 10",
       "cumple": true
      },
      "directos": {
@@ -8734,9 +8734,9 @@
     "cuota": 1.65,
     "colchon": null,
     "reg_local": {
-     "x": 6,
+     "x": 5,
      "n": 10,
-     "txt": "6 de 10",
+     "txt": "5 de 10",
      "cumple": false
     },
     "reg_visitante": {
@@ -8758,15 +8758,15 @@
     "cuota": 4.2,
     "colchon": null,
     "reg_local": {
-     "x": 2,
+     "x": 3,
      "n": 10,
-     "txt": "2 de 10",
+     "txt": "3 de 10",
      "cumple": false
     },
     "reg_visitante": {
-     "x": 2,
+     "x": 3,
      "n": 10,
-     "txt": "2 de 10",
+     "txt": "3 de 10",
      "cumple": false
     },
     "directos": {
@@ -8788,9 +8788,9 @@
      "cumple": false
     },
     "reg_visitante": {
-     "x": 4,
+     "x": 3,
      "n": 10,
-     "txt": "4 de 10",
+     "txt": "3 de 10",
      "cumple": false
     },
     "directos": {
@@ -8812,10 +8812,10 @@
      "cumple": true
     },
     "reg_visitante": {
-     "x": 6,
+     "x": 7,
      "n": 10,
-     "txt": "6 de 10",
-     "cumple": false
+     "txt": "7 de 10",
+     "cumple": true
     },
     "directos": {
      "x": 5,
@@ -8823,16 +8823,16 @@
      "txt": "5 de 6",
      "cumple": false
     },
-    "cumple": false
+    "cumple": true
    },
    {
     "seleccion": "X2",
     "cuota": 2.3,
     "colchon": null,
     "reg_local": {
-     "x": 4,
+     "x": 5,
      "n": 10,
-     "txt": "4 de 10",
+     "txt": "5 de 10",
      "cumple": false
     },
     "reg_visitante": {
@@ -8854,15 +8854,15 @@
     "cuota": 1.22,
     "colchon": null,
     "reg_local": {
-     "x": 8,
+     "x": 7,
      "n": 10,
-     "txt": "8 de 10",
+     "txt": "7 de 10",
      "cumple": true
     },
     "reg_visitante": {
-     "x": 8,
+     "x": 7,
      "n": 10,
-     "txt": "8 de 10",
+     "txt": "7 de 10",
      "cumple": true
     },
     "directos": {

@@ -19,3 +19,8 @@
 - Los puntos de contexto de la preselección fueron provisionales; se confirmaron con las tablas y previas leídas.
 - `registro/lineas.csv` supera los 50 MB (GitHub avisa; sigue funcionando).
 - Pendientes de calificar: noche del 26-nov (Pachuca–Chivas, León–Cruz Azul) y los combos del 27-nov.
+
+## Actualización 28-nov 10:35 Bogotá
+- **Santa Fe–Nacional** pasó de `descartados/` a la jornada (lo pidió el usuario por el BB Boost +25 %): Betano releído 10:11 (Bet Builder solo con goles, córners y resultado), Sofascore 10+10 y 6 directos, árbitro Bismarks Santiago (ValueStats), `notas/` y `arbitros/`.
+- **Palmeiras–Estudiantes** releído 10:11 y analizado con los 10 de Libertadores de cada equipo (Sofascore); notas con bajas y árbitro (Valenzuela).
+- **Goles a 90 minutos:** el extractor de Sofascore guardaba prórroga y penales; corregido en el código y en 10 partidos de esta jornada.

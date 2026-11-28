@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-28 | 10:35 | BB Boost a fondo: Palmeiras–Estudiantes (+50 %, 5,70) y Santa Fe–Nacional (+25 %, 6,30); recolección de Santa Fe–Nacional rehecha | Palmeiras–Estudiantes, Santa Fe–Nacional | `entregas/2026-11-28/1035_bb_boost_palmeiras_santafe.md` / `1035_informe_28nov.html` |
 | 2026-11-28 | 09:40 | Misión de fin de semana: combinada de 2 patas de las 10:00 (cuota 2,03) | Man United–Brentford, Rangers–Falkirk (alt. Leeds–Coventry) | `entregas/2026-11-28/0940_mision_finde.md` |
 | 2026-11-28 | 01:35 | Sábado 28-nov: lecturas por mercado de los 35 partidos, 3 BB Boost con precio real y 3 combinadas de 2 patas (cuotas releídas 01:20) | 35 partidos del 28-nov | `entregas/2026-11-28/0135_lecturas_bb_combinadas_28nov.md` / `0135_informe_28nov.html` |
 | 2026-11-28 | 00:48 | Balance del 27-nov (+ noche 26): 21 partidos calificados, equipo, jugador, combos, BB y 7 boletos (neto +66.857) | 19 partidos del 27-nov | `entregas/2026-11-28/0048_balance_27nov.md` / `.html` |
