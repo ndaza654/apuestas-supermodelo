@@ -508,3 +508,6 @@ Selección por puntos (filtros duros + regularidad, contexto, liga) de 59 presel
 
 ## 2026-11-28 01:35 — Sábado 28-nov: relectura de cuotas, lecturas, BB Boost y combinadas
 Cuotas de 35 partidos releídas 01:15–01:25 (se movieron casi todas; `cambios_cuotas.json`), pipeline recalculado. Entregado: lecturas por mercado de los 35 partidos (`jornadas/2026-11-28/lecturas_28nov.md`), 3 BB Boost con precio real de Betano leído con mc-leg (Leeds–Coventry 6,10, Charlotte–Chicago 5,80, Westerlo–RAAL 5,70; las tres con p del modelo 13–14 % frente a un equilibrio de 13,6–14,5 %, o sea lotería de stake mínimo) y 3 combinadas de 2 patas (Paderborn–Schalke 1,46, Inter–Genoa 1,56, América–Monterrey 1,70). Faltan: onces oficiales y árbitros de Al-Hazem, Al-Ahli, Atlas y América (se leen ~1 h antes). Los combos del modelo con p 19–20 % (Leeds: Leeds Menos tiros/córners + Coventry Más) se descartaron: contradicen el contexto (Leeds local en racha).
+
+## 2026-11-28 09:40 — Misión de fin de semana
+Combinada M1: Man United–Brentford Córners Menos 12.0 @1,45 + Rangers Goles local Menos 3.5 @1,40 = 2,03 (p ≈ 53 %); alternativa M1b con Leeds–Coventry Córners Menos 11.0 @1,52 = 2,20. Cuotas releídas 09:33. Archivo: `jornadas/2026-11-28/combinadas_enviadas_0940.json`.
