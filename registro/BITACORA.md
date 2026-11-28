@@ -520,3 +520,6 @@ Rangers–Falkirk Goles Rangers Menos 3.5 + Tiros al arco Más 8.5, precio real 
 - Santa Fe–Nacional recolectado de nuevo (estaba en `descartados/`): Betano 10:11 (solo goles, córners y resultado), Sofascore 10+10+6 con marcador al descanso, árbitro Bismarks Santiago (ValueStats), notas.
 - Palmeiras: análisis con los 10 de liga y los 10 de Libertadores de cada equipo. BB principal: Faltas Menos 30.5 + Faltas Estudiantes Menos 17.5 + Tiros al arco Menos 9.5 + Fueras Palmeiras Menos 2.5, precio real 5,70 (modelo 12,4 %; patas sueltas 75–90 % en los datos; conjunto 4 de 9 y 2 de 8).
 - Santa Fe–Nacional: Gol 1T + Total 2–4 + Nacional o empate descanso/final + Córners Menos 9.5, precio real 6,30; solo 1 de 4 patas cumple: lotería.
+
+## 2026-11-28 12:53 — Apuesta gratis $10.000
+Misión de la mañana ganada (Rangers BB 2,15). Combinada FB1 de 6 líneas (una por partido, molde del boleto 199 del 27-nov), cuota 14.73, p del modelo ≈ 6%. Archivo `jornadas/2026-11-28/combinadas_enviadas_1253.json`.
