@@ -523,3 +523,6 @@ Rangers–Falkirk Goles Rangers Menos 3.5 + Tiros al arco Más 8.5, precio real 
 
 ## 2026-11-28 12:53 — Apuesta gratis $10.000
 Misión de la mañana ganada (Rangers BB 2,15). Combinada FB1 de 6 líneas (una por partido, molde del boleto 199 del 27-nov), cuota 14.73, p del modelo ≈ 6%. Archivo `jornadas/2026-11-28/combinadas_enviadas_1253.json`.
+
+## 2026-11-28 14:22 — Cambio en la combinada de la apuesta gratis
+Palmeiras: Faltas Estudiantes Menos 17.5 → Remates Estudiantes Más 9.5 @1,42 (no repetir pata del BB apostado). Cuota 11.95.

@@ -12,3 +12,6 @@ Molde: boleto 199 del 27-nov (ganado, cuota 8,44): una línea por partido, cada 
 6. Club América–CF Monterrey 22:10: Tiros al arco total Más 7.5 @1.52 (p 70%; 9 y 8 de 10; serie 0-0)
 
 Cuota total 14.73 · p del modelo ≈ 6% · ganancia con apuesta gratis ≈ $137.300
+
+## Cambio 14:22
+Palmeiras: Faltas Estudiantes Menos 17.5 → **Remates Estudiantes Más 9.5 @1,42** (8 y 8 de 10; 7 de 10 en Libertadores; modelo 65 %), para no depender de la misma pata del BB Boost ya apostado. Cuota total 11.95 · p del modelo ≈ 8%. Onces oficiales (Sofascore 14:22): Palmeiras con Ramón Sosa, Arias y Flaco López; Estudiantes con Carrillo arriba.
