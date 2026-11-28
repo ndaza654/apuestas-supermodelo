@@ -511,3 +511,6 @@ Cuotas de 35 partidos releídas 01:15–01:25 (se movieron casi todas; `cambios_
 
 ## 2026-11-28 09:40 — Misión de fin de semana
 Combinada M1: Man United–Brentford Córners Menos 12.0 @1,45 + Rangers Goles local Menos 3.5 @1,40 = 2,03 (p ≈ 53 %); alternativa M1b con Leeds–Coventry Córners Menos 11.0 @1,52 = 2,20. Cuotas releídas 09:33. Archivo: `jornadas/2026-11-28/combinadas_enviadas_0940.json`.
+
+## 2026-11-28 09:50 — Misión: el usuario quería Bet Builder de un solo partido
+Rangers–Falkirk Goles Rangers Menos 3.5 + Tiros al arco Más 8.5, precio real 2,15 (p 45 %, conjunto 8 y 7 de 10); alternativa Man United–Brentford Córners Menos 11.5 + Tiros al arco Menos 10.5 a 2,07. `jornadas/2026-11-28/misiones/misiones.json`.
