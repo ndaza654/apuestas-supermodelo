@@ -1,13 +1,13 @@
 {
  "generado": "recoleccion/aprender_combos.py",
- "n_combinadas": 507,
- "se_dieron": 164,
- "perdidas": 343,
- "perdidas_por_una_pata": 180,
+ "n_combinadas": 513,
+ "se_dieron": 166,
+ "perdidas": 347,
+ "perdidas_por_una_pata": 183,
  "patas": {
-  "n": 1607,
-  "hit": 0.635,
-  "con_dato_previo": 1113
+  "n": 1634,
+  "hit": 0.638,
+  "con_dato_previo": 1123
  },
  "pata_mas_floja": {
   "combinadas_perdidas_por_una_pata_con_dato": 101,
@@ -16,24 +16,24 @@
  },
  "por_banda_colchon": {
   "10–20 %": {
-   "n": 196,
-   "hit": 0.429
+   "n": 197,
+   "hit": 0.431
   },
   "5–10 %": {
    "n": 72,
    "hit": 0.736
   },
   "< 5 %": {
-   "n": 110,
-   "hit": 0.673
+   "n": 111,
+   "hit": 0.676
   },
   "sin dato": {
-   "n": 494,
-   "hit": 0.636
+   "n": 511,
+   "hit": 0.64
   },
   "≥ 20 %": {
-   "n": 735,
-   "hit": 0.675
+   "n": 743,
+   "hit": 0.676
   }
  },
  "por_cumple": {
@@ -48,20 +48,20 @@
  },
  "por_mercado_lado": {
   "corners Más": {
-   "n": 177,
-   "hit": 0.712
+   "n": 178,
+   "hit": 0.713
   },
   "goles Más": {
    "n": 136,
    "hit": 0.743
   },
   "goles Menos": {
-   "n": 113,
-   "hit": 0.619
+   "n": 115,
+   "hit": 0.626
   },
   "corners Menos": {
-   "n": 104,
-   "hit": 0.413
+   "n": 105,
+   "hit": 0.41
   },
   "remates Menos": {
    "n": 101,
@@ -76,36 +76,36 @@
    "hit": 0.674
   },
   "remates Más": {
-   "n": 78,
-   "hit": 0.513
+   "n": 80,
+   "hit": 0.512
   },
   "al_arco Menos": {
-   "n": 65,
-   "hit": 0.569
+   "n": 66,
+   "hit": 0.576
   },
   "tarjetas Menos": {
    "n": 49,
    "hit": 0.837
   },
   "faltas Menos": {
-   "n": 32,
-   "hit": 0.781
+   "n": 33,
+   "hit": 0.788
   },
   "fueras Menos": {
-   "n": 25,
-   "hit": 0.64
+   "n": 26,
+   "hit": 0.654
   },
   "saques_meta Más": {
    "n": 16,
    "hit": 0.438
   },
+  "saques_meta Menos": {
+   "n": 12,
+   "hit": 1.0
+  },
   "fueras Más": {
    "n": 11,
    "hit": 0.364
-  },
-  "saques_meta Menos": {
-   "n": 11,
-   "hit": 1.0
   },
   "saques_banda Menos": {
    "n": 10,
@@ -114,11 +114,11 @@
  },
  "por_n_patas": {
   "2": {
-   "combinadas": 170,
-   "se_dieron": 90,
-   "hit": 0.529,
-   "hit_pata": 0.721,
-   "si_independientes": 0.519
+   "combinadas": 171,
+   "se_dieron": 91,
+   "hit": 0.532,
+   "hit_pata": 0.722,
+   "si_independientes": 0.522
   },
   "3": {
    "combinadas": 199,
@@ -128,11 +128,11 @@
    "si_independientes": 0.25
   },
   "4+": {
-   "combinadas": 138,
-   "se_dieron": 16,
-   "hit": 0.116,
-   "hit_pata": 0.596,
-   "si_independientes": 0.086
+   "combinadas": 143,
+   "se_dieron": 17,
+   "hit": 0.119,
+   "hit_pata": 0.602,
+   "si_independientes": 0.09
   }
  },
  "por_fuente": {
@@ -155,10 +155,10 @@
    "hit_pata": 0.706
   },
   "tu boleto": {
-   "combinadas": 124,
-   "se_dieron": 23,
+   "combinadas": 130,
+   "se_dieron": 25,
    "patas_prom": 4.2,
-   "hit_pata": 0.641
+   "hit_pata": 0.648
   }
  },
  "por_cuota_pata": {
@@ -181,8 +181,8 @@
  },
  "causas": {
   "sin_cumplir": 162,
-  "atipico": 233,
-  "sin_datos": 175,
+  "atipico": 235,
+  "sin_datos": 179,
   "ambos": 4,
   "mediana": 6
  },
@@ -17207,6 +17207,260 @@
      "tipo": "atipico"
     }
    ]
+  },
+  {
+   "id": "boleto 201",
+   "fuente": "tu boleto",
+   "jornada": "2026-11-28",
+   "tipo": "Combinada de 3 Bet Builder (Lincoln–Wolves, Betis–Rayo, Al-Hazem–Al-Nassr)",
+   "nombre": "Lincoln–Wolves (0-0) · Betis–Rayo (0-1) · Al-Hazem–Al-Nassr (0-1)",
+   "cuota": 4.23,
+   "n_patas": 6,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Armstrong tiros al arco 1+",
+     "ok": true,
+     "real": "1",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Remates totales Más 22,5 (Lincoln–Wolves)",
+     "ok": true,
+     "real": "28",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Rayo remates Más 9,5",
+     "ok": true,
+     "real": "13",
+     "colchon_rel": 0.828,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Valles atajadas 2+",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Remates totales Menos 31,5 (Al-Hazem–Al-Nassr)",
+     "ok": true,
+     "real": "22",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Al-Hazem remates Más 6,5",
+     "ok": false,
+     "real": "5",
+     "colchon_rel": 0.725,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Al-Hazem remates Más 6,5",
+     "causa": "cumplía y tenía colchón (72 %) pero el partido salió atípico: real 5 frente a esperado 10.35",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 202",
+   "fuente": "tu boleto",
+   "jornada": "2026-11-28",
+   "tipo": "Combinada de 3 Bet Builder (Hamburger–Bayern, Paderborn–Schalke, Leeds–Coventry)",
+   "nombre": "Hamburger–Bayern (0-0) · Paderborn–Schalke (8-1) · Leeds–Coventry (3-0)",
+   "cuota": 10.94,
+   "n_patas": 7,
+   "patas_falladas": 3,
+   "detalle": [
+    {
+     "pata": "Goles Más 2,5 (Hamburger–Bayern)",
+     "ok": false,
+     "real": "0",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Bayern tiros al arco Menos 9,5",
+     "ok": true,
+     "real": "0",
+     "colchon_rel": 0.244,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Karius atajadas 3+",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Córners Más 7,5 (Paderborn–Schalke)",
+     "ok": false,
+     "real": "5",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Coventry saques de meta Menos 11,5",
+     "ok": true,
+     "real": "10",
+     "colchon_rel": 0.255,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Córners Menos 11,5 (Leeds–Coventry)",
+     "ok": false,
+     "real": "12",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Trafford atajadas 2+",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Goles Más 2,5 (Hamburger–Bayern)",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    },
+    {
+     "pata": "Córners Más 7,5 (Paderborn–Schalke)",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    },
+    {
+     "pata": "Córners Menos 11,5 (Leeds–Coventry)",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "boleto 204",
+   "fuente": "tu boleto",
+   "jornada": "2026-11-28",
+   "tipo": "Combinada de 5 (Madrid, Botafogo, Atlas, América, Niza)",
+   "nombre": "Real Madrid–Alavés (1-2) · Botafogo–Bahía (1-2) · Atlas–Toluca (en juego) · Amér",
+   "cuota": 8.15,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Madrid tiros al arco Menos 8,5",
+     "ok": true,
+     "real": "7",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Botafogo goles Menos 3,5",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": 0.617,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Atlas córners Más 9,5",
+     "ok": true,
+     "real": "(marca de Betano)",
+     "colchon_rel": -0.322,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Niza córners Menos 10,5",
+     "ok": false,
+     "real": "14",
+     "colchon_rel": 0.645,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Niza córners Menos 10,5",
+     "causa": "cumplía y tenía colchón (64 %) pero el partido salió atípico: real 14 frente a esperado 3.55",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 205",
+   "fuente": "tu boleto",
+   "jornada": "2026-11-28",
+   "tipo": "Bet Builder Boost +50 % Palmeiras–Estudiantes 5,70",
+   "nombre": "Palmeiras–Estudiantes (1-0)",
+   "cuota": 5.7,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Faltas Menos 30,5",
+     "ok": false,
+     "real": "33",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Faltas Estudiantes Menos 17,5",
+     "ok": true,
+     "real": "16",
+     "colchon_rel": 0.291,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Tiros al arco Menos 9,5",
+     "ok": true,
+     "real": "7",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Fueras Palmeiras Menos 2,5",
+     "ok": true,
+     "real": "1",
+     "colchon_rel": 0.165,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Faltas Menos 30,5",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
   }
  ],
  "reglas": [
@@ -17214,10 +17468,10 @@
    "id": "pata_mediana",
    "texto": "En una combinada, evitar la pata con colchón < 10 % de la línea (la «pata en la mediana»): es la que más se cae.",
    "umbral_colchon_rel": 0.1,
-   "n_baja": 182,
-   "hit_baja": 0.698,
-   "n_alta": 931,
-   "hit_alta": 0.623,
+   "n_baja": 183,
+   "hit_baja": 0.7,
+   "n_alta": 940,
+   "hit_alta": 0.625,
    "estado": "en observación"
   },
   {
@@ -17239,18 +17493,18 @@
   {
    "id": "patas_max",
    "texto": "Máximo 2 patas por combinada (3 solo como lotería de stake mínimo); 4 o más patas casi nunca se dan.",
-   "n_4mas": 138,
-   "hit_4mas": 0.116,
-   "hit_2": 0.529,
+   "n_4mas": 143,
+   "hit_4mas": 0.119,
+   "hit_2": 0.532,
    "hit_3": 0.291,
    "estado": "activa"
   }
  ],
  "lecciones": [
-  "507 combinadas calificadas (las que te envié y las que jugaste): 164 se dieron (32 %). 180 de 343 perdidas (52 %) cayeron por una sola pata.",
-  "Tamaño: 2 patas se dieron 90 de 170, 3 patas 58 de 199, 4 o más 16 de 138. Cada pata extra pesa más de lo que parece.",
+  "513 combinadas calificadas (las que te envié y las que jugaste): 166 se dieron (32 %). 183 de 347 perdidas (52 %) cayeron por una sola pata.",
+  "Tamaño: 2 patas se dieron 91 de 171, 3 patas 58 de 199, 4 o más 17 de 143. Cada pata extra pesa más de lo que parece.",
   "La pata de menor colchón cayó 40 veces de 101 (por azar se esperarían ≈ 39.6): el colchón no predice cuál pata se cae.",
   "Patas que cumplían el 7 de 10 se dieron 69 % (n 715) frente a 50 % de las que no (n 332): esta sí separa.",
-  "De las patas caídas con dato previo, 233 de 405 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 162 no cumplían el 7 de 10 y 6 estaban en la mediana."
+  "De las patas caídas con dato previo, 235 de 407 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 162 no cumplían el 7 de 10 y 6 estaban en la mediana."
  ]
 }

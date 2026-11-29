@@ -532,4 +532,5 @@ Palmeiras: Faltas Estudiantes Menos 17.5 → Remates Estudiantes Más 9.5 @1,42 
 - Equipo: 10.305 líneas resueltas; «cumple» 81,0 % contra 40,5 % de las que no; frente al precio, −3,1 % plano a cuota < 1,50 y −1,3 % en 1,50–1,99. Modelo de equipo calibrado (±1,3 pts); modelo de jugador inflado 6–22 pts.
 - BB Boost 1 de 5 (Santa Fe–Nacional @6,30 ✓; 3 de las 4 caídas por una sola pata); misión Rangers–Falkirk @2,15 ✓; combinada gratis FB1b ✗ (Niza 14 córners); guion 89 de 151 (59 %).
 - `calificar_bb.py` ahora califica «Goles 1T» con la serie del 1T (antes usaba el total del partido), «Total de goles A-B» y «X o empate al descanso y al final».
-- Pendiente: boletos de Betano (sesión cerrada en el navegador integrado) y `apostada`; completar al abrir sesión.
+- Boletos 201–206 leídos de una captura de «Mis apuestas» (Betano sin sesión en el navegador integrado): apostado $169.000, cobrado $266.500, neto +$97.500; patas 21 de 27. Histórico 4–28-nov: 206 boletos, neto +$190.109 (ROI +5,5 %). 25 patas marcadas `apostada`.
+- Pendiente: pata de América (boleto 204) y revisar si hay boletos fuera de la captura (apuesta gratis).

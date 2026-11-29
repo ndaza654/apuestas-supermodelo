@@ -1,9 +1,10 @@
-# Balance del sábado 28-nov-2026 (entrega 22:00 Bogotá)
+# Balance del sábado 28-nov-2026 (entrega 22:00 Bogotá, actualizado con tus boletos)
 
-- **Fecha y hora:** sábado 28-nov-2026, ≈ 22:00 Bogotá (Sofascore leído 21:50).
-- **Fuente de resultados:** Sofascore `/event/<id>` + `/statistics` + `/lineups` + `/incidents` (navegador integrado), hash verificado; goles a 90 minutos. Cuotas de las líneas: las de la lectura del 27-nov 18:48 (Betano) y relecturas del 28-nov.
+- **Fecha y hora:** sábado 28-nov-2026, ≈ 22:00 Bogotá (Sofascore leído 21:50; boletos de tu captura de «Mis apuestas»).
+- **Fuente de resultados:** Sofascore `/event/<id>` + `/statistics` + `/lineups` + `/incidents` (navegador integrado), hash verificado; goles a 90 minutos. Cuotas de las líneas: lectura de Betano del 27-nov 18:48 y relecturas del 28-nov.
 - **Informe interactivo:** `entregas/2026-11-28/2200_balance_28nov.html` (también `jornadas/2026-11-28/balance/balance.html`).
-- **Límites:** sin boletos de Betano (sesión cerrada); Atlas–Toluca y LAFC–St. Louis en juego y América–Monterrey sin empezar: pendientes.
+- **Límites:** captura de boletos termina en el 6.º (puede haber más); Atlas–Toluca y LAFC–St. Louis en juego y América–Monterrey sin empezar: pendientes.
+- **Histórico de boletos (4 al 28-nov):** 206 boletos, apostado $3.446.992, cobrado $3.637.101, neto +$190.109 (ROI +5,5 %).
 
 ## Enfoque de mercados de este balance
 
@@ -11,9 +12,24 @@ Balance del **sábado 28-nov** (cerrado ~22:00 Bogotá): **33 de 36 partidos ter
 
 ## En plata
 
-- **No puedo darte la plata de hoy todavía:** la sesión de Betano del navegador integrado estaba cerrada y no puedo iniciar sesión por ti. Los boletos (Resueltas y Abiertas) y las patas que apostaste quedan **pendientes**: cuando abras sesión los leo y completo esta sección, `boletos_betano.json` y la marca «apostada».
+- **6 boletos liquidados: 2 ganados y 4 perdidos. Apostado $169.000, cobrado $266.500, neto +$97.500 (ROI +58 %).** Betano no muestra boletos abiertos. Leído de tu captura de «Mis apuestas» (Resueltas) el 28-nov ~22:00; la captura termina en el 6.º boleto, así que no vi la apuesta gratis de $10.000 si está más abajo.
 
-- Lo que sí sé por tus mensajes: la **misión (BB Rangers–Falkirk @2,15)** la ganaste; la apuesta gratis de $10.000 era la combinada FB1b: **perdió en la primera pata** (Niza–Troyes 14 córners con línea Menos 11,0). Si la jugaste, perdiste solo la apuesta gratis (no se devuelve capital).
+- **Bet Builder Boost: apostado $59.000, cobrado $157.500, neto +$98.500.** Santa Fe–Nacional (cuota 6,50, $20.000): ganado, $130.000 + boost +25 % $27.500 = $157.500. Palmeiras–Estudiantes (5,70, $39.000, boost +50 %): perdido por una sola pata (faltas Menos 30,5: hubo 33), así que el boost no se pagó.
+
+- **Misión: Rangers–Falkirk (BB 2,18, $50.000): ganado, cobró $109.000 (+$59.000).** Como la ganaste, no hay apuesta gratis de consolación.
+
+- **Combinadas: apostado $60.000, cobrado $0 (−$60.000).**
+  
+
+  - Combinada de 5 (cuota ≈ 8,15, $15.000): Madrid, Botafogo y Atlas dieron; **cayó Niza córners Menos 10,5 (14)** y América quedó sin jugarse.
+
+  - Combinada de 3 BB (≈ 4,23, $32.500): 5 de 6 patas dieron; **cayeron los remates de Al-Hazem Más 6,5 (5)**.
+
+  - Combinada de 3 BB (≈ 10,9, $12.500): cayeron 3 de 7 patas (goles Más 2,5 en el 0-0 de Hamburger–Bayern, córners Más 7,5 en Paderborn–Schalke y córners Menos 11,5 en Leeds–Coventry).
+
+  
+
+- **Patas de tus boletos: 21 de 27 se dieron (78 %), 1 pendiente (América).** De los 4 boletos perdidos, 3 cayeron por UNA sola pata. Lo que pagó el día fue el BB Boost de Santa Fe–Nacional y la misión; las combinadas de 3 y 5 patas perdieron todas.
 
 ## Lo que te envié (calificado)
 
@@ -21,7 +37,7 @@ Balance del **sábado 28-nov** (cerrado ~22:00 Bogotá): **33 de 36 partidos ter
 
 - **BB Boost: 1 de 5.** Se dio **Santa Fe–Nacional @6,30** (gol en el 1T, 2-4 goles, Nacional o empate al descanso y al final, córners Menos 9,5: 0-1 al descanso y 1-1 final, 7 córners; con +25 % pagaba ≈ 7,6). Cayeron: Leeds–Coventry (córners Menos 10,5: 12), Charlotte–Chicago (tiros al arco de Charlotte Menos 5,5: 7), Palmeiras–Estudiantes (faltas Menos 30,5: 33) y Westerlo–Raal (3 de 4 patas fallaron). **Tres de las cuatro cayeron por UNA sola pata**, y por poco (12 contra 10,5; 33 contra 30,5; 7 contra 5,5).
 
-- **Misión:** BB Rangers–Falkirk @2,15 ✓ (Rangers 2 goles, 12 tiros al arco). La alternativa Man. United–Brentford ✗ (0-4: 12 córners y 12 tiros al arco). Las versiones de la misión armadas entre partidos (M1/M1b) quedaron superadas por tu corrección.
+- **Misión:** BB Rangers–Falkirk @2,15 ✓ (Rangers 2 goles, 13 tiros al arco). La alternativa Man. United–Brentford ✗ (0-4: 12 córners y 12 tiros al arco). Las versiones de la misión armadas entre partidos (M1/M1b) quedaron superadas por tu corrección.
 
 - **Combinadas de 2 patas del mismo partido:** 3 de 7 resueltas (Inter–Genoa ✓; Paderborn–Schalke ✗ por el 8-1; 4 más). La «lotería de 3 protecciones» cayó (West Ham–Stoke, córners del visitante: 2).
 
@@ -51,11 +67,11 @@ Balance del **sábado 28-nov** (cerrado ~22:00 Bogotá): **33 de 36 partidos ter
 
 - **Córners Menos:** con «cumple» acertó 79 % (283/358) pero a cuota 1,50–2,99 dio −28 % plano (29 líneas); con 10,9 córners por partido de promedio fue el lado más castigado del día. Una muestra de un solo día.
 
-- **Boletos:** con la sesión de Betano abierta en el navegador integrado leo Mis apuestas el mismo día y cierro la plata; sin sesión, queda pendiente.
+- **Tus combinadas de 3 y 5 patas:** 0 de 3 (−$60.000) frente a las 2 apuestas de un solo partido con 2–4 patas (+$157.500). Es la misma lección de siempre: una pata floja tumba el boleto, y entre más patas, más seguro cae una.
 
 ## Límites
 
-- Sin boletos de Betano (sesión cerrada): no hay plata ni «apostada» del 28-nov. Atlas–Toluca, LAFC–St. Louis y América–Monterrey sin calificar (≈ 280 líneas de equipo y 450 a 840 de jugador sin resultado por partido).
+- Boletos leídos de una captura de pantalla (no de la sesión de Betano): si hay más boletos del día fuera de la captura, no están. Atlas–Toluca, LAFC–St. Louis y América–Monterrey sin calificar (≈ 280 líneas de equipo y 450 a 840 de jugador sin resultado por partido).
 
 - Sofascore no trae «faltas recibidas» y sus entradas no son idénticas a las de Betano (Opta); tarjetas por incidentes (amarilla 1, roja 2, doble amarilla 3; no cuentan las del cuerpo técnico ni las posteriores al pitazo).
 

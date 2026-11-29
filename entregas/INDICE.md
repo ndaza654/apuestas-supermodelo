@@ -178,6 +178,6 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 Nota: el análisis Serbia–Alemania (Boss Builder, tarjetas y jugadores) quedó en `jornadas/2026-11-13/` antes de existir esta carpeta; no se duplicó.
 
-## 2026-11-28 22:00 — Balance del sábado 28-nov (parcial: sin boletos de Betano)
-- 33 de 36 partidos calificados (Atlas–Toluca y LAFC–St. Louis en juego, América–Monterrey sin empezar). Líneas de equipo y jugador, sugerencias, BB Boost (1 de 5: Santa Fe–Nacional @6,30), misión Rangers–Falkirk ✓, combinada gratis ✗, guion 59 %. Sin plata propia: la sesión de Betano estaba cerrada.
+## 2026-11-28 22:00 — Balance del sábado 28-nov (con tus 6 boletos: neto +$97.500)
+- 33 de 36 partidos calificados (Atlas–Toluca y LAFC–St. Louis en juego, América–Monterrey sin empezar). Líneas de equipo y jugador, sugerencias, BB Boost (1 de 5: Santa Fe–Nacional @6,30), misión Rangers–Falkirk ✓, combinada gratis ✗, guion 59 %. Boletos (de tu captura): apostado $169.000, cobrado $266.500, neto +$97.500; ganaron Santa Fe–Nacional BB (6,50 + boost) y la misión Rangers–Falkirk.
 - Archivos: `entregas/2026-11-28/2200_balance_28nov.md` y `.html`; `jornadas/2026-11-28/balance/`.
