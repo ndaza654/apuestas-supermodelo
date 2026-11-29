@@ -42,3 +42,6 @@ Modelo (lambdas 1,33 y 1,03; Medellín 43,3 % / X 29,6 % / Once Caldas 27,1 %): 
 | C: 2-4 + tarjetas + total Menos 6.5 | 7,20 | 10,1 % | 9,6 % | 11,4 % | ≈ −16 % | Tarjetas Menos 6.5 |
 | A: 2-4 + córners Más 8.5 + tarjetas | 7,60 | 9,4 % | 8,9 % | 10,8 % | ≈ −18 % | Once Caldas Menos 3.5 |
 Sueltas: goles 2-4 59,2 % (cuota 1,53 → EV −9 %), goles 2-3 47,3 % (1,95 → −8 %). El modelo ve las patas de goles y tarjetas más correlacionadas de lo que supone el producto (B: correlación 0,70). Ninguno tiene valor esperado a favor con +25 %; B es la menos mala. Con +50 % (como el boleto del 21-nov) B quedaría ≈ +6 %. El modelo no dice que sea mala jugada por probabilidad de acierto: dice que paga menos de lo justo. Lotería.
+
+## Conclusión final 18:26 — BB Boost elegido
+**B @6,20:** Total de goles 2-3 (1,95) + Medellín tarjetas Más 2.5 (1,65) + Once Caldas tarjetas Menos 3.5 (1,70). p conjunta 12,0 % (simulación); equilibrio con +25 % 13,3 %; con +50 % sería positiva. Es la de mayor probabilidad entre las que cumplen el reglamento. Pata más frágil: Once Caldas Menos 3.5 (árbitro Ulloa de muchas amarillas). Stake mínimo (lotería). Comprobar en el cupón: cada pata > 1,50, total ≥ 5,05 y el % del boost.
