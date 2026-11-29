@@ -541,3 +541,6 @@ Palmeiras: Faltas Estudiantes Menos 17.5 → Remates Estudiantes Más 9.5 @1,42 
 - Código: `paginas_a_notas.py` y `ctx_top_a_repo.py` funcionan sin carpeta `flashscore/` (nombres inferidos de la tabla; lado de las bajas con los jugadores de Sofascore); `correr_jornada.py` corre el contexto antes del análisis (la columna «Tabla» del informe salía vacía).
 - Análisis: 1.928 líneas de equipo con «cumple», 381 protecciones, 100 sencillas 1,50–1,99, 8 combinadas de 2 patas y 1 lotería. Líneas de jugador: 13.558 de 27.152 sin once publicado.
 - Pendiente: releer cuotas y onces antes de apostar los partidos tempranos; noticias de pronósticos; calificar en el balance del domingo.
+
+## 2026-11-29 05:45 — Combinada de partidos que acaban antes de las 10:00
+A (córners Más 4,5 + córners Más 5,0 + goles Más 0,5; cuota 1,09, p ≈ 88 %) y B (córners Más 6,0 + córners Más 7,0 + goles Más 1,5; cuota 1,59, p ≈ 62 %), con cuotas de Betano releídas 05:35 (respaldo en `betano_previo/` y `raw/previo_0540/`). Archivo `jornadas/2026-11-29/combinadas_enviadas_0545.json`.
