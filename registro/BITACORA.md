@@ -554,3 +554,10 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-11-29 08:35 — BB Boost Arsenal–Man City
 - ~110 combinaciones con precio real de Betano (mc-leg, 08:18–08:27). Principal: ambos marcan Sí + faltas Arsenal Menos 11,5 + córners Más 8,5 + remates City Más 10,5 → precio 5,50, p 14,7 % (equilibrio ≈ 15,1 %). Alternativa: Arsenal gana + ambos marcan + tarjetas Más 4,5 → 5,70, p 16,6 %. Registrado en `jornadas/2026-11-29/bb/bb_boost_resumen.json`; pendiente: onces oficiales ≈ 10:30 y calificar en el balance del 29-nov.
+
+## 2026-11-29 16:55 — Balance parcial 29-nov (25 de 34 partidos)
+- Sofascore: 25 partidos terminados, 0 controles de jugadores distintos del total del equipo. Equipo 8.431 líneas resueltas: «cumple» 83,5 % contra 39,9 %; frente al precio −2,1 % plano a cuota < 1,40, +5,6 % en 1,40–1,69 (n 156). Modelo de equipo calibrado (±2,3 pts); jugador inflado −14 a −25 pts.
+- BB Boost Arsenal–City 0 de 1 partido (2-2): A cayó por faltas Arsenal Menos 11,5 (18); B, C y D por «gana Arsenal». El boleto del usuario (Donnarumma 3+, 5,20 con boost) se dio; stake sin leer, no entra al historial.
+- Combinadas por el chat: A, B y C1 ✓; C y C2 ✗ (C2: córners Más en Aris 6 y Coritiba 7); C3 y C4 pendientes. Sencillas sugeridas 284 de 374 (76 %). Guion 55 de 92 (60 %): «quién domina» 11 de 25.
+- Regla de armado reforzada: máximo UNA pata de córners por combinada entre partidos.
+- Pendiente: boletos del usuario (Betano sin sesión en el navegador integrado), 9 partidos, C3 y C4.
