@@ -13,6 +13,8 @@ from openpyxl.styles import Font
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIBRO = os.path.join(RAIZ, 'registro', 'libro_apuestas.xlsx')
 MES = {'11': 'nov'}
+import datetime
+HOY = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).strftime('%d-%m').lstrip('0').replace('-11', '-nov')   # fecha de Bogotá, p. ej. 29-nov
 
 
 def num(x):
@@ -35,7 +37,7 @@ def lineas(wb, dia, despues):
     d, m = dia[8:], MES.get(dia[5:7], dia[5:7])
     ws = hoja(wb, f'Líneas {int(d)}-{m}', despues)
     n_eq = sum(1 for r in L if not r['mercado'].startswith('jugador'))
-    ws['A1'] = f'Líneas de la jornada del {int(d)}-{m} calificadas ({n_eq} de equipo y {len(L) - n_eq} de jugador; anuladas por «no jugó» y sin resultado no se listan; actualizado el 19-nov)'
+    ws['A1'] = f'Líneas de la jornada del {int(d)}-{m} calificadas ({n_eq} de equipo y {len(L) - n_eq} de jugador; anuladas por «no jugó» y sin resultado no se listan; actualizado el ' + HOY + ')'
     ws['A1'].font = Font(bold=True, size=11)
     ws['A2'] = 'Fuente: registro/lineas.csv (calificar_lineas.py + calificar_jugadores.py con Flashscore; jornadas/%s/resultados/). «Cumple» = ≥ 7 de 10 en ambos.' % dia
     ws.append([])
@@ -90,9 +92,18 @@ def boletos(wb, nombre, titulo, nota, bol, patas, desde, despues):
     print(ws.title, n, 'boletos')
 
 
+def todo(wb, lineas_dias, sugeridas_dias):
+    for d in lineas_dias:
+        lineas(wb, d, 'Líneas 17-nov' if d != '2026-11-17' else 'Líneas 16-nov')
+    for d in sugeridas_dias:
+        sugeridas(wb, d, 'Sugeridas 17-nov' if d != '2026-11-17' else 'Líneas 17-nov')
+
+
 if __name__ == '__main__':
     wb = openpyxl.load_workbook(LIBRO)
     a = sys.argv[1]
+    if a == 'todo':          # python3 libro_dia.py todo <dias de líneas separados por coma> <dias de sugeridas separados por coma>
+        todo(wb, sys.argv[2].split(','), sys.argv[3].split(','))
     if a == 'lineas':
         lineas(wb, sys.argv[2], 'Líneas 17-nov' if sys.argv[2] != '2026-11-17' else 'Líneas 16-nov')
     elif a == 'sugeridas':

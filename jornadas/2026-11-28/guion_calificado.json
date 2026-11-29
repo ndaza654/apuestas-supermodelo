@@ -182,24 +182,34 @@
     {
      "tipo": "goles_mas",
      "linea": 2.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "4"
     },
     {
      "tipo": "corners_mas",
      "linea": 11.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "20"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 4.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "3"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "21-18",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
   },
   "botafogo-rj-ec-bahia-ba": {
    "resumen": "Partido de final de torneo: el visitante tiene más que ganar.",
@@ -300,24 +310,34 @@
     {
      "tipo": "goles_mas",
      "linea": 2.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "2"
     },
     {
      "tipo": "corners_mas",
      "linea": 9.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "11"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 5.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "visitante",
+    "remates": "15-17",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "cumplió"
+   }
   },
   "elche-cf-atletico-madrid": {
    "resumen": "Atlético llega con bajas pero muy superior en la tabla; la previa propone empate al descanso (arranca lento).",
@@ -691,18 +711,28 @@
     {
      "tipo": "goles_mas",
      "linea": 2.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "5"
     },
     {
      "tipo": "corners_mas",
      "linea": 9.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "12"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "13-11",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 5,
+    "resultado": "cumplió"
+   }
   },
   "manchester-united-brentford-fc": {
    "resumen": "United en crisis y partidos abiertos: la previa de Flashscore recomienda más de 3,5 goles.",
@@ -1143,8 +1173,8 @@
   }
  },
  "resumen": {
-  "cumplió": 89,
-  "falló": 62,
-  "sin resultado": 8
+  "cumplió": 98,
+  "falló": 67,
+  "sin resultado": 0
  }
 }

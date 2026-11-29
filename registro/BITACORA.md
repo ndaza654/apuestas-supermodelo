@@ -547,3 +547,7 @@ A (córners Más 4,5 + córners Más 5,0 + goles Más 0,5; cuota 1,09, p ≈ 88 
 
 ## 2026-11-29 05:50 — Combinada con cuota ≥ 3 (partidos hasta las 10:00)
 Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fiorentina, 1,45) + remates Liverpool Más 13,5 (Everton–Liverpool, 1,38) + goles total Más 2,5 (Swansea–Cardiff, 1,52): cuota 3,04, p modelo ≈ 29 %, EV ≈ −13 %. Cuotas Betano 05:35. Registro en `jornadas/2026-11-29/combinadas_enviadas_0550.json`; se califica en el balance.
+
+## 2026-11-29 06:00 — Balance 28-nov cerrado
+- Boleto 207 (BB América–Monterrey 4,00, $27.500, ganado $110.000). 28-nov: 7 boletos, 3 ganados, neto +$180.000. Historial 4–28-nov: 207 boletos, neto +$272.609.
+- Cierre de pendientes: 50 partidos de 13–26-nov con Sofascore; 123 líneas cambiaron de calificación (Flashscore traía mal 1T/2T de goles). Libro, dashboard y CLAUDE.md al día.

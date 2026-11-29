@@ -261,7 +261,7 @@ def construir():
     NE = ' Estudiantes fue a prórroga: el feed incluye la prórroga; la liquidación a 90′ se apoya en tu boleto 65 (ganado).'
     d('E1', ST, 'Córners Más 6.5 + Tiros al arco total Más 6.5 + Tarjetas Menos 8.5', 2.00, .50, [(ST, 'Córners total Más 6.5', 1.24, ('C', '≥ 7 a 90′ (boleto 65 ganó con Más 7.5)')), (ST, 'Tiros al arco total Más 6.5', 1.30, T(ST, 'al_arco', 'total', 'Más', 6.5)), (ST, 'Tarjetas total Menos 8.5', 1.24, ('C', 'boleto 65 ganó (Betano a 90′)'))], NE, 'variante (boleto 65)')
     d('E6', ST, 'Córners Más 6.5 + Tiros al arco total Menos 10.5', 1.57, .59, [(ST, 'Córners total Más 6.5', 1.24, ('C', '≥ 7 a 90′ (boleto 65 ganó con Más 7.5)')), (ST, 'Tiros al arco total Menos 10.5', 1.27, T(ST, 'al_arco', 'total', 'Menos', 10.5))], NE)
-    d('E11', ST, 'Córners Rivadavia Más 2.5 + Estudiantes o empate', 1.69, .57, [(ST, 'Córners Independiente Rivadavia Más 2.5', 1.29, U('3 con prórroga; a 90′ probablemente ≤ 2 (tu boleto 68 perdió)')), (ST, 'Estudiantes o empate', 1.31, ('C', '2-2 a 90′'))],
+    d('E11', ST, 'Córners Rivadavia Más 2.5 + Estudiantes o empate', 1.69, .57, [(ST, 'Córners Independiente Rivadavia Más 2.5', 1.29, ('F', '2 a 90′ (3 con prórroga); Sofascore: 1T 0 + 2T 2; coincide con tu boleto 68 perdido')), (ST, 'Estudiantes o empate', 1.31, ('C', '2-2 a 90′'))],
       NE + ' Dudosa la liquidación de «o empate» con penales.')
 
     # ===== 12-nov mañana · combinadas (3) =====================================================================================================
@@ -339,17 +339,17 @@ def construir():
     E14 = '14-nov 04:00 · análisis de la jornada (muestra de 7)'
     JB, NG, SB, MC = 'Japón - Brasil', 'Noruega - Gales', 'Suecia - Bosnia y Herzegovina', 'RCD Mallorca - Cordoba CF'
     P = ('P', '')
-    nota14 = 'Pendiente de calificar con los resultados del 14-nov. Cuota = producto de patas (techo). EV < 0 en todas: se publican solo para auditar.'
+    nota14 = 'Calificada el 29-nov con Sofascore (resultados del 14-nov). Cuota = producto de patas (techo). EV < 0 en todas: se publican solo para auditar.'
     add(E14, '2026-11-14', '04:00', 'combinada mismo partido', 'Japón–Brasil · goles Menos 4.5 + Brasil Menos 3.5 (protección)', 'Japón–Brasil',
-        [(JB, 'Goles total Menos 4.5', 1.20, P), (JB, 'Goles Brasil Menos 3.5', 1.10, P)], 1.32, .657, '', nota14 + ' p conjunta por simulación recortada 17,5 %.', F14)
+        [(JB, 'Goles total Menos 4.5', 1.20, ('F', '5 goles (3-2; Sofascore)')), (JB, 'Goles Brasil Menos 3.5', 1.10, ('C', '2'))], 1.32, .657, '', nota14 + ' p conjunta por simulación recortada 17,5 %.', F14)
     add(E14, '2026-11-14', '04:00', 'combinada', 'Japón goles Menos 4.5 + Noruega Menos 4.5 (2 patas, entre partidos)', 'Japón–Brasil / Noruega–Gales',
-        [(JB, 'Goles total Menos 4.5', 1.20, P), (NG, 'Goles Noruega Menos 4.5', 1.15, P)], 1.38, .711, '', nota14, F14)
+        [(JB, 'Goles total Menos 4.5', 1.20, ('F', '5 goles (3-2; Sofascore)')), (NG, 'Goles Noruega Menos 4.5', 1.15, ('C', '3 (Noruega 3-1 Gales; Sofascore)'))], 1.38, .711, '', nota14, F14)
     add(E14, '2026-11-14', '04:00', 'combinada', 'Noruega Menos 4.5 + Suecia córners Menos 10.5 (2 patas, entre partidos)', 'Noruega–Gales / Suecia–Bosnia',
-        [(NG, 'Goles Noruega Menos 4.5', 1.15, P), (SB, 'Córners total Menos 10.5', 1.29, P)], 1.48, .661, '', nota14, F14)
+        [(NG, 'Goles Noruega Menos 4.5', 1.15, ('C', '3 (Noruega 3-1 Gales; Sofascore)')), (SB, 'Córners total Menos 10.5', 1.29, ('C', '10 (3+7; Sofascore)'))], 1.48, .661, '', nota14, F14)
     add(E14, '2026-11-14', '04:00', 'combinada', 'LOTERÍA 3 patas · Japón Menos 4.5 + Noruega Menos 4.5 + Mallorca córners Más 7.5', 'Japón–Brasil / Noruega–Gales / Mallorca–Córdoba',
-        [(JB, 'Goles total Menos 4.5', 1.20, P), (NG, 'Goles Noruega Menos 4.5', 1.15, P), (MC, 'Córners total Más 7.5', 1.19, P)], 1.64, .572, '', nota14 + ' Lotería de stake mínimo.', F14)
+        [(JB, 'Goles total Menos 4.5', 1.20, ('F', '5 goles (3-2; Sofascore)')), (NG, 'Goles Noruega Menos 4.5', 1.15, ('C', '3 (Noruega 3-1 Gales; Sofascore)')), (MC, 'Córners total Más 7.5', 1.19, ('C', '11 (8+3; Sofascore)'))], 1.64, .572, '', nota14 + ' Lotería de stake mínimo.', F14)
     add(E14, '2026-11-14', '04:00', 'sencilla', 'Suecia–Bosnia · córners total Menos 10.5 (7 de 7 / 7 de 7, protección)', 'Suecia–Bosnia',
-        [(SB, 'Córners total Menos 10.5', 1.29, P)], 1.29, .761, '', nota14, F14)
+        [(SB, 'Córners total Menos 10.5', 1.29, ('C', '10 (3+7; Sofascore)'))], 1.29, .761, '', nota14, F14)
     add(E14, '2026-11-14', '04:00', 'sencilla', 'Chapecoense–Vasco · córners Chapecoense Más 3.5 (único EV>0 de córners)', 'Chapecoense–Vasco',
         [('Chapecoense SC - Vasco da Gama RJ', 'Córners Chapecoense Más 3.5', 1.62, ('C', '6'))], 1.62, .632, '', nota14.replace('Pendiente de calificar con los resultados del 14-nov. ', 'Calificada el 15-nov con Flashscore. ') + ' 5 de 7 / 5 de 7; EV +2,3 %; alerta del modelo en el partido.', F14)
     return FILAS
@@ -368,7 +368,9 @@ def jornadas(rows):
             legs = []
             for p in s['patas']:
                 r = idx.get((jor, *p['clave']))
-                if r is not None and r['resultado'] in COD:
+                if p.get('real'):                       # calificada a mano con Sofascore (línea que no está en lineas.csv)
+                    c = ('C' if p['real'][0] else 'F', p['real'][1])
+                elif r is not None and r['resultado'] in COD:
                     c = (COD[r['resultado']], r['nota'].split('valor real ')[-1][:40] if 'valor real' in r['nota'] else '')
                 else:
                     c = ('P', 'pendiente')
@@ -447,6 +449,9 @@ def quince(rows):
     J15 = '2026-11-15'
     base = os.path.join(RAIZ, 'jornadas', J15)
     R15 = json.load(open(os.path.join(base, 'resultados', 'resultados_1725.json'), encoding='utf8'))
+    _extra = os.path.join(base, 'resultados', 'resultados_sofa_cierre.json')      # partidos que faltaban en resultados_1725 (Sofascore, 29-nov)
+    if os.path.exists(_extra):
+        R15.update(json.load(open(_extra, encoding='utf8')))
     PJ15, _q = {}, None
     for ln in open(os.path.join(base, 'jugadores_resultado', 'jugadores_resultado_1745.txt'), encoding='utf8'):
         ln = ln.strip()
@@ -476,6 +481,10 @@ def quince(rows):
         r = idx.get((p['partido'], p['mercado'], p['ambito'], p.get('jugador', ''), p['lado'], float(p['linea'])))
         if r is not None and r['resultado'] in COD:
             return (COD[r['resultado']], r['nota'].split('valor real ')[-1][:40] if 'valor real' in r['nota'] else '')
+        if p['partido'] in R15 and not p.get('jugador'):          # línea que no quedó en lineas.csv: se califica con el resultado del partido
+            v = CL.valor(R15[p['partido']], p['mercado'], p['ambito'])
+            if v is not None:
+                return (cod(CL.calificar(v, float(p['linea']), p['lado'])), f'{v:g}')
         return ('P', 'pendiente')
 
     # ----- 01:45 · estrategia del usuario (cuota 1,40–2,20, ≥ 7 de 10, colchón > 0) -----
