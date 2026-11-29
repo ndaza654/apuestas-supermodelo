@@ -544,3 +544,6 @@ Palmeiras: Faltas Estudiantes Menos 17.5 → Remates Estudiantes Más 9.5 @1,42 
 
 ## 2026-11-29 05:45 — Combinada de partidos que acaban antes de las 10:00
 A (córners Más 4,5 + córners Más 5,0 + goles Más 0,5; cuota 1,09, p ≈ 88 %) y B (córners Más 6,0 + córners Más 7,0 + goles Más 1,5; cuota 1,59, p ≈ 62 %), con cuotas de Betano releídas 05:35 (respaldo en `betano_previo/` y `raw/previo_0540/`). Archivo `jornadas/2026-11-29/combinadas_enviadas_0545.json`.
+
+## 2026-11-29 05:50 — Combinada con cuota ≥ 3 (partidos hasta las 10:00)
+Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fiorentina, 1,45) + remates Liverpool Más 13,5 (Everton–Liverpool, 1,38) + goles total Más 2,5 (Swansea–Cardiff, 1,52): cuota 3,04, p modelo ≈ 29 %, EV ≈ −13 %. Cuotas Betano 05:35. Registro en `jornadas/2026-11-29/combinadas_enviadas_0550.json`; se califica en el balance.
