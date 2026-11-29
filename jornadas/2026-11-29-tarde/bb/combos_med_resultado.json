@@ -1,0 +1,204 @@
+[
+ {
+  "nombre": "B principal: 2-3 goles + tarjetas por equipo",
+  "patas": [
+   "Goles Más 1.5",
+   "Goles Menos 3.5",
+   "Tarjetas Independiente Medellín Más 2.5",
+   "Tarjetas Once Caldas Menos 3.5"
+  ],
+  "p_patas": [
+   0.6837,
+   0.7866,
+   0.5818,
+   0.5524
+  ],
+  "p_sim": 0.1218,
+  "p_ajust": 0.1201,
+  "cuota_justa": 8.32,
+  "cuota_minima": 8.57,
+  "producto_cuotas": 4.87,
+  "correlacion": 0.7,
+  "guion_comun": "Favorito golpea temprano y gana",
+  "robustez": 0.097,
+  "pata_mas_fragil": "Tarjetas Once Caldas Menos 3.5",
+  "p_stress": 0.1093,
+  "margen_acumulado": 0.171,
+  "avisos": [],
+  "ajuste_dependencia": 1.0,
+  "notas_dependencia": [],
+  "cuota": 6.2,
+  "ev_sim": -0.2445,
+  "ev_ajust": -0.2551,
+  "ev_stress": -0.3225,
+  "estado": "evitar"
+ },
+ {
+  "nombre": "C: 2-4 goles + tarjetas por equipo + total Menos 6.5",
+  "patas": [
+   "Goles Más 1.5",
+   "Goles Menos 4.5",
+   "Tarjetas Independiente Medellín Más 2.5",
+   "Tarjetas Once Caldas Menos 3.5",
+   "Tarjetas Menos 6.5"
+  ],
+  "p_patas": [
+   0.6837,
+   0.9095,
+   0.5818,
+   0.5524,
+   0.5415
+  ],
+  "p_sim": 0.1005,
+  "p_ajust": 0.0958,
+  "cuota_justa": 10.44,
+  "cuota_minima": 10.75,
+  "producto_cuotas": 7.29,
+  "correlacion": 0.89,
+  "guion_comun": "Partido abierto (ambos marcan y 3+ goles)",
+  "robustez": 0.044,
+  "pata_mas_fragil": "Tarjetas Menos 6.5",
+  "p_stress": 0.0869,
+  "margen_acumulado": 0.207,
+  "avisos": [],
+  "ajuste_dependencia": 0.949,
+  "notas_dependencia": [
+   "goles Más + tarjetas Menos: dependencia real 1.00 contra 1.05 del simulador (×0.949)"
+  ],
+  "cuota": 7.2,
+  "ev_sim": -0.2764,
+  "ev_ajust": -0.3104,
+  "ev_stress": -0.3741,
+  "estado": "evitar"
+ },
+ {
+  "nombre": "A: 2-4 goles + córners Más 8.5 + tarjetas por equipo",
+  "patas": [
+   "Goles Más 1.5",
+   "Goles Menos 4.5",
+   "Córners Más 8.5",
+   "Tarjetas Independiente Medellín Más 2.5",
+   "Tarjetas Once Caldas Menos 3.5"
+  ],
+  "p_patas": [
+   0.6837,
+   0.9095,
+   0.6213,
+   0.5818,
+   0.5524
+  ],
+  "p_sim": 0.0939,
+  "p_ajust": 0.089,
+  "cuota_justa": 11.24,
+  "cuota_minima": 11.58,
+  "producto_cuotas": 6.45,
+  "correlacion": 0.72,
+  "guion_comun": "Partido abierto (ambos marcan y 3+ goles)",
+  "robustez": 0.065,
+  "pata_mas_fragil": "Tarjetas Once Caldas Menos 3.5",
+  "p_stress": 0.0809,
+  "margen_acumulado": 0.199,
+  "avisos": [],
+  "ajuste_dependencia": 0.947,
+  "notas_dependencia": [
+   "goles Más + córners totales Más: dependencia real 0.98 contra 1.03 del simulador (×0.947)"
+  ],
+  "cuota": 7.6,
+  "ev_sim": -0.2867,
+  "ev_ajust": -0.3239,
+  "ev_stress": -0.3851,
+  "estado": "evitar"
+ },
+ {
+  "nombre": "2-3 goles + Medellín tarjetas (sin Once Caldas)",
+  "patas": [
+   "Goles Más 1.5",
+   "Goles Menos 3.5",
+   "Tarjetas Independiente Medellín Más 2.5"
+  ],
+  "p_patas": [
+   0.6837,
+   0.7866,
+   0.5818
+  ],
+  "p_sim": 0.2756,
+  "p_ajust": 0.2707,
+  "cuota_justa": 3.69,
+  "cuota_minima": 3.81,
+  "producto_cuotas": 2.86,
+  "correlacion": 0.87,
+  "guion_comun": "Expulsión antes del 70′",
+  "robustez": 0.223,
+  "pata_mas_fragil": "Tarjetas Independiente Medellín Más 2.5",
+  "p_stress": 0.2474,
+  "margen_acumulado": 0.12,
+  "avisos": [],
+  "ajuste_dependencia": 1.0,
+  "notas_dependencia": [],
+  "cuota": 3.5,
+  "ev_sim": -0.0354,
+  "ev_ajust": -0.0526,
+  "ev_stress": -0.134,
+  "estado": "evitar"
+ },
+ {
+  "nombre": "Solo goles 2-4",
+  "patas": [
+   "Goles Más 1.5",
+   "Goles Menos 4.5"
+  ],
+  "p_patas": [
+   0.6837,
+   0.9095
+  ],
+  "p_sim": 0.5916,
+  "p_ajust": 0.5932,
+  "cuota_justa": 1.69,
+  "cuota_minima": 1.74,
+  "producto_cuotas": 1.51,
+  "correlacion": 0.95,
+  "guion_comun": "Partido abierto (ambos marcan y 3+ goles)",
+  "robustez": 0.545,
+  "pata_mas_fragil": "Goles Más 1.5",
+  "p_stress": 0.5498,
+  "margen_acumulado": 0.057,
+  "avisos": [],
+  "ajuste_dependencia": 1.0,
+  "notas_dependencia": [],
+  "cuota": 1.53,
+  "ev_sim": -0.0949,
+  "ev_ajust": -0.0924,
+  "ev_stress": -0.1588,
+  "estado": "evitar"
+ },
+ {
+  "nombre": "Solo goles 2-3",
+  "patas": [
+   "Goles Más 1.5",
+   "Goles Menos 3.5"
+  ],
+  "p_patas": [
+   0.6837,
+   0.7866
+  ],
+  "p_sim": 0.4732,
+  "p_ajust": 0.4717,
+  "cuota_justa": 2.12,
+  "cuota_minima": 2.18,
+  "producto_cuotas": 1.74,
+  "correlacion": 0.88,
+  "guion_comun": "Empate",
+  "robustez": 0.387,
+  "pata_mas_fragil": "Goles Más 1.5",
+  "p_stress": 0.4372,
+  "margen_acumulado": 0.069,
+  "avisos": [],
+  "ajuste_dependencia": 1.0,
+  "notas_dependencia": [],
+  "cuota": 1.95,
+  "ev_sim": -0.0773,
+  "ev_ajust": -0.0802,
+  "ev_stress": -0.1474,
+  "estado": "evitar"
+ }
+]

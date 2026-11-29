@@ -33,3 +33,12 @@ Es la única pata de córners; las otras dos son de goles en partidos distintos.
 
 ## Actualización 18:25 — modelo corrido
 Modelo (lambdas 1,33 y 1,03; Medellín 43,3 % / X 29,6 % / Once Caldas 27,1 %): P(2-4 goles) ≈ 59 % (cuota 1,53 implica 65 %), P(2-3) ≈ 47 % (cuota 1,95 implica 51 %). Tarjetas: Medellín Más 2.5 58 %, Once Caldas Menos 3.5 55 %, total Menos 6.5 54 %. Probabilidad conjunta aproximada (producto, sin simulación conjunta): B 2-3 + 2 tarjetas ≈ 15 % (equilibrio con +25 % ≈ 13,3 %); C 2-4 + 3 tarjetas ≈ 10 % (equilibrio ≈ 11,4 %). Por eso B pasa a principal y C queda como alternativa. «2-4» no se recomienda por sí sola: el modelo la ve por debajo del precio.
+
+## Actualización 18:25 (2) — simulación conjunta (reemplaza la aproximación por producto)
+`python3 -m supermodelo.combos` sobre la entrada de Medellín–Once Caldas (`jornadas/2026-11-29-tarde/bb/combos_med.json` y `combos_med_resultado.json`). 2-3 goles = Más 1.5 + Menos 3.5; 2-4 = Más 1.5 + Menos 4.5.
+| Combo | Cuota | p sim. | p ajust. | Equilibrio +25 % | EV con boost (+25 %) | pata más frágil |
+|---|---|---|---|---|---|---|
+| B: 2-3 + tarjetas por equipo | 6,20 | 12,2 % | 12,0 % | 13,3 % | ≈ −10 % | Once Caldas Menos 3.5 |
+| C: 2-4 + tarjetas + total Menos 6.5 | 7,20 | 10,1 % | 9,6 % | 11,4 % | ≈ −16 % | Tarjetas Menos 6.5 |
+| A: 2-4 + córners Más 8.5 + tarjetas | 7,60 | 9,4 % | 8,9 % | 10,8 % | ≈ −18 % | Once Caldas Menos 3.5 |
+Sueltas: goles 2-4 59,2 % (cuota 1,53 → EV −9 %), goles 2-3 47,3 % (1,95 → −8 %). El modelo ve las patas de goles y tarjetas más correlacionadas de lo que supone el producto (B: correlación 0,70). Ninguno tiene valor esperado a favor con +25 %; B es la menos mala. Con +50 % (como el boleto del 21-nov) B quedaría ≈ +6 %. El modelo no dice que sea mala jugada por probabilidad de acierto: dice que paga menos de lo justo. Lotería.
