@@ -3,6 +3,7 @@
 """Dashboard v2 («Mando», blanco y azul). Un solo HTML autónomo (sin red) con los datos del repo.
 Uso: python3 dashboard/construir_v2.py [salida.html] [jornada ...]   (sin jornadas: todo el registro)
 Fuentes: dashboard/datos.py (registro/*.csv, jornadas/*) + lo de abajo (análisis, alineaciones, estrategia). Nada se inventa."""
+import re
 import os, sys, json, glob
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -10,6 +11,48 @@ import datos
 
 SRC = ['core.js', 'charts.js', 'ui.js', 'pag_inicio.js', 'pag_partido.js', 'pag_estrategia.js', 'pag_cupon.js', 'pag_bb.js', 'pag_pronosticos.js', 'pag_aprender.js', 'pag_historico.js', 'pag_datos.js', 'pag_backtest.js', 'app.js']
 
+
+
+def normalizar_previa(x, fdir):
+    """Las previas viejas (formato del 29-nov: `seleccion`, `mercado`, sin `partido`) se llevan al formato que lee la página
+    (partido, liga, hora_bogota, tipo_previa, apuesta{mercado, lado, texto}). Idempotente: si ya trae `partido`, no toca nada.
+    Nunca inventa: lo que no esté en el archivo ni en el Betano de esa jornada queda vacío (la página lo muestra como «–»)."""
+    if not isinstance(x, dict) or x.get('partido'):
+        return x
+    import datetime
+    y = dict(x)
+    clave = x.get('clave', '')
+    fb = os.path.join(fdir, 'betano', clave + '.json')
+    meta = {}
+    if os.path.exists(fb):
+        try:
+            meta = json.load(open(fb, encoding='utf8')).get('meta', {})
+        except Exception:
+            meta = {}
+    y['partido'] = (meta.get('local', '') + ' - ' + meta.get('visitante', '')) if meta.get('local') else clave.replace('-', ' ')
+    y.setdefault('liga', meta.get('liga', ''))
+    y.setdefault('fecha', os.path.basename(fdir))
+    try:
+        t = datetime.datetime.fromisoformat(meta['inicio_utc'].replace('Z', '+00:00')) - datetime.timedelta(hours=5)
+        y.setdefault('hora_bogota', t.strftime('%H:%M'))
+    except Exception:
+        y.setdefault('hora_bogota', '')
+    sel, merc = x.get('seleccion'), x.get('mercado')
+    humana = str(x.get('tipo', '')).startswith('Betting Analysis')
+    y.setdefault('tipo_previa', 'humana' if humana else 'IA')
+    if sel:
+        m = re.search(r'\(([12X])\)', sel)
+        ap = {'mercado': 'resultado', 'lado': m.group(1), 'texto': sel} if (merc == '1X2' and m) else {'mercado': 'otro', 'texto': sel}
+        ap['cuota'] = None
+        y['apuesta'] = ap
+    else:
+        y['apuesta'] = None
+    y.setdefault('argumentos', [x['argumentos_resumidos']] if x.get('argumentos_resumidos') else [])
+    y.setdefault('bajas', [])
+    y.setdefault('insights', None)
+    y.setdefault('leido', str(x.get('fuente', '')))
+    y['fuente'] = x['fuente'] if str(x.get('fuente', '')).startswith('http') else ''
+    return y
 
 def extras(d):
     AN, XI, EST = {}, {}, {}
@@ -52,7 +95,7 @@ def extras(d):
             if os.path.basename(f).startswith('_'):
                 ent['lista'] = x
             else:
-                ent['previas'].append(x)
+                ent['previas'].append(normalizar_previa(x, fdir))
         for f in sorted(glob.glob(os.path.join(fdir, 'noticias', '*.json'))):
             ent['noticias'].append(json.load(open(f, encoding='utf8')))
         if ent['previas'] or ent['noticias'] or ent['lista']:

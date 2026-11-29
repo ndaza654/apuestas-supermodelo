@@ -52,7 +52,7 @@ Nada de claves ni cookies en el repo (es público); no escribir credenciales en 
 - 9–14 nov en adelante, **cada balance debe dejar** `jornadas/AAAA-MM-DD/balance/boletos_betano.json` (boletos leídos de Betano), `patas_calificadas.json` (pata por pata, ✓/✗ y valor real) y `pendientes.json`; el dashboard los toma solos. Sin esos archivos el boleto no aparece.
 - Picks 9–12: `registro/historial_lineas.csv`; líneas del pipeline: `registro/lineas.csv`; sugerencias: `registro/sugerencias.csv`; documentos: `entregas/` y `registro/BITACORA.md`.
 - **Cuidado con la cuota de la pata:** en un Bet Builder Betano da un solo precio al grupo; el libro lo repite en cada selección. Solo las selecciones con precio propio sirven para calcular precio o ganancia (el dashboard ya lo marca); los aciertos sí cuentan todas.
-- Prueba: `python3 pruebas/test_dashboard.py`.
+- Prueba: `python3 pruebas/test_dashboard.py` y **`python3 pruebas/test_paginas.py`** (abre cada página y cada partido en un navegador sin cabeza; falla si alguna dice «No se pudo mostrar» o lanza error de JS; corre también en GitHub Actions antes de publicar, así una página rota no llega al link). **Formato de datos nuevo:** si una recolección guarda un formato distinto (p. ej. previas del 29-nov), normalizarlo en `dashboard/construir_v2.py` (`normalizar_previa`) y correr esa prueba antes del push; en el JS no usar `.localeCompare`/`.map` sobre campos que puedan faltar.
 
 ## Contexto por partido y por mercado (desde el 15-nov-2026, vale para CUALQUIER chat, cuenta o sesión)
 El usuario quiere ver, en el dashboard y en cada análisis, **el contexto concreto de este partido y de cada mercado**: no guiones genéricos, sino «para este mercado, en este partido, esto está a favor y esto en contra».
