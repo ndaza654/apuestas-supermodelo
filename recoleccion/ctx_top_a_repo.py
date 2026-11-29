@@ -63,10 +63,20 @@ def main(dia, ent, hora):
         lu = lu_de(o)
         jp = f'{dia}/jugadores/{clave}.json'
         J = json.load(open(jp, encoding='utf8')) if os.path.exists(jp) else {}
+        sp = f'{dia}/jugadores_sofascore/{clave}.json'
+        JS = json.load(open(sp, encoding='utf8')) if os.path.exists(sp) else {}   # Sofascore es la fuente principal desde el 25-nov
         por = {}
         for nom, d in J.items():
             if isinstance(d, dict) and d.get('lado'):
                 por.setdefault(nz(re.sub(r'\s*#\d+$', '', nom)), d['lado'])
+        for nom, d in JS.items():
+            if isinstance(d, dict) and d.get('lado'):
+                por.setdefault(nz(re.sub(r'\s*#\d+$', '', nom)), d['lado'])
+                if d.get('nombre'):
+                    full = nz(d['nombre']).split()
+                    if full:   # «Apellido I.» (formato Flashscore) a partir del nombre completo de Sofascore
+                        por.setdefault(nz(full[-1] + ' ' + full[0][0]), d['lado'])
+                        por.setdefault(nz(full[0]), d['lado']) if len(full) == 1 else None
         sl = []
         bt = [] if lu.get('sin_pestana') else bajas_texto(o['lu_texto'])
         lados = [por.get(nz(n)) for n, _, _ in bt]

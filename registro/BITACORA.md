@@ -534,3 +534,10 @@ Palmeiras: Faltas Estudiantes Menos 17.5 → Remates Estudiantes Más 9.5 @1,42 
 - `calificar_bb.py` ahora califica «Goles 1T» con la serie del 1T (antes usaba el total del partido), «Total de goles A-B» y «X o empate al descanso y al final».
 - Boletos 201–206 leídos de una captura de «Mis apuestas» (Betano sin sesión en el navegador integrado): apostado $169.000, cobrado $266.500, neto +$97.500; patas 21 de 27. Histórico 4–28-nov: 206 boletos, neto +$190.109 (ROI +5,5 %). 25 patas marcadas `apostada`.
 - Pendiente: pata de América (boleto 204) y revisar si hay boletos fuera de la captura (apuesta gratis).
+
+## 2026-11-29 05:35 — Selección y recolección del domingo 29-nov
+- 664 eventos en el calendario de Betano → 77 con mercados → 46 candidatos → **34 elegidos** con los filtros duros y puntos (regularidad 0–4 + contexto 0–3 + liga 0–2; `jornadas/2026-11-29/seleccion.md`). 12 de reserva en `descartados/`.
+- Recolección: Betano 28-nov 22:13 (una sola lectura), Sofascore forma 10+10, 6 directos y jugadores (34 de 34), Flashscore tabla/previa/bajas (34 de 34), **34 árbitros leídos en ValueStats**, previas con apuesta (17 de 34; 5 con solo cifras de cuotas; 12 sin Preview), `notas/` con contexto y `guion` para los 34. Noticias de pronósticos de Flashscore: sin leer.
+- Código: `paginas_a_notas.py` y `ctx_top_a_repo.py` funcionan sin carpeta `flashscore/` (nombres inferidos de la tabla; lado de las bajas con los jugadores de Sofascore); `correr_jornada.py` corre el contexto antes del análisis (la columna «Tabla» del informe salía vacía).
+- Análisis: 1.928 líneas de equipo con «cumple», 381 protecciones, 100 sencillas 1,50–1,99, 8 combinadas de 2 patas y 1 lotería. Líneas de jugador: 13.558 de 27.152 sin once publicado.
+- Pendiente: releer cuotas y onces antes de apostar los partidos tempranos; noticias de pronósticos; calificar en el balance del domingo.

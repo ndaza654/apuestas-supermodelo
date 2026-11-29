@@ -56,17 +56,17 @@ def main(argv):
         GO.main(base)                                                 # historial de goleadores/goleadoras (incidentes de Flashscore) -> goleadores/<clave>.md|json
     n, prev = RJ.registrar(base)                                     # registro/lineas.csv: todas las líneas, ficha + modelo
     print(f'registro/lineas.csv: {n} líneas de esta jornada (+{prev} de otras)')
-    try:
-        AJ.main([base])                                               # sugerencias con las reglas de la auditoría -> analisis.json, sugerencias.json, informe_final.md
-    except Exception as e:                                            # el análisis no debe tumbar el registro ni el informe
-        print('analisis.json no generado:', e)
-    try:                                                              # contexto por partido y por mercado + cuotas que se movieron (los lee el dashboard)
+    try:                                                              # contexto por partido y por mercado + cuotas que se movieron (los lee el dashboard; va ANTES del análisis para que su tabla y árbitro entren en informe_final.md)
         import contexto_mercado as CM, cambios_cuotas as CC
         CM.main([base])
         if os.path.isdir(os.path.join(base, 'betano_previo')):
             CC.main([base])
     except Exception as e:
         print('contexto/cambios no generados:', e)
+    try:
+        AJ.main([base])                                               # sugerencias con las reglas de la auditoría -> analisis.json, sugerencias.json, informe_final.md
+    except Exception as e:                                            # el análisis no debe tumbar el registro ni el informe
+        print('analisis.json no generado:', e)
     try:
         IH.main([base])                                               # informe.html interactivo (filtros, gráficos, cupón); se puede regenerar siempre
     except SystemExit as e:

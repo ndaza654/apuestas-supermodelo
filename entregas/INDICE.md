@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-29 | 05:35 | Domingo 29-nov: 34 partidos elegidos de 46, recolección completa (Betano, Sofascore, Flashscore, 34 árbitros) e informe interactivo | 34 partidos del 29-nov | `entregas/2026-11-29/0535_seleccion_recoleccion_informe_29nov.md` / `0535_informe_29nov.html` |
 | 2026-11-28 | 12:53 | Combinada de 6 para la apuesta gratis de $10.000 (cuota 14.73) | Niza, Palmeiras, Real Madrid, Botafogo, Atlas, América | `entregas/2026-11-28/1253_combinada_apuesta_gratis.md` |
 | 2026-11-28 | 10:35 | BB Boost a fondo: Palmeiras–Estudiantes (+50 %, 5,70) y Santa Fe–Nacional (+25 %, 6,30); recolección de Santa Fe–Nacional rehecha | Palmeiras–Estudiantes, Santa Fe–Nacional | `entregas/2026-11-28/1035_bb_boost_palmeiras_santafe.md` / `1035_informe_28nov.html` |
 | 2026-11-28 | 09:40 | Misión de fin de semana: combinada de 2 patas de las 10:00 (cuota 2,03) | Man United–Brentford, Rangers–Falkirk (alt. Leeds–Coventry) | `entregas/2026-11-28/0940_mision_finde.md` |

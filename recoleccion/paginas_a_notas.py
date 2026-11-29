@@ -103,6 +103,34 @@ def nota(p, loc, vis, hora, arb=None, est=None, fecha_lectura='el día de la jor
     return n
 
 
+def _nz(x):
+    import unicodedata
+    x = unicodedata.normalize('NFD', (x or '').lower())
+    return re.sub(r'[^a-z0-9 ]+', '', ''.join(c for c in x if unicodedata.category(c) != 'Mn')).strip()
+
+
+def nombres_fs(txt, loc_b, vis_b):
+    """Sin flashscore/<clave>.json (Sofascore es la fuente principal desde el 25-nov): los nombres de Flashscore se infieren de la propia página
+    (equipos de la tabla y de la forma) por parecido con los de Betano; si no hay tabla, se usan los de Betano."""
+    import difflib
+    p = parsear(txt, '', '')
+    cands = [f['equipo'] for f in p.get('filas', [])] + list((p.get('forma') or {}).keys())
+    cands = list(dict.fromkeys(cands))
+    out = []
+    for b in (loc_b, vis_b):
+        nb = _nz(b)
+        best, sc = None, 0.0
+        for c in cands:
+            nc = _nz(c)
+            r = difflib.SequenceMatcher(None, nb, nc).ratio()
+            if nc and (nb.startswith(nc) or nc in nb.split() or all(w in nb for w in nc.split())):
+                r = max(r, 0.85)
+            if r > sc:
+                best, sc = c, r
+        out.append(best if best and sc >= 0.6 else b)
+    return out
+
+
 if __name__ == '__main__':
     dia = sys.argv[1]
     hora = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith('-') else '22:50'
@@ -110,14 +138,19 @@ if __name__ == '__main__':
     os.makedirs(f'{dia}/notas', exist_ok=True)
     for f in sorted(glob.glob(f'{dia}/paginas/*.txt')):
         k = os.path.basename(f)[:-4]
-        fs = json.load(open(f'{dia}/flashscore/{k}.json', encoding='utf8'))
+        fp = f'{dia}/flashscore/{k}.json'
+        if os.path.exists(fp):
+            fs = json.load(open(fp, encoding='utf8'))
+        else:
+            mb = json.load(open(f'{dia}/betano/{k}.json', encoding='utf8'))['meta']
+            ln, vn = nombres_fs(open(f, encoding='utf8').read(), mb['local'], mb['visitante'])
+            fs = {'local': ln, 'visitante': vn}
         p = parsear(open(f, encoding='utf8').read(), fs['local'], fs['visitante'])
         if not p.get('local_fila') or not p.get('visitante_fila'):
             # la tabla no cargó en esta página: se toma de otra página de la misma competición que sí la trae (misma lectura, misma hora)
             for g in sorted(glob.glob(f'{dia}/paginas/*.txt')):
                 if g == f:
                     continue
-                fs2 = json.load(open(f'{dia}/flashscore/{os.path.basename(g)[:-4]}.json', encoding='utf8'))
                 q = parsear(open(g, encoding='utf8').read(), fs['local'], fs['visitante'])
                 if q.get('comp') == p.get('comp') and (q.get('local_fila') or q.get('visitante_fila')):
                     for rol in ('local_fila', 'visitante_fila'):
