@@ -561,3 +561,9 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - Combinadas por el chat: A, B y C1 ✓; C y C2 ✗ (C2: córners Más en Aris 6 y Coritiba 7); C3 y C4 pendientes. Sencillas sugeridas 284 de 374 (76 %). Guion 55 de 92 (60 %): «quién domina» 11 de 25.
 - Regla de armado reforzada: máximo UNA pata de córners por combinada entre partidos.
 - Pendiente: boletos del usuario (Betano sin sesión en el navegador integrado), 9 partidos, C3 y C4.
+
+## 2026-11-29 18:10 — BB Boost Medellín–Once Caldas y combinada 3,46 (jornada `2026-11-29-tarde`)
+- Recolección de los 6 partidos de las 18:30 (Betano 17:44 y 18:01; Sofascore 10+10 y 6 directos; onces probables; árbitros de Sofascore). Carpeta propia `jornadas/2026-11-29-tarde/` para no tocar las líneas ya calificadas de `2026-11-29`.
+- BB Medellín: principal 7,20 (2-4 goles + tarjetas por equipo + total Menos 6.5, conjunto 7 de 20), alternativa 6,20 (2-3 goles, 8 de 20) y variante con córners 7,60 (5 de 20, no recomendada). Betano no ofrece remates/tiros al arco/porteros en ese partido.
+- Combinada D1 cuota 3,46: Audax–Palestino córners Más 8.5, Boca–Gimnasia goles Menos 3.5, Cobresal marca.
+- Líneas que el usuario valora (2-4 goles, «X o empate» al descanso y al final) anotadas en `estrategias/lectura_usuario.md`.
