@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-29 | 08:35 | BB Boost Arsenal–Man City (principal 5,50 + alternativa 5,70) | Arsenal FC - Manchester City | `entregas/2026-11-29/0835_bb_boost_arsenal_city.md` |
 | 2026-11-29 | 06:00 | Balance 28-nov CIERRE (boleto 207 + cierre de pendientes 13–26-nov) | todos | `entregas/2026-11-29/0600_balance_28nov_cierre.html` |
 | 2026-11-29 | 05:50 | Combinada cuota ≥ 3 (3 partidos hasta las 10:00): remates total Más 26,5 + remates Liverpool Más 13,5 + goles Más 2,5; cuota 3,04, p ≈ 29 % | Udinese–Fiorentina, Everton–Liverpool, Swansea–Cardiff | `entregas/2026-11-29/0550_combinada_cuota3_antes_de_las_10.md` |
 | 2026-11-29 | 05:45 | Combinada de 3 partidos que acaban antes de las 10:00: A segura (1,09) y B con pago (1,59) | Udinese–Fiorentina, Everton–Liverpool, Swansea–Cardiff | `entregas/2026-11-29/0545_combinada_antes_de_las_10.md` |

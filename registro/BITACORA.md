@@ -551,3 +551,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 ## 2026-11-29 06:00 — Balance 28-nov cerrado
 - Boleto 207 (BB América–Monterrey 4,00, $27.500, ganado $110.000). 28-nov: 7 boletos, 3 ganados, neto +$180.000. Historial 4–28-nov: 207 boletos, neto +$272.609.
 - Cierre de pendientes: 50 partidos de 13–26-nov con Sofascore; 123 líneas cambiaron de calificación (Flashscore traía mal 1T/2T de goles). Libro, dashboard y CLAUDE.md al día.
+
+## 2026-11-29 08:35 — BB Boost Arsenal–Man City
+- ~110 combinaciones con precio real de Betano (mc-leg, 08:18–08:27). Principal: ambos marcan Sí + faltas Arsenal Menos 11,5 + córners Más 8,5 + remates City Más 10,5 → precio 5,50, p 14,7 % (equilibrio ≈ 15,1 %). Alternativa: Arsenal gana + ambos marcan + tarjetas Más 4,5 → 5,70, p 16,6 %. Registrado en `jornadas/2026-11-29/bb/bb_boost_resumen.json`; pendiente: onces oficiales ≈ 10:30 y calificar en el balance del 29-nov.
