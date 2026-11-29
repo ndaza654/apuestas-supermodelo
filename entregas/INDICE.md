@@ -5,7 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
-| 2026-11-29 | 18:10 | BB Boost Medellín–Once Caldas (principal 7,20, alternativa 6,20) + combinada 3,46 (Audax, Boca, Ñublense) | Medellín–Once Caldas; Boca–Gimnasia; Chile ×4 | `entregas/2026-11-29/1810_medellin_once_caldas_bb_y_combinada.md` |
+| 2026-11-29 | 18:10 | BB Boost Medellín–Once Caldas (principal 7,20, alternativa 6,20) + combinada 3,46 (Audax, Boca, Ñublense) | Medellín–Once Caldas; Boca–Gimnasia; Chile ×4 | `entregas/2026-11-29/1810_medellin_once_caldas_bb_y_combinada.md` (actualizado 18:25: modelo) |
 | 2026-11-29 | 16:55 | Balance parcial 29-nov (25 de 34 partidos): líneas equipo y jugador, BB Boost Arsenal–City, combinadas C1–C4 | 25 partidos | `entregas/2026-11-29/1655_balance_29nov_parcial.md` + `jornadas/2026-11-29/balance/balance.html` |
 | 2026-11-29 | 15:33 | Combinada solo Brasileirão (4 partidos, cuota 5,41) | Corinthians–Grêmio, Inter–Bragantino, Atl-MG–Vasco, Mirassol–Athletico | `entregas/2026-11-29/1533_combinada_brasileirao.md` |
 | 2026-11-29 | 15:25 | Combinada desde 16:30 (Corinthians–Grêmio, Atlético-MG–Vasco, Cruz Azul–León) | 3 partidos | `entregas/2026-11-29/1525_combinada_desde_1630.md` |
