@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-29 | 08:52 | Combinada 9:00–16:00 (Hearts–Celtic, Hoffenheim–Augsburg, Coritiba–Flamengo) | 3 partidos | `entregas/2026-11-29/0852_combinada_9a16.md` |
 | 2026-11-29 | 08:42 | Cupón del usuario Arsenal–City y variantes con victoria Arsenal | Arsenal FC - Manchester City | `entregas/2026-11-29/0842_bb_arsenal_city_cupon_usuario.md` |
 | 2026-11-29 | 08:35 | BB Boost Arsenal–Man City (principal 5,50 + alternativa 5,70) | Arsenal FC - Manchester City | `entregas/2026-11-29/0835_bb_boost_arsenal_city.md` |
 | 2026-11-29 | 06:00 | Balance 28-nov CIERRE (boleto 207 + cierre de pendientes 13–26-nov) | todos | `entregas/2026-11-29/0600_balance_28nov_cierre.html` |
