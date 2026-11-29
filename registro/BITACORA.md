@@ -526,3 +526,10 @@ Misión de la mañana ganada (Rangers BB 2,15). Combinada FB1 de 6 líneas (una 
 
 ## 2026-11-28 14:22 — Cambio en la combinada de la apuesta gratis
 Palmeiras: Faltas Estudiantes Menos 17.5 → Remates Estudiantes Más 9.5 @1,42 (no repetir pata del BB apostado). Cuota 11.95.
+
+## 2026-11-28 22:00 — Balance del sábado 28-nov (parcial)
+- 33 de 36 partidos terminados calificados con Sofascore (`sofascore_resultados.js` + `sofascore_resultados_a_repo.py`, hash verificado; control remates/tiros al arco jugadores = equipo: 0 diferencias de 66). Pendientes: Atlas–Toluca (2-1 en juego), LAFC–St. Louis (3-0 en juego), América–Monterrey (sin empezar).
+- Equipo: 10.305 líneas resueltas; «cumple» 81,0 % contra 40,5 % de las que no; frente al precio, −3,1 % plano a cuota < 1,50 y −1,3 % en 1,50–1,99. Modelo de equipo calibrado (±1,3 pts); modelo de jugador inflado 6–22 pts.
+- BB Boost 1 de 5 (Santa Fe–Nacional @6,30 ✓; 3 de las 4 caídas por una sola pata); misión Rangers–Falkirk @2,15 ✓; combinada gratis FB1b ✗ (Niza 14 córners); guion 89 de 151 (59 %).
+- `calificar_bb.py` ahora califica «Goles 1T» con la serie del 1T (antes usaba el total del partido), «Total de goles A-B» y «X o empate al descanso y al final».
+- Pendiente: boletos de Betano (sesión cerrada en el navegador integrado) y `apostada`; completar al abrir sesión.

@@ -177,3 +177,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 | 2026-11-13 | ≈14:00 | Informe completo por probabilidad | Eslovenia–Suiza | `2026-11-13/1400_informe-completo_eslovenia-suiza.md` |
 
 Nota: el análisis Serbia–Alemania (Boss Builder, tarjetas y jugadores) quedó en `jornadas/2026-11-13/` antes de existir esta carpeta; no se duplicó.
+
+## 2026-11-28 22:00 — Balance del sábado 28-nov (parcial: sin boletos de Betano)
+- 33 de 36 partidos calificados (Atlas–Toluca y LAFC–St. Louis en juego, América–Monterrey sin empezar). Líneas de equipo y jugador, sugerencias, BB Boost (1 de 5: Santa Fe–Nacional @6,30), misión Rangers–Falkirk ✓, combinada gratis ✗, guion 59 %. Sin plata propia: la sesión de Betano estaba cerrada.
+- Archivos: `entregas/2026-11-28/2200_balance_28nov.md` y `.html`; `jornadas/2026-11-28/balance/`.

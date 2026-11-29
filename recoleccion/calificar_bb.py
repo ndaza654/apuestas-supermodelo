@@ -58,6 +58,23 @@ def evaluar(pata, partido, R, kw, prefijo=False):
                     return gana in (sel, 'X'), f'{gh}-{ga}'
             if t in ('empate', 'x'):
                 return gana == 'X', f'{gh}-{ga}'
+    if partido in R and 'g' in R[partido]:
+        # rango de goles «total de goles 2-4» y «X o empate al descanso y al final» (28-nov)
+        mr = re.match(r'(?:total de )?goles:?\s*(\d+)\s*-\s*(\d+)\s*$', t)
+        if mr:
+            tot = sum(R[partido]['g'])
+            return int(mr.group(1)) <= tot <= int(mr.group(2)), f'{tot} goles'
+        md = re.match(r'(.+?)\s+o\s+empate\s+al\s+descanso\s+y\s+al\s+final\s*$', t)
+        if md and 'g1' in R[partido]:
+            eq = md.group(1)
+            L0, V0 = kw[partido]
+            sel = '1' if any(w in eq for w in L0) else '2' if any(w in eq for w in V0) else None
+            if sel:
+                def res(a, b):
+                    return '1' if a > b else 'X' if a == b else '2'
+                h1, h2 = R[partido]['g1'], R[partido]['g']
+                ok = res(*h1) in (sel, 'X') and res(*h2) in (sel, 'X')
+                return ok, f'descanso {h1[0]}-{h1[1]}, final {h2[0]}-{h2[1]}'
     m = re.search(r'(mas|menos)\s+([\d.]+)\s*$', t)
     if not m or partido not in R:
         return None, 'sin resultado'
@@ -69,10 +86,14 @@ def evaluar(pata, partido, R, kw, prefijo=False):
     ie = 0 if any(w in t for w in L) else 1 if any(w in t for w in V) else None
     if k == 'off' and 'fueras' in t and ie is None:
         ie = None
+    # primer tiempo: «goles 1T», «córners 1T»… usa la serie del 1T si existe (antes se calificaba con el total del partido)
+    k0 = k
+    if re.search(r'\b1t\b', t) and k + '1' in R[partido]:
+        k = k + '1'
     v = R[partido][k]
     val = (v[0] + v[1]) if ie is None else v[ie]
     ok = val > linea if lado == 'mas' else val < linea
-    return ok, f"{val:g} {ETQ[k]}" + ('' if ie is None else f" ({'local' if ie == 0 else 'visitante'})")
+    return ok, f"{val:g} {ETQ[k0]}" + (' 1T' if k != k0 else '') + ('' if ie is None else f" ({'local' if ie == 0 else 'visitante'})")
 
 
 def combo(pat, partidos, R, kw, equipos, fijo=None, prefijo=False):
