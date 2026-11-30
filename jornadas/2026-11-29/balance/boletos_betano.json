@@ -1,8 +1,81 @@
 {
- "fuente": "Betano → Mis apuestas NO se pudo leer el 29-nov ~16:50 Bogotá: el navegador integrado no tiene la sesión abierta (se ve «No tienes ninguna apuesta») y Claude in Chrome no está conectado. No se escribieron credenciales. Los boletos del día quedan por leer; el único conocido por el chat es el Bet Builder Arsenal–City (ver pendientes.json) y no se registra aquí porque falta el stake.",
- "abiertas": null,
- "total_apostado": 0,
- "total_cobrado": 0,
- "neto": 0,
- "boletos": []
+ "fuente": "Betano → Mis apuestas (Resueltas 16 y Abiertas 2), leído por Claude desde el navegador integrado el 29-nov 21:10 Bogotá (solo lectura; el usuario dejó la sesión abierta). Betano no muestra fecha ni número: 208–213 se asignan del más antiguo al más nuevo según el orden de la lista (los de América–Monterrey, 207, y anteriores ya estaban en balances previos). La cuota de cada pata de un BB no es individual (un solo precio para el grupo). Ganancias = pago total; el boost se suma aparte (Arsenal–City: 153.000 + boost +25 % de 30.750 = 183.750).",
+ "abiertas": 2,
+ "total_apostado": 163750,
+ "total_cobrado": 183750,
+ "neto": 20000,
+ "boletos": [
+  {
+   "n": 208,
+   "tipo": "Combinada de 3 (Swansea–Cardiff, Everton–Liverpool, Udinese–Fiorentina)",
+   "stake": 30000,
+   "cuota": 3.04,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Swansea–Cardiff (3-0) · Everton–Liverpool (1-1) · Udinese–Fiorentina (1-0)",
+   "patas": "goles Más 2,5 @1,52 ✓ (3) · remates de Liverpool Más 13,5 @1,38 ✓ (21) · remates totales Más 26,5 @1,45 ✗ (21)",
+   "fecha": "2026-11-29",
+   "gratis": false
+  },
+  {
+   "n": 209,
+   "tipo": "Bet Builder Arsenal–City",
+   "stake": 30000,
+   "cuota": 5.1,
+   "resultado": "Ganada",
+   "cobrado": 183750,
+   "partidos": "Arsenal–Manchester City (2-2)",
+   "patas": "ambos anotan Sí ✓ · remates de City Más 10,5 ✓ (15) · córners Más 8,5 ✓ (9) · Donnarumma atajadas 3+ ✓ (4) · BB Boost +25 % (+30.750)",
+   "fecha": "2026-11-29",
+   "gratis": false
+  },
+  {
+   "n": 210,
+   "tipo": "Combinada de 5 (Hearts–Celtic, Hoffenheim–Augsburg, Dortmund–Leverkusen, Aris–Olympiacos, BB Coritiba–Flamengo)",
+   "stake": 20000,
+   "cuota": 8.91,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Hearts–Celtic (3-1) · Hoffenheim–Augsburg (0-4) · Dortmund–Leverkusen (1-2) · Aris–Olympiacos (0-2) · Coritiba–Flamengo (2-2)",
+   "patas": "goles Más 2,5 @1,50 ✓ (4) · remates Augsburg Más 11,5 @1,40 ✓ (19) · tiros al arco Dortmund Menos 6,5 @1,40 ✓ (4) · córners Más 7,5 @1,50 ✗ (6) · BB 2,02: tiros al arco Más 7,5 ✓ (14) + córners Más 9,5 ✗ (7)",
+   "fecha": "2026-11-29",
+   "gratis": false
+  },
+  {
+   "n": 211,
+   "tipo": "Combinada de 3 (Internacional–Bragantino, Atlético-MG–Vasco, BB Corinthians–Grêmio)",
+   "stake": 33750,
+   "cuota": 4.44,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Internacional–Bragantino (1-0) · Atlético-MG–Vasco (0-2) · Corinthians–Grêmio (3-1)",
+   "patas": "córners Más 10,5 @1,52 ✓ (16) · tarjetas Más 3,5 @1,67 ✓ (4) · BB 1,75: remates totales Más 26,5 ✗ (13) + Grêmio tiros al arco Más 2,5 ✗ (2)",
+   "fecha": "2026-11-29",
+   "gratis": false
+  },
+  {
+   "n": 212,
+   "tipo": "Bet Builder Medellín–Once Caldas",
+   "stake": 27500,
+   "cuota": 6.2,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Independiente Medellín–Once Caldas (1-0)",
+   "patas": "total de goles 2-3 ✗ (1) · Once Caldas tarjetas Menos 3,5 ✓ (1) · Medellín tarjetas Más 2,5 ✗ (2)",
+   "fecha": "2026-11-29",
+   "gratis": false
+  },
+  {
+   "n": 213,
+   "tipo": "Combinada de 3 (Boca–Gimnasia, Audax–Palestino, Ñublense–Cobresal)",
+   "stake": 22500,
+   "cuota": 3.25,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Boca–Gimnasia (0-0) · Audax–Palestino (2-1) · Ñublense–Cobresal (2-0)",
+   "patas": "goles Menos 3,5 @1,36 ✓ (0) · córners Más 8,5 @1,52 ✓ (13) · Cobresal marca Más 0,5 @1,57 ✗ (0)",
+   "fecha": "2026-11-29",
+   "gratis": false
+  }
+ ]
 }

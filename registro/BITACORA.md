@@ -567,3 +567,8 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - BB Medellín: principal 7,20 (2-4 goles + tarjetas por equipo + total Menos 6.5, conjunto 7 de 20), alternativa 6,20 (2-3 goles, 8 de 20) y variante con córners 7,60 (5 de 20, no recomendada). Betano no ofrece remates/tiros al arco/porteros en ese partido.
 - Combinada D1 cuota 3,46: Audax–Palestino córners Más 8.5, Boca–Gimnasia goles Menos 3.5, Cobresal marca.
 - Líneas que el usuario valora (2-4 goles, «X o empate» al descanso y al final) anotadas en `estrategias/lectura_usuario.md`.
+
+## 2026-11-29 21:45 — Balance del 29-nov (parcial)
+- 38 partidos calificados con Sofascore (equipo y jugador); 6 boletos resueltos (208–213) neto +$20.000, 2 abiertos (Chivas–Pachuca BB $12.500 @8,00; Cruz Azul–León BB $37.500 @3,85). Pendientes: Cruz Azul–León y Chivas–Pachuca (líneas, BB Boost, sugerencias).
+- Equipo: «cumple» 83,9 % contra 40,0 %; jugador: modelo inflado 6–23 pts. Pronósticos Flashscore 6/17; guion 67/116. Previas del 29-nov normalizadas al formato nuevo.
+- Libro: hojas «Líneas 29-nov», «Sugeridas 29-nov», «Boletos 29-nov». Entrega: `entregas/2026-11-29/2145_balance_29nov.md`.

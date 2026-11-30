@@ -38,8 +38,25 @@
     "cumple": true,
     "conjunto": "Medellín 3 de 10 · Once Caldas 4 de 10 (7 de 20)",
     "tipo": "alternativa",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "1 goles"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas (local)"
+     ],
+     [
+      true,
+      "1 puntos de tarjetas (visitante)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
     "jugada": null,
     "tag": "alternativa · 2–4 goles + tarjetas + total Menos 6.5",
     "x_de_10": "Goles 2-4: Medellín 7 / Once Caldas 7 / directos 5 de 6; Medellín tarjetas ≥ 3: 8 / 9 (rival); Once Caldas ≤ 3: 7 / 7; total ≤ 6: 6 / 7",
@@ -73,8 +90,21 @@
     "cumple": true,
     "conjunto": "Medellín 4 de 10 · Once Caldas 4 de 10 (8 de 20)",
     "tipo": "principal",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "1 goles"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas (local)"
+     ],
+     [
+      true,
+      "1 puntos de tarjetas (visitante)"
+     ]
+    ],
     "jugada": null,
     "tag": "principal (tras correr el modelo) · 2–3 goles + tarjetas por equipo",
     "x_de_10": "Goles 2-3: 16 de 26; tarjetas igual que la principal",
@@ -111,8 +141,25 @@
     "cumple": true,
     "conjunto": "Medellín 3 de 10 · Once Caldas 2 de 10 (5 de 20)",
     "tipo": "variante",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "1 goles"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas (local)"
+     ],
+     [
+      true,
+      "1 puntos de tarjetas (visitante)"
+     ]
+    ],
     "jugada": null,
     "tag": "variante A · con córners Más 8.5 (no recomendada: baja el conjunto de 8 a 5 de 20) (modelo)",
     "x_de_10": "Córners ≥ 9: Medellín 8 / Once Caldas 7 de 10",

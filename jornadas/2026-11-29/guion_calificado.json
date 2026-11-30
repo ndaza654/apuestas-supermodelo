@@ -173,18 +173,28 @@
     {
      "tipo": "goles_menos",
      "linea": 2.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "2"
     },
     {
      "tipo": "corners_mas",
      "linea": 9.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "14"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "17-7",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "cumplió"
+   }
   },
   "como-1907-juventus-fc": {
    "resumen": "Esperado de la ficha: goles 3.4, córners 9.6, tarjetas 3.4 pts, remates 13.9-12.9.",
@@ -221,24 +231,34 @@
     {
      "tipo": "corners_mas",
      "linea": 9.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "6"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 4.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "8"
     },
     {
      "tipo": "mas_remates",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "9-4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "9-4",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "falló"
+   }
   },
   "coritiba-pr-flamengo-rj": {
    "resumen": "Esperado de la ficha: goles 2.5, córners 12.0, tarjetas 5.2 pts, remates 11.8-16.8.",
@@ -372,8 +392,18 @@
   "fc-porto-sporting-cp": {
    "resumen": "Esperado de la ficha: goles 2.8, córners 8.7, tarjetas 4.2 pts, remates 13.8-14.3. Choque con algo grande en juego: se espera más tensión y faltas.",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "16-8",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "cumplió"
+   }
   },
   "feyenoord-rotterdam-afc-ajax": {
    "resumen": "Esperado de la ficha: goles 3.6, córners 10.0, tarjetas 4.0 pts, remates 13.9-15.4. Choque con algo grande en juego: se espera más tensión y faltas.",
@@ -481,18 +511,28 @@
     {
      "tipo": "corners_mas",
      "linea": 9.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "16"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 4.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "7"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "11-7",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "cumplió"
+   }
   },
   "mirassol-sp-athletico-pr": {
    "resumen": "Esperado de la ficha: goles 2.2, córners 9.8, tarjetas 5.9 pts, remates 12.7-14.7. Choque con algo grande en juego: se espera más tensión y faltas.",
@@ -500,24 +540,44 @@
     {
      "tipo": "goles_menos",
      "linea": 2.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "3"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 4.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "10-13",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "falló"
+   }
   },
   "olympique-lyonnais-as-monaco": {
    "resumen": "Esperado de la ficha: goles 2.5, córners 10.4, tarjetas 4.2 pts, remates 11.9-13.2.",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "13-15",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "falló"
+   }
   },
   "pec-zwolle-az-alkmaar": {
    "resumen": "Esperado de la ficha: goles 3.5, córners 10.2, tarjetas 4.3 pts, remates 12.6-16.1.",
@@ -554,12 +614,22 @@
     {
      "tipo": "goles_mas",
      "linea": 2.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "20-9",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 6,
+    "resultado": "cumplió"
+   }
   },
   "royal-antwerp-fc-rsc-anderlecht": {
    "resumen": "Esperado de la ficha: goles 3.0, córners 9.9, tarjetas 6.0 pts, remates 12.3-16.2.",
@@ -794,7 +864,7 @@
      "tipo": "tarjetas_mas_que",
      "linea": 4.5,
      "resultado": "cumplió",
-     "valor_real": "5"
+     "valor_real": "6"
     },
     {
      "tipo": "mas_remates",
@@ -818,8 +888,8 @@
   }
  },
  "resumen": {
-  "cumplió": 55,
-  "falló": 37,
-  "sin resultado": 13
+  "cumplió": 67,
+  "falló": 49,
+  "sin resultado": 3
  }
 }
