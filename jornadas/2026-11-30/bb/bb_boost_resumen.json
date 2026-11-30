@@ -92,10 +92,130 @@
   "partido": "RCD Espanyol - Getafe CF",
   "hora": "2026-11-30 15:00",
   "evento": "92069208",
-  "leido_hora": "12:30 Bogotá (30-nov)",
-  "veredicto": "BB Boost: sí cumple con 4 patas (principal 5,30; alternativa 6,40). Ningún trío fuerte pasa de 5,00 (tarjetas 5.5 + córners 8.5 + al arco 6.5 = 3,95; con córners 9.5 o con 4.ª pata Getafe remates = 5,00 justo, no cumple > 5,00). Lotería: p ≈ 15 % frente a ≈ 16 % de equilibrio.",
+  "leido_hora": "12:27 Bogotá (30-nov), precios mc-leg",
+  "veredicto": "BB Boost: sí cumple. Con la regla corregida (pata ≥ 1,50 y total ≥ 5,00 real) hay 3 patas: Tarjetas Más 5.5 + Córners Más 9.5 + Tiros al arco Más 6.5 = 5,00 real (p ≈ 17 %, equilibrio con +25 % ≈ 16,7 %). Alternativas: con Soria 3+ 5,70 (p estimada) o la de 4 patas 5,30. Lotería: stake mínimo; verificar el % del boost en el cupón.",
   "nota": "Árbitro José María Sánchez Martínez: 5,4 amarillas + 0,1 rojas en sus últimos 20 (5,6 puntos), superó 5,5 en 60 %. Espanyol: últimos 5 en casa con ≥ 4 amarillas y últimos 7 partidos con más de 9,5 córners (Flashscore); directos 11,2 córners y 31,5 faltas. Getafe jugó el jueves 26 en Georgia (0-1 vs Iberia 1999, Conference) y perdió los últimos 7 de visitante; Espanyol descansó 10 días. Soria titular probable (Sofascore); onces oficiales ~14:00.",
   "combos": [
+   {
+    "patas": [
+     "Tarjetas totales Más 5.5",
+     "Córners totales Más 9.5",
+     "Tiros al arco totales Más 6.5"
+    ],
+    "ids": [
+     "10906206058",
+     "10877196332",
+     "10906206096"
+    ],
+    "cuotas_catalogo": [
+     1.65,
+     2.07,
+     1.53
+    ],
+    "cuotas_cupon": [
+     1.65,
+     2.07,
+     1.53
+    ],
+    "precio_bb": 5.0,
+    "precio_producto": 5.23,
+    "p_modelo": 0.173,
+    "p_prudente": 0.173,
+    "ev_sin_boost": -0.135,
+    "ev_con_boost": 0.038,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.167,
+    "cumple": true,
+    "conjunto": "",
+    "tipo": "principal",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "cuota 5 · 3 patas",
+    "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥10: 7/10 y 5/10 (no cumple, colchón +1,2); al arco ≥7: 9/10 y 9/10 (cumple)",
+    "nota": "Precio real mc-leg 12:27 = 5,00 justo (cumple con la regla ≥ 5,00). Solo 1 de 3 patas cumple el 7 de 10 en ambos: el contexto (árbitro 5,6 puntos, directos 11,2 córners, Espanyol >9,5 córners en 7 seguidos) sostiene tarjetas y córners.",
+    "cuotas_cupon_nota": "cuotas de pata del catálogo 12:20; el precio total es el real del cupón (mc-leg 12:27)"
+   },
+   {
+    "patas": [
+     "Tarjetas totales Más 5.5",
+     "Córners totales Más 9.5",
+     "David Soria atajadas 3+"
+    ],
+    "ids": [
+     "10906206058",
+     "10877196332",
+     "10906463564"
+    ],
+    "cuotas_catalogo": [
+     1.65,
+     2.07,
+     1.75
+    ],
+    "cuotas_cupon": [
+     1.65,
+     2.07,
+     1.75
+    ],
+    "precio_bb": 5.7,
+    "precio_producto": 5.98,
+    "p_modelo": 0.175,
+    "p_prudente": 0.167,
+    "ev_sin_boost": -0.003,
+    "ev_con_boost": 0.203,
+    "pago_boost": 6.875,
+    "p_equilibrio_boost": 0.145,
+    "cumple": true,
+    "conjunto": "",
+    "tipo": "alternativa",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "cuota 5,70 · con portero",
+    "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥10: 7/10 y 5/10; Soria ≥3 atajadas: 6 de 9",
+    "nota": "Precio real mc-leg 12:27 = 5,70. p ESTIMADA: modelo de equipo tarjetas+córners 9.5 = 0,269 × Soria 3+ ≈ 0,65 (p de jugador sin validar, sin once oficial).",
+    "cuotas_cupon_nota": "cuotas de pata del catálogo 12:20; el precio total es el real del cupón (mc-leg 12:27)"
+   },
+   {
+    "patas": [
+     "Tarjetas totales Más 5.5",
+     "Córners totales Más 8.5",
+     "Tiros al arco totales Más 7.5"
+    ],
+    "ids": [
+     "10906206058",
+     "10877196334",
+     "10906206094"
+    ],
+    "cuotas_catalogo": [
+     1.65,
+     1.65,
+     1.95
+    ],
+    "cuotas_cupon": [
+     1.65,
+     1.65,
+     1.95
+    ],
+    "precio_bb": 5.0,
+    "precio_producto": 5.31,
+    "p_modelo": 0.167,
+    "p_prudente": 0.167,
+    "ev_sin_boost": -0.165,
+    "ev_con_boost": 0.002,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.167,
+    "cumple": true,
+    "conjunto": "",
+    "tipo": "alternativa",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "cuota 5 · 3 patas (variante)",
+    "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥9: 7/10 y 6/10; al arco ≥8: 6/10 y 7/10",
+    "nota": "Precio real mc-leg 12:27 = 5,00 justo. Variante del mismo guion con córners 8.5 y tiros al arco 7.5.",
+    "cuotas_cupon_nota": "cuotas de pata del catálogo 12:20; el precio total es el real del cupón (mc-leg 12:27)"
+   },
    {
     "patas": [
      "Tarjetas totales Más 5.5",

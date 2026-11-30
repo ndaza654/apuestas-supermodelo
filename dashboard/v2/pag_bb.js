@@ -22,7 +22,7 @@ PAGES.bb={render(){const j=ST.jor,B=(DB.BB||{})[j];
  if(!B)return`<h1>BB Boost</h1><div style="margin-bottom:12px">${jorChips('jor')}</div><div class="card"><div class="empty">Esta jornada no tiene combinaciones BB Boost guardadas.</div></div>`;
  const ks=Object.keys(B).filter(k=>B[k]&&B[k].combos);
  return`<h1>BB Boost</h1><p class="mut">Bet Builder del mismo partido con el bono de Betano. Aquí el precio es el REAL que devuelve Betano al armar la combinación, no el producto de las cuotas.</p><div style="margin-bottom:12px">${jorChips('jor')}</div>
- <div class="note"><b>Condiciones:</b> ${(B.condiciones_lista||[]).map(esc).join(' · ')}. Se exige margen: cada pata ≥ 1,51 y total ≥ 5,05.</div>
+ <div class="note"><b>Condiciones:</b> ${(B.condiciones_lista||[]).map(t=>esc(String(t).replace(/> ?1,50/g,'≥ 1,50').replace(/> ?5,00/g,'≥ 5,00'))).join(' · ')}. Cada pata ≥ 1,50 y total ≥ 5,00 con el precio real de Betano (5,00 justo sí cumple).</div>
  ${B.aviso?`<div class="note warn">${esc(B.aviso)} Leído a las ${esc(B.leido_hora||'')} (Bogotá).</div>`:''}
  ${ks.map(k=>{const m=B[k];return`<h2 style="margin:18px 0 6px">${esc(bbName(k,j))} <span class="tag ${/^S/i.test(m.veredicto)?'ok':/NO/.test(m.veredicto)?'bad':'warn'}">${esc(m.veredicto)}</span></h2><p class="sm mut">${esc(m.nota)}</p><div class="grid g2">${m.combos.map(bbCombo).join('')}</div>`}).join('')}
  <p class="xs mut" style="margin-top:14px">3 patas son lotería (en el histórico propio salieron 28 %, igual a lo que decía el precio): stake mínimo. Detalle en <code>entregas/${j}/</code> y <code>jornadas/${j}/bb/</code>.</p>${misBloque(j)}`}};

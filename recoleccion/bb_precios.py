@@ -97,7 +97,7 @@ def candidatos(jornada, clave, catalogo=None, top=150, max_patas=4, pool_n=90, p
     if solidas:                                   # solo patas que la ficha respalda (X de 10 >= 7 en ambos equipos; o >= 6 con colchón positivo)
         import bb_evidencia as BE
         idx_f = BE.leer(jornada, A['partido'])
-        pool = [(l, r) for l, r in pool if BE.solidez(BE.pata(idx_f, r['sel']))[0] >= 0.6 and l['precio'] > 1.50]
+        pool = [(l, r) for l, r in pool if BE.solidez(BE.pata(idx_f, r['sel']))[0] >= 0.6 and l['precio'] >= CUOTA_PATA]
     pool.sort(key=lambda x: -x[1]['p'])
     pool = pool[:pool_n]
     ev = [np.asarray(MS.evento(S['sim'], r['sel'], S.get('jug')), dtype=bool) for _, r in pool]

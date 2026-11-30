@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-30 | 12:35 | BB Boost: regla corregida (≥1,50 y ≥5,00) y cuota 5 | Espanyol–Getafe | `entregas/2026-11-30/1235_bb_boost_regla_corregida_espanyol_getafe.md` |
 | 2026-11-30 | 12:40 | BB Boost Cagliari–Milan (5,10 / alt. 5,80) y Espanyol–Getafe (5,30 / alt. 6,40), precio real mc-leg | Cagliari–Milan, Espanyol–Getafe | `entregas/2026-11-30/1240_bb_boost_cagliari_milan_espanyol_getafe.md` |
 | 2026-11-30 | 12:00 | Combinada 4 patas 12:30–13:00 (cuota 3,89, p ≈ 23 %) | Lecce–Atalanta, Besiktas–Galatasaray, Odense–Nordsjælland, Craiova–Dinamo | `entregas/2026-11-30/1200_combinada_1230_1300.md` |
 | 2026-11-29 | 22:05 | Selección del lunes 30-nov (13 partidos) y recolección etapa 1 | 13 partidos | `entregas/2026-11-29/2205_seleccion_30nov.md` |
