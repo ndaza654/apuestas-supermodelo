@@ -578,3 +578,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-11-30 12:00 — Combinada L1 de las 12:30–13:00
 - 4 patas, una por partido (Lecce córners Más 8.0, Besiktas–Galatasaray goles Más 2.25, Odense tarjetas Más 2.5, Craiova–Dinamo remates Menos 30.5), cuota 3,89, p ≈ 23 %. Cuotas de anoche (21:45), sin releer. Registrada en `jornadas/2026-11-30/combinadas_enviadas_1200.json`.
+
+## 2026-11-30 12:40 — BB Boost Cagliari–Milan y Espanyol–Getafe
+- Catálogo BB y precios reales (`mc-leg`) leídos 12:20–12:35 (`bb/catalogo_1220.json`). Cagliari–Milan: principal Tarjetas Menos 3.5 + Milan al arco Más 4.5 + Cagliari córners Menos 3.5 = 5,10 (p 0,19; árbitro Di Bello permisivo); alternativa Tarjetas Menos 3.5 + gana Milan + Caprile 4+ = 5,80. Espanyol–Getafe: principal Tarjetas Más 5.5 + córners Más 8.5 + al arco Más 6.5 + Soria 3+ = 5,30 (p ≈ 0,15; árbitro Sánchez Martínez 5,6 pts); alternativa con Getafe remates Más 8.5 = 6,40. Ningún trío de Espanyol pasó de 5,00. Guion escrito en `notas/`. Registrado en `bb/bb_boost_resumen.json`.
