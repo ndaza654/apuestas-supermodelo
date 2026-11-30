@@ -4,8 +4,8 @@
   "partido": "Cagliari Calcio - AC Milan",
   "hora": "2026-11-30 14:45",
   "evento": "94159064",
-  "leido_hora": "12:30 Bogotá (30-nov)",
-  "veredicto": "BB Boost: sí cumple (principal 5,10; alternativa 5,80; cada pata ≥ 1,52 en el cupón). Lotería: p ≈ 19 % (principal) frente a un equilibrio de ≈ 16 % con +25 %. Verificar el % del boost en el cupón.",
+  "leido_hora": "12:35 Bogotá (30-nov), precios mc-leg",
+  "veredicto": "BB Boost: sí cumple. Principal releído: 5,00 real (p ≈ 19 %); variante con córners de Milan 5,10 (p ≈ 19 %); alternativa con portero 5,80. Equilibrio con +25 % ≈ 16,7 %. Lotería: stake mínimo; verificar el % del boost en el cupón.",
   "nota": "Árbitro Di Bello: 2,65 tarjetas por partido en sus últimos 20 (superó 3,5 solo en 25 %); directos 5 de 6 con ≤ 3. Milan en racha (5-1 Frosinone, 4-2 Olympiacos el jueves 26 en Europa League, 4 días de descanso; posible rotación: releer onces ~13:45). Cagliari 5 derrotas en 6, 10 goles en 12 (2.º peor ataque), menos de 3,5 córners en 7 de sus últimos 9 (Flashscore). Las tarjetas no llegan al 7 de 10 en la ficha (solo amarillas: 4 de 8 y 4 de 10): esa pata la sostiene el árbitro, no la serie.",
   "combos": [
    {
@@ -22,21 +22,21 @@
     "cuotas_catalogo": [
      1.6,
      1.55,
-     2.05
+     2.0
     ],
     "cuotas_cupon": [
      1.6,
      1.55,
-     2.05
+     2.0
     ],
-    "precio_bb": 5.1,
+    "precio_bb": 5.0,
     "precio_producto": 5.08,
     "p_modelo": 0.191,
-    "p_prudente": 0.186,
-    "ev_sin_boost": -0.026,
-    "ev_con_boost": 0.17,
-    "pago_boost": 6.125,
-    "p_equilibrio_boost": 0.163,
+    "p_prudente": 0.19,
+    "ev_sin_boost": -0.045,
+    "ev_con_boost": 0.146,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.167,
     "cumple": true,
     "conjunto": "Cagliari 2 de 8 · Milan 1 de 10 (las tarjetas solo cuentan amarillas)",
     "tipo": "principal",
@@ -45,7 +45,46 @@
     "jugada": null,
     "tag": "principal",
     "x_de_10": "tarjetas ≤3: 4/8 y 4/10, directos 5/6, árbitro 75 %; Milan al arco ≥5: 5/10 y Cagliari concede ≥5 en 7/10; Cagliari córners ≤3: 7/10 (Milan concede ≤3 en 4/10)",
-    "nota": ""
+    "nota": " | RELEÍDO 12:35: precio real 5,00 (antes 5,10; córners Cagliari Menos 3.5 bajó de 2,05 a 2,00); sigue cumpliendo (≥ 5,00)."
+   },
+   {
+    "patas": [
+     "Tarjetas totales Menos 3.5",
+     "Córners AC Milan Más 4.5",
+     "Córners Cagliari Menos 3.5"
+    ],
+    "ids": [
+     "10908176723",
+     "10878620528",
+     "10878620490"
+    ],
+    "cuotas_catalogo": [
+     1.6,
+     1.57,
+     2.0
+    ],
+    "cuotas_cupon": [
+     1.6,
+     1.57,
+     2.0
+    ],
+    "precio_bb": 5.1,
+    "precio_producto": 5.02,
+    "p_modelo": 0.194,
+    "p_prudente": 0.186,
+    "ev_sin_boost": -0.011,
+    "ev_con_boost": 0.188,
+    "pago_boost": 6.125,
+    "p_equilibrio_boost": 0.163,
+    "cumple": true,
+    "conjunto": "Cagliari 2 de 8 · Milan 1 de 10 (las tarjetas solo cuentan amarillas)",
+    "tipo": "alternativa",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "variante córners Milan",
+    "x_de_10": "tarjetas ≤3: 4/8 y 4/10, directos 5/6, árbitro 75 %; Milan al arco ≥5: 5/10 y Cagliari concede ≥5 en 7/10; Cagliari córners ≤3: 7/10 (Milan concede ≤3 en 4/10)",
+    "nota": "Mismo guion con córners de Milan Más 4.5 en vez de tiros al arco de Milan. Precio real mc-leg 12:35 = 5,10; p ≈ 19,4 %: prácticamente igual al principal (diferencia dentro del ruido)."
    },
    {
     "patas": [
