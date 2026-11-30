@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-29 | 22:05 | Selección del lunes 30-nov (13 partidos) y recolección etapa 1 | 13 partidos | `entregas/2026-11-29/2205_seleccion_30nov.md` |
 | 2026-11-29 | 21:45 | Balance del 29-nov (parcial: +$20.000 en 6 boletos; pendientes Cruz Azul–León y Chivas–Pachuca) | 38 partidos | `entregas/2026-11-29/2145_balance_29nov.md` (+ `.html`) |
 | 2026-11-29 | 20:40 | BB Boost Cruz Azul–León (principal 6,50; alternativas 6,80 y 9,75) | Cruz Azul–León | `entregas/2026-11-29/2040_bb_cruz_azul_leon.md` |
 | 2026-11-29 | 18:10 | BB Boost Medellín–Once Caldas (principal 7,20, alternativa 6,20) + combinada 3,46 (Audax, Boca, Ñublense) | Medellín–Once Caldas; Boca–Gimnasia; Chile ×4 | `entregas/2026-11-29/1810_medellin_once_caldas_bb_y_combinada.md` (actualizado 18:25: modelo) |

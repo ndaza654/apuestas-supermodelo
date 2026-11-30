@@ -572,3 +572,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - 38 partidos calificados con Sofascore (equipo y jugador); 6 boletos resueltos (208–213) neto +$20.000, 2 abiertos (Chivas–Pachuca BB $12.500 @8,00; Cruz Azul–León BB $37.500 @3,85). Pendientes: Cruz Azul–León y Chivas–Pachuca (líneas, BB Boost, sugerencias).
 - Equipo: «cumple» 83,9 % contra 40,0 %; jugador: modelo inflado 6–23 pts. Pronósticos Flashscore 6/17; guion 67/116. Previas del 29-nov normalizadas al formato nuevo.
 - Libro: hojas «Líneas 29-nov», «Sugeridas 29-nov», «Boletos 29-nov». Entrega: `entregas/2026-11-29/2145_balance_29nov.md`.
+
+## 2026-11-29 22:05 — Selección y recolección del lunes 30-nov
+- 122 partidos en Betano; 13 pasan el filtro (goles, córners, tarjetas; 9 con jugadores). Recolectado: Betano, Sofascore (13/13 con 10/10 y 6 directos), Flashscore (previa, tabla, once), árbitros (8 en ValueStats). `jornadas/2026-11-30/seleccion.md` y `ESTADO.md`. Pendiente: guion en notas, onces oficiales y relectura de cuotas.
