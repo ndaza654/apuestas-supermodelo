@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-11-30 | 12:00 | Combinada 4 patas 12:30–13:00 (cuota 3,89, p ≈ 23 %) | Lecce–Atalanta, Besiktas–Galatasaray, Odense–Nordsjælland, Craiova–Dinamo | `entregas/2026-11-30/1200_combinada_1230_1300.md` |
 | 2026-11-29 | 22:05 | Selección del lunes 30-nov (13 partidos) y recolección etapa 1 | 13 partidos | `entregas/2026-11-29/2205_seleccion_30nov.md` |
 | 2026-11-29 | 21:45 | Balance del 29-nov (parcial: +$20.000 en 6 boletos; pendientes Cruz Azul–León y Chivas–Pachuca) | 38 partidos | `entregas/2026-11-29/2145_balance_29nov.md` (+ `.html`) |
 | 2026-11-29 | 20:40 | BB Boost Cruz Azul–León (principal 6,50; alternativas 6,80 y 9,75) | Cruz Azul–León | `entregas/2026-11-29/2040_bb_cruz_azul_leon.md` |

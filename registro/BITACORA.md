@@ -575,3 +575,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-11-29 22:05 — Selección y recolección del lunes 30-nov
 - 122 partidos en Betano; 13 pasan el filtro (goles, córners, tarjetas; 9 con jugadores). Recolectado: Betano, Sofascore (13/13 con 10/10 y 6 directos), Flashscore (previa, tabla, once), árbitros (8 en ValueStats). `jornadas/2026-11-30/seleccion.md` y `ESTADO.md`. Pendiente: guion en notas, onces oficiales y relectura de cuotas.
+
+## 2026-11-30 12:00 — Combinada L1 de las 12:30–13:00
+- 4 patas, una por partido (Lecce córners Más 8.0, Besiktas–Galatasaray goles Más 2.25, Odense tarjetas Más 2.5, Craiova–Dinamo remates Menos 30.5), cuota 3,89, p ≈ 23 %. Cuotas de anoche (21:45), sin releer. Registrada en `jornadas/2026-11-30/combinadas_enviadas_1200.json`.
