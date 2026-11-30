@@ -209,5 +209,126 @@
     "tag": "variante D (3 patas)"
    }
   ]
+ },
+ "cruz-azul-club-leon": {
+  "partido": "Cruz Azul - Club León",
+  "hora": "2026-11-29 22:00",
+  "evento": "96161464",
+  "leido_hora": "20:34 Bogotá (29-nov)",
+  "veredicto": "BB Boost: sí cumple (precio real 6,50 con cada pata ≥ 1,55). Principal: 3 patas que cumplen el 7 de 10 + ambos anotan (6/10 y 8/10). Simulación conjunta 12,0 % frente a un equilibrio de 12,7 % con +25 % (EV ≈ −5 %; con +50 % ≈ +11 %): lotería, stake mínimo.",
+  "nota": "Liguilla Liga MX, vuelta de cuartos: Cruz Azul ganó la ida 4-0 en León, así que León necesita remontar 5 goles y tiene que atacar (tiros al arco León Más 3.5, ambos anotan) mientras Cruz Azul administra la ventaja. Árbitro Escobedo González: 3,55 amarillas + 0,4 rojas por partido en sus últimos 20 (tarjetas Más 3.5). Onces probables, sin oficiales (Sofascore 20:34): Cruz Azul con Gudiño, Piovi, Ditta, Orozco, Campos; León con Cambindo e Ismael Díaz arriba. Córners Menos 10.5 es la pata más frágil (colchón +0,4) y choca un poco con un León volcado al ataque. Releer onces y precio ≈ 21:00 (los oficiales salen 1 h antes).",
+  "combos": [
+   {
+    "patas": [
+     "Córners totales Menos 10.5",
+     "Tarjetas totales Más 3.5",
+     "Club León tiros al arco Más 3.5",
+     "Ambos equipos anotan: Sí"
+    ],
+    "ids": [
+     "10915460601",
+     "10915149995",
+     "10915144492",
+     "10889597274"
+    ],
+    "cuotas_catalogo": [
+     1.82,
+     1.55,
+     1.62,
+     1.67
+    ],
+    "cuotas_cupon": null,
+    "precio_bb": 6.5,
+    "precio_producto": 7.63,
+    "p_modelo": 0.1204,
+    "p_prudente": 0.1204,
+    "ev_sin_boost": -0.217,
+    "ev_con_boost": -0.052,
+    "pago_boost": 7.875,
+    "p_equilibrio_boost": 0.127,
+    "cumple": true,
+    "conjunto": "Cruz Azul 4 de 10 · León 6 de 10 (10 de 20; sin ambos anotan: 6 y 6)",
+    "tipo": "principal",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "principal · córners Menos 10.5 + tarjetas Más 3.5 + León tiros al arco Más 3.5 + ambos anotan",
+    "x_de_10": "3 de 4 patas cumplen 7 de 10; ambos anotan: Cruz Azul 6/10, León 8/10, directos 5/6"
+   },
+   {
+    "patas": [
+     "Córners totales Menos 10.5",
+     "Tarjetas totales Más 3.5",
+     "Club León tiros al arco Más 3.5",
+     "Goles totales Más 2.5"
+    ],
+    "ids": [
+     "10915460601",
+     "10915149995",
+     "10915144492",
+     "10913511829"
+    ],
+    "cuotas_catalogo": [
+     1.82,
+     1.55,
+     1.62,
+     1.75
+    ],
+    "cuotas_cupon": null,
+    "precio_bb": 6.8,
+    "precio_producto": 8.0,
+    "p_modelo": 0.1196,
+    "p_prudente": 0.1196,
+    "ev_sin_boost": -0.187,
+    "ev_con_boost": -0.013,
+    "pago_boost": 8.25,
+    "p_equilibrio_boost": 0.121,
+    "cumple": true,
+    "conjunto": "Cruz Azul 5 de 10 · León 3 de 10 (8 de 20)",
+    "tipo": "alternativa",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "alternativa · cambia ambos anotan por goles Más 2.5 (paga más, más difícil)",
+    "x_de_10": "goles Más 2.5: Cruz Azul 8/10, León 5/10 (no cumple)"
+   },
+   {
+    "patas": [
+     "Córners totales Menos 10.5",
+     "Tarjetas totales Más 3.5",
+     "Club León tiros al arco Más 3.5",
+     "Club León córners Más 3.5"
+    ],
+    "ids": [
+     "10915460601",
+     "10915149995",
+     "10915144492",
+     "10917209831"
+    ],
+    "cuotas_catalogo": [
+     1.82,
+     1.55,
+     1.62,
+     1.6
+    ],
+    "cuotas_cupon": null,
+    "precio_bb": 9.75,
+    "precio_producto": 7.31,
+    "p_modelo": 0.0896,
+    "p_prudente": 0.0896,
+    "ev_sin_boost": -0.126,
+    "ev_con_boost": 0.07,
+    "pago_boost": 11.938,
+    "p_equilibrio_boost": 0.084,
+    "cumple": true,
+    "conjunto": "Cruz Azul 4 de 10 · León 3 de 10 (7 de 20)",
+    "tipo": "variante",
+    "resultado": null,
+    "patas_real": null,
+    "jugada": null,
+    "tag": "variante · con córners de León Más 3.5 (la de más precio; no recomendada como principal)",
+    "x_de_10": "córners León Más 3.5: 8/6, no cumple"
+   }
+  ]
  }
 }
