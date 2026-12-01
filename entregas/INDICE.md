@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-01 | 10:10 | Revisión de la combinada del usuario (3 BB, 8,01) | Stuttgart–Dresden, AEK–AEL, Kiel–Köln | entregas/2026-12-01/1010_revision_combi_usuario.md |
 | 2026-12-01 | 03:35 | Selección y recolección del 1-dic (13 partidos + 4 reserva) | Coventry–Ipswich, Bayern–Hertha, Inter–Genoa y 10 más | entregas/2026-12-01/0335_seleccion_y_recoleccion_1dic.md |
 | 2026-12-01 | 00:10 | Balance completo 30-nov (con pendientes 29-nov) | todos | entregas/2026-12-01/0010_balance_30nov.html (+ .md) |
 | 2026-11-30 | 12:35 | BB Boost: regla corregida (≥1,50 y ≥5,00) y cuota 5 | Espanyol–Getafe | `entregas/2026-11-30/1235_bb_boost_regla_corregida_espanyol_getafe.md` |
