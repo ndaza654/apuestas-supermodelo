@@ -37,11 +37,13 @@ def main(base, crudo, jor=None):
         ev = v['ev']
         if (ev.get('status') or {}).get('type') != 'finished':
             continue
-        r = {'fuente': 'Sofascore /event/<id> + /statistics + /lineups + /incidents (leído 28-nov ~00:50 Bogotá, navegador integrado)'}
+        r = {'fuente': 'Sofascore /event/<id> + /statistics + /lineups + /incidents (navegador integrado)'}
         hs, as_ = ev['hs'], ev['as']
         r['g'] = [hs.get('normaltime', hs['current']), as_.get('normaltime', as_['current'])]
         r['g1'] = [hs.get('period1', 0), as_.get('period1', 0)]
-        per = {s['period']: {i['name']: (num(i['home']), num(i['away'])) for g in s['groups'] for i in g['statisticsItems']} for s in v['st']}
+        per = {s['period']: {i['name']: (num(i['home']), num(i['away'])) for g in s['groups'] for i in g['statisticsItems']} for s in (v['st'] if isinstance(v['st'], list) else [])}
+        if not isinstance(v['st'], list):
+            r['sin_estadisticas_equipo'] = 'Sofascore no publica estadísticas de equipo de este partido (solo marcador, tarjetas y jugadores de incidentes/alineaciones)'
         for key, nm in E.items():
             for suf, p in (('', 'ALL'), ('1', '1ST')):
                 d = per.get(p, {})

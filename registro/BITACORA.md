@@ -584,3 +584,8 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-11-30 12:35 — BB Boost: regla corregida y cuota 5 de Espanyol–Getafe
 - El usuario corrigió: pata ≥ 1,50 y total ≥ 5,00 (el límite justo cumple, sin margen). Ajustado en CLAUDE.md, guía, `bb_precios.py`, plantilla, dashboard y JSON. Espanyol–Getafe: Tarjetas Más 5.5 + Córners Más 9.5 + Tiros al arco Más 6.5 = 5,00 real (p ≈ 17 %); con Soria 3+ 5,70 (p estimada). Archivo `entregas/2026-11-30/1235_bb_boost_regla_corregida_espanyol_getafe.md`.
+
+## 2026-12-01 00:10 — Balance 30-nov (con pendientes 29-nov)
+- Boletos 214–222: stake 194.375, cobrado 230.292, neto +35.917 (30-nov solo: −11.583, ROI −11,9 %; solo ganó la combinada 222). Patas del usuario 18/25 el 30-nov; 5 de 8 boletos perdidos cayeron por una unidad.
+- Líneas de equipo: «cumple» 87,0 % (427/491) frente a 39,9 % sin cumplir; con cuota ≥ 1,50 55,0 % frente a 55,3 % del precio (sin ventaja). Jugadores: modelo inflado 8–21 pts. Guion 10/13; pronósticos Flashscore 1/3. BB: 1 de 2 partidos con combo ganador (Cagliari–Milan, variante córners Milan); Espanyol–Getafe 0-0 perdió 5 de 5.
+- Pendiente: Septemvri–Levski aplazado (154 líneas); Nea Salamina–Omonia sin estadísticas de equipo (40 líneas). Archivos: `jornadas/2026-11-30/balance/`, `entregas/2026-12-01/0010_balance_30nov.*`.

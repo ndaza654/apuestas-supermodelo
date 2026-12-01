@@ -1,0 +1,98 @@
+{
+ "jornada": "2026-11-30",
+ "partidos": {
+  "cagliari-calcio-ac-milan": {
+   "resumen": "Milan domina y Cagliari, sin gol, apenas llega; árbitro permisivo (Di Bello).",
+   "predicciones": [
+    {
+     "tipo": "mas_tiros_arco",
+     "equipo": "visitante",
+     "resultado": "cumplió",
+     "valor_real": "3-4"
+    },
+    {
+     "tipo": "mas_corners",
+     "equipo": "visitante",
+     "resultado": "cumplió",
+     "valor_real": "2-7"
+    },
+    {
+     "tipo": "gana",
+     "equipo": "visitante",
+     "resultado": "cumplió",
+     "valor_real": "0-1"
+    },
+    {
+     "tipo": "tarjetas_menos_que",
+     "linea": 3.5,
+     "resultado": "cumplió",
+     "valor_real": "3"
+    }
+   ],
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "13-14",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
+  },
+  "rcd-espanyol-getafe-cf": {
+   "resumen": "Espanyol (10 días de descanso) empuja en casa contra un Getafe que viene de Georgia; partido de muchas faltas y tarjetas con Sánchez Martínez y muchos córners.",
+   "predicciones": [
+    {
+     "tipo": "mas_corners",
+     "equipo": "local",
+     "resultado": "cumplió",
+     "valor_real": "4-3"
+    },
+    {
+     "tipo": "mas_faltas",
+     "equipo": "visitante",
+     "resultado": "cumplió",
+     "valor_real": "12-20"
+    },
+    {
+     "tipo": "no_pierde",
+     "equipo": "local",
+     "resultado": "cumplió",
+     "valor_real": "0-0"
+    },
+    {
+     "tipo": "corners_mas",
+     "linea": 8.5,
+     "resultado": "falló",
+     "valor_real": "7"
+    },
+    {
+     "tipo": "tarjetas_mas_que",
+     "linea": 5.5,
+     "resultado": "falló",
+     "valor_real": "5"
+    }
+   ],
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "12-11",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 0,
+    "resultado": "cumplió"
+   }
+  }
+ },
+ "resumen": {
+  "cumplió": 10,
+  "falló": 3,
+  "sin resultado": 0
+ }
+}

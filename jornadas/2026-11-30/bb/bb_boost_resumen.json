@@ -40,8 +40,21 @@
     "cumple": true,
     "conjunto": "Cagliari 2 de 8 · Milan 1 de 10 (las tarjetas solo cuentan amarillas)",
     "tipo": "principal",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "3 puntos de tarjetas"
+     ],
+     [
+      false,
+      "4 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "2 córners (local)"
+     ]
+    ],
     "jugada": null,
     "tag": "principal",
     "x_de_10": "tarjetas ≤3: 4/8 y 4/10, directos 5/6, árbitro 75 %; Milan al arco ≥5: 5/10 y Cagliari concede ≥5 en 7/10; Cagliari córners ≤3: 7/10 (Milan concede ≤3 en 4/10)",
@@ -79,8 +92,21 @@
     "cumple": true,
     "conjunto": "Cagliari 2 de 8 · Milan 1 de 10 (las tarjetas solo cuentan amarillas)",
     "tipo": "alternativa",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "3 puntos de tarjetas"
+     ],
+     [
+      true,
+      "7 córners (visitante)"
+     ],
+     [
+      true,
+      "2 córners (local)"
+     ]
+    ],
     "jugada": null,
     "tag": "variante córners Milan",
     "x_de_10": "tarjetas ≤3: 4/8 y 4/10, directos 5/6, árbitro 75 %; Milan al arco ≥5: 5/10 y Cagliari concede ≥5 en 7/10; Cagliari córners ≤3: 7/10 (Milan concede ≤3 en 4/10)",
@@ -118,8 +144,21 @@
     "cumple": true,
     "conjunto": "no calculable (resultado y jugador)",
     "tipo": "alternativa",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "3 puntos de tarjetas"
+     ],
+     [
+      true,
+      "0-1"
+     ],
+     [
+      false,
+      "3 atajadas (Caprile, Sofascore)"
+     ]
+    ],
     "jugada": null,
     "tag": "alternativa",
     "x_de_10": "Milan ganó 7 de 10, Cagliari perdió 5 de 10; Caprile 4+ atajadas en 5 de 10 (4, 9, 4, 9, 6)",
@@ -167,8 +206,21 @@
     "cumple": true,
     "conjunto": "",
     "tipo": "principal",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      false,
+      "6 tiros al arco"
+     ]
+    ],
     "jugada": null,
     "tag": "cuota 5 · 3 patas",
     "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥10: 7/10 y 5/10 (no cumple, colchón +1,2); al arco ≥7: 9/10 y 9/10 (cumple)",
@@ -207,8 +259,21 @@
     "cumple": true,
     "conjunto": "",
     "tipo": "alternativa",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      true,
+      "3 atajadas (Soria, Sofascore)"
+     ]
+    ],
     "jugada": null,
     "tag": "cuota 5,70 · con portero",
     "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥10: 7/10 y 5/10; Soria ≥3 atajadas: 6 de 9",
@@ -247,8 +312,21 @@
     "cumple": true,
     "conjunto": "",
     "tipo": "alternativa",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      false,
+      "6 tiros al arco"
+     ]
+    ],
     "jugada": null,
     "tag": "cuota 5 · 3 patas (variante)",
     "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥9: 7/10 y 6/10; al arco ≥8: 6/10 y 7/10",
@@ -291,8 +369,25 @@
     "cumple": true,
     "conjunto": "equipo (3 patas): Espanyol 5 de 10 · Getafe 3 de 10",
     "tipo": "principal",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      false,
+      "6 tiros al arco"
+     ],
+     [
+      true,
+      "3 atajadas (Soria, Sofascore)"
+     ]
+    ],
     "jugada": null,
     "tag": "principal",
     "x_de_10": "tarjetas ≥6: 8/10 y 6/10; córners ≥9: 7/10 y 6/10; al arco ≥7: 9/10 y 9/10 (cumple); Soria ≥3 atajadas: 6 de 9",
@@ -334,8 +429,25 @@
     "cumple": true,
     "conjunto": "equipo (3 patas): Espanyol 5 de 10 · Getafe 3 de 10",
     "tipo": "alternativa",
-    "resultado": null,
-    "patas_real": null,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      true,
+      "11 remates (visitante)"
+     ],
+     [
+      true,
+      "3 atajadas (Soria, Sofascore)"
+     ]
+    ],
     "jugada": null,
     "tag": "alternativa",
     "x_de_10": "Getafe remates ≥9: 9/10 y 8/10 (cumple, colchón 5,5)",
