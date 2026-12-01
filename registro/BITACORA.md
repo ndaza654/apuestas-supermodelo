@@ -594,3 +594,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - 236 partidos en Betano; 45 con ≥ 170 mercados leídos; 13 pasan el filtro (goles + córners + tarjetas + 10/10 en Sofascore) y 4 quedan de reserva (solo goles y córners). Coventry–Ipswich, Bayern–Hertha e Inter–Genoa son los únicos con 5 familias que cumplen y mercados de jugador/tiros.
 - Recogido: Betano 45, Sofascore 43, Flashscore (tabla/onces) 15, ValueStats 9 árbitros; guion en 13 notas; previa solo en Coventry (gana Ipswich). Nuevo: `recoleccion/seleccion_puntos.py` (puntos de regularidad desde las fichas).
 - Archivos: `jornadas/2026-12-01/`, `entregas/2026-12-01/0335_seleccion_y_recoleccion_1dic.md`.
+
+## 2026-12-01 13:25 — BB Boost Coventry–Ipswich e Inter–Genoa
+- Catálogo BB y precios reales leídos 13:10–13:20. Coventry: goles Más 2.5 + Ipswich tarjetas Menos 2.5 + fueras Menos 4.5 + saques de meta Menos 16.5 = 6,50. Inter: Inter remates Menos 20.5 + Genoa córners Más 2.5 + fueras Más 3.5 + Inter fueras Más 1.5 = 5,10. Ningún trío con «cumple» llegaba a 5,00. Detalle en `jornadas/2026-12-01/bb/bb_boost_resumen.json`.
