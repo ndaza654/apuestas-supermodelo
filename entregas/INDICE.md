@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-01 | 14:37 | 3 combinadas entre partidos (14:45) | Gladbach, Bayern, League One/Two | entregas/2026-12-01/1437_combinadas_tarde.md |
 | 2026-12-01 | 13:25 | BB Boost (precio real mc-leg) | Coventry–Ipswich (6,50), Inter–Genoa (5,10) | entregas/2026-12-01/1325_bb_boost_coventry_inter.md |
 | 2026-12-01 | 10:10 | Revisión de la combinada del usuario (3 BB, 8,01) | Stuttgart–Dresden, AEK–AEL, Kiel–Köln | entregas/2026-12-01/1010_revision_combi_usuario.md |
 | 2026-12-01 | 03:35 | Selección y recolección del 1-dic (13 partidos + 4 reserva) | Coventry–Ipswich, Bayern–Hertha, Inter–Genoa y 10 más | entregas/2026-12-01/0335_seleccion_y_recoleccion_1dic.md |
