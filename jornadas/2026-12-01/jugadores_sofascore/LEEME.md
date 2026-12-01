@@ -1,0 +1,3 @@
+# Historial de jugadores · 1-dic-2026 (fuente Sofascore, últimos 10 partidos oficiales por equipo)
+Obligatorio solo en los partidos con mercado de jugador de estadística en Betano: Coventry–Ipswich (34/50 jugadores con ≥ 5 apariciones), Inter–Genoa (35/51), Bayern–Hertha (34/43). Los demás archivos de esta carpeta se bajaron igual (los 45) pero no se usan: Betano no ofrece mercados de jugador de estadística.
+Columnas: min, remates, al arco, goles, asistencias, tarjetas, faltas, entradas (ganadas/totales), atajadas, faltas recibidas, centros, xA, rating. Límite: nombres «Apellido I.»; entradas = totales de Sofascore; Betano liquida con Opta.

@@ -589,3 +589,8 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - Boletos 214–222: stake 194.375, cobrado 230.292, neto +35.917 (30-nov solo: −11.583, ROI −11,9 %; solo ganó la combinada 222). Patas del usuario 18/25 el 30-nov; 5 de 8 boletos perdidos cayeron por una unidad.
 - Líneas de equipo: «cumple» 87,0 % (427/491) frente a 39,9 % sin cumplir; con cuota ≥ 1,50 55,0 % frente a 55,3 % del precio (sin ventaja). Jugadores: modelo inflado 8–21 pts. Guion 10/13; pronósticos Flashscore 1/3. BB: 1 de 2 partidos con combo ganador (Cagliari–Milan, variante córners Milan); Espanyol–Getafe 0-0 perdió 5 de 5.
 - Pendiente: Septemvri–Levski aplazado (154 líneas); Nea Salamina–Omonia sin estadísticas de equipo (40 líneas). Archivos: `jornadas/2026-11-30/balance/`, `entregas/2026-12-01/0010_balance_30nov.*`.
+
+## 2026-12-01 03:35 — Selección y recolección del 1-dic
+- 236 partidos en Betano; 45 con ≥ 170 mercados leídos; 13 pasan el filtro (goles + córners + tarjetas + 10/10 en Sofascore) y 4 quedan de reserva (solo goles y córners). Coventry–Ipswich, Bayern–Hertha e Inter–Genoa son los únicos con 5 familias que cumplen y mercados de jugador/tiros.
+- Recogido: Betano 45, Sofascore 43, Flashscore (tabla/onces) 15, ValueStats 9 árbitros; guion en 13 notas; previa solo en Coventry (gana Ipswich). Nuevo: `recoleccion/seleccion_puntos.py` (puntos de regularidad desde las fichas).
+- Archivos: `jornadas/2026-12-01/`, `entregas/2026-12-01/0335_seleccion_y_recoleccion_1dic.md`.

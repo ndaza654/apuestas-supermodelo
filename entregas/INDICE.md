@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-01 | 03:35 | Selección y recolección del 1-dic (13 partidos + 4 reserva) | Coventry–Ipswich, Bayern–Hertha, Inter–Genoa y 10 más | entregas/2026-12-01/0335_seleccion_y_recoleccion_1dic.md |
 | 2026-12-01 | 00:10 | Balance completo 30-nov (con pendientes 29-nov) | todos | entregas/2026-12-01/0010_balance_30nov.html (+ .md) |
 | 2026-11-30 | 12:35 | BB Boost: regla corregida (≥1,50 y ≥5,00) y cuota 5 | Espanyol–Getafe | `entregas/2026-11-30/1235_bb_boost_regla_corregida_espanyol_getafe.md` |
 | 2026-11-30 | 12:40 | BB Boost Cagliari–Milan (5,10 / alt. 5,80) y Espanyol–Getafe (5,30 / alt. 6,40), precio real mc-leg | Cagliari–Milan, Espanyol–Getafe | `entregas/2026-11-30/1240_bb_boost_cagliari_milan_espanyol_getafe.md` |
