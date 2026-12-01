@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-01 | 14:40 | Desglose de las 3 combinadas apostadas (C1 4,88 · C2 5,20 · C3 4,53) | Gladbach, Bayern y League One/Two | entregas/2026-12-01/1440_desglose_combinadas_apostadas.md |
 | 2026-12-01 | 14:30 | Reparto de $60.000 entre las 3 combinadas | Gladbach, Bayern, League One/Two | entregas/2026-12-01/1430_reparto_60000_combinadas.md |
 | 2026-12-01 | 14:37 | 3 combinadas entre partidos (14:45) | Gladbach, Bayern, League One/Two | entregas/2026-12-01/1437_combinadas_tarde.md |
 | 2026-12-01 | 13:25 | BB Boost (precio real mc-leg) | Coventry–Ipswich (6,50), Inter–Genoa (5,10) | entregas/2026-12-01/1325_bb_boost_coventry_inter.md |
