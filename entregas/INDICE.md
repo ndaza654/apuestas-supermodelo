@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 14:45 | Opinión sobre el 2.º BB Boost del usuario (5,60) | Barcelona–Atlético | `entregas/2026-12-02/1445_opinion_bb_usuario_2_barca_atleti.md` |
 | 2026-12-02 | 14:45 | Opinión sobre el BB Boost del usuario (lotería, p ≈ 10–14 %) | Barcelona–Atlético | `entregas/2026-12-02/1445_opinion_bb_usuario_barca_atleti.md` |
 | 2026-12-02 | 14:12 | Combinada Premier + copas (LIBRE5, 5 y 7 patas) | Como, Chelsea, City, Bournemouth, Frankfurt (+Villa, Newcastle) | `entregas/2026-12-02/1412_combinada_premier_copas.md` |
 | 2026-12-02 | 13:40 | BB Boost Barcelona–Atlético (4 patas, conjunto 3·5·3/6) | FC Barcelona – Atlético Madrid | `entregas/2026-12-02/1340_bb_boost_barcelona_atletico.md` |
