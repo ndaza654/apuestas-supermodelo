@@ -9,7 +9,7 @@ Estrategia: `estrategias/goles_resultado.md`. Betano no ofrece descanso/final en
 | 2 | Qué se juega / ritmo | Dundee necesita ganar (8.º, 4 derrotas seguidas: 0-2, 1-2, 0-8, 1-2); Celtic 2.º, 34 pts, perdió 1-3 con el Hearts el 29-nov | + partido abierto | notas, Sofascore |
 | 3 | Bajas | Celtic sin Baur y Johnston (Nygren en duda); Dundee sin Robertson, Wales, Murray | = | alineaciones |
 | 4 | Alertas del modelo | sin alerta en goles; el modelo copia al mercado | — | CSV |
-| 5 | Ambos marcan | marcaron los dos en 8 de 10 de Dundee y 8 de 10 de Celtic; **directos 1 de 5** (Celtic dejó a Dundee en cero 4 veces: 1-0, 1-0, 2-0, 6-0, y 1-2) | + Sí por forma, − por directos | ficha |
+| 5 | Ambos marcan | marcaron los dos en 8 de 10 de Dundee y 8 de 10 de Celtic; **directos 1 de 5**; Dundee se quedó sin marcar en 3 de los 6 duelos con goles (0-1, 0-1, 0-6) | + Sí por forma, − por directos | ficha |
 | 6 | Resultado | Celtic ganó 6 de 10 (perdió 0-2 en Falkirk, 1-2 con Celta, 1-3 con Hearts); Dundee perdió 6 de 10; directos: Celtic 4, Dundee 1 | + Celtic | Sofascore |
 | 7 | 1T/2T | sin goles por tiempo: solo modelo y mercado | sin dato | — |
 | 8 | Previa | Flashscore: previa automática (IA), sin apuesta recomendada; Celtic 71 % de victoria según las cuotas de la previa | = | `previas_flashscore/_lista.json`, notas |
@@ -121,7 +121,7 @@ Estrategia: `estrategias/goles_resultado.md`. Betano no ofrece descanso/final en
 
 ## Lectura
 - **Goles Más 2,5 @1,44** cumple (9 y 8 de 10, esperado 3,7): foco del usuario (goles Más). En contra: directos 2 de 5 por encima.
-- **Dundee marca (Más 0,5) @1,57** cumple (8 y 9 de 10): Dundee marcó en 8 de sus 10 y Celtic recibió en 8 de 10. Contra: Celtic lo dejó en cero en 4 de 5 directos.
+- **Dundee marca (Más 0,5) @1,57** cumple (8 y 9 de 10): Dundee marcó en 8 de sus 10 y Celtic recibió en 8 de 10. Contra: Dundee no marcó en 3 de los 6 duelos recientes (0-1, 0-1, 0-6).
 - **Ambos marcan Sí @1,70** cumple (8/8) con el mismo «pero» de los directos.
 - **Celtic Menos 2,5 goles @1,75** (9 y 7 de 10) y Menos 3,5 @1,29 cumplen: Celtic hizo 3+ en 3 de 10 (4-1, 3-2, 7-1).
 - **X2 @1,11** cumple (7/7, directos 4 de 5) como protección; «2» @1,35 (6 y 6 de 10) no cumple.

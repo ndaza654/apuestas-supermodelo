@@ -15,7 +15,7 @@ Cuotas: Betano, una sola lectura (1-dic ~21:55). Onces probables distintos entre
 - **Bajas:** Dundee sin Robertson, Wales, Murray, Moorhouse; Celtic sin Baur y Johnston, Nygren en duda.
 - **Árbitro:** Beaton, 127 partidos, 4,55 amarillas y 0,15 rojas; Premiership 2026/27: 10 partidos, 5,20 amarillas, 0 rojas, 25,6 faltas; 7 penales en sus últimos 20.
 - **Previa de Flashscore:** previa automática (IA) con probabilidades de cuota (Celtic 71 %), **sin apuesta recomendada** (no se recolecta). Coincide con el mercado (Celtic 1,35); no aporta una apuesta que contrastar.
-- **Directos (5):** Celtic 4, Dundee 1; 4 de 5 con Dundee en cero goles o 1 gol en contra.
+- **Directos (hasta 6):** Celtic 4, Dundee 1, un empate (Copa); Dundee sin marcar en 3.
 
 ## Cómo lo leería el usuario
 - **Quién domina:** Celtic con la pelota (55 %) y el área (30 toques por partido); Dundee en bloque bajo (5-3-2, 31,7 despejes).
@@ -33,7 +33,7 @@ Cuotas: Betano, una sola lectura (1-dic ~21:55). Onces probables distintos entre
 | 5 | protección | Goles total Menos 4,5 | 1,33 | 9 / 7 (4 de 5) ✓ | +0,8 | 74 % | − Dundee concede 2,3; ya 8-0 | |
 | 6 | sencilla | **Tiros al arco Dundee Más 2,5** | 1,52 | 8 / 8 (3 de 5) ✓ | +1,45 | 63 % | + necesita ganar, bloque que se vuelca | ★ tiros al arco Más |
 | 7 | sencilla | **Remates Dundee Más 8,5** | 1,53 | 7 / 8 (2 de 5) ✓ | +3,7 | 61 % | = mismo guion | |
-| 8 | sencilla | Dundee marca (Más 0,5) | 1,57 | 8 / 9 (2 de 5) ✓ | +0,9 | 60 % | − 4 de 5 directos en cero | ★ goles Más |
+| 8 | sencilla | Dundee marca (Más 0,5) | 1,57 | 8 / 9 (2 de 5) ✓ | +0,9 | 60 % | − 3 de 6 duelos sin marcar | ★ goles Más |
 | 9 | sencilla | Ambos marcan Sí | 1,70 | 8 / 8 (1 de 5) ✓ | — | 55 % | + Dundee concede, Celtic recibe en 8 de 10; − directos | |
 | 10 | sencilla | Córners Dundee Más 2,5 | 1,40 | 8 / 8 (2 de 5) ✓ | +1,9 | ⚠ alerta | + Celtic concede 3,7 | |
 | 11 | sencilla | Celtic goles Menos 2,5 | 1,75 | 9 / 7 (4 de 5) ✓ | +0,2 | 53 % | − Celtic mete 2,3 de esperado | |
