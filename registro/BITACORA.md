@@ -609,3 +609,8 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-01 21:50 — Decisión: combinadas a criterio de Claude
 - El usuario dejará de dar cuota, partidos y mínimos: pedirá «ármate las combinadas de la tarde». Regla en CLAUDE.md y `estrategias/combinadas.md` («Modo criterio libre»); primera prueba el 2-dic, marcada `modo: criterio_libre`.
+
+## 2026-12-01 22:40 — Selección y recolección del 2-dic
+- 37 de 209 partidos de Betano (24 tarde, 13 noche) con puntos de selección (regularidad + contexto + liga; sin punto de precio por una sola lectura). Recogido: Betano, Sofascore (10/10 por equipo en los 37), Flashscore (tabla, previa en 9, onces probables, bajas), ValueStats (32 de 33 árbitros anunciados), historial de jugadores (36 partidos), notas de contexto y guion en los 37.
+- Límites: una sola lectura de cuotas; onces probables; sin árbitro en AEK–Asteras y 3 de MLS; Brasileirão «última fecha» deducido de la tabla; guion sin validar. Archivos: `jornadas/2026-12-02/` (`seleccion.md`, `ESTADO.md`, `informe.html`), `entregas/2026-12-01/2240_seleccion_y_recoleccion_2dic.md`.
+
