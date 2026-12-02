@@ -648,3 +648,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2-dic-2026 17:50 · BB Boost Primera A (Colombia)
 Recolección Sofascore + Betano de Once Caldas–Medellín y Nacional–Santa Fe; Once–Medellín descartado (conjunto 0–3 de 10); Nacional–Santa Fe: tarjetas Nacional Más 2,5 + córners Menos 9,5 + goles Menos 2,5, precio real 5,70, p ≈17–20 %, stake $10.000. Onces oficiales pendientes (relectura 19:35). Detalle: `entregas/2026-12-02/1750_bb_boost_colombia.md`.
+
+## 2-dic-2026 18:25 · Balance parcial (24 partidos terminados)
+Boletos 234–240 (7 resueltos, los 7 perdidos, −$102.500 propios + $10.000 gratis); 3 abiertos ($50.000). Equipo: calibración ±1,3 pts; cumple 81,8 % contra 40,0 %. Jugador: modelo inflado −13 a −18 pts. Mi BB Barça–Atlético se dio; los 3 cupones del usuario sobre ese partido cayeron por Gordon/Simeone. Combinadas entre partidos enviadas: 1 de 8 cumplida. Griegos y Leverkusen–Leipzig (prórroga) sin jugador calificado. Regla nueva: contexto = regularidad (CLAUDE.md). Detalle: `entregas/2026-12-02/1825_balance_parcial_2dic.md`.

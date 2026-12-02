@@ -39,6 +39,10 @@ def evaluar(texto, p, R):
         gh, ga = r['g']; g = '1' if gh > ga else 'x' if gh == ga else '2'
         sel = mr.group(1)
         return g in sel, f'{gh}-{ga}'
+    mb = re.match(r'ambos (?:equipos )?anotan?\s+(si|no)\s*$', t)
+    if mb and 'g' in r:
+        gh, ga = r['g']; ambos = gh > 0 and ga > 0
+        return (ambos if mb.group(1) == 'si' else not ambos), f'{gh}-{ga}'
     m = re.search(r'(mas|menos)\s+([\d.]+)\s*$', t)
     if not m:
         return None, 'sin resultado'
@@ -73,7 +77,9 @@ def main(jor, resf):
         C = json.load(open(rc, encoding='utf-8'))
         for c in C:
             out = []
-            for pt in c['patas']:
+            # formatos: c['patas'] (antiguo) o c['principal']['patas'] (desde el 2-dic, con 'alternativa' opcional)
+            patas = c.get('patas') or (c.get('principal') or {}).get('patas') or []
+            for pt in patas:
                 # dos formatos: lista [partido, selección, ...] o dict {"partido": ..., "seleccion": ...} (desde el 26-nov)
                 pa, se = (pt['partido'], pt['seleccion']) if isinstance(pt, dict) else (pt[0], pt[1])
                 p = partido(pa, R)

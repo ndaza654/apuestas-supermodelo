@@ -30,7 +30,27 @@
     "x_de_10": "Leeds a puerta ≥3: 9/10 y 8/10; tarjetas ≤4: 7/10 y 7/10; faltas ≤24: 7/10 y 7/10; City a puerta ≤6: 7/10 y 9/10",
     "cumple": null,
     "tipo": "principal",
-    "tag": "principal"
+    "tag": "principal",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "1 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "0 puntos de tarjetas"
+     ],
+     [
+      true,
+      "22 faltas"
+     ],
+     [
+      true,
+      "3 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -58,7 +78,27 @@
     "precio_bb": 3.2,
     "cumple": false,
     "tipo": "descartado (precio real < 5,00; córners Atl bajó a 1,45)",
-    "conjunto": "Barça 3 de 10 · Atlético 5 de 10 · directos 3 de 6"
+    "conjunto": "Barça 3 de 10 · Atlético 5 de 10 · directos 3 de 6",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "7 córners (visitante)"
+     ],
+     [
+      true,
+      "23 remates"
+     ],
+     [
+      false,
+      "12 córners"
+     ],
+     [
+      true,
+      "13 remates (local)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -83,7 +123,23 @@
     "tipo": "principal (si se juega)",
     "tag": "principal",
     "conjunto": "Barça 3 de 10 · Atlético 7 de 10 · directos 3 de 6",
-    "x_de_10": "ninguna pata cumple 7 de 10 en ambos (Barça rem ≤19: 6/10; Atl a puerta ≥4: 5/10 y 8/10; Barça goles ≤2: 3/10 y 10/10)"
+    "x_de_10": "ninguna pata cumple 7 de 10 en ambos (Barça rem ≤19: 6/10; Atl a puerta ≥4: 5/10 y 8/10; Barça goles ≤2: 3/10 y 10/10)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "13 remates (local)"
+     ],
+     [
+      true,
+      "5 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "2 goles (local)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -99,7 +155,23 @@
     "precio_bb": 5.2,
     "cumple": null,
     "tipo": "alternativa",
-    "conjunto": "Barça 2 de 10 · Atlético 7 de 10 · directos 3 de 6"
+    "conjunto": "Barça 2 de 10 · Atlético 7 de 10 · directos 3 de 6",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "23 remates"
+     ],
+     [
+      true,
+      "5 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "2 goles (local)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -112,7 +184,28 @@
     "cumple": true,
     "tipo": "cupón propio del usuario (14:41, stake $30.000, boost +25 %); opinión de Claude: lotería, p ≈ 10–14 % frente a 16,7 % de equilibrio",
     "conjunto": "tiros al arco+córners Barça 2 · Atlético 1 de 10; ambos+córners 4 · 1; directos 0 de 6",
-    "origen": "usuario"
+    "origen": "usuario",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2-1: marcaron los dos"
+     ],
+     [
+      true,
+      "5 tiros al arco (Atlético)"
+     ],
+     [
+      false,
+      "Gordon 0 g/0 a · Simeone 0 g/0 a"
+     ],
+     [
+      true,
+      "12 córners"
+     ]
+    ],
+    "jugada": false,
+    "nota_resultado": "No lo apostó (según el usuario)."
    },
    {
     "patas": [
@@ -125,7 +218,28 @@
     "cumple": true,
     "tipo": "2.º cupón propio del usuario (14:44, boost apagado en la captura); opinión: mejor que el 1.º, p ≈ 13–17 % vs equilibrio 14,8 %",
     "conjunto": "ambos+remates Menos 31,5: Barça 6 · Atlético 3 de 10; directos 3 de 6",
-    "origen": "usuario"
+    "origen": "usuario",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "1 tiro al arco (Álvarez)"
+     ],
+     [
+      true,
+      "2-1: marcaron los dos"
+     ],
+     [
+      true,
+      "23 remates"
+     ],
+     [
+      false,
+      "Gordon 0 g/0 a · Simeone 0 g/0 a"
+     ]
+    ],
+    "jugada": false,
+    "nota_resultado": "No lo apostó (según el usuario)."
    },
    {
     "patas": [
@@ -138,7 +252,28 @@
     "cumple": true,
     "tipo": "3.er cupón propio del usuario (14:46, boost encendido, stake $27.500); opinión: la mejor de las tres, p ≈ 13–18 % vs equilibrio 13,3 %",
     "conjunto": "SOT Atl Más 3,5 + remates Menos 31,5: Barça 4 · Atlético 7 de 10; directos 3 de 6",
-    "origen": "usuario"
+    "origen": "usuario",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "1 tiro al arco (Álvarez)"
+     ],
+     [
+      true,
+      "23 remates"
+     ],
+     [
+      false,
+      "Gordon 0 g/0 a · Simeone 0 g/0 a"
+     ],
+     [
+      true,
+      "5 tiros al arco (Atlético)"
+     ]
+    ],
+    "jugada": false,
+    "nota_resultado": "Lo apostó: boleto 240, $27.500, cuota 6,00; perdió por Gordon/Simeone."
    }
   ]
  },
@@ -169,7 +304,23 @@
     "conjunto": "Nacional 5 de 10 · Santa Fe 2 de 10",
     "x_de_10": "tarjetas Nacional Más 2.5: 9 de 10 (L); córners Menos 9.5: 7/10 y 6/10; goles Menos 2.5: 6/10 y 6/10",
     "p_estimada": "17-20 %",
-    "stake_sugerido": 10000
+    "stake_sugerido": 10000,
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -186,7 +337,23 @@
     "precio_producto": 5.49,
     "cumple": null,
     "tag": "alternativa (no jugar salvo onces claras)",
-    "conjunto": "sin medir (resultado no está en el script)"
+    "conjunto": "sin medir (resultado no está en el script)",
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -216,7 +383,23 @@
     "tag": "principal (pedido del usuario)",
     "conjunto": "Once 4 de 10 · Medellín 4 de 10",
     "p_estimada": "14-18 %",
-    "stake_sugerido": 5000
+    "stake_sugerido": 5000,
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -233,7 +416,23 @@
     "precio_producto": 6.07,
     "cumple": null,
     "tag": "alternativa",
-    "conjunto": "sin medir"
+    "conjunto": "sin medir",
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

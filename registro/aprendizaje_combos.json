@@ -1,146 +1,150 @@
 {
  "generado": "recoleccion/aprender_combos.py",
- "n_combinadas": 605,
- "se_dieron": 201,
- "perdidas": 404,
- "perdidas_por_una_pata": 212,
+ "n_combinadas": 627,
+ "se_dieron": 209,
+ "perdidas": 418,
+ "perdidas_por_una_pata": 219,
  "patas": {
-  "n": 1948,
-  "hit": 0.647,
-  "con_dato_previo": 1334
+  "n": 2029,
+  "hit": 0.65,
+  "con_dato_previo": 1391
  },
  "pata_mas_floja": {
-  "combinadas_perdidas_por_una_pata_con_dato": 115,
+  "combinadas_perdidas_por_una_pata_con_dato": 116,
   "la_que_cayo_era_la_mas_floja": 47,
-  "por_azar_esperado": 43.8
+  "por_azar_esperado": 44.0
  },
  "por_banda_colchon": {
   "10–20 %": {
-   "n": 220,
-   "hit": 0.432
+   "n": 232,
+   "hit": 0.444
   },
   "5–10 %": {
-   "n": 77,
-   "hit": 0.714
+   "n": 81,
+   "hit": 0.728
   },
   "< 5 %": {
-   "n": 136,
-   "hit": 0.699
+   "n": 142,
+   "hit": 0.704
   },
   "sin dato": {
-   "n": 614,
+   "n": 638,
    "hit": 0.635
   },
   "≥ 20 %": {
-   "n": 901,
-   "hit": 0.695
+   "n": 936,
+   "hit": 0.697
   }
  },
  "por_cumple": {
   "no": {
-   "n": 371,
-   "hit": 0.501
+   "n": 384,
+   "hit": 0.513
   },
   "sí": {
-   "n": 821,
-   "hit": 0.703
+   "n": 849,
+   "hit": 0.704
   }
  },
  "por_mercado_lado": {
   "corners Más": {
-   "n": 222,
-   "hit": 0.703
+   "n": 229,
+   "hit": 0.707
   },
   "goles Más": {
-   "n": 177,
-   "hit": 0.763
+   "n": 180,
+   "hit": 0.767
   },
   "goles Menos": {
-   "n": 142,
-   "hit": 0.662
-  },
-  "corners Menos": {
-   "n": 114,
-   "hit": 0.412
+   "n": 147,
+   "hit": 0.66
   },
   "al_arco Más": {
-   "n": 112,
-   "hit": 0.679
+   "n": 121,
+   "hit": 0.669
+  },
+  "corners Menos": {
+   "n": 120,
+   "hit": 0.408
   },
   "remates Menos": {
-   "n": 109,
-   "hit": 0.578
+   "n": 117,
+   "hit": 0.607
   },
   "tarjetas Más": {
-   "n": 108,
-   "hit": 0.667
+   "n": 115,
+   "hit": 0.678
   },
   "remates Más": {
-   "n": 98,
-   "hit": 0.561
+   "n": 100,
+   "hit": 0.57
   },
   "al_arco Menos": {
-   "n": 74,
+   "n": 79,
    "hit": 0.595
   },
   "tarjetas Menos": {
-   "n": 57,
-   "hit": 0.842
+   "n": 58,
+   "hit": 0.845
   },
   "faltas Menos": {
-   "n": 34,
-   "hit": 0.794
+   "n": 35,
+   "hit": 0.8
   },
   "fueras Menos": {
    "n": 28,
    "hit": 0.643
   },
   "saques_meta Más": {
-   "n": 16,
-   "hit": 0.438
+   "n": 17,
+   "hit": 0.471
   },
   "fueras Más": {
-   "n": 15,
-   "hit": 0.533
+   "n": 16,
+   "hit": 0.562
   },
   "saques_meta Menos": {
-   "n": 13,
-   "hit": 0.923
+   "n": 14,
+   "hit": 0.929
   },
   "saques_banda Menos": {
    "n": 10,
    "hit": 1.0
+  },
+  "ambos Sí": {
+   "n": 9,
+   "hit": 0.444
   }
  },
  "por_n_patas": {
   "2": {
-   "combinadas": 198,
-   "se_dieron": 110,
-   "hit": 0.556,
-   "hit_pata": 0.73,
-   "si_independientes": 0.533
+   "combinadas": 205,
+   "se_dieron": 116,
+   "hit": 0.566,
+   "hit_pata": 0.734,
+   "si_independientes": 0.539
   },
   "3": {
-   "combinadas": 230,
-   "se_dieron": 67,
-   "hit": 0.291,
-   "hit_pata": 0.623,
-   "si_independientes": 0.242
+   "combinadas": 234,
+   "se_dieron": 69,
+   "hit": 0.295,
+   "hit_pata": 0.625,
+   "si_independientes": 0.245
   },
   "4+": {
-   "combinadas": 177,
+   "combinadas": 188,
    "se_dieron": 24,
-   "hit": 0.136,
-   "hit_pata": 0.628,
-   "si_independientes": 0.109
+   "hit": 0.128,
+   "hit_pata": 0.63,
+   "si_independientes": 0.11
   }
  },
  "por_fuente": {
   "BB Boost": {
-   "combinadas": 163,
-   "se_dieron": 32,
+   "combinadas": 170,
+   "se_dieron": 34,
    "patas_prom": 3.4,
-   "hit_pata": 0.532
+   "hit_pata": 0.543
   },
   "Misión": {
    "combinadas": 12,
@@ -149,30 +153,30 @@
    "hit_pata": 0.788
   },
   "sugerida": {
-   "combinadas": 276,
-   "se_dieron": 132,
+   "combinadas": 284,
+   "se_dieron": 138,
    "patas_prom": 2.5,
-   "hit_pata": 0.724
+   "hit_pata": 0.727
   },
   "tu boleto": {
-   "combinadas": 154,
+   "combinadas": 161,
    "se_dieron": 30,
    "patas_prom": 4.2,
-   "hit_pata": 0.656
+   "hit_pata": 0.654
   }
  },
  "por_cuota_pata": {
   "< 1,30": {
-   "n": 299,
-   "hit": 0.759
+   "n": 306,
+   "hit": 0.765
   },
   "1,50–1,79": {
-   "n": 416,
-   "hit": 0.56
+   "n": 417,
+   "hit": 0.559
   },
   "1,30–1,49": {
-   "n": 200,
-   "hit": 0.755
+   "n": 213,
+   "hit": 0.756
   },
   "1,80 o más": {
    "n": 112,
@@ -180,10 +184,10 @@
   }
  },
  "causas": {
-  "sin_cumplir": 180,
-  "atipico": 270,
-  "sin_datos": 218,
-  "ambos": 4,
+  "sin_cumplir": 182,
+  "atipico": 282,
+  "sin_datos": 226,
+  "ambos": 5,
   "mediana": 9
  },
  "postmortem": [
@@ -10159,7 +10163,267 @@
    ]
   },
   {
-   "id": "S5417",
+   "id": "S5415",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost principal · Manchester City–Leeds United",
+   "cuota": null,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Leeds United Tiros al arco Más 2.5",
+     "ok": false,
+     "real": "1 tiros al arco (visitante)",
+     "colchon_rel": 0.74,
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Tarjetas totales Menos 4.5",
+     "ok": true,
+     "real": "0 puntos de tarjetas",
+     "colchon_rel": 0.122,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Faltas totales Menos 24.5",
+     "ok": true,
+     "real": "22 faltas",
+     "colchon_rel": 0.033,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Manchester City Tiros al arco Menos 6.5",
+     "ok": true,
+     "real": "3 tiros al arco (local)",
+     "colchon_rel": 0.246,
+     "x10": 0.7,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Leeds United Tiros al arco Más 2.5",
+     "causa": "cumplía y tenía colchón (74 %) pero el partido salió atípico: real 1 tiros al arco (visitante) frente a esperado 4.35",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5416",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost descartado (precio real < 5,00; córners Atl bajó a 1,45) · FC Barcelona–Atlético Madrid",
+   "cuota": 3.2,
+   "n_patas": 4,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Atlético Madrid Córners Menos 4.5",
+     "ok": false,
+     "real": "7 córners (visitante)",
+     "colchon_rel": 0.111,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Remates totales Menos 31.5",
+     "ok": true,
+     "real": "23 remates",
+     "colchon_rel": 0.092,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Córners totales Menos 10.5",
+     "ok": false,
+     "real": "12 córners",
+     "colchon_rel": 0.171,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "FC Barcelona Remates Menos 20.5",
+     "ok": true,
+     "real": "13 remates (local)",
+     "colchon_rel": 0.166,
+     "x10": 0.6,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Atlético Madrid Córners Menos 4.5",
+     "causa": "cumplía y tenía colchón (11 %) pero el partido salió atípico: real 7 córners (visitante) frente a esperado 4.0",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Córners totales Menos 10.5",
+     "causa": "cumplía y tenía colchón (17 %) pero el partido salió atípico: real 12 córners frente a esperado 8.7",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5419",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost cupón propio del usuario (14:41, stake $30.000, boost +25 %); opinión de Claude: lotería, p ≈ 10–14 % frente a 16,7 % de equilibrio · FC Barcelona–Atlético Madrid",
+   "cuota": 5.0,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Ambos anotan Sí @1,42",
+     "ok": true,
+     "real": "2-1: marcaron los dos",
+     "colchon_rel": "",
+     "x10": 0.3,
+     "cumple": "no"
+    },
+    {
+     "pata": "Atlético tiros al arco Más 3,5 @1,67",
+     "ok": true,
+     "real": "5 tiros al arco (Atlético)",
+     "colchon_rel": 0.633,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Gordon o Giuliano Simeone anota o asiste",
+     "ok": false,
+     "real": "Gordon 0 g/0 a · Simeone 0 g/0 a",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Córners totales Más 9,5 @1,75",
+     "ok": true,
+     "real": "12 córners",
+     "colchon_rel": -0.033,
+     "x10": 0.2,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Gordon o Giuliano Simeone anota o asiste",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "S5420",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost 2.º cupón propio del usuario (14:44, boost apagado en la captura); opinión: mejor que el 1.º, p ≈ 13–17 % vs equilibrio 14,8 % · FC Barcelona–Atlético Madrid",
+   "cuota": 5.6,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Julián Álvarez tiros al arco 1+ @1,50",
+     "ok": true,
+     "real": "1 tiro al arco (Álvarez)",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Ambos anotan Sí @1,42",
+     "ok": true,
+     "real": "2-1: marcaron los dos",
+     "colchon_rel": "",
+     "x10": 0.3,
+     "cumple": "no"
+    },
+    {
+     "pata": "Remates totales Menos 31,5 @1,50",
+     "ok": true,
+     "real": "23 remates",
+     "colchon_rel": 0.077,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Gordon o Giuliano Simeone anota o asiste",
+     "ok": false,
+     "real": "Gordon 0 g/0 a · Simeone 0 g/0 a",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Gordon o Giuliano Simeone anota o asiste",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "S5421",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost 3.er cupón propio del usuario (14:46, boost encendido, stake $27.500); opinión: la mejor de las tres, p ≈ 13–18 % vs equilibrio 13,3 % · FC Barcelona–Atlético Madrid",
+   "cuota": 6.2,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Julián Álvarez tiros al arco 1+ @1,50",
+     "ok": true,
+     "real": "1 tiro al arco (Álvarez)",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Remates totales Menos 31,5 @1,50",
+     "ok": true,
+     "real": "23 remates",
+     "colchon_rel": 0.077,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Gordon o Giuliano Simeone anota o asiste",
+     "ok": false,
+     "real": "Gordon 0 g/0 a · Simeone 0 g/0 a",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Atlético tiros al arco Más 3,5 @1,67",
+     "ok": true,
+     "real": "5 tiros al arco (Atlético)",
+     "colchon_rel": 0.633,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Gordon o Giuliano Simeone anota o asiste",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "S5427",
    "fuente": "Misión",
    "jornada": "2026-11-19",
    "tipo": "Misión 1 · Bet Builder",
@@ -10207,7 +10471,7 @@
    ]
   },
   {
-   "id": "S5418",
+   "id": "S5428",
    "fuente": "Misión",
    "jornada": "2026-11-19",
    "tipo": "Misión 1 · Bet Builder",
@@ -10250,7 +10514,7 @@
    ]
   },
   {
-   "id": "S5424",
+   "id": "S5434",
    "fuente": "Misión",
    "jornada": "2026-11-26",
    "tipo": "Misión 1 · Bet Builder",
@@ -10293,7 +10557,7 @@
    ]
   },
   {
-   "id": "S5425",
+   "id": "S5435",
    "fuente": "Misión",
    "jornada": "2026-11-26",
    "tipo": "Misión 1 · Bet Builder",
@@ -10344,7 +10608,7 @@
    ]
   },
   {
-   "id": "S5427",
+   "id": "S5437",
    "fuente": "Misión",
    "jornada": "2026-11-28",
    "tipo": "Misión 1 · Bet Builder",
@@ -10384,7 +10648,7 @@
    ]
   },
   {
-   "id": "S5434",
+   "id": "S5444",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -10419,7 +10683,7 @@
    ]
   },
   {
-   "id": "S5438",
+   "id": "S5448",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -10454,7 +10718,7 @@
    ]
   },
   {
-   "id": "S5439",
+   "id": "S5449",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -10489,7 +10753,7 @@
    ]
   },
   {
-   "id": "S5443",
+   "id": "S5453",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -10532,7 +10796,7 @@
    ]
   },
   {
-   "id": "S5444",
+   "id": "S5454",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10567,7 +10831,7 @@
    ]
   },
   {
-   "id": "S5445",
+   "id": "S5455",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10607,7 +10871,7 @@
    ]
   },
   {
-   "id": "S5446",
+   "id": "S5456",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10647,7 +10911,7 @@
    ]
   },
   {
-   "id": "S5447",
+   "id": "S5457",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10682,7 +10946,7 @@
    ]
   },
   {
-   "id": "S5448",
+   "id": "S5458",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10730,7 +10994,7 @@
    ]
   },
   {
-   "id": "S5449",
+   "id": "S5459",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10773,7 +11037,7 @@
    ]
   },
   {
-   "id": "S5450",
+   "id": "S5460",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10821,7 +11085,7 @@
    ]
   },
   {
-   "id": "S5451",
+   "id": "S5461",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10882,7 +11146,7 @@
    ]
   },
   {
-   "id": "S5453",
+   "id": "S5463",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -10917,7 +11181,7 @@
    ]
   },
   {
-   "id": "S5455",
+   "id": "S5465",
    "fuente": "sugerida",
    "jornada": "2026-11-23",
    "tipo": "combinada entre partidos",
@@ -10952,7 +11216,7 @@
    ]
   },
   {
-   "id": "S5458",
+   "id": "S5468",
    "fuente": "sugerida",
    "jornada": "2026-11-23",
    "tipo": "combinada entre partidos",
@@ -10995,7 +11259,7 @@
    ]
   },
   {
-   "id": "S5459",
+   "id": "S5469",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11043,7 +11307,7 @@
    ]
   },
   {
-   "id": "S5460",
+   "id": "S5470",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11099,7 +11363,7 @@
    ]
   },
   {
-   "id": "S5461",
+   "id": "S5471",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11134,7 +11398,7 @@
    ]
   },
   {
-   "id": "S5464",
+   "id": "S5474",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11177,7 +11441,7 @@
    ]
   },
   {
-   "id": "S5465",
+   "id": "S5475",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11262,7 +11526,7 @@
    ]
   },
   {
-   "id": "S5467",
+   "id": "S5477",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11297,7 +11561,7 @@
    ]
   },
   {
-   "id": "S5468",
+   "id": "S5478",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11332,7 +11596,7 @@
    ]
   },
   {
-   "id": "S5469",
+   "id": "S5479",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11367,7 +11631,7 @@
    ]
   },
   {
-   "id": "S5470",
+   "id": "S5480",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11410,7 +11674,7 @@
    ]
   },
   {
-   "id": "S5471",
+   "id": "S5481",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11458,7 +11722,7 @@
    ]
   },
   {
-   "id": "S5472",
+   "id": "S5482",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11501,7 +11765,7 @@
    ]
   },
   {
-   "id": "S5473",
+   "id": "S5483",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11573,7 +11837,7 @@
    ]
   },
   {
-   "id": "S5474",
+   "id": "S5484",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11632,7 +11896,7 @@
    ]
   },
   {
-   "id": "S5475",
+   "id": "S5485",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11696,7 +11960,7 @@
    ]
   },
   {
-   "id": "S5476",
+   "id": "S5486",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11731,7 +11995,7 @@
    ]
   },
   {
-   "id": "S5478",
+   "id": "S5488",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11766,7 +12030,7 @@
    ]
   },
   {
-   "id": "S5479",
+   "id": "S5489",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11801,7 +12065,7 @@
    ]
   },
   {
-   "id": "S5480",
+   "id": "S5490",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11849,7 +12113,7 @@
    ]
   },
   {
-   "id": "S5481",
+   "id": "S5491",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11892,7 +12156,7 @@
    ]
   },
   {
-   "id": "S5484",
+   "id": "S5494",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11927,7 +12191,7 @@
    ]
   },
   {
-   "id": "S5485",
+   "id": "S5495",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -11962,7 +12226,7 @@
    ]
   },
   {
-   "id": "S5491",
+   "id": "S5501",
    "fuente": "sugerida",
    "jornada": "2026-11-27",
    "tipo": "combinada entre partidos",
@@ -12005,7 +12269,7 @@
    ]
   },
   {
-   "id": "S5495",
+   "id": "S5505",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12045,7 +12309,7 @@
    ]
   },
   {
-   "id": "S5499",
+   "id": "S5509",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12080,7 +12344,7 @@
    ]
   },
   {
-   "id": "S5500",
+   "id": "S5510",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12147,7 +12411,7 @@
    ]
   },
   {
-   "id": "S5501",
+   "id": "S5511",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12214,7 +12478,7 @@
    ]
   },
   {
-   "id": "S5502",
+   "id": "S5512",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12257,7 +12521,7 @@
    ]
   },
   {
-   "id": "S5505",
+   "id": "S5515",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12300,7 +12564,7 @@
    ]
   },
   {
-   "id": "S5507",
+   "id": "S5517",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12364,7 +12628,7 @@
    ]
   },
   {
-   "id": "S5508",
+   "id": "S5518",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12407,7 +12671,7 @@
    ]
   },
   {
-   "id": "S5509",
+   "id": "S5519",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12463,7 +12727,7 @@
    ]
   },
   {
-   "id": "S5510",
+   "id": "S5520",
    "fuente": "sugerida",
    "jornada": "2026-11-30",
    "tipo": "combinada entre partidos",
@@ -12514,7 +12778,7 @@
    ]
   },
   {
-   "id": "S5511",
+   "id": "S5521",
    "fuente": "sugerida",
    "jornada": "2026-12-01",
    "tipo": "combinada entre partidos",
@@ -12581,7 +12845,7 @@
    ]
   },
   {
-   "id": "S5512",
+   "id": "S5522",
    "fuente": "sugerida",
    "jornada": "2026-12-01",
    "tipo": "combinada entre partidos",
@@ -12648,7 +12912,7 @@
    ]
   },
   {
-   "id": "S5513",
+   "id": "S5523",
    "fuente": "sugerida",
    "jornada": "2026-12-01",
    "tipo": "combinada entre partidos",
@@ -12725,7 +12989,127 @@
    ]
   },
   {
-   "id": "S5578",
+   "id": "S5533",
+   "fuente": "sugerida",
+   "jornada": "2026-12-02",
+   "tipo": "combinada entre partidos",
+   "nombre": "S1 · Bet Builder normal de un partido (no BB Boost), 4 patas",
+   "cuota": 3.5,
+   "n_patas": 4,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Real Sociedad–Real Madrid: Ambos equipos anotan Sí",
+     "ok": false,
+     "real": "0-4",
+     "colchon_rel": "",
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Real Sociedad–Real Madrid: Tarjetas total Más 3.5",
+     "ok": true,
+     "real": "4 puntos de tarjetas",
+     "colchon_rel": 0.357,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Real Sociedad–Real Madrid: Real Sociedad tarjetas Más 1.5",
+     "ok": true,
+     "real": "3 puntos de tarjetas (local)",
+     "colchon_rel": 2.167,
+     "x10": 1.0,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Real Sociedad–Real Madrid: Córners total Menos 11.5",
+     "ok": false,
+     "real": "16 córners",
+     "colchon_rel": 0.178,
+     "x10": 0.7,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Real Sociedad–Real Madrid: Ambos equipos anotan Sí",
+     "causa": "«Ambos marcan» exige que anoten los dos: aquí 0-4; el equipo que menos anota (0.8 de 10) lo rompió",
+     "tipo": "ambos"
+    },
+    {
+     "pata": "Real Sociedad–Real Madrid: Córners total Menos 11.5",
+     "causa": "cumplía y tenía colchón (18 %) pero el partido salió atípico: real 16 córners frente a esperado 9.45",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5534",
+   "fuente": "sugerida",
+   "jornada": "2026-12-02",
+   "tipo": "combinada entre partidos",
+   "nombre": "LIBRE5 · Combinada entre partidos, cuota por pata ≥ 1,30 (pedida por el usuario)",
+   "cuota": null,
+   "n_patas": 5,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Como 1907–US Cremonese: Como remates Menos 21.5",
+     "ok": true,
+     "real": "21 remates (local)",
+     "colchon_rel": -0.223,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Chelsea FC–Crystal Palace FC: Crystal Palace tiros al arco Más 2.5",
+     "ok": false,
+     "real": "2 tiros al arco (visitante)",
+     "colchon_rel": 2.9,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Manchester City–Leeds United: Córners totales Menos 11.5",
+     "ok": true,
+     "real": "10 córners",
+     "colchon_rel": 0.217,
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "AFC Bournemouth–Brighton & Hove Albion: Tiros al arco totales Menos 10.5",
+     "ok": true,
+     "real": "7 tiros al arco",
+     "colchon_rel": 0.167,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Eintracht Frankfurt–Borussia Dortmund: Goles totales Menos 4.5",
+     "ok": false,
+     "real": "7 goles",
+     "colchon_rel": 0.356,
+     "x10": 0.9,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Chelsea FC–Crystal Palace FC: Crystal Palace tiros al arco Más 2.5",
+     "causa": "cumplía y tenía colchón (290 %) pero el partido salió atípico: real 2 tiros al arco (visitante) frente a esperado 9.75",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Eintracht Frankfurt–Borussia Dortmund: Goles totales Menos 4.5",
+     "causa": "cumplía y tenía colchón (36 %) pero el partido salió atípico: real 7 goles frente a esperado 2.9",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5598",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -12776,7 +13160,7 @@
    ]
   },
   {
-   "id": "S5579",
+   "id": "S5599",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -12819,7 +13203,7 @@
    ]
   },
   {
-   "id": "S5581",
+   "id": "S5601",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -12862,7 +13246,7 @@
    ]
   },
   {
-   "id": "S5582",
+   "id": "S5602",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -12905,7 +13289,7 @@
    ]
   },
   {
-   "id": "S5584",
+   "id": "S5604",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada mismo partido",
@@ -12953,7 +13337,7 @@
    ]
   },
   {
-   "id": "S5585",
+   "id": "S5605",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada mismo partido",
@@ -12996,7 +13380,7 @@
    ]
   },
   {
-   "id": "S5586",
+   "id": "S5606",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada mismo partido",
@@ -13039,7 +13423,7 @@
    ]
   },
   {
-   "id": "S5594",
+   "id": "S5614",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "Bet Builder",
@@ -13082,7 +13466,7 @@
    ]
   },
   {
-   "id": "S5595",
+   "id": "S5615",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "Bet Builder",
@@ -13125,7 +13509,7 @@
    ]
   },
   {
-   "id": "S5596",
+   "id": "S5616",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "Bet Builder",
@@ -13186,7 +13570,7 @@
    ]
   },
   {
-   "id": "S5621",
+   "id": "S5641",
    "fuente": "sugerida",
    "jornada": "2026-11-14",
    "tipo": "combinada mismo partido",
@@ -13221,7 +13605,7 @@
    ]
   },
   {
-   "id": "S5622",
+   "id": "S5642",
    "fuente": "sugerida",
    "jornada": "2026-11-14",
    "tipo": "combinada",
@@ -13256,7 +13640,7 @@
    ]
   },
   {
-   "id": "S5624",
+   "id": "S5644",
    "fuente": "sugerida",
    "jornada": "2026-11-14",
    "tipo": "combinada",
@@ -20462,6 +20846,441 @@
      "tipo": "sin_datos"
     }
    ]
+  },
+  {
+   "id": "boleto 234",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Combinada de 3 (Olympiacos remates Más 21,5 · Kalamata–PAOK córners Menos 11,5 · AEK tiros al arco Menos 8,5)",
+   "nombre": "Olympiacos–Panathinaikos (3-0) · Kalamata–PAOK (2-2) · AEK–Asteras (1-0)",
+   "cuota": 2.35,
+   "n_patas": 2,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Kalamata–PAOK córners Menos 11,5",
+     "ok": false,
+     "real": "12",
+     "colchon_rel": 0.155,
+     "x10": 0.6,
+     "cumple": "no"
+    },
+    {
+     "pata": "AEK tiros al arco Menos 8,5",
+     "ok": false,
+     "real": "10",
+     "colchon_rel": 0.463,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Kalamata–PAOK córners Menos 11,5",
+     "causa": "no cumplía el 7 de 10 (0.6); era una pata que el filtro ya dudaba",
+     "tipo": "sin_cumplir"
+    },
+    {
+     "pata": "AEK tiros al arco Menos 8,5",
+     "causa": "cumplía y tenía colchón (46 %) pero el partido salió atípico: real 10 frente a esperado 4.3",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 235",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder Real Sociedad–Real Madrid (5,20)",
+   "nombre": "Real Sociedad–Real Madrid (0-4)",
+   "cuota": 5.2,
+   "n_patas": 6,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Tarjetas totales Más 3,5",
+     "ok": true,
+     "real": "4",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Goles totales Más 2,5",
+     "ok": true,
+     "real": "4",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Córners totales Más 8,5",
+     "ok": true,
+     "real": "16",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Mbappé tiros al arco 2+",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Real Sociedad tarjetas Más 1,5",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": 3.75,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Real Madrid tiros al arco Menos 8,5",
+     "ok": false,
+     "real": "9",
+     "colchon_rel": -0.375,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Real Madrid tiros al arco Menos 8,5",
+     "causa": "cumplía y tenía colchón (-38 %) pero el partido salió atípico: real 9 frente a esperado 11.0",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 236",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Combinada de 10 con APUESTA GRATIS $5.000",
+   "nombre": "Chelsea–Palace · Hearts–Aberdeen · St Johnstone–St Mirren · Bournemouth–Brighton",
+   "cuota": 21.03,
+   "n_patas": 8,
+   "patas_falladas": 4,
+   "detalle": [
+    {
+     "pata": "Crystal Palace tiros al arco Más 2,5",
+     "ok": false,
+     "real": "2",
+     "colchon_rel": 1.175,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Aberdeen córners Más 2,5",
+     "ok": true,
+     "real": "4",
+     "colchon_rel": 1.7,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "St Johnstone–St Mirren tarjetas Más 2,5",
+     "ok": true,
+     "real": "4",
+     "colchon_rel": 1.2,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Brighton tarjetas Más 1,5",
+     "ok": true,
+     "real": "2",
+     "colchon_rel": 2.2,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Atlético goles Más 0,5",
+     "ok": true,
+     "real": "1",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "City–Leeds tiros al arco Más 7,5",
+     "ok": false,
+     "real": "4",
+     "colchon_rel": 0.321,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Dundee–Celtic tarjetas Más 2,5",
+     "ok": false,
+     "real": "1",
+     "colchon_rel": 1.155,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Rangers–Dundee Utd córners Más 9,5",
+     "ok": false,
+     "real": "6",
+     "colchon_rel": 0.439,
+     "x10": 0.7,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Crystal Palace tiros al arco Más 2,5",
+     "causa": "cumplía y tenía colchón (118 %) pero el partido salió atípico: real 2 frente a esperado 4.35",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "City–Leeds tiros al arco Más 7,5",
+     "causa": "cumplía y tenía colchón (32 %) pero el partido salió atípico: real 4 frente a esperado 9.25",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Dundee–Celtic tarjetas Más 2,5",
+     "causa": "cumplía y tenía colchón (116 %) pero el partido salió atípico: real 1 frente a esperado 4.31",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Rangers–Dundee Utd córners Más 9,5",
+     "causa": "cumplía y tenía colchón (44 %) pero el partido salió atípico: real 6 frente a esperado 12.95",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 237",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Combinada de 8 (7 selecciones + BB Chelsea–Palace 2,00)",
+   "nombre": "Chelsea–Palace · Hull–Forest · City–Leeds · Como–Cremonese · Villa–Everton · New",
+   "cuota": 20.17,
+   "n_patas": 8,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Chelsea córners Más 4,5 + Henderson atajadas 4+ (BB 2,00)",
+     "ok": true,
+     "real": "12 córners / 8 atajadas",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Tzolakis atajadas 3+",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "City–Leeds saques de meta Menos 17,5",
+     "ok": true,
+     "real": "12",
+     "colchon_rel": 0.256,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Como remates Menos 21,5",
+     "ok": true,
+     "real": "21",
+     "colchon_rel": 0.281,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Villa–Everton córners Más 8,5",
+     "ok": true,
+     "real": "15",
+     "colchon_rel": 0.306,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Newcastle–United fueras de juego Más 2,5",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": 1.0,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Frankfurt–Dortmund goles Menos 4,5",
+     "ok": false,
+     "real": "7",
+     "colchon_rel": 0.275,
+     "x10": 0.3,
+     "cumple": "no"
+    },
+    {
+     "pata": "Evanilson tiros al arco 1+",
+     "ok": false,
+     "real": "0",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Frankfurt–Dortmund goles Menos 4,5",
+     "causa": "no cumplía el 7 de 10 (0.3); era una pata que el filtro ya dudaba",
+     "tipo": "sin_cumplir"
+    },
+    {
+     "pata": "Evanilson tiros al arco 1+",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "boleto 238",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Doble: Frankfurt–Dortmund córners Más 12,5 (1,53) + BB Como–Cremonese (6,50)",
+   "nombre": "Frankfurt–Dortmund (5-2) · Como–Cremonese (0-2)",
+   "cuota": 9.95,
+   "n_patas": 3,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Frankfurt–Dortmund córners Más 12,5",
+     "ok": true,
+     "real": "13",
+     "colchon_rel": -0.125,
+     "x10": 0.3,
+     "cumple": "no"
+    },
+    {
+     "pata": "Como–Cremonese córners Más 14,5 (BB 6,50)",
+     "ok": true,
+     "real": "15",
+     "colchon_rel": -0.368,
+     "x10": 0.0,
+     "cumple": "no"
+    },
+    {
+     "pata": "Nico Paz anota o asiste (BB 6,50)",
+     "ok": false,
+     "real": "0 (22 min)",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Nico Paz anota o asiste (BB 6,50)",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "boleto 239",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder Bournemouth–Brighton (5,90)",
+   "nombre": "Bournemouth–Brighton (0-0)",
+   "cuota": 5.9,
+   "n_patas": 3,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Femi Azeez o Diego Gómez tiros al arco 1+",
+     "ok": false,
+     "real": "0 y 0",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Bournemouth saques de meta Más 7,5",
+     "ok": true,
+     "real": "15",
+     "colchon_rel": 0.364,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Álvaro Rodríguez o Evanilson anota o asiste",
+     "ok": false,
+     "real": "0-0",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Femi Azeez o Diego Gómez tiros al arco 1+",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    },
+    {
+     "pata": "Álvaro Rodríguez o Evanilson anota o asiste",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "boleto 240",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-02",
+   "tipo": "Bet Builder Barça–Atlético (6,00)",
+   "nombre": "Barça–Atlético (2-1)",
+   "cuota": 6.0,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Julián Álvarez tiros al arco 1+",
+     "ok": true,
+     "real": "1",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Remates totales Menos 31,5",
+     "ok": true,
+     "real": "23",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Gordon o Simeone anota o asiste",
+     "ok": false,
+     "real": "0 y 0",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Atlético tiros al arco Más 3,5",
+     "ok": true,
+     "real": "5",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Gordon o Simeone anota o asiste",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
   }
  ],
  "reglas": [
@@ -20469,43 +21288,43 @@
    "id": "pata_mediana",
    "texto": "En una combinada, evitar la pata con colchón < 10 % de la línea (la «pata en la mediana»): es la que más se cae.",
    "umbral_colchon_rel": 0.1,
-   "n_baja": 213,
-   "hit_baja": 0.704,
-   "n_alta": 1121,
-   "hit_alta": 0.643,
+   "n_baja": 223,
+   "hit_baja": 0.713,
+   "n_alta": 1168,
+   "hit_alta": 0.647,
    "estado": "en observación"
   },
   {
    "id": "pata_sin_cumplir",
    "texto": "En una combinada, todas las patas deben cumplir el 7 de 10 en ambos equipos.",
-   "n_no": 371,
-   "hit_no": 0.501,
-   "n_si": 821,
-   "hit_si": 0.703,
+   "n_no": 384,
+   "hit_no": 0.513,
+   "n_si": 849,
+   "hit_si": 0.704,
    "estado": "activa"
   },
   {
    "id": "ambos_si",
    "texto": "«Ambos marcan: Sí» dentro de una combinada solo si los dos equipos marcan en ≥ 7 de 10.",
-   "n": 0,
-   "hit": null,
+   "n": 9,
+   "hit": 0.444,
    "estado": "en observación"
   },
   {
    "id": "patas_max",
    "texto": "Máximo 2 patas por combinada (3 solo como lotería de stake mínimo); 4 o más patas casi nunca se dan.",
-   "n_4mas": 177,
-   "hit_4mas": 0.136,
-   "hit_2": 0.556,
-   "hit_3": 0.291,
+   "n_4mas": 188,
+   "hit_4mas": 0.128,
+   "hit_2": 0.566,
+   "hit_3": 0.295,
    "estado": "activa"
   }
  ],
  "lecciones": [
-  "605 combinadas calificadas (las que te envié y las que jugaste): 201 se dieron (33 %). 212 de 404 perdidas (52 %) cayeron por una sola pata.",
-  "Tamaño: 2 patas se dieron 110 de 198, 3 patas 67 de 230, 4 o más 24 de 177. Cada pata extra pesa más de lo que parece.",
-  "La pata de menor colchón cayó 47 veces de 115 (por azar se esperarían ≈ 43.8): el colchón no predice cuál pata se cae.",
-  "Patas que cumplían el 7 de 10 se dieron 70 % (n 821) frente a 50 % de las que no (n 371): esta sí separa.",
-  "De las patas caídas con dato previo, 270 de 463 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 180 no cumplían el 7 de 10 y 9 estaban en la mediana."
+  "627 combinadas calificadas (las que te envié y las que jugaste): 209 se dieron (33 %). 219 de 418 perdidas (52 %) cayeron por una sola pata.",
+  "Tamaño: 2 patas se dieron 116 de 205, 3 patas 69 de 234, 4 o más 24 de 188. Cada pata extra pesa más de lo que parece.",
+  "La pata de menor colchón cayó 47 veces de 116 (por azar se esperarían ≈ 44.0): el colchón no predice cuál pata se cae.",
+  "Patas que cumplían el 7 de 10 se dieron 70 % (n 849) frente a 51 % de las que no (n 384): esta sí separa.",
+  "De las patas caídas con dato previo, 282 de 478 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 182 no cumplían el 7 de 10 y 9 estaban en la mediana."
  ]
 }

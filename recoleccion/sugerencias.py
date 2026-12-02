@@ -402,7 +402,7 @@ def bb_y_misiones():
                 for i, t in enumerate(c['patas']):
                     ok, real = pr_[i] if i < len(pr_) else (None, 'pendiente')
                     legs.append((M.get(slug, slug), t, (c.get('cuotas_cupon') or [None] * 9)[i], ('C' if ok is True else 'F' if ok is False else 'P', real)))
-                add(f'{jor} · BB Boost enviado ({hora})', jor, hora, 'Bet Builder (BB Boost)', f"BB Boost {c['tag']} · {part}", part, legs, pr,
+                add(f'{jor} · BB Boost enviado ({hora})', jor, hora, 'Bet Builder (BB Boost)', f"BB Boost {c.get('tag') or c.get('tipo') or ''} · {part}", part, legs, pr,
                     c.get('p_prudente', ''), 'jugada' if c.get('jugada') else 'no jugada', f"{pr_txt}; {'cumple' if c.get('cumple') else 'no cumple'} las condiciones del boost; p prudente {c.get('p_prudente')}.", os.path.relpath(rb, RAIZ))
     for rm in sorted(glob.glob(os.path.join(RAIZ, 'jornadas', '*', 'misiones', 'misiones.json'))):
         jdir = os.path.dirname(os.path.dirname(rm)); jor = os.path.basename(jdir)
@@ -432,7 +432,7 @@ def cruzadas():
         for c in json.load(open(rc, encoding='utf8')):
             pr_ = c.get('patas_real') or []
             legs, partidos = [], []
-            for i, pt in enumerate(c['patas']):
+            for i, pt in enumerate(c.get('patas') or (c.get('principal') or {}).get('patas') or []):
                 # dos formatos de pata: lista [«partido HH:MM», texto, cuota, p, detalle] o dict {partido, seleccion, cuota, p, evidencia} (desde el 26-nov)
                 pa, se, cu = (pt['partido'], pt['seleccion'], pt.get('cuota_cupon', pt.get('cuota'))) if isinstance(pt, dict) else (pt[0], pt[1], pt[2])
                 part = re.sub(r'\s+\d{2}:\d{2}$', '', pa).replace(' - ', '–')
