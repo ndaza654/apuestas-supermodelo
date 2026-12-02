@@ -38,8 +38,8 @@
   "partido": "FC Barcelona - Atlético Madrid",
   "hora": "2026-12-02 15:30",
   "modo": "pedido_usuario (BB Boost del día, LaLiga +25 %)",
-  "leido_hora": "sin precio real (popup de Google bloquea JS/navegación del navegador integrado, 13:40)",
-  "veredicto": "BB Boost: sin poder confirmar el precio real. Producto 5,83 con 4 patas ≥1,50 (3 cumplen el 7 de 10). Todas Menos del mismo guion: Betano puede bajar el precio por debajo de 5,00 → confirmar en el cupón. Lotería: stake bajo.",
+  "leido_hora": "13:50 Bogotá, precios mc-leg (navegador integrado)",
+  "veredicto": "BB Boost: la versión de 4 patas «Menos» NO cumple (precio real 3,20 < 5,00). Versiones que sí pasan 5,00 pero con 0 patas «cumple»: ver combos. Mucho más floja que Inter–Genoa (4 de 4 patas cumplen, 5,10). Stake mínimo o no jugar.",
   "nota": "Guion: 1.º (Barça, 4 goles/partido) contra la mejor defensa (Atlético 12 en contra en 14); Barça con la pelota, Atlético bloque bajo; directos de remates 23–30 (6 de 6 bajo 31,5). Árbitro Munuera 4,55 amarillas: se dejaron fuera las tarjetas. Riesgo: si el Atlético marca primero y se abre el partido caen todas juntas.",
   "combos": [
    {
@@ -50,21 +50,56 @@
      "FC Barcelona Remates Menos 20.5"
     ],
     "cuotas_catalogo": [
-     1.5,
-     1.5,
+     1.45,
      1.6,
-     1.62
+     1.55,
+     1.67
     ],
-    "cuotas_cupon": null,
-    "precio_bb": null,
-    "precio_producto": 5.83,
-    "p_modelo": 0.137,
-    "p_prudente": 0.16,
-    "conjunto": "Barça 3 de 10 · Atlético 5 de 10 · directos 3 de 6 (sin la pata de remates del Barça: 4 · 5 · 4 de 6)",
-    "x_de_10": "Atl córners ≤4: 8/10 y 7/10 (D 5/6); remates ≤31: 7/10 y 9/10 (D 6/6); córners ≤10: 7/10 y 8/10 (D 4/6); Barça remates ≤20: 6/10 y 10/10 (D 4/6)",
+    "precio_bb": 3.2,
+    "cumple": false,
+    "tipo": "descartado (precio real < 5,00; córners Atl bajó a 1,45)",
+    "conjunto": "Barça 3 de 10 · Atlético 5 de 10 · directos 3 de 6"
+   },
+   {
+    "patas": [
+     "FC Barcelona Remates Menos 19.5",
+     "Atlético Madrid Tiros al arco Más 3.5",
+     "FC Barcelona Goles Menos 2.5"
+    ],
+    "ids": [
+     "10931960981",
+     "10931960960",
+     "10883878263"
+    ],
+    "cuotas_catalogo": [
+     1.95,
+     1.67,
+     1.83
+    ],
+    "precio_bb": 5.6,
+    "precio_producto": 5.96,
+    "p_equilibrio_boost": 0.148,
     "cumple": null,
-    "tipo": "principal",
-    "tag": "principal"
+    "tipo": "principal (si se juega)",
+    "tag": "principal",
+    "conjunto": "Barça 3 de 10 · Atlético 7 de 10 · directos 3 de 6",
+    "x_de_10": "ninguna pata cumple 7 de 10 en ambos (Barça rem ≤19: 6/10; Atl a puerta ≥4: 5/10 y 8/10; Barça goles ≤2: 3/10 y 10/10)"
+   },
+   {
+    "patas": [
+     "Remates totales Menos 31.5",
+     "Atlético Madrid Tiros al arco Más 3.5",
+     "FC Barcelona Goles Menos 2.5"
+    ],
+    "cuotas_catalogo": [
+     1.6,
+     1.67,
+     1.83
+    ],
+    "precio_bb": 5.2,
+    "cumple": null,
+    "tipo": "alternativa",
+    "conjunto": "Barça 2 de 10 · Atlético 7 de 10 · directos 3 de 6"
    }
   ]
  }
