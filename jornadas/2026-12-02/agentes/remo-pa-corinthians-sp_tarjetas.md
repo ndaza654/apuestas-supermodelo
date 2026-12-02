@@ -44,7 +44,7 @@ Sin esperado en la ficha para este ámbito (sin estadística por tiempo en la fi
 | 1,5 | 1,9 | 3 de 10* · 6 de 10* · — | 2 de 5 / 3 de 5 | 48 % / 49 % · -8 % | 1,85 | 7 de 10* · 4 de 10* · — | 3 de 5 / 2 de 5 | 52 % / 51 % · -4 % |
 
 ## Lectura
-- **Remo tarjetas Más 2,5 @1,85** cumple (7 y 7 de 10, colchón +0,8; en casa 3 de 5, fuera 4 de 5): árbitro con 5,5 por partido + necesidad. Contra: en sus últimos 10 en casa Remo sacó 1–4 amarillas en 4 de 5.
+- **Remo tarjetas Más 2,5 @1,85** cumple (7 y 7 de 10, colchón +0,8; en casa 3 de 5, fuera 4 de 5): árbitro con 5,5 por partido + necesidad. Contra: en 6 de los últimos 10 partidos de Remo hubo 4 o menos amarillas en total (4, 9, 6, 4, 1, 3, 3, 4, 7, 9).
 - **Total Más 4,5 @1,87:** Remo 4 de 10, Corinthians 8 de 10; árbitro 60 % sobre 4,5 y esperado 5,9: lectura por contexto y árbitro, sin «cumple». La ficha solo cuenta amarillas, así que podría subestimar.
 - **Corinthians Más 1,5 @1,57** (5 y 8 de 10): sin «cumple» por Remo. 1T Más 1,5 @1,90 (3 y 6): evitar.
 - **Tarjetas Menos** (foco del usuario, tarjetas Menos): aquí el árbitro va en contra; no hay respaldo (Menos 4,5: 6 y 2 de 10).

@@ -17,7 +17,7 @@ Estrategia leída: `estrategias/corners.md` (criterios de tipsters sin verificar
 | 10 | Regularidad y directos | Totales: Menos 12,5 / 13 @1,30 cumple (7 y 7 de 10; directos 3 de 3). Más 8 / 8,5 @1,32: 7 y 6, no cumple. | ver tabla |
 | 11 | Línea y cuota | Línea pareja 10,5 (Más 1,93 / Menos 1,82); el modelo coincide con el precio. | = |
 
-Córners totales: Remo 7, 8, 9, 8, 11, 13, 17, 11, 14, 9 (en casa 5 de 10 partidos sobre 10,5); Corinthians 6, 14, 4, 14, 6, 6, 10, 10, 15, 12 (Sofascore).
+Córners totales: Remo 7, 8, 9, 8, 11, 13, 17, 11, 14, 9 (5 de 10 sobre 10,5); Corinthians 6, 14, 4, 14, 6, 6, 10, 10, 15, 12 (Sofascore).
 
 ## Tablas de Betano (todas las líneas)
 ### Total

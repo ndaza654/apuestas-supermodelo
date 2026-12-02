@@ -230,7 +230,7 @@ _No figuran en ninguno de los dos onces probables (titular p 0; sus líneas exis
 
 ## Lectura
 
-- **Felix Nmecha remates 2+ @1,44** (9 de 10) y **al arco 1+ @1,53 ✓** (7 de 10) es el mediocampista de llegada del Dortmund; **Ritsu Doan remates 1+ @1,16 ✓** (9 de 10), **Burkardt remates 2+ @1,21 ✓** (8) y **al arco 1+ @1,42 ✓** (7), **Ebnoutalib al arco 1+ @1,45 ✓** (8 de 10) son las líneas del Frankfurt (que va a tirar al arco 3,5+ en su equipo).
+- **Felix Nmecha remates 2+ @1,44 ✓** (9 de 10) y **al arco 1+ @1,53 ✓** (7 de 10) es el mediocampista de llegada del Dortmund; **Ritsu Doan remates 1+ @1,16 ✓** (9 de 10), **Burkardt remates 2+ @1,21 ✓** (8) y **al arco 1+ @1,42 ✓** (7), **Ebnoutalib al arco 1+ @1,45 ✓** (8 de 10) son las líneas del Frankfurt (que va a tirar al arco 3,5+ en su equipo).
 - Chaibi al arco 1+ @1,60 (7 de 8) tiene titularidad p 0,5: esperar el once oficial.
 - Goleador y tarjeta de jugador: sin criterio propio fiable (no cumplen o con n pequeño); solo con once oficial.
 

@@ -69,7 +69,7 @@ Esperado (ficha): **5,0** · «casa/fuera» = local solo en casa / visitante sol
 ## Lectura
 - **Remo tiros al arco Más 2,5 @1,33** (8 y 7 de 10, colchón +2,2; en casa 5 de 5 / fuera 5 de 5; directos 1 de 3) y **Más 3,5 @1,82** (7 y 7, +1,2): foco del historial (tiros al arco Más), cumplen. Contexto: Remo en casa lo necesita y concede mucho. En contra: la cuota de 1,50–3,00 (3,5 @1,82) está vigilada.
 - **Total al arco Más 7,5 @1,42** (7 y 7; esperado 9,7; en casa/fuera 4 y 4 de 5): la más cómoda por datos; el modelo da 68 %.
-- **Corinthians al arco Menos 6,5 @1,33** (8 y 7): cumple pero es «Menos de un equipo», una sola por combo; Corinthians fuera dio 7, 3, 3, 4… tiros al arco (3 de los últimos 4 con 4 o menos).
+- **Corinthians al arco Menos 6,5 @1,33** (8 y 7): cumple pero es «Menos de un equipo», una sola por combo; Corinthians tiros al arco propios en sus últimos 10: 4, 3, 3, 4, 8, 4, 6, 3, 7, 7.
 - Remates: **Corinthians Más 13,5 @1,50** (6 y 7; esperado 15,85) no cumple por un partido; **total Menos 26,5 @2,12** (5 y 3 de 10, directos 3 de 3).
 
 ## Predicción comprobable
