@@ -75,15 +75,16 @@ def evaluar(pata, partido, R, kw, prefijo=False):
                 h1, h2 = R[partido]['g1'], R[partido]['g']
                 ok = res(*h1) in (sel, 'X') and res(*h2) in (sel, 'X')
                 return ok, f'descanso {h1[0]}-{h1[1]}, final {h2[0]}-{h2[1]}'
-    # hándicap de tarjetas «Hándicap tarjetas <equipo> +0.5» (1-dic): puntos del equipo + h > puntos del rival
-    mh = re.match(r'handicap tarjetas (.+?)\s*([+-]\s*[\d.]+)\s*$', t)
-    if mh and partido in R and 'y' in R[partido]:
+    # hándicap de tarjetas / córners «Hándicap tarjetas|córners <equipo> ±h» (1-dic): cifra del equipo + h > cifra del rival
+    mh = re.match(r'handicap (tarjetas|corners) (.+?)\s*([+-]\s*[\d.]+)\s*$', t)
+    if mh and partido in R and {'tarjetas': 'y', 'corners': 'c'}[mh.group(1)] in R[partido]:
         L0, V0 = kw[partido]
-        eq, h = mh.group(1), float(mh.group(2).replace(' ', ''))
+        kk = {'tarjetas': 'y', 'corners': 'c'}[mh.group(1)]
+        eq, h = mh.group(2), float(mh.group(3).replace(' ', ''))
         ie = 0 if any(w in eq for w in L0) else 1 if any(w in eq for w in V0) else None
         if ie is not None:
-            yv = R[partido]['y']
-            return yv[ie] + h > yv[1 - ie], f'{yv[0]:g}-{yv[1]:g} puntos de tarjetas'
+            yv = R[partido][kk]
+            return yv[ie] + h > yv[1 - ie], f"{yv[0]:g}-{yv[1]:g} {'puntos de tarjetas' if kk == 'y' else 'córners'}"
     m = re.search(r'(mas|menos)\s+([\d.]+)\s*$', t)
     if not m or partido not in R:
         return None, 'sin resultado'

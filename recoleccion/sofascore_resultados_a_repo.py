@@ -86,7 +86,7 @@ def main(base, crudo, jor=None):
         txt.append(f'#{nom}')
         tot = {'h': [0, 0], 'a': [0, 0]}
         for lado, key in (('h', 'h'), ('a', 'a')):
-            for p in v['lu'][key]:
+            for p in v['lu'].get(key, []):  # sin alineaciones (ligas menores): sin jugadores
                 s = p.get('s') or {}
                 mn = s.get('minutesPlayed')
                 if not mn:

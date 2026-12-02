@@ -1,186 +1,227 @@
-{
- "enviado": "2026-12-01 ~14:37 Bogotá",
- "cuotas": "Betano releídas 14:28–14:32 (producto de cuotas; Betano puede ajustar las patas del mismo partido)",
- "combinadas": [
-  {
-   "nombre": "C1",
-   "cuota_producto": 5.1,
-   "patas": [
-    {
-     "partido": "Borussia Monchengladbach - SV Darmstadt 98",
-     "mercado": "tarjetas",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 2.5,
-     "cuota": 1.42,
-     "x_de_10": "9/9 · 9/10 · Osmers 0–2 tarjetas solo en 10 %"
-    },
-    {
-     "partido": "FC Bayern Munchen - Hertha BSC Berlin",
-     "mercado": "remates",
-     "ambito": "visitante",
-     "lado": "Más",
-     "linea": 8.5,
-     "cuota": 1.38,
-     "x_de_10": "9/10 · 10/10"
-    },
-    {
-     "partido": "Accrington Stanley - Crewe Alexandra",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.3,
-     "x_de_10": "9/10 · 10/10"
-    },
-    {
-     "partido": "Oldham - Bristol Rovers",
-     "mercado": "corners",
-     "ambito": "total",
-     "lado": "Menos",
-     "linea": 12,
-     "cuota": 1.3,
-     "x_de_10": "9/10 · 8/9"
-    },
-    {
-     "partido": "Northampton Town - Fleetwood Town",
-     "mercado": "goles",
-     "ambito": "visitante",
-     "lado": "Más",
-     "linea": 0.5,
-     "cuota": 1.34,
-     "x_de_10": "9/10 · 10/10"
-    },
-    {
-     "partido": "Barnsley FC - Wycombe",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.15,
-     "x_de_10": "10/10 · 10/10"
-    }
+[
+ {
+  "id": "C1",
+  "tipo": "Combinada de 6 entre partidos (14:45)",
+  "patas": [
+   {
+    "partido": "Borussia Monchengladbach - SV Darmstadt 98",
+    "seleccion": "Tarjetas total Más 2.5",
+    "cuota": 1.42,
+    "evidencia": "9/9 · 9/10 · Osmers 0–2 tarjetas solo en 10 %"
+   },
+   {
+    "partido": "FC Bayern Munchen - Hertha BSC Berlin",
+    "seleccion": "Remates visitante Más 8.5",
+    "cuota": 1.38,
+    "evidencia": "9/10 · 10/10"
+   },
+   {
+    "partido": "Accrington Stanley - Crewe Alexandra",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.3,
+    "evidencia": "9/10 · 10/10"
+   },
+   {
+    "partido": "Oldham - Bristol Rovers",
+    "seleccion": "Córners total Menos 12",
+    "cuota": 1.3,
+    "evidencia": "9/10 · 8/9"
+   },
+   {
+    "partido": "Northampton Town - Fleetwood Town",
+    "seleccion": "Goles visitante Más 0.5",
+    "cuota": 1.34,
+    "evidencia": "9/10 · 10/10"
+   },
+   {
+    "partido": "Barnsley FC - Wycombe",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.15,
+    "evidencia": "10/10 · 10/10"
+   }
+  ],
+  "cuota": 5.1,
+  "cuota_cupon": 4.88,
+  "jugada": true,
+  "apostada": true,
+  "patas_real": [
+   [
+    false,
+    "2 tarjetas (total)"
+   ],
+   [
+    true,
+    "12 remates (visitante)"
+   ],
+   [
+    true,
+    "2 goles (total)"
+   ],
+   [
+    true,
+    "10 corners (total)"
+   ],
+   [
+    true,
+    "1 goles (visitante)"
+   ],
+   [
+    true,
+    "4 goles (total)"
    ]
-  },
-  {
-   "nombre": "C2",
-   "cuota_producto": 5.2,
-   "patas": [
-    {
-     "partido": "Borussia Monchengladbach - SV Darmstadt 98",
-     "mercado": "corners",
-     "ambito": "visitante",
-     "lado": "Más",
-     "linea": 2.5,
-     "cuota": 1.35,
-     "x_de_10": "10/10 · 8/10"
-    },
-    {
-     "partido": "FC Bayern Munchen - Hertha BSC Berlin",
-     "mercado": "al_arco",
-     "ambito": "visitante",
-     "lado": "Más",
-     "linea": 2.5,
-     "cuota": 1.47,
-     "x_de_10": "8/10 · 10/10"
-    },
-    {
-     "partido": "Newport County - Walsall FC",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.26,
-     "x_de_10": "8/10 · 9/10"
-    },
-    {
-     "partido": "Chesterfield FC - Exeter City",
-     "mercado": "corners",
-     "ambito": "total",
-     "lado": "Menos",
-     "linea": 12,
-     "cuota": 1.31,
-     "x_de_10": "8/9 · 8/9"
-    },
-    {
-     "partido": "Bradford City - MK Dons",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.26,
-     "x_de_10": "8/10 · 8/10"
-    },
-    {
-     "partido": "Plymouth Argyle - Bromley FC",
-     "mercado": "corners",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 8.5,
-     "cuota": 1.26,
-     "x_de_10": "9/9 · 7/8"
-    }
+  ],
+  "resultado": "falló",
+  "enviado": "2026-12-01 ~14:37 Bogotá",
+  "nota_cuotas": "Betano releídas 14:28–14:32 (producto de cuotas; Betano puede ajustar las patas del mismo partido)"
+ },
+ {
+  "id": "C2",
+  "tipo": "Combinada de 6 entre partidos (14:45)",
+  "patas": [
+   {
+    "partido": "Borussia Monchengladbach - SV Darmstadt 98",
+    "seleccion": "Córners visitante Más 2.5",
+    "cuota": 1.35,
+    "evidencia": "10/10 · 8/10"
+   },
+   {
+    "partido": "FC Bayern Munchen - Hertha BSC Berlin",
+    "seleccion": "Tiros al arco visitante Más 2.5",
+    "cuota": 1.47,
+    "evidencia": "8/10 · 10/10"
+   },
+   {
+    "partido": "Newport County - Walsall FC",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.26,
+    "evidencia": "8/10 · 9/10"
+   },
+   {
+    "partido": "Chesterfield FC - Exeter City",
+    "seleccion": "Córners total Menos 12",
+    "cuota": 1.31,
+    "evidencia": "8/9 · 8/9"
+   },
+   {
+    "partido": "Bradford City - MK Dons",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.26,
+    "evidencia": "8/10 · 8/10"
+   },
+   {
+    "partido": "Plymouth Argyle - Bromley FC",
+    "seleccion": "Córners total Más 8.5",
+    "cuota": 1.26,
+    "evidencia": "9/9 · 7/8"
+   }
+  ],
+  "cuota": 5.2,
+  "cuota_cupon": 5.2,
+  "jugada": true,
+  "apostada": true,
+  "patas_real": [
+   [
+    true,
+    "3 corners (visitante)"
+   ],
+   [
+    true,
+    "5 al_arco (visitante)"
+   ],
+   [
+    true,
+    "4 goles (total)"
+   ],
+   [
+    true,
+    "7 corners (total)"
+   ],
+   [
+    true,
+    "2 goles (total)"
+   ],
+   [
+    false,
+    "8 corners (total)"
    ]
-  },
-  {
-   "nombre": "C3",
-   "cuota_producto": 4.57,
-   "patas": [
-    {
-     "partido": "Borussia Monchengladbach - SV Darmstadt 98",
-     "mercado": "corners",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 7.5,
-     "cuota": 1.2,
-     "x_de_10": "9/10 · 10/10"
-    },
-    {
-     "partido": "Oldham - Bristol Rovers",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.36,
-     "x_de_10": "8/10 · 8/10"
-    },
-    {
-     "partido": "Burton Albion - Wigan",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.26,
-     "x_de_10": "8/10 · 9/10"
-    },
-    {
-     "partido": "York City - Shrewsbury",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.28,
-     "x_de_10": "8/10 · 8/10"
-    },
-    {
-     "partido": "Notts County - AFC Wimbledon",
-     "mercado": "corners",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 7.5,
-     "cuota": 1.24,
-     "x_de_10": "8/10 · 8/9"
-    },
-    {
-     "partido": "Northampton Town - Fleetwood Town",
-     "mercado": "goles",
-     "ambito": "total",
-     "lado": "Más",
-     "linea": 1.5,
-     "cuota": 1.4,
-     "x_de_10": "8/10 · 9/10"
-    }
+  ],
+  "resultado": "falló",
+  "enviado": "2026-12-01 ~14:37 Bogotá",
+  "nota_cuotas": "Betano releídas 14:28–14:32 (producto de cuotas; Betano puede ajustar las patas del mismo partido)"
+ },
+ {
+  "id": "C3",
+  "tipo": "Combinada de 6 entre partidos (14:45)",
+  "patas": [
+   {
+    "partido": "Borussia Monchengladbach - SV Darmstadt 98",
+    "seleccion": "Córners total Más 7.5",
+    "cuota": 1.2,
+    "evidencia": "9/10 · 10/10"
+   },
+   {
+    "partido": "Oldham - Bristol Rovers",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.36,
+    "evidencia": "8/10 · 8/10"
+   },
+   {
+    "partido": "Burton Albion - Wigan",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.26,
+    "evidencia": "8/10 · 9/10"
+   },
+   {
+    "partido": "York City - Shrewsbury",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.28,
+    "evidencia": "8/10 · 8/10"
+   },
+   {
+    "partido": "Notts County - AFC Wimbledon",
+    "seleccion": "Córners total Más 7.5",
+    "cuota": 1.24,
+    "evidencia": "8/10 · 8/9"
+   },
+   {
+    "partido": "Northampton Town - Fleetwood Town",
+    "seleccion": "Goles total Más 1.5",
+    "cuota": 1.4,
+    "evidencia": "8/10 · 9/10"
+   }
+  ],
+  "cuota": 4.57,
+  "cuota_cupon": 4.53,
+  "jugada": true,
+  "apostada": true,
+  "patas_real": [
+   [
+    true,
+    "9 corners (total)"
+   ],
+   [
+    false,
+    "0 goles (total)"
+   ],
+   [
+    true,
+    "2 goles (total)"
+   ],
+   [
+    true,
+    "5 goles (total)"
+   ],
+   [
+    false,
+    "7 corners (total)"
+   ],
+   [
+    false,
+    "1 goles (total)"
    ]
-  }
- ]
-}
+  ],
+  "resultado": "falló",
+  "enviado": "2026-12-01 ~14:37 Bogotá",
+  "nota_cuotas": "Betano releídas 14:28–14:32 (producto de cuotas; Betano puede ajustar las patas del mismo partido)"
+ }
+]

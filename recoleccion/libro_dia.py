@@ -12,9 +12,9 @@ from openpyxl.styles import Font
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIBRO = os.path.join(RAIZ, 'registro', 'libro_apuestas.xlsx')
-MES = {'11': 'nov'}
+MES = {'11': 'nov', '12': 'dic'}
 import datetime
-HOY = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).strftime('%d-%m').lstrip('0').replace('-11', '-nov')   # fecha de Bogotá, p. ej. 29-nov
+HOY = (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).strftime('%d-%m').lstrip('0').replace('-11', '-nov').replace('-12', '-dic')   # fecha de Bogotá, p. ej. 29-nov
 
 
 def num(x):

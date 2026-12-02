@@ -597,3 +597,9 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-01 13:25 — BB Boost Coventry–Ipswich e Inter–Genoa
 - Catálogo BB y precios reales leídos 13:10–13:20. Coventry: goles Más 2.5 + Ipswich tarjetas Menos 2.5 + fueras Menos 4.5 + saques de meta Menos 16.5 = 6,50. Inter: Inter remates Menos 20.5 + Genoa córners Más 2.5 + fueras Más 3.5 + Inter fueras Más 1.5 = 5,10. Ningún trío con «cumple» llegaba a 5,00. Detalle en `jornadas/2026-12-01/bb/bb_boost_resumen.json`.
+
+## 2026-12-01 22:00 — Balance del 1-dic
+- Boletos 223–230: stake 186.372, cobrado 290.456, neto +104.084 (ROI +55,8 %). Ganó el BB Boost Inter–Genoa (5,10, $229.688 con boost +25 %); cash out de la combinada de 3 ($60.768; las 3 patas se dieron); perdieron las 3 combinadas de 6 (13 de 18 patas), Coventry (2/4), Bucaramanga–Cali (0/3) y la combinada de 3 BB. Abierto: misión BB América–Millonarios $30.000 @3,10.
+- Equipo: «cumple» 83,5 % (604/723) frente a 40,5 %; a cuota 1,50–1,99 70,3 % frente a 60,5 % del precio (n 74). Jugador: modelo inflado 7–18 pts. Guion 32/67 (ritmo 4/13: 25 de 43 partidos con 3+ goles). Pronóstico Flashscore 0/1.
+- Lecciones: «equipo débil o empate» en BB 0 de 5; hándicap de tarjetas explicado (`estrategias/tarjetas_faltas.md`). Libro: hojas «Líneas 1-dic», «Sugeridas 1-dic», «Boletos 1-dic» + 4 lecciones. Archivos: `jornadas/2026-12-01/balance/`, `entregas/2026-12-01/2200_balance_1dic.html`.
+- Pendiente: América–Millonarios (106 líneas, BB 5,50, BB 5,10 descartado, misión), Greenock Morton–Ayr (aplazado, 98 líneas), Septemvri–Levski (30-nov), Numancia y Ucrania (F) anota (36 líneas sin tabla de jugadores).

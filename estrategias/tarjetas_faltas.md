@@ -14,3 +14,8 @@ Betano cuenta tarjetas en **puntos** (amarilla 1, roja 2); Flashscore solo trae 
 
 ## Medición
 Tarjetas Menos 81 % y faltas Menos 82 % en tus boletos (n 21 y 11): pistas, no leyes. Tarjetas del modelo ≈ precio (Brier 0,1821 / 0,1820).
+
+## Hándicap de tarjetas de Betano (aprendido el 1-dic-2026, Bucaramanga–Cali)
+- El hándicap se **suma a las tarjetas del equipo elegido** y se compara con las del rival. **+0,5** gana con **igual o más** tarjetas que el rival (el empate sirve); **−0,5** exige **estrictamente más**. Betano ofrece el par +0,5/−0,5 y el precio coincide con «Equipo con más tarjetas» (ese día Cali 2,07, Bucaramanga 2,57, empate 4,75).
+- Qué se desconoce: si Betano cuenta tarjetas o puntos (amarilla 1, roja 2); el balance usa puntos. Resultado: Bucaramanga +0,5 cayó (1 punto contra 3 de Cali).
+- Otro caso del mismo día: tarjetas del equipo Más 2,5 a una unidad (Gladbach 2) en una combinada de 6 patas.
