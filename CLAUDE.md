@@ -227,3 +227,6 @@ El usuario vio en el informe cuotas de jugador que no existen en Betano («Juli�
 
 ## Cómo lee el usuario los partidos (29-nov-2026; vale para CUALQUIER chat, cuenta o sesión)
 El usuario pidió que aprenda a leer los partidos como él (Arsenal–City: cambió «faltas Menos» por «Donnarumma atajadas 3+» y ganó). Casos y reglas en `estrategias/lectura_usuario.md`: **leerlo antes de armar combinadas**, incluir jugadores/portero cuando el contexto los respalda (con once probable, sin usar la p inflada del modelo de jugador) y añadir cada caso nuevo que el usuario explique. Se mide en cada balance.
+
+## Combinadas: reflexión del 1-dic (el usuario la pidió; vale para CUALQUIER chat, cuenta o sesión)
+C1–C3 del 1-dic (13 de 18 patas, las tres perdidas; dos a una pata) se analizaron en `entregas/2026-12-01/2150_reflexion_combinadas_1dic.md`; el protocolo para armar combinadas vive en `estrategias/combinadas.md` y **se lee antes de armar cualquier combinada entre partidos** (contexto leído por partido, familias distintas, línea una unidad más segura con su cuota al lado, sin etiquetas por colchón, probabilidad honesta del boleto).
