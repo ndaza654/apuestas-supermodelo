@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 12:30 | Combi ≈3,50 (BB normal 4 patas, precio real 3,50) | Real Sociedad - Real Madrid | `entregas/2026-12-02/1230_combi_350_real-sociedad-real-madrid.md` |
 | 2026-12-02 | 12:05 | Combinada de 10 patas (LIBRE4), 2 por partido | 5 partidos de las 12:00 | `entregas/2026-12-02/1205_combinada_10_patas_12pm.md` |
 | 2026-12-02 | 11:58 | Combinada de las 12:00 (LIBRE3, 3 patas) | Olympiacos–Panathinaikos · Kalamata–PAOK · AEK–Asteras | `entregas/2026-12-02/1158_combinada_12pm.md` |
 | 2026-12-02 | 11:30 | Análisis histórico del proyecto y diseño de la página de goles para tu papá | todos | `entregas/2026-12-02/1130_analisis_historico_y_pagina_goles.md` |
