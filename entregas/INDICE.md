@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 12:05 | Combinada de 10 patas (LIBRE4), 2 por partido | 5 partidos de las 12:00 | `entregas/2026-12-02/1205_combinada_10_patas_12pm.md` |
 | 2026-12-02 | 11:58 | Combinada de las 12:00 (LIBRE3, 3 patas) | Olympiacos–Panathinaikos · Kalamata–PAOK · AEK–Asteras | `entregas/2026-12-02/1158_combinada_12pm.md` |
 | 2026-12-02 | 11:30 | Análisis histórico del proyecto y diseño de la página de goles para tu papá | todos | `entregas/2026-12-02/1130_analisis_historico_y_pagina_goles.md` |
 | 2026-12-02 | 10:30 | Combinada apuesta gratis v2 (criterio libre; Sentido + contexto + directos): 10 patas cuota ≈ 20,6 p ≈ 3,2 %; núcleo de 5 patas p ≈ 19 % | Chelsea–Palace, City–Leeds, Hearts–Aberdeen, St Johnstone–St Mirren, Dundee–Celtic, Rangers–Dundee Utd, Bournemouth–Brighton, Barça–Atlético, Santos–Botafogo, Toluca–Cruz Azul | entregas/2026-12-02/1030_combinada_apuesta_gratis_v2_2dic.md |
