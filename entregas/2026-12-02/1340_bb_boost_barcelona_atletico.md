@@ -1,0 +1,13 @@
+# BB Boost Barcelona – Atlético (15:30) · 2-dic 13:40 Bogotá
+Cuotas: Betano 1-dic 21:53 (catálogo principal); **precio real del BB sin leer** (popup de Google bloquea el navegador integrado). Onces probables.
+
+| Pata | Cuota | X de 10 Barça / Atl | Directos |
+|---|---:|---|---|
+| Atlético córners Menos 4,5 | 1,50 | 8 / 7 ✓ | 5 de 6 |
+| Remates totales Menos 31,5 | 1,50 | 7 / 9 ✓ | 6 de 6 |
+| Córners totales Menos 10,5 | 1,60 | 7 / 8 ✓ | 4 de 6 |
+| Barça remates Menos 20,5 | 1,62 | 6 / 10 | 4 de 6 |
+
+Producto 5,83 · p modelo ≈ 14 % (prudente ≈ 16 %) · **X de 10 conjunto: Barça 3, Atlético 5, directos 3 de 6** (sin la 4.ª pata: 4 · 5 · 4 de 6).
+Confirmar en el cupón: precio ≥ 5,00 y cada pata ≥ 1,50. Si sale < 5,00: cambiar «Barça remates Menos 20,5» por «Menos 19,5» (1,88; conjunto 3 · 4 · 3 de 6).
+Definición: regularidad = cada pata sola; **«X de 10 conjunto»** = partidos en los que se dieron TODAS las patas a la vez (por equipo y en directos).
