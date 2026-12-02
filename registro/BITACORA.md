@@ -614,3 +614,7 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - 37 de 209 partidos de Betano (24 tarde, 13 noche) con puntos de selección (regularidad + contexto + liga; sin punto de precio por una sola lectura). Recogido: Betano, Sofascore (10/10 por equipo en los 37), Flashscore (tabla, previa en 9, onces probables, bajas), ValueStats (32 de 33 árbitros anunciados), historial de jugadores (36 partidos), notas de contexto y guion en los 37.
 - Límites: una sola lectura de cuotas; onces probables; sin árbitro en AEK–Asteras y 3 de MLS; Brasileirão «última fecha» deducido de la tabla; guion sin validar. Archivos: `jornadas/2026-12-02/` (`seleccion.md`, `ESTADO.md`, `informe.html`), `entregas/2026-12-01/2240_seleccion_y_recoleccion_2dic.md`.
 
+## 2026-12-02 08:35 — Análisis a fondo del 2-dic
+- 37 partidos × 6 archivos (corners, partido, goles-resultado, tarjetas, jugadores, lectura) en `jornadas/2026-12-02/agentes/`; índice en `jornadas/2026-12-02/analisis_a_fondo.md`. Cuotas: una sola lectura (1-dic ~21:55); onces probables.
+- Hallazgo de contexto: Palmeiras–Coritiba con rotación probable (final de Libertadores el 28-nov); nota actualizada. Guion corregido por los agentes en varios partidos (se confirma/corrige en cada `_lectura.md`; `notas/` no se editó salvo Palmeiras). Cifras contrastadas por muestreo (5 de 5 coinciden con el CSV), no una por una.
+
