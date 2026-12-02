@@ -633,3 +633,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 11:58 — Combinada de las 12:00 (LIBRE3)
 - 3 patas, 3 partidos, cuota ≈ 2,56, p ≈ 34 %; cuotas de ayer 21:55 sin relectura. Archivos: `jornadas/2026-12-02/combinadas_enviadas_1200.json`, `entregas/2026-12-02/1158_combinada_12pm.md`.
+
+## 2026-12-02 14:45 — Opinión del BB Boost propio (Barça–Atlético)
+- Cupón del usuario: ambos anotan Sí + Atlético tiros al arco Más 3,5 + Gordon/Simeone anota o asiste + córners Más 9,5; total 5,00, $30.000. Conjunto bajo (0 de 6 en directos), p ≈ 10–14 % frente a 16,7 % de equilibrio; recomendado stake menor. Archivo: `entregas/2026-12-02/1445_opinion_bb_usuario_barca_atleti.md`.
