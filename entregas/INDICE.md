@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 11:30 | Análisis histórico del proyecto y diseño de la página de goles para tu papá | todos | `entregas/2026-12-02/1130_analisis_historico_y_pagina_goles.md` |
 | 2026-12-02 | 10:30 | Combinada apuesta gratis v2 (criterio libre; Sentido + contexto + directos): 10 patas cuota ≈ 20,6 p ≈ 3,2 %; núcleo de 5 patas p ≈ 19 % | Chelsea–Palace, City–Leeds, Hearts–Aberdeen, St Johnstone–St Mirren, Dundee–Celtic, Rangers–Dundee Utd, Bournemouth–Brighton, Barça–Atlético, Santos–Botafogo, Toluca–Cruz Azul | entregas/2026-12-02/1030_combinada_apuesta_gratis_v2_2dic.md |
 | 2026-12-02 | 10:40 | Combinada de 9 patas (una por partido) para apuesta gratis, modo criterio libre | Chelsea–Palace, City–Leeds, Rangers–Dundee Utd, Frankfurt–Dortmund, Newcastle–United, Bournemouth–Brighton, Barça–Atlético, NE–Philadelphia, Bahia–Atlético MG | `entregas/2026-12-02/1040_combinada_apuesta_gratis_2dic.md` |
 | 2026-12-02 | 08:35 | Análisis a fondo por partido del 2-dic (37 partidos, 6 mercados cada uno: córners, partido, goles-resultado, tarjetas, jugadores + lectura) | 37 partidos de la jornada 2-dic | `entregas/2026-12-02/0835_analisis_a_fondo_2dic.md` (detalle: `jornadas/2026-12-02/agentes/`) |

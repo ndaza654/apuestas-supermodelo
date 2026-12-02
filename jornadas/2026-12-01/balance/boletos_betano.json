@@ -1,9 +1,9 @@
 {
- "fuente": "Betano → Mis apuestas (Resueltas 20; Abiertas 1), leído por Claude desde el navegador integrado el 1-dic ~20:45 Bogotá (solo lectura). Betano no muestra fecha ni número de boleto: 223–230 se asignan del más antiguo al más nuevo según el orden de la lista. Abierto: misión BB América–Millonarios ($30.000, cuota 3,10) → pendientes.json.",
+ "fuente": "Betano → Mis apuestas (Resueltas 20; Abiertas 1), leído por Claude desde el navegador integrado el 1-dic ~20:45 Bogotá (solo lectura). Betano no muestra fecha ni número de boleto: 223–230 se asignan del más antiguo al más nuevo según el orden de la lista. Abierto: misión BB América–Millonarios ($30.000, cuota 3,10) → pendientes.json. · Actualizado el 2-dic ~10:45 con 231–233 (Resueltas 16; Abiertas 1 = apuesta gratis de $5.000 de la combinada de 10 colocada el 2-dic).",
  "abiertas": 1,
- "total_apostado": 186372,
- "total_cobrado": 290456,
- "neto": 104084,
+ "total_apostado": 228872,
+ "total_cobrado": 355456,
+ "neto": 126584,
  "boletos": [
   {
    "n": 223,
@@ -104,6 +104,45 @@
    "fecha": "2026-12-01",
    "gratis": false,
    "nota": "Cayeron las 3 patas. Contraste: Betano marcó «Perdida»."
+  },
+  {
+   "n": 231,
+   "tipo": "Simple: Millonarios gana (resultado del partido, 5,20)",
+   "stake": 12500,
+   "cuota": 5.2,
+   "resultado": "Ganada",
+   "cobrado": 65000,
+   "partidos": "América–Millonarios (0-1)",
+   "patas": "Millonarios gana ✓ (0-1)",
+   "fecha": "2026-12-01",
+   "gratis": false,
+   "nota": "Sencilla de resultado leída en Betano el 2-dic ~10:45; no venía de ningún análisis enviado por Claude."
+  },
+  {
+   "n": 232,
+   "tipo": "Misión Bet Builder América–Millonarios (3,10)",
+   "stake": 30000,
+   "cuota": 3.1,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "América–Millonarios (0-1)",
+   "patas": "Millonarios 1T Menos 0.5 goles ✓ (0) · América o empate al descanso ✓ y al final ✗ (0-1) · Goles Menos 3.5 ✓ (1) · Millonarios +0.5 hándicap córners ✓ (6-6)",
+   "fecha": "2026-12-01",
+   "gratis": false,
+   "nota": "Cayó UNA sola pata (la del «América o empate» al final). Es la 6.ª vez que «equipo débil o empate» falla en un combo (0 de 6)."
+  },
+  {
+   "n": 233,
+   "tipo": "Combinada de 3 Bet Builder con APUESTA GRATIS (Seoul–Melbourne 2,85 · Port–Kashima 1,60 · Jeonbuk–Gamba 1,62)",
+   "stake": 5000,
+   "cuota": 7.4,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "FC Seoul–Melbourne Victory (2-2) · Port FC–Kashima (1-1) · Jeonbuk–Gamba Osaka (1-0)",
+   "patas": "Seoul–Melbourne: goles Más 2.5 ✓ + córners Más 8.5 (sin verificar) · Port–Kashima: ambos anotan Sí ✓ · Jeonbuk–Gamba: ambos anotan Sí ✗ (1-0) + Orobo anota (sin verificar)",
+   "fecha": "2026-12-01 (aprox.; Champions asiática, no analizada por el repo)",
+   "gratis": true,
+   "nota": "Apuesta gratis de $5.000 (no cuesta dinero real). Partidos fuera de la selección del repo: sin datos propios."
   }
  ]
 }

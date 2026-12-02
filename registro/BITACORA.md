@@ -624,3 +624,9 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 ## 2026-12-02 10:30 — Combinada con apuesta gratis v2 (criterio libre)
 - Rehecha tras la corrección del usuario: elegida con el índice Sentido de la tabla + contexto leído + directos. 10 patas (una por partido), cuota ≈ 20,6, p conjunta ≈ 3,2 %; núcleo de 5 patas (LIBRE2N) cuota ≈ 4,34, p ≈ 19 %. Archivo `combinadas_enviadas_1030.json` (LIBRE2, LIBRE2N; LIBRE1 queda como la anterior). Se califican en el balance.
 - 10:45 · LIBRE2 colocada en Betano como combinada de 10 con $5.000 de apuesta gratis (cuota real 21,02, ganancia potencial $100.136). Se confirmó al pulsar el visto verde del teclado, por error de Claude (la regla es que el usuario da el último clic). Por calificar en el balance.
+
+## 2026-12-02 10:50 — Cierre del balance del 1-dic
+- América–Millonarios 0-1 calificado (Sofascore): sencilla «Millonarios gana» 5,20 ganó (+$52.500), misión BB 3,10 cayó por una pata («América o empate» al final; «equipo débil o empate» 0 de 6). Neto real del 1-dic: +$126.584 (ROI +55,3 %). Pendientes: Morton–Ayr y Septemvri–Levski aplazados; Numancia y Ucrania (F) sin jugadores. Libro: hojas «Líneas/Sugeridas/Boletos 1-dic» reconstruidas + lección. Archivos: `jornadas/2026-12-01/balance/`.
+
+## 2026-12-02 11:30 — Análisis histórico (4-nov → 1-dic) y diseño de la página de goles
+- ROI real +11,2 % (222 boletos) con IC 90 % −17 % a +40 %; sin el mayor cobro +4,6 %. BB de un partido +37,4 % (−6 % a +82 %), combinadas entre partidos −18,7 %. Ninguna regla de selección vence al precio fuera de muestra; combos de goles de su papá a precio real de BB: −6 % a −15 % plano (único positivo, «favorito + Menos 4,5» +3,9 %, hipótesis por múltiples pruebas). Propuesta de la página «Goles». Archivos: `entregas/2026-12-02/1130_analisis_historico_y_pagina_goles.md`, `analisis/goles/`.
