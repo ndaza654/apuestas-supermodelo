@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 18:35 | Relectura onces y precio real BB3 | Santos–Botafogo, Toluca–CA, STL–LAFC, NE–Phi, Gremio–Mirassol, Cruzeiro–Inter | entregas/2026-12-02/1835_relectura_onces_precios_BB3.md |
 | 2026-12-02 | 18:25 | Balance parcial del 2-dic (24 partidos terminados, boletos 234–240) | 24 partidos | entregas/2026-12-02/1825_balance_parcial_2dic.md |
 | 2026-12-02 | 17:50 | BB Boost Primera A: Nacional sí (5,70), Once–Medellín no | Nacional–Santa Fe, Once Caldas–Medellín | entregas/2026-12-02/1750_bb_boost_colombia.md |
 | 2026-12-02 | 17:35 | 6 Bet Builder de un partido, cuota ≈3 (criterio libre, $100.000) | Santos–Botafogo, Toluca–Cruz Azul, St. Louis–LAFC, NE–Philadelphia, Gremio–Mirassol, Cruzeiro–Inter | `entregas/2026-12-02/1735_bb_un_partido_cuota3_6_partidos.md` |
