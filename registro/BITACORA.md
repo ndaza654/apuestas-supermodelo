@@ -630,3 +630,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 11:30 — Análisis histórico (4-nov → 1-dic) y diseño de la página de goles
 - ROI real +11,2 % (222 boletos) con IC 90 % −17 % a +40 %; sin el mayor cobro +4,6 %. BB de un partido +37,4 % (−6 % a +82 %), combinadas entre partidos −18,7 %. Ninguna regla de selección vence al precio fuera de muestra; combos de goles de su papá a precio real de BB: −6 % a −15 % plano (único positivo, «favorito + Menos 4,5» +3,9 %, hipótesis por múltiples pruebas). Propuesta de la página «Goles». Archivos: `entregas/2026-12-02/1130_analisis_historico_y_pagina_goles.md`, `analisis/goles/`.
+
+## 2026-12-02 11:58 — Combinada de las 12:00 (LIBRE3)
+- 3 patas, 3 partidos, cuota ≈ 2,56, p ≈ 34 %; cuotas de ayer 21:55 sin relectura. Archivos: `jornadas/2026-12-02/combinadas_enviadas_1200.json`, `entregas/2026-12-02/1158_combinada_12pm.md`.
