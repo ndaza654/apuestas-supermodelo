@@ -623,3 +623,4 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 10:30 — Combinada con apuesta gratis v2 (criterio libre)
 - Rehecha tras la corrección del usuario: elegida con el índice Sentido de la tabla + contexto leído + directos. 10 patas (una por partido), cuota ≈ 20,6, p conjunta ≈ 3,2 %; núcleo de 5 patas (LIBRE2N) cuota ≈ 4,34, p ≈ 19 %. Archivo `combinadas_enviadas_1030.json` (LIBRE2, LIBRE2N; LIBRE1 queda como la anterior). Se califican en el balance.
+- 10:45 · LIBRE2 colocada en Betano como combinada de 10 con $5.000 de apuesta gratis (cuota real 21,02, ganancia potencial $100.136). Se confirmó al pulsar el visto verde del teclado, por error de Claude (la regla es que el usuario da el último clic). Por calificar en el balance.
