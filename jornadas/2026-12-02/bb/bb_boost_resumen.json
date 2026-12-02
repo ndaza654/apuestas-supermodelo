@@ -194,25 +194,46 @@
   "partido": "Once Caldas - Independiente Medellín",
   "hora": "2026-12-02 18:20",
   "modo": "criterio_libre (BB Boost Mejora Diaria 25 %)",
-  "leido_hora": "17:42–17:55 Bogotá, precios mc-leg (Chrome); onces probables, no confirmadas",
-  "veredicto": "BB Boost: NO recomendado. Las líneas con 7 de 10 pagan <1,50 (no sirven al Boost); los combos con cada pata ≥1,50 y precio ≥5,00 salen 0–3 de 10 en la forma de ambos. Partido flojo con líneas flojas.",
+  "leido_hora": "17:42–18:03 Bogotá; onces OFICIALES (Sofascore confirmed=true, 18:00): Medellín rota ~5 titulares frente al probable (Simarra, Berrío, Loboa, Montaño, Medina)",
+  "veredicto": "BB Boost pedido por el usuario (17:59). Combo armado pero DÉBIL: conjunto 4 y 4 de 10, p honesta ≈14–18 % vs equilibrio ≈14 %. Stake mínimo o no jugar.",
   "nota": "Cuadrangular Grupo A: Medellín 6 pts, Once 1 pt y 0 goles en 3 partidos.",
   "combos": [
    {
     "patas": [
-     "Córners totales Más 9.5",
-     "Tarjetas totales Más 5.5",
-     "Ambos anotan No"
+     "Córners totales Menos 10.5",
+     "Once Caldas goles Menos 1.5",
+     "Once Caldas tarjetas Menos 2.5"
     ],
     "cuotas_catalogo": [
-     1.65,
-     1.67,
-     1.88
+     1.7,
+     1.6,
+     2.1
     ],
-    "precio_bb": 5.3,
+    "precio_bb": 5.9,
+    "precio_producto": 5.71,
+    "p_equilibrio_boost": 0.141,
     "cumple": null,
-    "tag": "descartado",
-    "conjunto": "mejor trío medido: 3 y 3 de 10 (con goles Menos 2.5: 3 y 0)"
+    "tag": "principal (pedido del usuario)",
+    "conjunto": "Once 4 de 10 · Medellín 4 de 10",
+    "p_estimada": "14-18 %",
+    "stake_sugerido": 5000
+   },
+   {
+    "patas": [
+     "Córners totales Menos 10.5",
+     "Goles totales Menos 2.5",
+     "Once Caldas tarjetas Menos 2.5"
+    ],
+    "cuotas_catalogo": [
+     1.7,
+     1.7,
+     2.1
+    ],
+    "precio_bb": 6.1,
+    "precio_producto": 6.07,
+    "cumple": null,
+    "tag": "alternativa",
+    "conjunto": "sin medir"
    }
   ]
  }
