@@ -620,3 +620,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 10:40 — Combinada con apuesta gratis (criterio libre)
 - 9 patas, una por partido, cuota ≈ 12,5, p conjunta ≈ 6 %; archivo `combinadas_enviadas_1040.json`. Primera combinada «criterio libre»; se califica en el balance.
+
+## 2026-12-02 10:30 — Combinada con apuesta gratis v2 (criterio libre)
+- Rehecha tras la corrección del usuario: elegida con el índice Sentido de la tabla + contexto leído + directos. 10 patas (una por partido), cuota ≈ 20,6, p conjunta ≈ 3,2 %; núcleo de 5 patas (LIBRE2N) cuota ≈ 4,34, p ≈ 19 %. Archivo `combinadas_enviadas_1030.json` (LIBRE2, LIBRE2N; LIBRE1 queda como la anterior). Se califican en el balance.
