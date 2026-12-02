@@ -606,3 +606,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-01 21:50 — Reflexión sobre las combinadas C1–C3
 - 13 de 18 patas se dieron; las 5 caídas (4 por una unidad). La idea del usuario (pasar 2 patas ganadas de C3 a C1 y C2) habría dado +$133.146 en vez de −$60.768, pero solo se sabe después: «5 de 6» es el resultado más frecuente de un boleto de 6 patas (33–36 %) y mis patas «débiles» cayeron 1 de 4. Sí mejorable: 13 de 18 patas sin contexto leído, pocas familias, línea «una unidad más segura» sin mostrar. Protocolo en `estrategias/combinadas.md`; archivo `entregas/2026-12-01/2150_reflexion_combinadas_1dic.md`.
+
+## 2026-12-01 21:50 — Decisión: combinadas a criterio de Claude
+- El usuario dejará de dar cuota, partidos y mínimos: pedirá «ármate las combinadas de la tarde». Regla en CLAUDE.md y `estrategias/combinadas.md` («Modo criterio libre»); primera prueba el 2-dic, marcada `modo: criterio_libre`.
