@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 17:35 | 6 Bet Builder de un partido, cuota ≈3 (criterio libre, $100.000) | Santos–Botafogo, Toluca–Cruz Azul, St. Louis–LAFC, NE–Philadelphia, Gremio–Mirassol, Cruzeiro–Inter | `entregas/2026-12-02/1735_bb_un_partido_cuota3_6_partidos.md` |
 | 2026-12-02 | 14:47 | Opinión sobre el 3.er BB Boost del usuario (6,20) | Barcelona–Atlético | `entregas/2026-12-02/1447_opinion_bb_usuario_3_barca_atleti.md` |
 | 2026-12-02 | 14:45 | Opinión sobre el 2.º BB Boost del usuario (5,60) | Barcelona–Atlético | `entregas/2026-12-02/1445_opinion_bb_usuario_2_barca_atleti.md` |
 | 2026-12-02 | 14:45 | Opinión sobre el BB Boost del usuario (lotería, p ≈ 10–14 %) | Barcelona–Atlético | `entregas/2026-12-02/1445_opinion_bb_usuario_barca_atleti.md` |

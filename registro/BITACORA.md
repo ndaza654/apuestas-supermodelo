@@ -642,3 +642,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 14:47 — Opinión del 3.er BB Boost propio (Barça–Atlético, 6,20)
 - Álvarez tiros al arco 1+ + remates Menos 31,5 + Gordon/Simeone + Atlético tiros al arco Más 3,5; p ≈ 13–18 % vs equilibrio 13,3 %; la mejor de las tres. Archivo: `entregas/2026-12-02/1447_opinion_bb_usuario_3_barca_atleti.md`.
+
+## 2026-12-02 17:35 — 6 Bet Builder de un partido, cuota ≈ 3 (criterio libre)
+- Método nuevo pedido por el usuario: combos de UN partido (3 patas) en vez de combinadas entre partidos; 6 partidos de la noche (Santos–Botafogo, Toluca–Cruz Azul, STL–LAFC, NE–Philadelphia, Gremio–Mirassol, Cruzeiro–Inter), precio real leído en Chrome 17:45, $100.000 repartidos. Alineaciones oficiales pendientes. Archivos: `jornadas/2026-12-02/combinadas_enviadas_1735.json`, `entregas/2026-12-02/1735_bb_un_partido_cuota3_6_partidos.md`.
