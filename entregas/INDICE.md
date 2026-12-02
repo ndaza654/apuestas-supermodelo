@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 02:30 | Combinadas a criterio libre (primer día de la prueba): T1, T2 (con Henderson atajadas 4+), N1, N2 y BB Boost City–Leeds sin precio real | Leverkusen–Leipzig, Real Sociedad–Real Madrid, Chelsea–Palace, Newcastle–United, Vasco–Vitória, Bahia–Atlético MG, New England–Philadelphia, Toluca–Cruz Azul, City–Leeds | `entregas/2026-12-02/0230_combinadas_criterio_libre_2dic.md` |
 | 2026-12-01 | 22:40 | Selección y recolección de datos del 2-dic (37 partidos, 24 tarde + 13 noche): enfoque de mercados, árbitros, onces probables, guion | 37 partidos de la jornada 2-dic | `entregas/2026-12-01/2240_seleccion_y_recoleccion_2dic.md` (informe: `jornadas/2026-12-02/informe.html`) |
 | 2026-12-01 | 21:50 | Reflexión sobre las combinadas C1–C3 (por qué cayeron y cómo combinar la próxima) | 13 partidos de la tarde del 1-dic | entregas/2026-12-01/2150_reflexion_combinadas_1dic.md |
 | 2026-12-01 | 22:00 | Balance del 1-dic (equipo, partido, jugador, BB, combinadas, boletos; pendiente América–Millonarios) | 43 partidos del 1-dic | entregas/2026-12-01/2200_balance_1dic.html |
