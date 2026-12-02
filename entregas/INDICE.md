@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-01 | 20:26 | Misión BB ≥ 3,00 | América de Cali – Millonarios | entregas/2026-12-01/2026_mision_bb_america_millonarios.md |
 | 2026-12-01 | 20:22 | BB Boost elegido | América de Cali – Millonarios | entregas/2026-12-01/2022_bb_boost_america_millonarios.md |
 | 2026-12-01 | 16:45 | BB Boost liga colombiana: elegido Bucaramanga–Cali (5,10 real) frente a América–Millonarios | Bucaramanga–Cali, América–Millonarios | entregas/2026-12-01/1645_bb_boost_colombia.md |
 | 2026-12-01 | 14:40 | Desglose de las 3 combinadas apostadas (C1 4,88 · C2 5,20 · C3 4,53) | Gladbach, Bayern y League One/Two | entregas/2026-12-01/1440_desglose_combinadas_apostadas.md |
