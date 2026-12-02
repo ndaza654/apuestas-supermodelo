@@ -639,3 +639,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 14:45 — Opinión del 2.º BB Boost propio (Barça–Atlético, 5,60)
 - Álvarez tiros al arco 1+ + ambos anotan Sí + remates Menos 31,5 + Gordon/Simeone anota o asiste. Mejor que el 1.º; p ≈ 13–17 % vs equilibrio 14,8 %; boost apagado en la captura. Archivo: `entregas/2026-12-02/1445_opinion_bb_usuario_2_barca_atleti.md`.
+
+## 2026-12-02 14:47 — Opinión del 3.er BB Boost propio (Barça–Atlético, 6,20)
+- Álvarez tiros al arco 1+ + remates Menos 31,5 + Gordon/Simeone + Atlético tiros al arco Más 3,5; p ≈ 13–18 % vs equilibrio 13,3 %; la mejor de las tres. Archivo: `entregas/2026-12-02/1447_opinion_bb_usuario_3_barca_atleti.md`.
