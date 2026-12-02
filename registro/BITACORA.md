@@ -645,3 +645,6 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 
 ## 2026-12-02 17:35 — 6 Bet Builder de un partido, cuota ≈ 3 (criterio libre)
 - Método nuevo pedido por el usuario: combos de UN partido (3 patas) en vez de combinadas entre partidos; 6 partidos de la noche (Santos–Botafogo, Toluca–Cruz Azul, STL–LAFC, NE–Philadelphia, Gremio–Mirassol, Cruzeiro–Inter), precio real leído en Chrome 17:45, $100.000 repartidos. Alineaciones oficiales pendientes. Archivos: `jornadas/2026-12-02/combinadas_enviadas_1735.json`, `entregas/2026-12-02/1735_bb_un_partido_cuota3_6_partidos.md`.
+
+## 2-dic-2026 17:50 · BB Boost Primera A (Colombia)
+Recolección Sofascore + Betano de Once Caldas–Medellín y Nacional–Santa Fe; Once–Medellín descartado (conjunto 0–3 de 10); Nacional–Santa Fe: tarjetas Nacional Más 2,5 + córners Menos 9,5 + goles Menos 2,5, precio real 5,70, p ≈17–20 %, stake $10.000. Onces oficiales pendientes (relectura 19:35). Detalle: `entregas/2026-12-02/1750_bb_boost_colombia.md`.
