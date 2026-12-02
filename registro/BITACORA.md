@@ -618,3 +618,5 @@ Pedido del usuario: cuota mínimo 3. C = remates total Más 26,5 (Udinese–Fior
 - 37 partidos × 6 archivos (corners, partido, goles-resultado, tarjetas, jugadores, lectura) en `jornadas/2026-12-02/agentes/`; índice en `jornadas/2026-12-02/analisis_a_fondo.md`. Cuotas: una sola lectura (1-dic ~21:55); onces probables.
 - Hallazgo de contexto: Palmeiras–Coritiba con rotación probable (final de Libertadores el 28-nov); nota actualizada. Guion corregido por los agentes en varios partidos (se confirma/corrige en cada `_lectura.md`; `notas/` no se editó salvo Palmeiras). Cifras contrastadas por muestreo (5 de 5 coinciden con el CSV), no una por una.
 
+## 2026-12-02 10:40 — Combinada con apuesta gratis (criterio libre)
+- 9 patas, una por partido, cuota ≈ 12,5, p conjunta ≈ 6 %; archivo `combinadas_enviadas_1040.json`. Primera combinada «criterio libre»; se califica en el balance.
