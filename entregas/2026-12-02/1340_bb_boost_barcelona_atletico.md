@@ -16,3 +16,6 @@ Definición: regularidad = cada pata sola; **«X de 10 conjunto»** = partidos e
 ## Corrección 13:55 (precio real leído con mc-leg)
 - Las 4 patas «Menos» de arriba pagan **3,20** (no 5,83) y el córners del Atlético bajó a 1,45: **NO cumple el BB Boost**.
 - Versiones que sí pasan 5,00 (precio real): Barça remates Menos 19,5 (1,95) + Atlético tiros al arco Más 3,5 (1,67) + Barça goles Menos 2,5 (1,83) = **5,60**; conjunto Barça 3 · Atlético 7 · directos 3 de 6. Ninguna pata cumple el 7 de 10 → comparado con Inter–Genoa (4 de 4 patas cumplen, 5,10) es mucho más flojo. Stake mínimo o no jugar.
+
+## Nota 14:05 — ¿se puede armar con jugadores?
+Catálogo Bet Builder de Betano (mc-leg) para este partido: no trae remates/tiros al arco de jugador de partido completo ni atajadas de Oblak; sí trae duelos de remates entre jugadores, faltas, tackles, pases y 1T. Las patas fuertes de jugador pagan < 1,50 (Yamal vs Baena 1,14; Yamal vs Álvarez 1,27; Yamal vs Gordon 1,47; Yamal faltas ganadas 2+ 1,38) y no sirven para el boost (mínimo 1,50 por pata). Las ≥ 1,50 tienen poca regularidad (Yamal tackles 2+ @1,98: 4 de 9). Ninguna combinación sin riesgo: la mejor con precio real ≥ 5,00 sigue siendo Barça remates Menos 19,5 + Atlético tiros al arco Más 3,5 + Barça goles Menos 2,5 = 5,60.
