@@ -660,3 +660,6 @@ Resultados Sofascore de los 13 partidos que faltaban (hash verificado, 26 de 26 
 
 ## 3-dic-2026 12:25 · BB Boost Juventus–Sassuolo (pedido del usuario, Coppa Italia +25 %)
 Catálogo y precio real leídos 12:15–12:21 (navegador integrado; Chrome dejó de responder). Principal: Sassuolo remates Más 8,5 + Sassuolo faltas Menos 12,5 + tarjetas Más 2,5 → precio real 5,90, p modelo 13,7 %, 2 de 3 patas cumplen. Plan B: faltas S Menos 12,5 + goles Más 2,5 + córners S Más 3,5 (5,00). Onces oficiales y relectura a las 14:05. Detalle: `entregas/2026-12-03/1225_bb_boost_juventus_sassuolo.md`.
+
+## 3-dic-2026 12:35 · BB Boost Tottenham–Fulham (pedido del usuario, Premier +25 %)
+Catálogo y precio real leídos 12:26–12:29 (navegador integrado). Principal: goles Menos 2,5 + tarjetas Más 3,5 + saques de meta Menos 16,5 → precio real 5,10, p modelo 18 %, 2 de 3 patas cumplen. Alternativa: goles Menos 2,5 + Fulham tiros al arco Más 2,5 + Fulham remates Más 10,5 (5,40, 3 de 3 cumplen). Detalle: `entregas/2026-12-03/1235_bb_boost_tottenham_fulham.md`.
