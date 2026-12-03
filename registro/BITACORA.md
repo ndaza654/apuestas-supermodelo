@@ -651,3 +651,6 @@ Recolección Sofascore + Betano de Once Caldas–Medellín y Nacional–Santa Fe
 
 ## 2-dic-2026 18:25 · Balance parcial (24 partidos terminados)
 Boletos 234–240 (7 resueltos, los 7 perdidos, −$102.500 propios + $10.000 gratis); 3 abiertos ($50.000). Equipo: calibración ±1,3 pts; cumple 81,8 % contra 40,0 %. Jugador: modelo inflado −13 a −18 pts. Mi BB Barça–Atlético se dio; los 3 cupones del usuario sobre ese partido cayeron por Gordon/Simeone. Combinadas entre partidos enviadas: 1 de 8 cumplida. Griegos y Leverkusen–Leipzig (prórroga) sin jugador calificado. Regla nueva: contexto = regularidad (CLAUDE.md). Detalle: `entregas/2026-12-02/1825_balance_parcial_2dic.md`.
+
+## 2-dic-2026 22:30 · Selección y recolección del 3-dic
+10 partidos elegidos de 126 (jornada corta: solo 6 traen goles+córners+tarjetas+remates de equipo); Betano (una lectura 22:00), Sofascore (9 de 10), Flashscore (10), árbitros ValueStats (4 de 10), historial de jugadores en los 8 partidos con mercado de jugador y Sofascore. Pipeline corrido (fichas, contexto, informe.html). Sin análisis todavía. Detalle: `jornadas/2026-12-03/ESTADO.md`.
