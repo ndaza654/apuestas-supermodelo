@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-03 | 12:45 | Reparto de stake | Juventus–Sassuolo + Tottenham–Fulham (BB Boost) | entregas/2026-12-03/1245_reparto_stake_bb_juve_tottenham.md |
 | 2026-12-03 | 12:35 | BB Boost | Tottenham–Fulham (Premier League) | entregas/2026-12-03/1235_bb_boost_tottenham_fulham.md |
 | 2026-12-03 | 12:25 | BB Boost | Juventus–Sassuolo (Coppa Italia) | entregas/2026-12-03/1225_bb_boost_juventus_sassuolo.md |
 | 2026-12-02 | 23:00 | Balance del 2-dic (37 partidos calificados; 14 boletos propios: 1 ganado, 1 cash out, 12 perdidos, neto −$152.500; Toluca y San José pendientes) | Brasileirão (9), Once–Medellín, Nacional–Santa Fe, STL–LAFC, NE–Philadelphia + los 24 del parcial | `entregas/2026-12-02/2300_balance_2dic.md` |
