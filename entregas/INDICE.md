@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-02 | 23:00 | Balance del 2-dic (37 partidos calificados; 13 boletos propios: 1 ganado, 1 cash out, 11 perdidos, neto −$143.725; Toluca y San José pendientes) | Brasileirão (9), Once–Medellín, Nacional–Santa Fe, STL–LAFC, NE–Philadelphia + los 24 del parcial | `entregas/2026-12-02/2300_balance_2dic.md` |
 | 2026-12-02 | 22:30 | Selección y recolección del jueves 3-dic (10 partidos; una lectura de cuotas, sin onces oficiales) | Tottenham–Fulham, Monterrey–Chivas, Taawoun–Abha, Hilal–Diriyah, Juventus–Sassuolo, Shabab–Ettifaq, Craiova–Dinamo, Lyngby–Nordsjælland, Coquimbo–U. de Chile, Levski–Ludogorets (reserva) | `entregas/2026-12-03/2230_seleccion_recoleccion_3dic.md` |
 | 2026-12-02 | 18:35 | Relectura onces y precio real BB3 | Santos–Botafogo, Toluca–CA, STL–LAFC, NE–Phi, Gremio–Mirassol, Cruzeiro–Inter | entregas/2026-12-02/1835_relectura_onces_precios_BB3.md |
 | 2026-12-02 | 18:25 | Balance parcial del 2-dic (24 partidos terminados, boletos 234–240) | 24 partidos | entregas/2026-12-02/1825_balance_parcial_2dic.md |

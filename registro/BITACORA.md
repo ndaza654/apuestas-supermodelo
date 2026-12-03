@@ -654,3 +654,6 @@ Boletos 234–240 (7 resueltos, los 7 perdidos, −$102.500 propios + $10.000 gr
 
 ## 2-dic-2026 22:30 · Selección y recolección del 3-dic
 10 partidos elegidos de 126 (jornada corta: solo 6 traen goles+córners+tarjetas+remates de equipo); Betano (una lectura 22:00), Sofascore (9 de 10), Flashscore (10), árbitros ValueStats (4 de 10), historial de jugadores en los 8 partidos con mercado de jugador y Sofascore. Pipeline corrido (fichas, contexto, informe.html). Sin análisis todavía. Detalle: `jornadas/2026-12-03/ESTADO.md`.
+
+## 2-dic-2026 23:00 · Balance del 2-dic (37 de 39 partidos)
+Resultados Sofascore de los 13 partidos que faltaban (hash verificado, 26 de 26 controles); equipo 10.207 líneas calibradas (49,7 % real contra 49,8 %; cumple 81,6 % contra 39,8 %), jugador inflado (remates 1+ 61 → 44 %; tarjeta subestimada 4 → 11,7 %). Boletos 241–247 (13 propios: 1 ganado, 1 cash out, 11 perdidos; neto −$143.725, ROI −57,5 %; 37 % de la plata en St. Louis–LAFC). BB Boost 2 de 11, BB3 1 de 5, combinadas 3+ patas 0 de 7, pronósticos Flashscore 1 de 9, guion 69 %. Pendiente: Toluca–Cruz Azul, San José–Houston, doble abierta $8.775. Nuevo: `recoleccion/compactar_lineas.py` (lineas.csv pasó de 100 MB; fuente corta en la nota; `calificar_lineas.py` ya la escribe corta). Detalle: `jornadas/2026-12-02/balance/`, `entregas/2026-12-02/2300_balance_2dic.md`.
