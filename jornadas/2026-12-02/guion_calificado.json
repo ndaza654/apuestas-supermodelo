@@ -107,24 +107,34 @@
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6"
     },
     {
      "tipo": "goles_menos",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "2"
     },
     {
      "tipo": "corners_mas",
      "linea": 7.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "15-8",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "cumplió"
+   }
   },
   "bayer-04-leverkusen-rb-leipzig": {
    "resumen": "Cruce directo entre dos equipos de ataque: ambos con ficha de goles esperados 2,0; las copas a partido único suelen cerrarse más en 2.ª parte.",
@@ -278,30 +288,40 @@
     {
      "tipo": "gana",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3-2"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "2"
     },
     {
      "tipo": "mas_remates",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "18-19"
     },
     {
      "tipo": "corners_mas",
      "linea": 8.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "14"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "visitante",
+    "remates": "18-19",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 5,
+    "resultado": "cumplió"
+   }
   },
   "deportivo-toluca-fc-cruz-azul": {
    "resumen": "Cruce de liguilla parejo (esperado 1,6-2,1 goles); córners altos (11,6) y remates parejos.",
@@ -369,24 +389,34 @@
     {
      "tipo": "mas_corners",
      "equipo": "visitante",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7-4"
     },
     {
      "tipo": "goles_menos",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "12-14",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "falló"
+   }
   },
   "eintracht-frankfurt-borussia-dortmund": {
    "resumen": "Cruce de ataques parejos (esperado 1,4-1,6 goles); partido de copa con árbitro que reparte tarjetas.",
@@ -540,30 +570,40 @@
     {
      "tipo": "gana",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "0-0"
     },
     {
      "tipo": "mas_remates",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "22-5"
     },
     {
      "tipo": "mas_corners",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "14-0"
     },
     {
      "tipo": "goles_mas",
      "linea": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "0"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "22-5",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 0,
+    "resultado": "falló"
+   }
   },
   "gremio-rs-mirassol-sp": {
    "resumen": "Duelo por la permanencia entre 15.º y 18.º: poca ventaja, pocos goles esperados (1,0-1,1) y mucha tensión; Betano pone las tarjetas en 6,5.",
@@ -571,18 +611,28 @@
     {
      "tipo": "goles_menos",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "1"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "2"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "11-8",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "cumplió"
+   }
   },
   "heart-of-midlothian-fc-aberdeen-fc": {
    "resumen": "Hearts local invicto 14 partidos en casa contra Aberdeen; su defensa es la que menos tiros al arco concede (3,4); Aberdeen es el equipo con más fueras de juego de la liga.",
@@ -795,18 +845,28 @@
     {
      "tipo": "mas_remates",
      "equipo": "visitante",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "7-13"
     },
     {
      "tipo": "goles_mas",
      "linea": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "7-13",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "cumplió"
+   }
   },
   "newcastle-united-manchester-united": {
    "resumen": "Newcastle local con historial reciente a favor; United frágil (más goles en contra de la liga en 2.ª parte); los partidos de Newcastle en casa traen tarjetas.",
@@ -909,24 +969,34 @@
     {
      "tipo": "gana",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "1-1"
     },
     {
      "tipo": "mas_remates",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "28-6"
     },
     {
      "tipo": "mas_corners",
      "equipo": "local",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "9-2"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "28-6",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "cumplió"
+   }
   },
   "rangers-fc-dundee-united-fc": {
    "resumen": "Rangers local muy superior en remates (20,0 contra 12,4), toques en el área (39,9 por partido, el mejor) y córners (7,1 contra 5,8); árbitro de pocas tarjetas.",
@@ -1016,24 +1086,34 @@
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "2"
     },
     {
      "tipo": "corners_mas",
      "linea": 8.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7"
     },
     {
      "tipo": "mas_remates",
      "equipo": "visitante",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6-18"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "6-18",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "cumplió"
+   }
   },
   "san-jose-earthquakes-houston-dynamo-fc": {
    "resumen": "Partido decisivo: San Jose concede muchas ocasiones y Houston es de los peores en xG (1,13): marcador corto posible.",
@@ -1060,24 +1140,34 @@
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "3"
     },
     {
      "tipo": "goles_mas",
      "linea": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "4"
     },
     {
      "tipo": "corners_mas",
      "linea": 8.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "13"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "16-22",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
   },
   "st-johnstone-fc-st-mirren-fc": {
    "resumen": "Local con mejor ataque (esperado 2,1) contra el equipo más amonestado y que más goles concede por partido esperado; partido de tarjetas y de dominio local.",
@@ -1120,18 +1210,28 @@
     {
      "tipo": "goles_mas",
      "linea": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "1"
     },
     {
      "tipo": "mas_remates",
      "equipo": "visitante",
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "14-8"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "local",
+    "remates": "14-8",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "vasco-da-gama-rj-vitoria-ba": {
    "resumen": "Parejo de media tabla con córners esperados altos (11,3 en la ficha) y pocas urgencias.",
@@ -1139,29 +1239,39 @@
     {
      "tipo": "corners_mas",
      "linea": 8.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "10"
     },
     {
      "tipo": "goles_menos",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "3"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "18-8",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "falló"
+   }
   }
  },
  "resumen": {
-  "cumplió": 90,
-  "falló": 29,
-  "sin resultado": 38
+  "cumplió": 119,
+  "falló": 54,
+  "sin resultado": 6
  }
 }

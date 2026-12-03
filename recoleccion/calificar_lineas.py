@@ -13,6 +13,8 @@ estadística por jugador y se califican aparte. No toca las columnas apostada/st
 """
 import csv, json, os, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from compactar_lineas import corta   # fuente corta en la nota (lineas.csv no puede pasar de 100 MB en GitHub)
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLAVE = {'goles': 'g', 'corners': 'c', 'tarjetas': 'y', 'remates': 'sh', 'al_arco': 'sot', 'faltas': 'f', 'fueras': 'off',
          'saques_banda': 'ti', 'saques_meta': 'gk'}
@@ -86,7 +88,7 @@ def main(jornada, ruta_res):
             cal, marc = calificar_unico(R, r['mercado'], r['lado'])
             if cal:
                 r['resultado'] = cal
-                r['nota'] = ((r['nota'] + ' · ') if r['nota'] and 'valor real' not in r['nota'] else '') + f'valor real {marc} ({R.get("fuente", "")})'
+                r['nota'] = ((r['nota'] + ' · ') if r['nota'] and 'valor real' not in r['nota'] else '') + f'valor real {marc} ({corta(R.get("fuente", ""))})'
                 n += 1
                 g += cal == 'cumplió'
             continue
@@ -98,7 +100,7 @@ def main(jornada, ruta_res):
         if v is None or r['lado'] not in ('Más', 'Menos'):
             continue
         r['resultado'] = calificar(v, linea, r['lado'])
-        r['nota'] = ((r['nota'] + ' · ') if r['nota'] and 'valor real' not in r['nota'] else '') + f'valor real {v:g} ({R.get("fuente", "")})'
+        r['nota'] = ((r['nota'] + ' · ') if r['nota'] and 'valor real' not in r['nota'] else '') + f'valor real {v:g} ({corta(R.get("fuente", ""))})'
         n += 1
         g += r['resultado'] == 'cumplió'
     with open(ruta, 'w', encoding='utf-8-sig', newline='') as f:

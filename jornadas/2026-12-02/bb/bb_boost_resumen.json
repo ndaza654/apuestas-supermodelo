@@ -189,7 +189,7 @@
     "patas_real": [
      [
       true,
-      "2-1: marcaron los dos"
+      "2-1: ambos anotan Sí"
      ],
      [
       true,
@@ -197,7 +197,7 @@
      ],
      [
       false,
-      "Gordon 0 g/0 a · Simeone 0 g/0 a"
+      "Gordon / Simeone: 0 y 0 (no anotaron ni asistieron)"
      ],
      [
       true,
@@ -205,7 +205,7 @@
      ]
     ],
     "jugada": false,
-    "nota_resultado": "No lo apostó (según el usuario)."
+    "nota_resultado": "No lo apostó (según el usuario). Calificado a mano con Sofascore (la pata «anota o asiste» de pareja no la resuelve calificar_bb.py)."
    },
    {
     "patas": [
@@ -223,11 +223,11 @@
     "patas_real": [
      [
       true,
-      "1 tiro al arco (Álvarez)"
+      "Julián Álvarez 1 tiro al arco"
      ],
      [
       true,
-      "2-1: marcaron los dos"
+      "2-1: ambos anotan Sí"
      ],
      [
       true,
@@ -235,11 +235,11 @@
      ],
      [
       false,
-      "Gordon 0 g/0 a · Simeone 0 g/0 a"
+      "Gordon / Simeone: 0 y 0 (no anotaron ni asistieron)"
      ]
     ],
     "jugada": false,
-    "nota_resultado": "No lo apostó (según el usuario)."
+    "nota_resultado": "No lo apostó (según el usuario). Calificado a mano con Sofascore (la pata «anota o asiste» de pareja no la resuelve calificar_bb.py)."
    },
    {
     "patas": [
@@ -257,7 +257,7 @@
     "patas_real": [
      [
       true,
-      "1 tiro al arco (Álvarez)"
+      "Julián Álvarez 1 tiro al arco"
      ],
      [
       true,
@@ -265,7 +265,7 @@
      ],
      [
       false,
-      "Gordon 0 g/0 a · Simeone 0 g/0 a"
+      "Gordon / Simeone: 0 y 0 (no anotaron ni asistieron)"
      ],
      [
       true,
@@ -273,7 +273,7 @@
      ]
     ],
     "jugada": false,
-    "nota_resultado": "Lo apostó: boleto 240, $27.500, cuota 6,00; perdió por Gordon/Simeone."
+    "nota_resultado": "Lo apostó: boleto 240, $27.500, cuota 6,00; perdió por Gordon/Simeone. Calificado a mano con Sofascore (la pata «anota o asiste» de pareja no la resuelve calificar_bb.py)."
    }
   ]
  },
@@ -305,22 +305,23 @@
     "x_de_10": "tarjetas Nacional Más 2.5: 9 de 10 (L); córners Menos 9.5: 7/10 y 6/10; goles Menos 2.5: 6/10 y 6/10",
     "p_estimada": "17-20 %",
     "stake_sugerido": 10000,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "4 puntos de tarjetas (local)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "2 goles"
      ]
     ],
-    "jugada": false
+    "jugada": true,
+    "nota_resultado": "Lo apostó: boleto 246, $27.500, cuota 5,70; perdió por córners Menos 9,5 (11)."
    },
    {
     "patas": [
@@ -338,15 +339,15 @@
     "cumple": null,
     "tag": "alternativa (no jugar salvo onces claras)",
     "conjunto": "sin medir (resultado no está en el script)",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "2 goles"
      ],
      [
       null,
@@ -384,19 +385,19 @@
     "conjunto": "Once 4 de 10 · Medellín 4 de 10",
     "p_estimada": "14-18 %",
     "stake_sugerido": 5000,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "14 córners"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "2 goles (local)"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "2 puntos de tarjetas (local)"
      ]
     ],
     "jugada": false
@@ -417,19 +418,19 @@
     "cumple": null,
     "tag": "alternativa",
     "conjunto": "sin medir",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "14 córners"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "3 goles"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "2 puntos de tarjetas (local)"
      ]
     ],
     "jugada": false

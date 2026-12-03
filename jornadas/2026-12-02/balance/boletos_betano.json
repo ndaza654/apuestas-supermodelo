@@ -1,9 +1,9 @@
 {
- "fuente": "Betano → Mis apuestas (Resueltas 23; Abiertas 3), leído por Claude desde Chrome el 2-dic ~18:15 Bogotá (solo lectura). Betano no muestra fecha ni número de boleto: 234–240 se asignan del más antiguo al más nuevo según el orden de la lista. Cuota de las combinadas = producto de las cuotas de cada selección (Betano no la muestra en Resueltas). 236 fue con APUESTA GRATIS de $5.000 (no cuenta como plata propia).",
- "abiertas": 3,
- "total_apostado": 102500,
- "total_cobrado": 0,
- "neto": -102500,
+ "fuente": "Betano → Mis apuestas, leído por Claude desde Chrome (solo lectura): 18:15 (234–240, Resueltas 23, Abiertas 3) y 2-dic 22:30 (Resueltas 30, Abiertas 1: se resolvieron 241–247). Betano no muestra fecha ni número de boleto: 234–247 se asignan del más antiguo al más nuevo según el orden de la lista. Cuota de las combinadas = producto de las cuotas de cada selección. 236 fue con APUESTA GRATIS de $5.000 (no cuenta como plata propia). 242 cerrado con Cash Out por $37.500 (neto 0). Abierto: doble de $8.775 (no cuenta en el neto).",
+ "abiertas": 1,
+ "total_apostado": 250000,
+ "total_cobrado": 106275,
+ "neto": -143725,
  "boletos": [
   {
    "n": 234,
@@ -89,6 +89,98 @@
    "patas": "Cayó 1 de 4 patas: Gordon o Simeone anota o asiste (0 y 0; Álvarez dio una asistencia). Las otras 3 se dieron.",
    "fecha": "2026-12-02",
    "gratis": false
+  },
+  {
+   "n": 241,
+   "tipo": "Bet Builder O'Higgins–Colo Colo (2,02): córners Más 8,5 + goles Más 1,5",
+   "stake": 10000,
+   "cuota": 2.02,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "O'Higgins–Colo Colo (2-5; liga chilena, fuera del pipeline)",
+   "patas": "Cayó córners Más 8,5 (deducido: Betano lo liquidó Perdida y los 7 goles cumplen el Más 1,5; sin estadística de equipo de este partido).",
+   "fecha": "2026-12-02",
+   "gratis": false
+  },
+  {
+   "n": 242,
+   "tipo": "Bet Builder St. Louis–LAFC (3,65): LAFC tiros al arco Más 3,5 + St. Louis tarjetas Más 1,5 + St. Louis remates Menos 15,5 + goles Más 1,5",
+   "stake": 37500,
+   "cuota": 3.65,
+   "resultado": "Cash Out",
+   "cobrado": 37500,
+   "partidos": "St. Louis City–LAFC (1-0)",
+   "patas": "Cash out por $37.500 (el valor de la apuesta; neto 0). Habría perdido: cayeron 3 de 4 patas (LAFC tiros al arco 1, St. Louis tarjetas 0, goles 1); remates Menos 15,5 se dio (14).",
+   "fecha": "2026-12-02",
+   "gratis": false
+  },
+  {
+   "n": 243,
+   "tipo": "Bet Builder Once Caldas–Medellín (4,60): tarjetas Más 5,5 + córners Más 9,5 + Medellín o empate",
+   "stake": 10000,
+   "cuota": 4.6,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Once Caldas–Medellín (2-1)",
+   "patas": "Cayeron 2 de 3: tarjetas Más 5,5 (3 puntos) y Medellín o empate (ganó Once 2-1). Córners Más 9,5 se dio (14).",
+   "fecha": "2026-12-02",
+   "gratis": false
+  },
+  {
+   "n": 244,
+   "tipo": "Combinada de 4 (BB Santos–Botafogo 3,05 + córners Cruzeiro–Inter Más 9,5 @1,45 + BB St. Louis–LAFC 2,02 + BB Toluca–Cruz Azul 2,65)",
+   "stake": 12500,
+   "cuota": 23.67,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Santos–Botafogo (4-0) · Cruzeiro–Inter (3-2) · St. Louis–LAFC (1-0) · Toluca–Cruz Azul (en juego)",
+   "patas": "Cayeron 2 de 4 grupos: BB St. Louis–LAFC (LAFC tiros al arco 1 contra Más 3,5 y ambos anotan No: 1-0) y BB Santos–Botafogo (Santos metió 4 goles contra Menos 2,5). Córners Cruzeiro–Inter Más 9,5 se dio (14). Toluca sin terminar.",
+   "fecha": "2026-12-02",
+   "gratis": false
+  },
+  {
+   "n": 245,
+   "tipo": "Doble: BB Gremio–Mirassol (2,62) + BB Cruzeiro–Inter (2,10)",
+   "stake": 12500,
+   "cuota": 5.502,
+   "resultado": "Ganada",
+   "cobrado": 68775,
+   "partidos": "Gremio–Mirassol (1-0) · Cruzeiro–Inter (3-2)",
+   "patas": "Se dieron las 5 patas: tarjetas Menos 6,5 (2), goles Menos 3,5 (1), remates Menos 33,5 (19), Inter córners Más 4,5 (10) y Thiago Maia remates 1+ (Maia 0; ganó por «Suplente de Oro»: Carbonero, su relevo, 2 remates).",
+   "fecha": "2026-12-02",
+   "gratis": false
+  },
+  {
+   "n": 246,
+   "tipo": "Bet Builder Nacional–Santa Fe (5,70): Nacional tarjetas Más 2,5 + córners Menos 9,5 + goles Menos 2,5",
+   "stake": 27500,
+   "cuota": 5.7,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Nacional–Santa Fe (1-1)",
+   "patas": "Cayó 1 de 3: córners Menos 9,5 (11: 6 + 5). Nacional tarjetas Más 2,5 (4) y goles Menos 2,5 (2) se dieron.",
+   "fecha": "2026-12-02",
+   "gratis": false
+  },
+  {
+   "n": 247,
+   "tipo": "Doble: BB Toluca–Cruz Azul (1,80) + BB St. Louis–LAFC (3,60)",
+   "stake": 37500,
+   "cuota": 6.48,
+   "resultado": "Perdida",
+   "cobrado": 0,
+   "partidos": "Toluca–Cruz Azul (en juego) · St. Louis–LAFC (1-0)",
+   "patas": "Cayó el BB St. Louis–LAFC: goles Más 1,5 (1), St. Louis tarjetas Más 1,5 (0) y LAFC tiros al arco Más 3,5 (1); remates Menos 15,5 se dio (14). Toluca sin terminar (no hizo falta).",
+   "fecha": "2026-12-02",
+   "gratis": false
+  }
+ ],
+ "abiertas_detalle": [
+  {
+   "tipo": "Doble: córners St. Louis–LAFC Más 7,5 (1,98) + BB Toluca–Cruz Azul (2,65: córners Más 4,5 + ambos anotan Sí)",
+   "stake": 8775,
+   "cuota": 5.24,
+   "estado": "Abierta en Betano a las 22:30 (Toluca–Cruz Azul 2-0 al 74'). Por Sofascore, St. Louis–LAFC tuvo 7 córners (6 + 1): la pata Más 7,5 habría caído por uno; Betano todavía no la liquida."
   }
  ]
 }
