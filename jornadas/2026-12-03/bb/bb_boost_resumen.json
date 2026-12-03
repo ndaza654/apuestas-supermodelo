@@ -126,5 +126,71 @@
     ]
    }
   ]
+ },
+ "cf-monterrey-guadalajara-chivas": {
+  "partido": "CF Monterrey - Guadalajara Chivas",
+  "hora": "2026-12-03 22:00 (Liga MX, semifinal de ida; Estadio BBVA)",
+  "modo": "pedido_usuario (BB Boost; promo de este partido NO verificada, % supuesto 25 %)",
+  "leido_hora": "SIN precio real: cuotas de la lista normal de Betano leídas el 2-dic ~22:00 Bogotá; sin catálogo BB ni mc-leg (PC desconectado); sin onces oficiales",
+  "veredicto": "BB Boost: precio por producto SÍ pasa 5,00 (5,75) pero NO verificado; el precio real de Betano será menor por correlación. Respaldo: solo 1 de 3 patas cumple el 7 de 10 (remates Chivas Más 10,5); córners Más 10,5 (Monterrey 7 / Chivas 5) y tarjetas Más 4,5 (7 / 5) no. Reglas: con <2 de 3 patas que cumplan sería «no recomendado»; se entrega por pedido del usuario. Si en el cupón el precio sale < 5,00 o alguna pata < 1,50: no jugar. Lotería: stake mínimo. Leer onces oficiales ≈21:00.",
+  "nota": "Semifinal de ida, parejo (1X2 2,47/3,30/2,85), goles esperados 2,55. Guion «domina local» contradice los datos de volumen (Chivas 58 % de posesión, 15,4 remates; Chivas ganó 4 de 6 directos). Árbitro Ramos Palazuelos: 4,44 amarillas + 0,31 rojas por partido (≈5 pts) y 4,33 en Liga MX 26-27. Monterrey sin Andrada; dudas Rossi, Cuypers, Pineda, Guzmán; Ocampos/Orellano dudosos en Flashscore. Betano NO ofrece faltas, fueras de juego, saques de banda ni de meta en este partido; de jugador ninguna pata ≥1,50 llega a 7 de 10. Riesgos: Chivas no remata (rota el once) o gol temprano de Monterrey que cierre el partido; tarjetas por debajo de 5 pts.",
+  "combos": [
+   {
+    "patas": [
+     "Remates Guadalajara Chivas Más 10.5",
+     "Córners totales Más 10.5",
+     "Tarjetas totales Más 4.5"
+    ],
+    "cuotas_catalogo": [
+     1.57,
+     2.0,
+     1.83
+    ],
+    "cuotas_cupon": null,
+    "precio_bb": null,
+    "precio_producto": 5.75,
+    "p_modelo": 0.16,
+    "p_prudente": 0.148,
+    "p_stress": 0.132,
+    "conjunto": "Monterrey 3 de 10 · Chivas 1 de 10 (tarjetas: solo amarillas)",
+    "x_de_10": "remates Chivas >10,5: 8/10 y 8/10 (directos 5/6); córners >10,5: Monterrey 7/10, Chivas 5/10; tarjetas ≥5 pts: Monterrey 7/10, Chivas 5/10",
+    "cumple": false,
+    "tipo": "principal",
+    "tag": "principal (1 de 3 patas cumple; precio sin leer)",
+    "resultado": null,
+    "jugada": null,
+    "monto_sugerido_u": 0.5,
+    "ids": null
+   },
+   {
+    "patas": [
+     "Remates Guadalajara Chivas Más 10.5",
+     "Remates CF Monterrey Menos 14.5",
+     "Córners CF Monterrey Más 4.5",
+     "Córners totales Más 9.5"
+    ],
+    "cuotas_catalogo": [
+     1.57,
+     1.55,
+     1.53,
+     1.6
+    ],
+    "cuotas_cupon": null,
+    "precio_bb": null,
+    "precio_producto": 5.96,
+    "p_modelo": 0.1425,
+    "p_prudente": 0.13,
+    "p_stress": 0.13,
+    "conjunto": "Monterrey 3 de 10 · Chivas 4 de 10",
+    "x_de_10": "3 de 4 patas cumplen el 7 de 10 en ambos (remates Chivas, remates Monterrey Menos, córners Monterrey Más 4,5); córners total 9,5: Monterrey 9 / Chivas 6",
+    "cumple": false,
+    "tipo": "alternativa",
+    "tag": "alternativa (4 patas = lotería; no jugar las dos)",
+    "resultado": null,
+    "jugada": null,
+    "monto_sugerido_u": 0.5,
+    "ids": null
+   }
+  ]
  }
 }

@@ -663,3 +663,6 @@ Catálogo y precio real leídos 12:15–12:21 (navegador integrado; Chrome dejó
 
 ## 3-dic-2026 12:35 · BB Boost Tottenham–Fulham (pedido del usuario, Premier +25 %)
 Catálogo y precio real leídos 12:26–12:29 (navegador integrado). Principal: goles Menos 2,5 + tarjetas Más 3,5 + saques de meta Menos 16,5 → precio real 5,10, p modelo 18 %, 2 de 3 patas cumplen. Alternativa: goles Menos 2,5 + Fulham tiros al arco Más 2,5 + Fulham remates Más 10,5 (5,40, 3 de 3 cumplen). Detalle: `entregas/2026-12-03/1235_bb_boost_tottenham_fulham.md`.
+
+## 3-dic-2026 17:25 · BB Boost Monterrey–Chivas (pedido del usuario)
+Con los 5 agentes por mercado (goles, partido, córners, tarjetas, jugadores). Sin precio real ni onces oficiales (PC desconectado). Principal: remates Chivas Más 10,5 + córners totales Más 10,5 + tarjetas Más 4,5 (producto 5,75, p ≈ 15 %, solo 1 de 3 patas cumple). Alternativa 4 patas con 3 que cumplen (5,96, p ≈ 14 %). Las tres patas que cumplen juntas dan solo 3,7: no llegan a 5,00.

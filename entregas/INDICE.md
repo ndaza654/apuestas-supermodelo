@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-03 | 17:25 | BB Boost | CF Monterrey–Guadalajara Chivas (Liga MX, ida de semifinal) | entregas/2026-12-03/1725_bb_boost_monterrey_chivas.md |
 | 2026-12-03 | 14:15 | Onces oficiales | Juventus–Sassuolo + Tottenham–Fulham (BB Boost) | entregas/2026-12-03/1415_onces_oficiales_bb_juve_tottenham.md |
 | 2026-12-03 | 12:45 | Reparto de stake | Juventus–Sassuolo + Tottenham–Fulham (BB Boost) | entregas/2026-12-03/1245_reparto_stake_bb_juve_tottenham.md |
 | 2026-12-03 | 12:35 | BB Boost | Tottenham–Fulham (Premier League) | entregas/2026-12-03/1235_bb_boost_tottenham_fulham.md |
