@@ -1,8 +1,8 @@
-# Balance del 2-dic-2026 (cierre 22:58 Bogotá)
+# Balance del 2-dic-2026 (cierre 22:52 Bogotá)
 
 **Entrega:** 2-dic-2026 ~23:00 (Bogotá). **Fuentes:** resultados de Sofascore (`/event/<id>` + statistics + lineups + incidents, leído 22:40, hash 933714004 verificado; controles de remates y tiros al arco de jugadores 26 de 26 OK); boletos de Betano → Mis apuestas (solo lectura, 18:15 y 22:30). **Cuotas de las líneas:** las de la lectura de Betano de cada línea (una sola lectura por partido). **Límites:** Toluca–Cruz Azul y San José–Houston sin terminar; liga griega y Leverkusen–Leipzig sin estadística de jugador; O'Higgins–Colo Colo fuera del pipeline. HTML interactivo con filtros: `jornadas/2026-12-02/balance/balance.html` (también enviado por el chat).
 
-## Balance del 2-dic (cierre 22:50 Bogotá)
+## Balance del 2-dic (cierre 22:52 Bogotá)
 
 **Aviso:** completo salvo dos partidos que seguían en juego al cierre: **Toluca–Cruz Azul** (2-0 en el 2.º tiempo) y **San José–Houston** (1-1 en el 1.er tiempo). Sus líneas, sugerencias y combos quedan «pendientes» y se califican en el balance siguiente. Están calificados los otros 37 partidos del pipeline: Premier, LaLiga, Bundesliga, Escocia, Italia, Chequia, Grecia (solo marcador), los 9 del Brasileirão, Once Caldas–Medellín, Nacional–Santa Fe, St. Louis–LAFC y New England–Philadelphia.
 
@@ -12,7 +12,7 @@
 - **El único ganado (245):** doble de dos Bet Builder (2,62 y 2,10), $12.500 → $68.775. Se dieron las 5 patas, sin ninguna pata de «anota o asiste» ni de portero. La pata de Thiago Maia (remates 1+) se dio por «Suplente de Oro»: Maia 0, su relevo Carbonero 2.
 - **Concentración:** el 37 % de la plata del día ($96.275 de $258.775) quedó atada a un solo partido, **St. Louis–LAFC (1-0, 7 córners)**: el BB de 3,65 (cash out), el BB de 3,60 dentro de la doble de $37.500, el BB de 2,02 dentro de la combinada de 4 y el córners Más 7,5 de la doble de $8.775. La pata **LAFC tiros al arco Más 3,5** (LAFC tuvo 1) estaba en tres de esos boletos y cayó en los tres.
 - 5 de los 12 perdidos cayeron por **una sola pata**: Real Sociedad–Madrid (tiros al arco del Madrid 9 contra Menos 8,5), el doble de Como (Nico Paz), Barça–Atlético (Gordon/Simeone), Nacional–Santa Fe (córners 11 contra Menos 9,5) y O'Higgins (córners). Otros 5 cayeron por 2 patas (Kalamata/AEK, la combinada de 8, Bournemouth, Once–Medellín y la combinada de 4) y el doble de $37.500 por un BB entero de St. Louis–LAFC (3 patas); la doble de $8.775 cayó por los córners de St. Louis–LAFC.
-- **La doble de $8.775** (córners St. Louis–LAFC Más 7,5 + BB Toluca–Cruz Azul) quedó **perdida** a las 22:58: la pata de córners cayó por uno (7), como decía Sofascore. Ya no hay boletos abiertos.
+- **La doble de $8.775** (córners St. Louis–LAFC Más 7,5 + BB Toluca–Cruz Azul) quedó **perdida** a las 22:52: la pata de córners cayó por uno (7), como decía Sofascore. Ya no hay boletos abiertos.
 
 ## Qué funcionó
 
