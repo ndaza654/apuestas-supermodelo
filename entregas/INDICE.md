@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-04 | 09:45 | Reflexión: ¿ya le cogí el tiro a las BB Boost? (balance de 53 partidos, antes/después del 26-nov) | BB Boost 19-nov→3-dic | entregas/2026-12-04/0945_reflexion_bb_boost_como_voy.md |
 | 2026-12-04 | 01:50 | Arreglo del dashboard: «0 líneas pasan tu estrategia» (variable pisada en datos.py) + prueba de datos nueva | — | entregas/2026-12-04/0150_arreglo_dashboard_sin_datos.md |
 | 2026-12-04 | 01:15 | Página «Balance BB Boost» (53 partidos, 13 se dieron, ROI +64 % con boost) y cuotas en cada predicción del guion (polvo de leche / vale revisar) | todos los BB principales 19-nov→3-dic + guiones 26-nov→4-dic | entregas/2026-12-04/0115_balance_bb_y_cuotas_guion.md |
 | 2026-12-04 | 00:55 | Balance del 3-dic (+ Toluca–Cruz Azul y San José–Houston del 2-dic): boletos 249–252 (+$50.000), 12 partidos calificados, guiones, BB Boost, libro | los 10 del 3-dic + 2 del 2-dic | entregas/2026-12-04/0100_balance_3dic.md + jornadas/2026-12-03/balance/balance.html |
