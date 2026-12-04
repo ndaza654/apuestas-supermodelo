@@ -191,11 +191,11 @@ def construir(jornadas=None):
                             if os.path.exists(pcg):
                                 try:
                                     cg = (json.load(open(pcg, encoding='utf8')).get('partidos') or {}).get(sl) or []
-                                    for i, q in enumerate(prs):
-                                        if i < len(cg):
-                                            for k in ('cuota', 'banda', 'mercado_directo', 'cumple', 'reg_local', 'reg_visitante', 'alt'):
-                                                if cg[i].get(k) is not None:
-                                                    q['_' + k] = cg[i][k]
+                                    for qi, q in enumerate(prs):          # (no usar `i`: es el índice del partido y se usa más abajo)
+                                        if qi < len(cg):
+                                            for kq in ('cuota', 'banda', 'mercado_directo', 'cumple', 'reg_local', 'reg_visitante', 'alt'):
+                                                if cg[qi].get(kq) is not None:
+                                                    q['_' + kq] = cg[qi][kq]
                                 except Exception:
                                     pass
                             p['gu'] = {'r': gj.get('resumen', ''), 'd': gj.get('domina', ''), 'ri': gj.get('ritmo', ''), 'pr': prs,

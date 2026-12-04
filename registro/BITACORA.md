@@ -678,3 +678,6 @@ Resultados de 12 partidos con dos fuentes (Sofascore 11 + Flashscore 12; marcado
 
 ## 4-dic-2026 01:15 · Página «Balance BB Boost» y cuotas en el guion
 Nueva página del dashboard con todos los BB Boost principales (53 partidos, 49 con precio real): 13 se dieron (25 %), ROI +64 % con boost +25 % y stake plano (+36 % sin boost; corrige el +66 % de la hipótesis anterior), 40 perdidos (17 por una sola pata), acierto por familia/lado, por nº de patas y precio, recomendados vs no, calibración de p. Cada predicción del guion lleva ahora la cuota de Betano y su banda (`recoleccion/cuotas_guion.py`; 26-nov→3-dic: ≥ 1,40 acierta 60 % con cuota media 1,66, polvo de leche 80 % con 1,20); en el 4-dic se quitaron 9 predicciones < 1,30. Reglas en CLAUDE.md.
+
+## 4-dic-2026 01:50 · Arreglo del dashboard sin datos
+Mi cambio de las cuotas del guion pisó la variable `i` (índice del partido) en `dashboard/datos.py`: los partidos con guion quedaron sin series y el filtro de estrategia daba 0. Corregido y añadida a `pruebas/test_paginas.py` una comprobación de datos (series por partido y líneas por jornada).

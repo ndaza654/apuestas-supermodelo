@@ -38,6 +38,13 @@ with sync_playwright() as p:
             abrir('#/' + k)
     for i in partidos:
         abrir(f'#/partido/{i}')
+    # sanidad de DATOS (el 4-dic una variable `i` pisada en datos.py dejó sin series a los partidos con guion y el filtro daba 0 sin ningún error de JS)
+    sin_serie = pg.evaluate('P.filter(p=>p.dat&&p.dat.F&&!DB.SER[p.i]).map(p=>p.jor+" "+p.n)')
+    if sin_serie:
+        fallos.append(('datos', f'{len(sin_serie)} partidos con estadísticas de equipo pero sin series de regularidad: ' + ' ; '.join(sin_serie[:5])))
+    sin_filas = pg.evaluate('(()=>{const o=[];[...new Set(P.map(p=>p.jor))].forEach(j=>{const ps=P.filter(p=>p.jor===j&&p.dat&&p.dat.F&&p.dat.B);if(ps.length>=3&&!stratRows(j,{...ST.strat,K:6,minN:6,col:-1,cmin:1.01,cmax:50,tit:false,uno:false}).length)o.push(j)});return o})()')
+    if sin_filas:
+        fallos.append(('datos', 'jornadas con partidos pero ninguna línea pasa ni un filtro muy laxo (K=6): ' + ', '.join(sin_filas)))
     b.close()
 print(f'{vistas} vistas abiertas ({len(paginas)} páginas, {len(partidos)} partidos)')
 if fallos:
