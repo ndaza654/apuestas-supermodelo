@@ -19,6 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import balance_bb as B   # familia / lado / propio / es_principal
 
 MIN_CUOTA = 3.0
+MIN_CUOTA27 = 2.5   # formato «cuota27» (desde el 4-dic): combo de un partido, 3 patas de 1,35–1,50, ~2,5–3,2, SIN boost; se mide aparte
 BOOST = 0.25
 
 
@@ -60,6 +61,7 @@ def cargar():
                 continue
             if (m.get('veredicto') or '').upper().startswith('NO ELEGIDO'):
                 continue   # partido que Claude descartó a propósito (igual que balance_bb.py)
+            es27 = m.get('formato') == 'cuota27'
             cs = [c for c in m['combos'] if not B.propio(c)]
             pri = [c for c in cs if B.es_principal(c)]
             if not pri:
@@ -71,7 +73,7 @@ def cargar():
                 real = c.get('precio_bb')
                 prod = c.get('precio_producto')
                 cuota = real or prod
-                if cuota is None or cuota < MIN_CUOTA - 1e-9:
+                if cuota is None or cuota < (MIN_CUOTA27 if es27 else MIN_CUOTA) - 1e-9:
                     continue
                 cq = c.get('cuotas_cupon') or []
                 pr = c.get('patas_real') or []
@@ -82,8 +84,8 @@ def cargar():
                     pat.append({'t': t, 'fam': B.familia(t), 'lado': B.lado(t), 'ok': (r[0] if r else None), 'real': (r[1] if r and len(r) > 1 else ''),
                                 'cuota': cl[i] if i < len(cl) else None})
                 elegible = bool(real) and real >= 5.0 - 1e-9 and bool(cq) and all(x >= 1.5 - 1e-9 for x in cq)
-                C.append({'fuente': 'bb', 'j': j, 'partido': slug, 'principal': c is pri[0] if pri else False, 'n': len(c['patas']), 'cuota': cuota,
-                          'precio_tipo': 'real' if real else 'producto', 'boost': elegible, 'res': c.get('resultado'), 'p': c.get('p_prudente') or c.get('p_modelo'),
+                C.append({'fuente': 'cuota27' if es27 else 'bb', 'j': j, 'partido': slug, 'principal': c is pri[0] if pri else False, 'n': len(c['patas']), 'cuota': cuota,
+                          'precio_tipo': 'real' if real else 'producto', 'boost': False if es27 else elegible, 'res': c.get('resultado'), 'p': c.get('p_prudente') or c.get('p_modelo'),
                           'patas': pat, 'ok': sum(1 for p in pat if p['ok'] is True), 'fal': sum(1 for p in pat if p['ok'] is False), 'tag': c.get('tag') or c.get('tipo') or ''})
     # 2) manuales y misiones de sugerencias.csv
     vistos_p = {}
@@ -136,8 +138,9 @@ def resumen(lst, con_plata=lambda c: c['precio_tipo'] == 'real'):
 
 
 def main():
-    C = cargar()
-    C = [c for c in C if c['res'] in ('cumplió', 'falló')]
+    C0 = cargar()
+    C27 = [c for c in C0 if c['fuente'] == 'cuota27']
+    C = [c for c in C0 if c['fuente'] != 'cuota27' and c['res'] in ('cumplió', 'falló')]
     P = [c for c in C if c['principal']]
     banda = lambda c: '3,0–4,9' if c['cuota'] < 5 else '5,0–5,9' if c['cuota'] < 6 else '6,0–6,9' if c['cuota'] < 7 else '7,0+'
     A = {'combos': resumen(C), 'partidos_principal': resumen(P)}
@@ -171,6 +174,9 @@ def main():
     for c in bbp:
         k = f"{c['ok']} de {c['n']}"
         A['bb_distribucion_patas_dadas'][k] = A['bb_distribucion_patas_dadas'].get(k, 0) + 1
+    P27 = [c for c in C27 if c['principal']]
+    A['cuota27'] = {'min_cuota': MIN_CUOTA27, 'nota': 'Formato «cuota ~2,7 sin boost» (desde el 4-dic-2026): precio = producto de cuotas (estimado, el real suele ser menor); todavía sin partidos calificados.',
+                    'combos_registrados': len(C27), 'partidos_registrados': len(P27), 'calificados': resumen([c for c in P27 if c['res'] in ('cumplió', 'falló')], con_plata=lambda c: True) if any(c['res'] in ('cumplió', 'falló') for c in P27) else None}
     out = {'min_cuota': MIN_CUOTA, 'boost': BOOST, 'n_combos': len(C), 'n_partidos': len(P), 'agregados': A,
            'nota': 'Stake plano 1 u. Plata solo con precio real de cupón (bb con precio_bb); los de 9–16 nov y misiones traen cuota estimada y NO entran en la plata. Muestra pequeña.',
            'combos': [{k: v for k, v in c.items() if k != 'patas'} for c in C]}

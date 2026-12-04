@@ -1,0 +1,465 @@
+{
+ "lineas_calificadas": 89078,
+ "partidos": 513,
+ "pata_suelta": {
+  "todas": {
+   "< 1,20": {
+    "n": 13888,
+    "acierto": 0.891,
+    "ic95": [
+     0.885,
+     0.896
+    ],
+    "precio": 0.909,
+    "diferencia_pts": -1.9,
+    "roi_plano": -0.021
+   },
+   "1,20–1,34": {
+    "n": 8917,
+    "acierto": 0.747,
+    "ic95": [
+     0.738,
+     0.756
+    ],
+    "precio": 0.79,
+    "diferencia_pts": -4.3,
+    "roi_plano": -0.054
+   },
+   "1,35–1,50": {
+    "n": 7416,
+    "acierto": 0.667,
+    "ic95": [
+     0.656,
+     0.678
+    ],
+    "precio": 0.703,
+    "diferencia_pts": -3.6,
+    "roi_plano": -0.051
+   },
+   "1,51–1,70": {
+    "n": 7873,
+    "acierto": 0.591,
+    "ic95": [
+     0.58,
+     0.602
+    ],
+    "precio": 0.624,
+    "diferencia_pts": -3.3,
+    "roi_plano": -0.053
+   },
+   "1,71–2,00": {
+    "n": 10024,
+    "acierto": 0.511,
+    "ic95": [
+     0.501,
+     0.521
+    ],
+    "precio": 0.541,
+    "diferencia_pts": -3.0,
+    "roi_plano": -0.055
+   },
+   "> 2,00": {
+    "n": 40960,
+    "acierto": 0.26,
+    "ic95": [
+     0.256,
+     0.265
+    ],
+    "precio": 0.29,
+    "diferencia_pts": -3.0,
+    "roi_plano": -0.152
+   }
+  },
+  "cumple": {
+   "< 1,20": {
+    "n": 11660,
+    "acierto": 0.901,
+    "ic95": [
+     0.895,
+     0.906
+    ],
+    "precio": 0.914,
+    "diferencia_pts": -1.3,
+    "roi_plano": -0.015
+   },
+   "1,20–1,34": {
+    "n": 4414,
+    "acierto": 0.758,
+    "ic95": [
+     0.745,
+     0.77
+    ],
+    "precio": 0.794,
+    "diferencia_pts": -3.6,
+    "roi_plano": -0.046
+   },
+   "1,35–1,50": {
+    "n": 1957,
+    "acierto": 0.71,
+    "ic95": [
+     0.69,
+     0.73
+    ],
+    "precio": 0.708,
+    "diferencia_pts": 0.3,
+    "roi_plano": 0.004
+   },
+   "1,51–1,70": {
+    "n": 1042,
+    "acierto": 0.618,
+    "ic95": [
+     0.588,
+     0.647
+    ],
+    "precio": 0.629,
+    "diferencia_pts": -1.1,
+    "roi_plano": -0.017
+   },
+   "1,71–2,00": {
+    "n": 571,
+    "acierto": 0.587,
+    "ic95": [
+     0.546,
+     0.626
+    ],
+    "precio": 0.547,
+    "diferencia_pts": 3.9,
+    "roi_plano": 0.077
+   },
+   "> 2,00": {
+    "n": 273,
+    "acierto": 0.465,
+    "ic95": [
+     0.407,
+     0.524
+    ],
+    "precio": 0.417,
+    "diferencia_pts": 4.8,
+    "roi_plano": 0.117
+   }
+  },
+  "no_cumple": {
+   "< 1,20": {
+    "n": 2228,
+    "acierto": 0.839,
+    "ic95": [
+     0.823,
+     0.854
+    ],
+    "precio": 0.885,
+    "diferencia_pts": -4.6,
+    "roi_plano": -0.053
+   },
+   "1,20–1,34": {
+    "n": 4503,
+    "acierto": 0.737,
+    "ic95": [
+     0.724,
+     0.75
+    ],
+    "precio": 0.786,
+    "diferencia_pts": -4.9,
+    "roi_plano": -0.062
+   },
+   "1,35–1,50": {
+    "n": 5459,
+    "acierto": 0.651,
+    "ic95": [
+     0.639,
+     0.664
+    ],
+    "precio": 0.701,
+    "diferencia_pts": -4.9,
+    "roi_plano": -0.07
+   },
+   "1,51–1,70": {
+    "n": 6831,
+    "acierto": 0.587,
+    "ic95": [
+     0.576,
+     0.599
+    ],
+    "precio": 0.623,
+    "diferencia_pts": -3.6,
+    "roi_plano": -0.058
+   },
+   "1,71–2,00": {
+    "n": 9453,
+    "acierto": 0.506,
+    "ic95": [
+     0.496,
+     0.516
+    ],
+    "precio": 0.541,
+    "diferencia_pts": -3.4,
+    "roi_plano": -0.063
+   },
+   "> 2,00": {
+    "n": 40687,
+    "acierto": 0.259,
+    "ic95": [
+     0.255,
+     0.263
+    ],
+    "precio": 0.289,
+    "diferencia_pts": -3.0,
+    "roi_plano": -0.154
+   }
+  }
+ },
+ "familias_en_1,35–1,50": {
+  "al_arco": {
+   "n": 1060,
+   "acierto": 0.68,
+   "ic95": [
+    0.652,
+    0.708
+   ],
+   "precio": 0.703,
+   "diferencia_pts": -2.3,
+   "roi_plano": -0.031
+  },
+  "corners": {
+   "n": 1588,
+   "acierto": 0.665,
+   "ic95": [
+    0.641,
+    0.688
+   ],
+   "precio": 0.703,
+   "diferencia_pts": -3.8,
+   "roi_plano": -0.055
+  },
+  "fueras": {
+   "n": 357,
+   "acierto": 0.689,
+   "ic95": [
+    0.639,
+    0.735
+   ],
+   "precio": 0.704,
+   "diferencia_pts": -1.5,
+   "roi_plano": -0.022
+  },
+  "goles": {
+   "n": 1563,
+   "acierto": 0.69,
+   "ic95": [
+    0.667,
+    0.713
+   ],
+   "precio": 0.7,
+   "diferencia_pts": -1.0,
+   "roi_plano": -0.015
+  },
+  "remates": {
+   "n": 1610,
+   "acierto": 0.626,
+   "ic95": [
+    0.602,
+    0.649
+   ],
+   "precio": 0.703,
+   "diferencia_pts": -7.7,
+   "roi_plano": -0.11
+  },
+  "saques_meta": {
+   "n": 293,
+   "acierto": 0.642,
+   "ic95": [
+    0.585,
+    0.694
+   ],
+   "precio": 0.701,
+   "diferencia_pts": -5.9,
+   "roi_plano": -0.084
+  },
+  "tarjetas": {
+   "n": 637,
+   "acierto": 0.692,
+   "ic95": [
+    0.655,
+    0.727
+   ],
+   "precio": 0.703,
+   "diferencia_pts": -1.1,
+   "roi_plano": -0.016
+  }
+ },
+ "lados_en_1,35–1,50": {
+  "Más": {
+   "n": 3341,
+   "acierto": 0.665,
+   "ic95": [
+    0.649,
+    0.681
+   ],
+   "precio": 0.703,
+   "diferencia_pts": -3.8,
+   "roi_plano": -0.053
+  },
+  "Menos": {
+   "n": 3815,
+   "acierto": 0.669,
+   "ic95": [
+    0.654,
+    0.684
+   ],
+   "precio": 0.703,
+   "diferencia_pts": -3.3,
+   "roi_plano": -0.048
+  }
+ },
+ "combos_simulados": {
+  "2 patas ~1,6": {
+   "todas_las_patas": {
+    "partidos": 491,
+    "cuota_producto_media": 2.57,
+    "acierto_combo": 0.359,
+    "ic95": [
+     0.338,
+     0.381
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.375,
+    "precio_del_producto": 0.39,
+    "caen_por_una_sola_pata": 0.478,
+    "roi_al_producto": -0.082,
+    "roi_con_precio_al_90": -0.138
+   },
+   "solo_patas_con_cumple": {
+    "partidos": 219,
+    "cuota_producto_media": 2.56,
+    "acierto_combo": 0.346,
+    "ic95": [
+     0.292,
+     0.397
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.358,
+    "precio_del_producto": 0.391,
+    "caen_por_una_sola_pata": 0.485,
+    "roi_al_producto": -0.111,
+    "roi_con_precio_al_90": -0.165
+   }
+  },
+  "3 patas ~1,4": {
+   "todas_las_patas": {
+    "partidos": 403,
+    "cuota_producto_media": 2.83,
+    "acierto_combo": 0.313,
+    "ic95": [
+     0.288,
+     0.339
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.336,
+    "precio_del_producto": 0.354,
+    "caen_por_una_sola_pata": 0.45,
+    "roi_al_producto": -0.119,
+    "roi_con_precio_al_90": -0.176
+   },
+   "solo_patas_con_cumple": {
+    "partidos": 241,
+    "cuota_producto_media": 2.82,
+    "acierto_combo": 0.384,
+    "ic95": [
+     0.338,
+     0.431
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.415,
+    "precio_del_producto": 0.355,
+    "caen_por_una_sola_pata": 0.401,
+    "roi_al_producto": 0.084,
+    "roi_con_precio_al_90": 0.014
+   }
+  },
+  "4 patas ~1,28": {
+   "todas_las_patas": {
+    "partidos": 301,
+    "cuota_producto_media": 2.54,
+    "acierto_combo": 0.327,
+    "ic95": [
+     0.299,
+     0.358
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.355,
+    "precio_del_producto": 0.393,
+    "caen_por_una_sola_pata": 0.419,
+    "roi_al_producto": -0.168,
+    "roi_con_precio_al_90": -0.219
+   },
+   "solo_patas_con_cumple": {
+    "partidos": 256,
+    "cuota_producto_media": 2.56,
+    "acierto_combo": 0.335,
+    "ic95": [
+     0.297,
+     0.374
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.368,
+    "precio_del_producto": 0.392,
+    "caen_por_una_sola_pata": 0.398,
+    "roi_al_producto": -0.146,
+    "roi_con_precio_al_90": -0.197
+   }
+  },
+  "5 patas ~1,2": {
+   "todas_las_patas": {
+    "partidos": 231,
+    "cuota_producto_media": 2.47,
+    "acierto_combo": 0.321,
+    "ic95": [
+     0.279,
+     0.365
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.345,
+    "precio_del_producto": 0.405,
+    "caen_por_una_sola_pata": 0.388,
+    "roi_al_producto": -0.208,
+    "roi_con_precio_al_90": -0.255
+   },
+   "solo_patas_con_cumple": {
+    "partidos": 189,
+    "cuota_producto_media": 2.47,
+    "acierto_combo": 0.347,
+    "ic95": [
+     0.294,
+     0.399
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.37,
+    "precio_del_producto": 0.405,
+    "caen_por_una_sola_pata": 0.387,
+    "roi_al_producto": -0.145,
+    "roi_con_precio_al_90": -0.196
+   }
+  },
+  "6 patas ~1,15": {
+   "todas_las_patas": {
+    "partidos": 119,
+    "cuota_producto_media": 2.45,
+    "acierto_combo": 0.335,
+    "ic95": [
+     0.269,
+     0.407
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.353,
+    "precio_del_producto": 0.408,
+    "caen_por_una_sola_pata": 0.368,
+    "roi_al_producto": -0.179,
+    "roi_con_precio_al_90": -0.228
+   },
+   "solo_patas_con_cumple": {
+    "partidos": 87,
+    "cuota_producto_media": 2.46,
+    "acierto_combo": 0.337,
+    "ic95": [
+     0.257,
+     0.415
+    ],
+    "acierto_si_las_patas_fueran_independientes": 0.361,
+    "precio_del_producto": 0.406,
+    "caen_por_una_sola_pata": 0.378,
+    "roi_al_producto": -0.17,
+    "roi_con_precio_al_90": -0.22
+   }
+  }
+ }
+}

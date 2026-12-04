@@ -70,8 +70,8 @@ def main():
         j = f.split(os.sep)[-3]
         d = json.load(open(f, encoding='utf8'))
         for slug, m in d.items():
-            if not isinstance(m, dict) or not m.get('combos'):
-                continue
+            if not isinstance(m, dict) or not m.get('combos') or m.get('formato') == 'cuota27':
+                continue   # «cuota27» = combo de un partido de ~2,7 sin boost (balance_bb3.py), no es BB Boost
             cs = [c for c in m['combos'] if not propio(c)]
             if not cs:
                 continue

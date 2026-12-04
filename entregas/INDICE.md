@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-04 | 11:05 | Combos de un partido a ~2,7 (3 patas 1,35–1,50): qué rango de cuota conviene + análisis y X de 10 conjunto de Bayern, PSG, Sporting y Farul | Bayern–Paderborn, Toulouse–PSG, Sporting–Marítimo, Farul–FCSB | entregas/2026-12-04/1105_combos_cuota27_un_partido.md |
 | 2026-12-04 | 10:50 | Balance de los combos de UN partido con cuota ≥ 3 que armó Claude (72 partidos: 26 % de acierto vs 18–20 % del precio; ROI sin boost +41 %, intervalo cruza cero) | BB Boost + 13–16-nov + misiones | entregas/2026-12-04/1050_balance_combos_un_partido_cuota3.md |
 | 2026-12-04 | 10:20 | Empates progresivos (backtest 50 mil partidos + seguimiento en papel), monitoreo BB Boost y tamaño del repo (lineas.csv archivado) | — | entregas/2026-12-04/1020_empates_progresivos_y_tamano_repo.md |
 | 2026-12-04 | 09:45 | Reflexión: ¿ya le cogí el tiro a las BB Boost? (balance de 53 partidos, antes/después del 26-nov) | BB Boost 19-nov→3-dic | entregas/2026-12-04/0945_reflexion_bb_boost_como_voy.md |
