@@ -1,0 +1,143 @@
+{
+ "jornada": "2026-11-26-noche",
+ "partidos": {
+  "cf-pachuca-guadalajara-chivas": {
+   "resumen": "Ida de cuartos: Pachuca (8.º, cuatro victorias seguidas, Rondón) necesita ventaja en casa; Chivas (líder, mejor defensa, invicto de visitante) se conforma con no perder. Muchos tiros al arco (10,5 esperados; 10 de 10 en ambos para Más 6,5) y goles (2,85 esperados).",
+   "predicciones": [
+    {
+     "tipo": "goles_mas",
+     "linea": 1.5,
+     "resultado": "cumplió",
+     "valor_real": "3"
+    },
+    {
+     "tipo": "mas_tiros_arco",
+     "equipo": "visitante",
+     "resultado": "falló",
+     "valor_real": "6-2"
+    },
+    {
+     "tipo": "no_pierde",
+     "equipo": "visitante",
+     "resultado": "falló",
+     "valor_real": "2-1"
+    }
+   ],
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "15-7",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "cumplió"
+   }
+  },
+  "club-leon-cruz-azul": {
+   "resumen": "Ida de cuartos: Cruz Azul (sublíder, campeón vigente, 15,6 remates esperados) domina el balón ante un León 7.º con bajas defensivas (Gauthier); se espera partido con goles (3,25 esperados, ambos marcan 8 de 10 en León).",
+   "predicciones": [
+    {
+     "tipo": "mas_remates",
+     "equipo": "visitante",
+     "resultado": "falló",
+     "valor_real": "17-16"
+    },
+    {
+     "tipo": "goles_mas",
+     "linea": 2.5,
+     "resultado": "cumplió",
+     "valor_real": "4"
+    },
+    {
+     "tipo": "ambos_si",
+     "resultado": "falló",
+     "valor_real": "0-4"
+    }
+   ],
+   "domina": {
+    "pedido": "visitante",
+    "real": "local",
+    "remates": "17-16",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
+  },
+  "montevideo-city-torque-nacional-montevideo": {
+   "resumen": "Semifinal a partido único en Durazno: Nacional se juega la Libertadores 2027, Torque viene de dos empates; ambos con mucho que perder, remates parejos (14,7 cada uno), goles moderados y córners cerca de 10 esperados. Sin mercado de tarjetas ni de jugadores en Betano.",
+   "predicciones": [
+    {
+     "tipo": "goles_menos",
+     "linea": 3.5,
+     "resultado": "cumplió",
+     "valor_real": "1"
+    },
+    {
+     "tipo": "corners_mas",
+     "linea": 8.5,
+     "resultado": "falló",
+     "valor_real": "7"
+    }
+   ],
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "5-10",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "cumplió"
+   }
+  },
+  "sao-paulo-sp-remo-pa": {
+   "resumen": "São Paulo (11.º, 5 partidos sin ganar, 9 bajas) recibe a un Remo ya descendido: remates parejos (14,6 contra 14,8 esperados), partido de pocos goles (2,45 esperados) pero con córners (11,7 esperados) y tarjetas por encima de 2,5 (árbitro con 5,3 amarillas).",
+   "predicciones": [
+    {
+     "tipo": "goles_menos",
+     "linea": 3.5,
+     "resultado": "falló",
+     "valor_real": "4"
+    },
+    {
+     "tipo": "corners_mas",
+     "linea": 8.5,
+     "resultado": "falló",
+     "valor_real": "7"
+    },
+    {
+     "tipo": "tarjetas_mas_que",
+     "linea": 2.5,
+     "resultado": "cumplió",
+     "valor_real": "4"
+    }
+   ],
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "9-6",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "falló"
+   }
+  }
+ },
+ "resumen": {
+  "cumplió": 7,
+  "falló": 12,
+  "sin resultado": 0
+ }
+}

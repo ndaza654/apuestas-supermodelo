@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-04 | 00:30 | Balance de los guiones 26-nov a 2-dic | todos los calificados | entregas/2026-12-04/0030_balance_guiones_26nov_2dic.md |
 | 2026-12-04 | 00:25 | Selección y recolección completa del 4-dic (+ Pisa y Copa de Bélgica) | 14 partidos (los 11 + Pisa–Sampdoria, Brugge–Beveren, Union SG–Westerlo) | entregas/2026-12-04/0025_seleccion_recoleccion_completa_4dic.md |
 | 2026-12-03 | 23:40 | Selección y recolección del 4-dic | 11 partidos (Bayern–Paderborn, Toulouse–PSG, Bologna–Roma, Sheffield–West Ham, Galatasaray, Sporting, Al-Nassr–Qadsiah, Farul–FCSB, Al-Ahli, Alavés, Pardubice–Slavia) | entregas/2026-12-03/2340_seleccion_recoleccion_4dic.md |
 | 2026-12-03 | 17:25 | BB Boost | CF Monterrey–Guadalajara Chivas (Liga MX, ida de semifinal) | entregas/2026-12-03/1725_bb_boost_monterrey_chivas.md |
