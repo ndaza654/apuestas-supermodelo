@@ -173,6 +173,23 @@ def construir(jornadas=None):
                 if os.path.exists(pcx):
                     cxj = json.load(open(pcx, encoding='utf8'))
                     p['cx'] = {'p': cxj['partido'], 'm': cxj['mercados'], 'n': int(cxj.get('con_notas', False)), 'f': cxj.get('falta', []), 'src': cxj.get('fuentes', [])}
+                pnt = os.path.join(base, 'notas', sl + '.json')
+                if os.path.exists(pnt):
+                    try:
+                        ntj = json.load(open(pnt, encoding='utf8'))
+                        gj = ntj.get('guion')
+                        if gj and isinstance(gj, dict):
+                            gcal = None
+                            pgc = os.path.join(base, 'guion_calificado.json')
+                            if os.path.exists(pgc):
+                                try:
+                                    gcal = (json.load(open(pgc, encoding='utf8')).get('partidos') or {}).get(sl)
+                                except Exception:
+                                    gcal = None
+                            p['gu'] = {'r': gj.get('resumen', ''), 'd': gj.get('domina', ''), 'ri': gj.get('ritmo', ''), 'pr': gj.get('predicciones', []) or [],
+                                       'e': gj.get('escrito', ''), 'pf': ntj.get('previa_flashscore', ''), 'on': ntj.get('onces', ''), 'cal': gcal}
+                    except Exception:
+                        pass
                 pgl = os.path.join(base, 'goleadores', sl + '.json')
                 if os.path.exists(pgl):
                     p['gl'] = _goleadores(pgl, _ruta(base, ('alineaciones', 'alineaciones_sofascore'), sl) or os.path.join(base, 'alineaciones', sl + '.json'))

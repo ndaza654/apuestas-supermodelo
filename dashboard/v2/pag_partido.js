@@ -2,6 +2,22 @@
 function formStrip(p,sd){const M=(DB.META[p.i]||{})[sd]||[];if(!M.length)return'<span class="mut sm">sin forma</span>';
  return`<div class="row" style="gap:4px">${M.slice(0,10).reverse().map(m=>{const r=m[3]==null?'':m[3]>m[4]?'G':m[3]<m[4]?'P':'E',bg=r==='G'?'var(--ok)':r==='P'?'var(--bad)':'#8A8D91';
   return`<span data-tip="${esc(`<b>${fdia(m[0])} vs ${m[1]}</b> (${m[2]==='L'?'local':'visitante'})<br>${m[3]}-${m[4]}`)}" style="display:inline-grid;place-items:center;width:30px;height:38px;border-radius:6px;background:${bg};color:#fff;font-size:11px;font-weight:700;line-height:1.1"><span>${r}</span><span style="font-weight:500;opacity:.9">${esc(ab(m[1]))}</span></span>`}).join('')}</div>`}
+/* ----- guion del partido (lo escribe Claude antes del partido; se califica en el balance) ----- */
+const GU_T={mas_remates:'más remates',mas_tiros_arco:'más tiros al arco',mas_corners:'más córners',mas_faltas:'más faltas',mas_tarjetas:'más tarjetas',gana:'gana',no_pierde:'no pierde',goles_mas:'goles Más',goles_menos:'goles Menos',corners_mas:'córners Más',corners_menos:'córners Menos',tarjetas_mas_que:'tarjetas Más',tarjetas_menos_que:'tarjetas Menos',ambos_si:'ambos marcan Sí',ambos_no:'ambos marcan No'};
+function guPred(p,q,cal){const eq=q.equipo==='local'?p.loc:q.equipo==='visitante'?p.vis:'';const t=(GU_T[q.tipo]||q.tipo||'')+(q.linea!=null?' '+String(q.linea).replace('.',','):'');
+ const r=cal&&(cal.predicciones||[]).find(x=>x.tipo===q.tipo&&x.equipo===q.equipo&&x.linea===q.linea);const rs=r?r.resultado:'';
+ const tag=rs==='cumplió'?'<span class="tag" style="background:var(--ok);color:#fff">se dio ✓</span>':rs==='falló'?'<span class="tag" style="background:var(--bad);color:#fff">falló ✗</span>':'<span class="tag">pendiente</span>';
+ return`<div class="row sm" style="padding:6px 0;border-bottom:1px solid var(--line);justify-content:space-between;gap:8px"><span>${esc(eq?eq+' · ':'')}<b>${esc(t)}</b>${r&&r.valor_real?` <span class="mut xs">(real ${esc(r.valor_real)})</span>`:''}</span>${tag}</div>`}
+function guPartido(p){const g=p.gu;if(!g)return'';const cal=g.cal;
+ const dd=cal&&cal.domina?(cal.domina.resultado==='cumplió'?' · <span style="color:var(--ok)">dominio ✓ (remates '+esc(cal.domina.remates)+')</span>':' · <span style="color:var(--bad)">dominio ✗ (remates '+esc(cal.domina.remates)+')</span>'):'';
+ const rr=cal&&cal.ritmo?(cal.ritmo.resultado==='cumplió'?' · <span style="color:var(--ok)">ritmo ✓ ('+cal.ritmo.goles+' goles)</span>':' · <span style="color:var(--bad)">ritmo ✗ ('+cal.ritmo.goles+' goles)</span>'):'';
+ return`<div class="card"><div class="hd"><h2>Guion del partido</h2><div class="sp"></div><span class="tag">${cal?'calificado':'antes del partido'}</span></div>
+  <p style="margin:0 0 8px">${esc(g.r)}</p>
+  <p class="sm mut" style="margin:0 0 8px">Domina: <b>${esc(g.d==='local'?p.loc:g.d==='visitante'?p.vis:g.d)}</b> · ritmo <b>${esc(g.ri)}</b>${dd}${rr}</p>
+  ${(g.pr||[]).map(q=>guPred(p,q,cal)).join('')||'<div class="sm mut">Sin predicciones.</div>'}
+  ${g.pf?`<div class="xs mut b" style="margin-top:10px">Previa de Flashscore</div><div class="sm">${esc(g.pf)}</div>`:''}
+  ${g.on?`<div class="xs mut b" style="margin-top:8px">Onces y bajas</div><div class="sm">${esc(g.on)}</div>`:''}
+  <p class="xs mut" style="margin:10px 0 0">${esc(g.e||'')} Es una lectura de Claude, no un pronóstico validado: se mide en cada balance (se califica con los remates, los goles y el marcador).</p></div>`}
 /* ----- contexto del partido, del mercado y cuotas que se movieron ----- */
 function cxPartido(p){const c=p.cx;if(!c)return'';
  return`<div class="card"><div class="hd"><h2>Contexto del partido</h2><div class="sp"></div>${c.n?'':'<span class="tag">situación sin leer</span>'}</div>
@@ -37,7 +53,7 @@ PAGES.partido={render(arg){const p=P[+arg[0]];if(!p)return'<div class="card"><di
  const tab=getp('tab.partido','mercados'),an=p.an,ls=T.filter(x=>x.p===p.i),gs=G.filter(x=>x.p===p.i),S1=Object.assign({},ST.strat,{uno:false}),pas=ALL.filter(x=>x.p===p.i&&pasa(x,S1)).sort((a,b)=>sentido(b)-sentido(a));
  const tabs=[['resumen','Resumen'],['mercados','Gráficos por mercado'],['lineas',`Líneas (${ls.length})`],['jugadores',`Jugadores (${gs.length})`]];if(p.est==='final')tabs.push(['resultado','Cómo salió']);
  let body='';
- if(tab==='resumen'){body=`${cxPartido(p)}${unicosCard(p)}<div class="grid g2"><div class="card"><h2>Forma reciente</h2><div class="sm b" style="margin-bottom:4px">${esc(p.loc)}</div>${formStrip(p,'l')}<div class="sm b" style="margin:12px 0 4px">${esc(p.vis)}</div>${formStrip(p,'v')}
+ if(tab==='resumen'){body=`${guPartido(p)}${cxPartido(p)}${unicosCard(p)}<div class="grid g2"><div class="card"><h2>Forma reciente</h2><div class="sm b" style="margin-bottom:4px">${esc(p.loc)}</div>${formStrip(p,'l')}<div class="sm b" style="margin:12px 0 4px">${esc(p.vis)}</div>${formStrip(p,'v')}
    <p class="xs mut" style="margin-top:10px">Del más antiguo al más reciente. Verde ganó, gris empató, rojo perdió; debajo, las tres primeras letras del rival. Toca para ver fecha, sede y marcador.</p></div>
   <div class="card"><h2>Lectura del modelo</h2>${an?`<p>${esc(an.enfoque||'')}</p>${an.p1!=null?`<div class="sm mut" style="margin-bottom:4px">Resultado según el modelo</div><div style="display:flex;height:26px;border-radius:6px;overflow:hidden;gap:2px;margin-bottom:10px">${[[an.p1,p.loc,'#1877F2'],[an.px,'Empate','#8A8D91'],[an.p2,p.vis,'#0B4FB3']].map(q=>`<div style="width:${q[0]*100}%;background:${q[2]};color:#fff;font-size:12px;font-weight:600;display:grid;place-items:center;overflow:hidden;white-space:nowrap" data-tip="${esc(q[1])}: ${pc(q[0])}">${pc(q[0])}</div>`).join('')}</div>`:''}
    ${(an.alertas||[]).map(t=>`<div class="note warn">${esc(t)}</div>`).join('')}${(an.bajas||[]).length?`<p class="sm"><b>Bajas:</b> ${esc(an.bajas.map(b=>typeof b==='string'?b:JSON.stringify(b)).join(' · '))}</p>`:''}
