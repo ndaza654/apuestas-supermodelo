@@ -1,5 +1,5 @@
 {
- "leido": "Cuotas de Betano leídas el 3-dic ~22:30–00:20 (Bogotá), UNA sola lectura; precio real (mc-leg) NO leído: el computador del usuario no estaba conectado el 4-dic. Onces oficiales sin publicar. «precio_producto» = producto de cuotas (estimado; el precio real de un BB suele quedar 0–30 % por debajo cuando las patas se parecen).",
+ "leido": "Cuotas de Betano leídas el 3-dic ~22:30–00:20 (Bogotá), UNA sola lectura; precio real (mc-leg) NO leído: el computador del usuario no estaba conectado el 4-dic. Onces oficiales sin publicar. «precio_producto» = producto de cuotas (estimado; el precio real de un BB suele quedar 0–30 % por debajo cuando las patas se parecen). · BB Boost Roma/Espanyol: 4-dic 11:38 Bogotá: catálogo Bet Builder y precio real mc-leg (navegador integrado, Betano); onces probables Sofascore 11:35 (NO confirmados; oficiales ≈ 13:45). El % del boost no sale en la API: se lee en el cupón (se supone +25 %).",
  "fc-bayern-munchen-sc-paderborn-07": {
   "partido": "FC Bayern Munchen - SC Paderborn 07",
   "hora": "2026-12-04 14:30",
@@ -157,6 +157,174 @@
     "tag": "principal (con reservas)",
     "monto_sugerido_u": 0.5,
     "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)"
+   }
+  ]
+ },
+ "bologna-fc-as-roma": {
+  "partido": "Bologna FC - AS Roma",
+  "hora": "2026-12-04 14:45",
+  "modo": "pedido_usuario (BB Boost)",
+  "leido_hora": "11:38 Bogotá, precio mc-leg",
+  "veredicto": "BB Boost: SÍ cumple por precio (real 5,90 ≥ 5,00; patas 1,75 / 2,02 / 1,70, todas ≥ 1,50). Respaldo: contexto (previa de Flashscore: ambos marcan y +2,5 goles; Roma 2.ª con 5 victorias, Bologna 5 en casa seguidos con ambos marcando; árbitro Marcenaro) y ambos marcan 7 de 10 / 6 de 10; NINGUNA línea de equipo del partido «cumple» 7 de 10 en los dos equipos y el conjunto es bajo. Lotería: 0,5 u. Confirmar con onces oficiales ≈ 13:45.",
+  "nota": "Roma 33 pts (40:11 en goles) contra Bologna 9.º invicto en 6; guion abierto con dominio visitante. Árbitro Marcenaro 4,74 amarillas de carrera (3,8 en los últimos 20). Bajas: Bologna sin Holm, El Azzouzi, Happonen; Roma sin Rensch ni Pellegrini. Riesgo: 1-0 o 0-0 tumban las tres patas. Córners 9,5 con colchón +0,1; tarjetas Roma 3 de 9.",
+  "combos": [
+   {
+    "patas": [
+     "Ambos equipos marcan: Sí",
+     "Córners totales Más 9.5",
+     "Tarjetas totales Más 3.5"
+    ],
+    "cuotas_catalogo": [
+     1.75,
+     2.02,
+     1.7
+    ],
+    "cuotas_cupon": [
+     1.75,
+     2.02,
+     1.7
+    ],
+    "precio_bb": 5.9,
+    "precio_producto": 6.01,
+    "p_modelo": 0.15,
+    "p_prudente": 0.15,
+    "p_equilibrio_boost": 0.14,
+    "ev_sin_boost": -0.115,
+    "ev_con_boost": 0.069,
+    "conjunto": "Bologna 2 de 10 · Roma 1 de 9 (córners Más 9,5 + tarjetas Más 3,5; ambos marcan no entra en el conjunto) ",
+    "x_de_10": "ambos marcan: Bologna 7/10, Roma 6/10 (directos 4/6); córners Más 9,5: 4/10 y 5/10; tarjetas Más 3,5: 6/10 y 3/9",
+    "cumple": false,
+    "tipo": "principal",
+    "tag": "principal",
+    "monto_sugerido_u": 0.5,
+    "ids": [
+     "10625760861",
+     "10924443818",
+     "10946110824"
+    ],
+    "modo": "pedido_usuario (BB Boost +25 %)"
+   },
+   {
+    "patas": [
+     "Goles totales Más 2.5",
+     "Córners totales Más 9.5",
+     "Tarjetas totales Más 3.5"
+    ],
+    "cuotas_catalogo": [
+     1.83,
+     2.02,
+     1.7
+    ],
+    "cuotas_cupon": [
+     1.83,
+     2.02,
+     1.7
+    ],
+    "precio_bb": 6.1,
+    "precio_producto": 6.28,
+    "p_modelo": 0.147,
+    "p_prudente": 0.147,
+    "p_equilibrio_boost": 0.136,
+    "ev_sin_boost": -0.103,
+    "ev_con_boost": 0.084,
+    "conjunto": "Bologna 2 de 10 · Roma 1 de 9",
+    "x_de_10": "goles Más 2,5: 5/10 y 9/10 (directos 3/6); córners Más 9,5: 4/10 y 5/10; tarjetas Más 3,5: 6/10 y 3/9",
+    "cumple": false,
+    "tipo": "alternativa",
+    "tag": "alternativa (cambia ambos marcan por goles Más 2,5; misma idea)",
+    "monto_sugerido_u": 0.5,
+    "ids": [
+     "10883210909",
+     "10924443818",
+     "10946110824"
+    ],
+    "modo": "pedido_usuario (BB Boost +25 %)"
+   }
+  ]
+ },
+ "deportivo-alaves-rcd-espanyol": {
+  "partido": "Deportivo Alavés - RCD Espanyol",
+  "hora": "2026-12-04 15:00",
+  "modo": "pedido_usuario (BB Boost)",
+  "leido_hora": "11:38 Bogotá, precio mc-leg",
+  "veredicto": "BB Boost: SÍ cumple por precio (real 5,80 ≥ 5,00; patas 1,50 / 1,55 / 1,87 / 1,55, todas ≥ 1,50). Respaldo: 2 de 4 patas cumplen el 7 de 10 (tiros al arco Espanyol Más 2,5: 8/10 y 8/10; goles Espanyol Más 0,5: 7/10 y 7/10); tarjetas Alavés Más 2,5 y córners Menos 10,5 respaldados por contexto (árbitro Hernández 5,17 amarillas; guion cerrado). 4 patas = lotería: 0,5 u. Confirmar con onces oficiales ≈ 14:00.",
+  "nota": "Duelo parejo (Alavés 9.º, Espanyol 11.º); Espanyol con 4 porterías a cero en 6 con Sarabia; 14 de 15 directos decididos por un gol o empate. Guion cerrado (en contra de ambos marcan de la previa en la alternativa). Alavés sin Garcés, Ramos ni Rodríguez; Espanyol sin U. González ni Calatrava. Tarjetas Alavés Más 2,5: 5 de 10 propio, 9 de 10 lo que Espanyol concede; las series cuentan solo amarillas.",
+  "combos": [
+   {
+    "patas": [
+     "RCD Espanyol Tiros al arco Más 2.5",
+     "RCD Espanyol Goles Más 0.5",
+     "Deportivo Alavés Tarjetas Más 2.5",
+     "Córners totales Menos 10.5"
+    ],
+    "cuotas_catalogo": [
+     1.5,
+     1.55,
+     1.87,
+     1.55
+    ],
+    "cuotas_cupon": [
+     1.5,
+     1.55,
+     1.87,
+     1.55
+    ],
+    "precio_bb": 5.8,
+    "precio_producto": 6.74,
+    "p_modelo": 0.12,
+    "p_prudente": 0.12,
+    "p_equilibrio_boost": 0.143,
+    "ev_sin_boost": -0.304,
+    "ev_con_boost": -0.16,
+    "conjunto": "Alavés 2 de 10 · Espanyol 4 de 10 juntos (tarjetas: solo amarillas)",
+    "x_de_10": "tiros al arco Espanyol ≥3: 8/10 y 8/10; goles Espanyol ≥1: 7/10 y 7/10 (directos 5/5); tarjetas Alavés ≥3: 5/10 y 9/10; córners totales ≤10: 9/10 y 5/10",
+    "cumple": false,
+    "tipo": "principal",
+    "tag": "principal",
+    "monto_sugerido_u": 0.5,
+    "ids": [
+     "10949734975",
+     "10883863774",
+     "10949732933",
+     "10935853773"
+    ],
+    "modo": "pedido_usuario (BB Boost +25 %)"
+   },
+   {
+    "patas": [
+     "Ambos equipos marcan: Sí",
+     "Córners totales Menos 10.5",
+     "Deportivo Alavés Tarjetas Más 2.5"
+    ],
+    "cuotas_catalogo": [
+     1.93,
+     1.55,
+     1.87
+    ],
+    "cuotas_cupon": [
+     1.93,
+     1.55,
+     1.87
+    ],
+    "precio_bb": 5.5,
+    "precio_producto": 5.59,
+    "p_modelo": 0.156,
+    "p_prudente": 0.156,
+    "p_equilibrio_boost": 0.151,
+    "ev_sin_boost": -0.142,
+    "ev_con_boost": 0.034,
+    "conjunto": "Alavés 2 de 10 · Espanyol 5 de 10 (córners Menos 10,5 + tarjetas Alavés Más 2,5)",
+    "x_de_10": "ambos marcan: 7/10 y 5/10 (directos 4/5; previa de Flashscore); córners Menos 10,5: 9/10 y 5/10; tarjetas Alavés Más 2,5: 5/10 y 9/10",
+    "cumple": false,
+    "tipo": "alternativa",
+    "tag": "alternativa (3 patas, apoyada en la previa; 0 patas con cumple)",
+    "monto_sugerido_u": 0.5,
+    "ids": [
+     "10410840263",
+     "10935853773",
+     "10949732933"
+    ],
+    "modo": "pedido_usuario (BB Boost +25 %)"
    }
   ]
  }

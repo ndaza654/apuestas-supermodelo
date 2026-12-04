@@ -14,6 +14,18 @@
    "slug": "america-de-cali-millonarios-fc",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "falló"
+  },
+  {
+   "j": "2026-12-04",
+   "slug": "bologna-fc-as-roma",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": null
+  },
+  {
+   "j": "2026-12-04",
+   "slug": "deportivo-alaves-rcd-espanyol",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": null
   }
  ],
  "agregados": {
@@ -406,7 +418,7 @@
    "roi": 1.625
   },
   "todas_las_variantes": {
-   "combos": 181,
+   "combos": 185,
    "ganados": 36
   }
  },
@@ -3943,6 +3955,125 @@
      "tag": "alternativa (4 patas = lotería; no jugar las dos)",
      "res": "falló",
      "precio": null
+    }
+   ]
+  },
+  {
+   "j": "2026-12-04",
+   "slug": "bologna-fc-as-roma",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.9,
+   "res": null,
+   "jugada": null,
+   "patas": [
+    {
+     "t": "Ambos equipos marcan: Sí",
+     "fam": "Ambos marcan",
+     "lado": "Otro",
+     "amb": "equipo",
+     "ok": null,
+     "real": "",
+     "cuota": 1.75
+    },
+    {
+     "t": "Córners totales Más 9.5",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "total",
+     "ok": null,
+     "real": "",
+     "cuota": 2.02
+    },
+    {
+     "t": "Tarjetas totales Más 3.5",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": null,
+     "real": "",
+     "cuota": 1.7
+    }
+   ],
+   "n": 3,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.15,
+   "p_mod": 0.15,
+   "eq": 0.14,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple por precio (real 5,90 ≥ 5,00; patas 1,75 / 2,02 / 1,70, toda",
+   "alt": [
+    {
+     "tag": "alternativa (cambia ambos marcan por goles Más 2,5; misma idea)",
+     "res": null,
+     "precio": 6.1
+    }
+   ]
+  },
+  {
+   "j": "2026-12-04",
+   "slug": "deportivo-alaves-rcd-espanyol",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.8,
+   "res": null,
+   "jugada": null,
+   "patas": [
+    {
+     "t": "RCD Espanyol Tiros al arco Más 2.5",
+     "fam": "Tiros al arco",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "",
+     "cuota": 1.5
+    },
+    {
+     "t": "RCD Espanyol Goles Más 0.5",
+     "fam": "Goles",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "",
+     "cuota": 1.55
+    },
+    {
+     "t": "Deportivo Alavés Tarjetas Más 2.5",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "",
+     "cuota": 1.87
+    },
+    {
+     "t": "Córners totales Menos 10.5",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": null,
+     "real": "",
+     "cuota": 1.55
+    }
+   ],
+   "n": 4,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.12,
+   "p_mod": 0.12,
+   "eq": 0.143,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple por precio (real 5,80 ≥ 5,00; patas 1,50 / 1,55 / 1,87 / 1,5",
+   "alt": [
+    {
+     "tag": "alternativa (3 patas, apoyada en la previa; 0 patas con cumple)",
+     "res": null,
+     "precio": 5.5
     }
    ]
   }
