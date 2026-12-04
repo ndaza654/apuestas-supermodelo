@@ -29,6 +29,7 @@ Reglas (todas vienen de la auditoría; las constantes están abajo, único lugar
 No apuesta, no lee la red, no inventa: lo que falta se declara.
 """
 import csv, datetime, glob, itertools, json, math, os, sys
+import lineas_io as LI
 from collections import defaultdict
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -398,7 +399,7 @@ def main(argv):
         return 1
     base = argv[0].rstrip('/')
     jor = os.path.basename(base)
-    L = list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+    L = list(csv.DictReader(LI.abrir(), delimiter=';'))
     J = [r for r in L if r['jornada'] == jor]
     if not J:
         print(f'registro/lineas.csv no tiene filas de {jor}: corre antes recoleccion/correr_jornada.py {base}')

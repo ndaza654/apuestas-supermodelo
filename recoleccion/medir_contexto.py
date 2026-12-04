@@ -14,6 +14,7 @@ Límites: el contexto se recalcula con el código actual sobre las fichas y nota
 tiene una cobertura de notas distinta; las reglas de situación son de tipsters y medios (sin verificar).
 """
 import os, sys, csv, json, glob, math, collections
+import lineas_io as LI
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import contexto_mercado as C
 
@@ -60,7 +61,7 @@ def apoyo(n, lado):
 
 def cargar():
     lineas = collections.defaultdict(list)
-    for r in csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'):
+    for r in csv.DictReader(LI.abrir(), delimiter=';'):
         if r['resultado'] in ('cumplió', 'falló') and r['mercado'] in MERC and r['lado'] in ('Más', 'Menos'):
             lineas[r['jornada']].append(r)
     out = []

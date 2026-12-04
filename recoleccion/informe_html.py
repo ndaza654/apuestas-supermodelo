@@ -12,6 +12,7 @@ la probabilidad del modelo es la de la línea; «cumple» = ≥ K de N en ambos 
 (por defecto 7 de 10; si la jornada se recogió con 7 partidos, 5 de 7).
 """
 import os, sys, csv, json, glob, re
+import lineas_io as LI
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ficha as FI
 
@@ -31,7 +32,7 @@ def cargar(base):
     ruta = os.path.join(RAIZ, 'registro', 'lineas.csv')
     if not os.path.exists(ruta):
         raise SystemExit('No existe registro/lineas.csv: corre antes recoleccion/correr_jornada.py ' + base)
-    filas = [r for r in csv.DictReader(open(ruta, encoding='utf-8-sig'), delimiter=';') if r['jornada'] == jor]
+    filas = [r for r in csv.DictReader(LI.abrir(), delimiter=';') if r['jornada'] == jor]
     if not filas:
         raise SystemExit(f'registro/lineas.csv no tiene filas de {jor}: corre antes `python3 recoleccion/correr_jornada.py {base}`.')
     rk = {}

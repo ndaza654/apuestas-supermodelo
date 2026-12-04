@@ -16,6 +16,7 @@ Reglas del proyecto: primero lo que Betano ofrece; jugadores solo con alineació
 el colchón y el EV se informan pero no mandan; lo que falta se dice.
 """
 import csv, difflib, itertools, json, math, os, sys, unicodedata
+import lineas_io as LI
 from statistics import mean
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,7 +63,7 @@ def cargar(jornada, clave, sofa_path=None):
     d['enfoque'] = open(enf, encoding='utf-8').read() if os.path.exists(enf) else '_(sin enfoque escrito)_'
     meta = d['bet']['meta']
     d['loc'], d['vis'] = meta['local'], meta['visitante']
-    rows = list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+    rows = list(csv.DictReader(LI.abrir(), delimiter=';'))
     d['reg'] = [r for r in rows if r['jornada'] == os.path.basename(jornada.rstrip('/')) and r['partido'] == f"{d['loc']} - {d['vis']}"]
     return d
 

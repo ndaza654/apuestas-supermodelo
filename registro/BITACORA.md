@@ -681,3 +681,6 @@ Nueva página del dashboard con todos los BB Boost principales (53 partidos, 49 
 
 ## 4-dic-2026 01:50 · Arreglo del dashboard sin datos
 Mi cambio de las cuotas del guion pisó la variable `i` (índice del partido) en `dashboard/datos.py`: los partidos con guion quedaron sin series y el filtro de estrategia daba 0. Corregido y añadida a `pruebas/test_paginas.py` una comprobación de datos (series por partido y líneas por jornada).
+
+## 4-dic-2026 10:20 · Empates en papel, monitoreo BB y archivo de lineas.csv
+Backtest de empates en 50.408 partidos (`pruebas/empates/`, ficha `estrategias/empates.md`): plano −7,6 %, filtro parejo + Menos 2,5 +1,3 % sin significancia, la progresión no cambia el valor esperado. Seguimiento en papel (`recoleccion/empates_papel.py`). `balance_bb.py` guarda historial (`registro/balance_bb_historial.csv`). `lineas.csv` (98 MB) pasó a 58 MB al archivar 12–25-nov en `registro/lineas_archivo/` (lector común `lineas_io.py`; dashboard idéntico).

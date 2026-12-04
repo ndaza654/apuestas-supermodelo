@@ -7,6 +7,7 @@
 Reconstruye la hoja si ya existe (conserva su posición). Formato igual al de las hojas del 17-nov. Requiere openpyxl.
 """
 import csv, json, os, sys
+import lineas_io as LI
 import openpyxl
 from openpyxl.styles import Font
 
@@ -32,7 +33,7 @@ def hoja(wb, nombre, despues=None):
 
 
 def lineas(wb, dia, despues):
-    rows = list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+    rows = list(csv.DictReader(LI.abrir(), delimiter=';'))
     L = [r for r in rows if r['jornada'] == dia and r['resultado'] in ('cumplió', 'falló')]
     d, m = dia[8:], MES.get(dia[5:7], dia[5:7])
     ws = hoja(wb, f'Líneas {int(d)}-{m}', despues)

@@ -176,6 +176,18 @@ def main():
     out = {'generado': 'ver git', 'boost': BOOST, 'nota': 'Un combo principal por partido; precio real de Betano cuando se leyó; el +25 % del boost se supone. Muestra pequeña: una pista, no una ley.',
            'fuera': [{'j': p['j'], 'slug': p['slug'], 'motivo': 'no cumplía el precio (< 5,00) o sin resultado', 'res': p['res']} for p in partidos if p not in val], 'agregados': A, 'partidos': partidos}
     json.dump(out, open(os.path.join(RAIZ, 'registro', 'balance_bb.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    # historial de mediciones (para ver cómo evoluciona: una fila por corrida con cambios; pedido del usuario 4-dic)
+    import csv, datetime
+    hp = os.path.join(RAIZ, 'registro', 'balance_bb_historial.csv')
+    ult = max((p['j'] for p in val), default='')
+    t0 = A['todos']
+    fila = [ult, t0['partidos'], t0['ganados'], t0['acierto'], t0['roi'], A['patas_total']['ok'], A['patas_total']['n'], A['perdidos']['una_pata'], A['perdidos']['n']]
+    prev = list(csv.reader(open(hp, encoding='utf-8'), delimiter=';')) if os.path.exists(hp) else [['hasta_jornada', 'partidos', 'ganados', 'acierto', 'roi_con_boost', 'patas_ok', 'patas_n', 'perdidos_una_pata', 'perdidos']]
+    prev = [r for r in prev if r and r[0] != ult] 
+    prev.append([str(x) for x in fila])
+    prev = [prev[0]] + sorted(prev[1:])
+    with open(hp, 'w', encoding='utf-8', newline='') as fh:
+        csv.writer(fh, delimiter=';', lineterminator='\n').writerows(prev)
     t = A['todos']
     print(f"partidos {t['partidos']} · ganados {t['ganados']} ({t['acierto']:.0%}) · con precio {t['con_precio']} · ROI {t['roi']:+.1%} (boost {BOOST:.0%})")
     print('recomendados:', A['recomendados']); print('no recomendados:', A['no_recomendados']); print('jugadas:', A['jugadas'])

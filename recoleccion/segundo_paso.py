@@ -12,13 +12,14 @@ Qué dice «validar» (corte 19-nov: 10.695 líneas de 7 días): ni el filtro, n
   si algún factor empieza a sumar, saldrá aquí primero.
 """
 import csv, json, math, os, re, sys
+import lineas_io as LI
 import numpy as np
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def _lineas():
-    return list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+    return list(csv.DictReader(LI.abrir(), delimiter=';'))
 
 
 def _x(s):

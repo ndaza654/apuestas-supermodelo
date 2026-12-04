@@ -12,6 +12,7 @@ Reglas del proyecto: el colchón es informativo y no oculta ninguna línea; «cu
 (por defecto 7 de 10, y 5 de 7 si la jornada se recogió con 7 partidos); el EV se informa pero no manda; nada se inventa: lo que falta sale como «sin muestra».
 """
 import os, sys, csv, json, glob, re, datetime
+import lineas_io as LI
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ficha as FI
 import informe_html as IH
@@ -58,7 +59,7 @@ def serie_equipo(partidos, k):
 
 def construir(base, variante):
     jor = os.path.basename(os.path.normpath(base))
-    filas = [r for r in csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';') if r['jornada'] == jor]
+    filas = [r for r in csv.DictReader(LI.abrir(), delimiter=';') if r['jornada'] == jor]
     if not filas:
         raise SystemExit(f'registro/lineas.csv no tiene filas de {jor}: corre antes correr_jornada.py')
     orden = sorted({r['partido']: r['hora_partido'] for r in filas}.items(), key=lambda kv: (kv[1], kv[0]))

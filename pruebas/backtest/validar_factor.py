@@ -11,7 +11,9 @@ def xde(s):
         a, b = s.split(' de '); return int(a), int(b)
     except ValueError:
         return None
-L = list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+sys.path.insert(0, os.path.join(RAIZ, 'recoleccion'))
+import lineas_io as LI
+L = list(csv.DictReader(LI.abrir(), delimiter=';'))
 R, sin = [], 0
 for r in L:
     if r['cumple_ficha'] != 'sí' or r['resultado'] not in ('cumplió', 'falló') or r['mercado'].startswith('jugador') or r['jornada'] >= '2026-11-16':

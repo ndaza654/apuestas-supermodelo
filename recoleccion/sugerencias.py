@@ -14,6 +14,7 @@ marcan: Betano liquida a 90′ y el feed trae la prórroga.
 Lo que NO está: el detalle pata por pata de las combinadas y boletos recomendados del 4 al 8-nov (solo cifras agregadas en el libro/proyecto).
 """
 import csv, json, os, re, sys
+import lineas_io as LI
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, 'recoleccion'))
@@ -319,7 +320,7 @@ def construir():
         'claude/balance_lineas_sugeridas_4-8nov.md', resultado_forzado='cumplió')
 
     # ===== «Líneas que cumplen» del pipeline (sencillas del informe final del 13-nov y del 12-noche) ============================================
-    rows = list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+    rows = list(csv.DictReader(LI.abrir(), delimiter=';'))
     for r in rows:
         if r['jornada'] not in ('2026-11-12-noche', '2026-11-13') or r['cumple_ficha'] != 'sí' or r['resultado'] not in COD:
             continue

@@ -76,6 +76,12 @@ def main(argv):
         IH.main([base])                                               # informe.html interactivo (filtros, gráficos, cupón); se puede regenerar siempre
     except SystemExit as e:
         print('informe.html no generado:', e)
+    try:                                                              # GitHub rechaza archivos de más de 100 MB: avisar antes de llegar
+        mb = os.path.getsize(os.path.join(RAIZ, 'registro', 'lineas.csv')) / 1e6
+        if mb > 85:
+            print(f'⚠ registro/lineas.csv pesa {mb:.0f} MB (límite de GitHub: 100). Archivar jornadas cerradas: python3 recoleccion/lineas_io.py archivar AAAA-MM-DD (ver CLAUDE.md «Tamaño del repo»).')
+    except Exception:
+        pass
     return 0
 
 

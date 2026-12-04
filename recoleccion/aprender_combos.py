@@ -14,6 +14,7 @@ Honestidad: son pocas combinadas (decenas) de pocos días y las patas de un mism
 Las reglas con n pequeño solo avisan («en observación»); no excluyen ninguna línea de la lista de líneas.
 """
 import csv, glob, json, os, re, sys, unicodedata
+import lineas_io as LI
 from collections import Counter, defaultdict
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,7 +50,7 @@ def _coin(tt, equipo):
 # ------------------------------------------------------------------------------------------------ lineas.csv
 def cargar_lineas():
     L = defaultdict(list)
-    for r in csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'):
+    for r in csv.DictReader(LI.abrir(), delimiter=';'):
         if not r['jugador']:
             L[r['jornada']].append(r)
     return L

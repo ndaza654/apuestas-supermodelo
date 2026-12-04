@@ -6,6 +6,7 @@ import os, sys, csv, json, glob, re, datetime
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, 'recoleccion'))
 import ficha as FI
+import lineas_io as LI
 import calificar_jugadores as CJ
 import armar_entrada as AE
 
@@ -112,7 +113,7 @@ def fechas_de(jors):
 def construir(jornadas=None):
     """jornadas=None → todo el registro; una lista (p. ej. ['2026-11-13', '2026-11-15']) → «datos cortos» solo de esas jornadas
     (líneas, boletos, sugerencias, documentos y estados de esos días; el resto del repo no entra al HTML)."""
-    filas = rd(os.path.join(RAIZ, 'registro', 'lineas.csv'))
+    filas = list(csv.DictReader(LI.abrir(), delimiter=';'))
     if jornadas:
         filas = [r for r in filas if r['jornada'] in jornadas]
     jors = sorted({r['jornada'] for r in filas})

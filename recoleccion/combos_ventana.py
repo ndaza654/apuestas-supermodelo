@@ -7,6 +7,7 @@ Toma las filas de registro/lineas.csv de esos partidos (p del modelo, «cumple»
 recalcula EV = p × cuota − 1 y aplica las reglas de analisis_jornada.py (p recortada con el «real hasta hoy», protección < 1,50, sencilla 1,50–1,99, sin alertas del modelo).
 Escribe un JSON con las candidatas y las combinadas de 2 patas del mismo partido; las combinadas entre partidos las arma Claude a partir de esa lista (patas de partidos distintos son independientes: cuota = producto)."""
 import csv, json, os, sys
+import lineas_io as LI
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -30,7 +31,7 @@ def cuota_nueva(b, r):
 def main(base, claves, salida=None):
     base = base.rstrip('/'); jor = os.path.basename(base)
     claves = claves.split(',')
-    L = list(csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';'))
+    L = list(csv.DictReader(LI.abrir(), delimiter=';'))
     nombres = {}
     for c in claves:
         m = json.load(open(os.path.join(base, 'betano', c + '.json'), encoding='utf8'))['meta']

@@ -1,5 +1,5 @@
 {
- "lineas": 32243,
+ "lineas": 116396,
  "dias": [
   "2026-11-12-noche",
   "2026-11-13",
@@ -11,37 +11,51 @@
   "2026-11-19",
   "2026-11-20",
   "2026-11-21",
-  "2026-11-21-noche"
+  "2026-11-21-noche",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-26-noche",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-11-29-tarde",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03"
  ],
  "modelos": {
   "solo precio de mercado": {
-   "n": 30783,
-   "logloss": 0.5433,
-   "brier": 0.1836
+   "n": 114834,
+   "logloss": 0.5364,
+   "brier": 0.1806
   },
   "+ cumple X de N + colchón + lado": {
-   "n": 30783,
-   "logloss": 0.5449,
-   "brier": 0.1842
+   "n": 114834,
+   "logloss": 0.5368,
+   "brier": 0.1807
   },
   "+ probabilidad del modelo": {
-   "n": 30783,
-   "logloss": 0.5451,
-   "brier": 0.1843
+   "n": 114834,
+   "logloss": 0.5366,
+   "brier": 0.1807
   }
  },
  "por_lado": {
   "Más": {
-   "n": 16216,
-   "acierto": 0.4658,
-   "roi_plano": -0.089,
-   "ic95": 0.0199
+   "n": 57871,
+   "acierto": 0.4561,
+   "roi_plano": -0.1181,
+   "ic95": 0.0104
   },
   "Menos": {
-   "n": 15238,
-   "acierto": 0.5352,
-   "roi_plano": -0.0866,
-   "ic95": 0.0177
+   "n": 55008,
+   "acierto": 0.5439,
+   "roi_plano": -0.0646,
+   "ic95": 0.0096
   }
  },
  "nota": "regresión logística entrenada con los días anteriores y probada en el día siguiente; los 2 primeros días solo entrenan",

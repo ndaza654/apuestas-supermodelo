@@ -6,6 +6,7 @@ combinadas de cuota >= 3 sin tope de patas. Las combinadas se declaran en <jorna
 Uso: python3 recoleccion/estrategia_usuario.py jornadas/AAAA-MM-DD [HHMM]
 Escribe <jornada>/reanalisis_<HHMM>_estrategia.md (tarjeta en la pestaña «Análisis» del informe) y estrategia.json (para calificar)."""
 import csv, json, os, sys
+import lineas_io as LI
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CMIN, CMAX, MARGEN = 1.40, 2.20, 1.06
@@ -35,7 +36,7 @@ def prob(r):
 
 def main(a):
     base = a[1].rstrip('/'); jor = os.path.basename(base); hhmm = a[2] if len(a) > 2 else '0000'
-    filas = [r for r in csv.DictReader(open(os.path.join(RAIZ, 'registro', 'lineas.csv'), encoding='utf-8-sig'), delimiter=';') if r['jornada'] == jor]
+    filas = [r for r in csv.DictReader(LI.abrir(), delimiter=';') if r['jornada'] == jor]
     S = []
     for r in filas:
         c, col = f(r['cuota']), f(r['colchon'])
