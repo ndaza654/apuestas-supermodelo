@@ -666,3 +666,6 @@ Catálogo y precio real leídos 12:26–12:29 (navegador integrado). Principal: 
 
 ## 3-dic-2026 17:25 · BB Boost Monterrey–Chivas (pedido del usuario)
 Con los 5 agentes por mercado (goles, partido, córners, tarjetas, jugadores). Sin precio real ni onces oficiales (PC desconectado). Principal: remates Chivas Más 10,5 + córners totales Más 10,5 + tarjetas Más 4,5 (producto 5,75, p ≈ 15 %, solo 1 de 3 patas cumple). Alternativa 4 patas con 3 que cumplen (5,96, p ≈ 14 %). Las tres patas que cumplen juntas dan solo 3,7: no llegan a 5,00.
+
+## 3-dic-2026 23:40 · Selección y recolección del 4-dic
+11 partidos elegidos de 17 leídos (303 en Betano; solo 14 de los 45 con ≥ 200 mercados traen goles+córners+tarjetas+remates de equipo). Betano (una lectura ~22:30), Sofascore principal (10/10 + directos), árbitros ValueStats 9 de 11, historial de jugadores en los 11 (Farul–FCSB con datos 36 < 60). Sin previa/tabla/once de Flashscore, sin `guion` y sin noticias web (límite semanal): ranking «reserva» por situación sin leer. `registro/lineas.csv` +12.024 líneas; `sugerencias.py` no corrido.
