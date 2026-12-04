@@ -3,22 +3,46 @@
  "se_juega": "Czech First League, ronda 17: FK Pardubice 11.º (18 pts) recibe a SK Slavia Praha 1.º (40 pts).",
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WLWDL",
-  "necesita_ganar": false,
-  "le_sirve_empate": false
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): DWWWW",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local Šimek S., Bammens S., Patrák V.; visitante Ouanda A., Šturm D., Pitak E., Ogbu I., Chaloupek Š., Provod L., Diakite T.. Sin onces oficiales.",
- "arbitro": "Berka O. (ValueStats): 3.82 amarillas y 0.08 rojas por partido en 131 partidos de carrera."
+ "previa_flashscore": "Sin Preview en Flashscore (ficha con cuotas 1X2: Pardubice 5,10, empate 4,00, Slavia 1,55).",
+ "onces": "Bajas (Flashscore): Pardubice/Slavia sin separar: Bammens, Patrak (cruzado), Chaloupek, Chory (disciplina), Diakité, Kanté, Moses, Nowak (amarillas), Ogbu, Ouanda, Provod (cirugía), Sturm; Simek y Chytil en duda. Sin onces oficiales.",
+ "arbitro": "Berka O. (ValueStats): 3.82 amarillas y 0.08 rojas por partido en 131 partidos de carrera.",
+ "importancia": "normal",
+ "guion": {
+  "resumen": "Slavia líder invicto (12 G, 4 E, 41:10) contra el 11.º con 18 pts; Slavia con la mayor ventaja en remates y córners de la jornada europea. Se espera dominio visitante y victoria o empate visitante; árbitro con pocas tarjetas (3,82).",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "no_pierde",
+    "equipo": "visitante"
+   },
+   {
+    "tipo": "mas_remates",
+    "equipo": "visitante"
+   },
+   {
+    "tipo": "mas_corners",
+    "equipo": "visitante"
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ }
 }

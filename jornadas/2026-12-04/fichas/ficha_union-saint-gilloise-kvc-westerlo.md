@@ -188,7 +188,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 - Árbitro: Lambrechts E.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 301/308 cifras iguales, 4 con diferencia > 1 → 2026-10-18 KFC Nijlen sh[0] Sofascore 23 · Flashscore 13; 2026-10-18 KFC Nijlen sh[1] Sofascore 5 · Flashscore 1; 2026-10-16 Patro Eisden Maasmechelen sh[0] Sofascore 8 · Flashscore 6; 2026-10-16 Patro Eisden Maasmechelen sh[1] Sofascore 12 · Flashscore 9', 'Historial: sin casar con Betano → Kricfalusi O., Biondic M., Tshilanda D., Mbamba L., Min-hyeok Y., Ourega D.']

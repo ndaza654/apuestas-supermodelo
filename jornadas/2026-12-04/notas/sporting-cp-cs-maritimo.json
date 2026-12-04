@@ -4,21 +4,49 @@
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WLWWL",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": false,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): DLLLL",
-  "necesita_ganar": false,
-  "le_sirve_empate": false
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local Ioannidis F.; visitante Guzzo R., Correia R.. Sin onces oficiales.",
- "arbitro": "Branco Godinho L. M. (ValueStats): 5.21 amarillas y 0.09 rojas por partido en 154 partidos de carrera."
+ "previa_flashscore": "Sin Preview en Flashscore.",
+ "onces": "Flashscore lista 5 ausentes sin separar equipo (Ioannidis inactivo, N. Santos rodilla, R. Correia roja, Guzzo roja, S. Pérez inactivo) ; once probable local con Kaique Pereira en el arco (Flashscore). Sin onces oficiales.",
+ "arbitro": "Branco Godinho L. M. (ValueStats): 5.21 amarillas y 0.09 rojas por partido en 154 partidos de carrera.",
+ "importancia": "normal",
+ "guion": {
+  "resumen": "Sporting 3.º (24 pts) contra Marítimo 16.º (8 pts); cuota local 1,14. Se espera dominio local en remates y tiros a puerta, victoria local y un árbitro de 5,21 amarillas por partido contra un visitante de 3,06 tarjetas por partido.",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "gana",
+    "equipo": "local"
+   },
+   {
+    "tipo": "mas_remates",
+    "equipo": "local"
+   },
+   {
+    "tipo": "mas_tiros_arco",
+    "equipo": "local"
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ }
 }

@@ -321,6 +321,6 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 - Árbitro: ; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Contraste con Flashscore (20 partidos comunes): 320/320 cifras iguales, 0 con diferencia > 1', 'Historial: sin casar con Betano → Bakor M., Aljohani Z., Galeno W., Diaby M., Al-Safri A., Almogren A.', 'Alineación probable: sin casar con Betano → Bakor M., Aljohani Z., Galeno W., Al-Safri A.']

@@ -319,6 +319,6 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 - Árbitro: Branco Godinho L. M.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: 2 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)', 'Contraste con Flashscore (19 partidos comunes): 266/268 cifras iguales, 0 con diferencia > 1', 'Historial: sin casar con Betano → Kaique, Justo S., Varela N.', 'Alineación probable: sin casar con Betano → Kaique']

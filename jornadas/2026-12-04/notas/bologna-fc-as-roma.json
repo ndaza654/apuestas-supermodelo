@@ -4,21 +4,48 @@
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WWWDD",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WWWWW",
-  "necesita_ganar": false,
-  "le_sirve_empate": false
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local Holm E., El Azzouzi O., Happonen U.; visitante Rensch D., Pellegrini L.. Sin onces oficiales.",
- "arbitro": "Marcenaro M. (ValueStats): 4.74 amarillas y 0.31 rojas por partido en 87 partidos de carrera."
+ "previa_flashscore": "Previa humana de Flashscore (Peter Stavrinou): Bologna invicto en 6 (14 de sus 19 puntos) recibe a una Roma con 5 victorias seguidas (21 goles a favor, 5 en contra) que puede quedar líder; Roma invicta en sus últimas 9 de visitante. Apuesta de la previa: ambos marcan y más de 2,5 goles.",
+ "onces": "Bajas (Flashscore + Sofascore): Bologna: El Azzouzi, Holm, Happonen; Vitik en duda (tobillo); Roma: Rensch, Pellegrini, Malen duda tras salir contra Monza; Enem (Aquiles) y Vasquez sin equipo asignado. Sin onces oficiales.",
+ "arbitro": "Marcenaro M. (ValueStats): 4.74 amarillas y 0.31 rojas por partido en 87 partidos de carrera.",
+ "importancia": "alta",
+ "guion": {
+  "resumen": "Roma 2.ª (33 pts) con 21 goles en 5 victorias y 9 salidas invicta; Bologna invicto en 6 pero 5 empates en 8 en casa y 5 partidos seguidos en casa con ambos marcando. Se espera intercambio de goles con ventaja visitante en remates.",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "no_pierde",
+    "equipo": "visitante"
+   },
+   {
+    "tipo": "ambos_si"
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5
+   },
+   {
+    "tipo": "mas_remates",
+    "equipo": "visitante"
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ }
 }

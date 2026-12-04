@@ -319,7 +319,7 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Ergun O.; derbi: False; importancia: normal; clima: None
+- Árbitro: Ergun O.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

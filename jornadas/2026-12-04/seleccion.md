@@ -1,9 +1,9 @@
-# Selección viernes 4-dic-2026 (11 de 17 partidos leídos; 303 en Betano, 78 con ≥ 100 mercados, 45 con ≥ 200)
+# Selección viernes 4-dic-2026 (14 de 17 partidos leídos, a pedido del usuario se sumaron Pisa–Sampdoria y la Copa de Bélgica; 303 en Betano, 78 con ≥ 100 mercados, 45 con ≥ 200)
 
 Hecha el 3-dic 22:30–23:40 (Bogotá). Criterios: `entregas/2026-11-25/1240_mantenimiento_estrategias.md` §7 (regularidad 0–4 con `seleccion_puntos.py`, contexto 0–3, liga 0–2; sin punto de precio: una sola lectura de cuotas). Contexto y regularidad pesan igual.
 **Realidad del día:** viernes con buen calendario europeo. De 45 partidos con ≥ 200 mercados, solo **14** traen a la vez goles + córners + tarjetas + remates de equipo en Betano; más Pisa–Sampdoria y la Copa de Bélgica (Brugge, Union), que traen tarjetas pero no remates de equipo.
-**Contexto leído (límite):** tabla, forma de los últimos 5, ausentes (sin motivo) y árbitro con Sofascore y ValueStats. **No se leyó la previa de Flashscore ni noticias de onces** (se agotó el límite semanal de búsqueda web el 3-dic 23:20): el contexto está sin la parte de «qué dice la previa» y sin `guion` (plantilla pendiente: los partidos siguen como «reserva» hasta escribirlo).
-**Hora:** madrugada/mañana: Al-Ahli–Faisaly 10:15, Pardubice–Slavia 11:00 · tarde: Galatasaray 12:00, Al-Nassr–Qadsiah 12:30, Farul–FCSB 13:00, Bayern–Paderborn 14:30, Bologna–Roma 14:45, Toulouse–PSG 14:45, Alavés–Espanyol 15:00, Sheffield United–West Ham 15:00, Sporting–Marítimo 15:15.
+**Contexto leído (actualizado 3-dic 23:40–00:20):** tabla, forma, ausentes y árbitro con Sofascore y ValueStats + **previa, once probable y bajas de Flashscore en los 14** (Preview humana con apuesta en Bayern, Toulouse–PSG, Bologna–Roma y Alavés; previa de IA sin apuesta en Sheffield, Galatasaray, Nassr y Ahli; sin Preview en Sporting, Farul, Pardubice, Pisa, Brugge y Union) y un `guion` comprobable en cada `notas/<clave>.json`. Sin noticias de pronósticos (el límite semanal de búsqueda web se agotó) y sin onces oficiales.
+**Hora:** mañana: Al-Ahli–Faisaly 10:15, Pardubice–Slavia 11:00 · mediodía/tarde: Galatasaray 12:00, Al-Nassr–Qadsiah 12:30, Farul–FCSB 13:00, Bayern–Paderborn 14:30, Pisa–Sampdoria 14:30, Brugge–Beveren 14:30, Bologna–Roma 14:45, Toulouse–PSG 14:45, Alavés–Espanyol 15:00, Sheffield United–West Ham 15:00, Union SG–Westerlo 15:00, Sporting–Marítimo 15:15.
 
 | # | Hora | Liga | Partido | Total | Reg | Ctx | Liga | Nota |
 |---|---|---|---|---|---|---|---|---|
@@ -18,7 +18,12 @@ Hecha el 3-dic 22:30–23:40 (Bogotá). Criterios: `entregas/2026-11-25/1240_man
 | 9 | 10:15 | Arabia Saudita Professional League | al-ahli-sfc-al-faisaly | 3 | 1 | 2 | 0 | Ahli 4.º (27 pts) contra Faisaly 14.º (11 pts); sin ausentes reportados |
 | 10 | 15:00 | España LaLiga | deportivo-alaves-rcd-espanyol | 2 | 0 | 2 | 0 | 9.º contra 11.º; Alavés con 5 ausentes; Hernández 5,17 am/pj |
 | 11 | 11:00 | República Checa 1. liga | fk-pardubice-sk-slavia-praha | 1 | 0 | 1 | 0 | Slavia líder (40 pts, 41:10) visita al 11.º; Berka 3,82 am/pj; ausentes en los dos |
+| 12 | 14:30 | Italia Serie B | ac-pisa-1909-uc-sampdoria | — | — | — | — | Añadido a pedido: Pisa 7.º (20 pts) recibe a Sampdoria 13.º (17 pts, 4 victorias seguidas); 1,80 local; Rapuano 4,8 am/pj; Betano sin remates de equipo |
+| 13 | 14:30 | Bélgica Copa (octavos) | club-brugge-kv-kv-rs-waasland-beveren | — | — | — | — | Añadido a pedido: Brugge 1,22; partido único (90 min); sin once; Bourdeaud'hui 3,84 am/pj; solo goles, córners, tarjetas y tiros |
+| 14 | 15:00 | Bélgica Copa (octavos) | union-saint-gilloise-kvc-westerlo | — | — | — | — | Añadido a pedido: Union 1,21, 4 victorias y 1 empate en los últimos 5; Westerlo perdió 4 de 5; Lambrechts 4,06 am/pj; sin once |
 
-**Reserva / no entran (6):** Neom–Kholood 07:40 y Khaleej–Ittihad 07:55 (muy temprano, regularidad 0), Telstar–Groningen (árbitro 2,79 am/pj, regularidad 0), Pisa–Sampdoria (Serie B, sin remates de equipo), Club Brugge–Beveren y Union SG–Westerlo (Copa de Bélgica: sin remates ni jugador de estadística; solo goles/córners/tarjetas). Sus cuotas leídas están en `betano_no_seleccionados/` por si el usuario las pide.
+**Añadidos a pedido (3):** Pisa–Sampdoria (Serie B; Betano no ofrece remates de equipo; árbitro Rapuano 4,8 am/pj), Club Brugge–Beveren y Union SG–Westerlo (Copa de Bélgica, octavos de partido único; solo goles, córners, tarjetas y tiros; liquidan a 90 min; sin once ni rotación leídos).
+**Fuera (3):** Neom–Kholood 07:40 y Khaleej–Ittihad 07:55 (muy temprano, regularidad 0) y Telstar–Groningen (árbitro 2,79 am/pj, regularidad 0); sus cuotas están en `betano_no_seleccionados/`, fichas en `no_seleccionados/`.
+**«Reserva» en `ranking.md`** (Alavés, Farul, Sheffield, Pisa) significa solo «sin banderas de situación que sumen o resten» (nadie necesita ganar, nada decisivo leído); no es «partido flojo».
 
-**Historial por jugador (regla del 14-nov):** Sofascore (fuente principal) trajo 30–37 jugadores con ≥ 5 apariciones por partido en los 11 seleccionados (`jugadores_sofascore/`). Falta contrastar con Flashscore y los onces oficiales (≈ 1 h antes).
+**Historial por jugador (regla del 14-nov):** Sofascore (fuente principal) trajo 30–37 jugadores con ≥ 5 apariciones por partido en los 14 (Brugge y Union sin mercado de jugador de estadística) (`jugadores_sofascore/`). Falta contrastar con Flashscore y los onces oficiales (≈ 1 h antes).

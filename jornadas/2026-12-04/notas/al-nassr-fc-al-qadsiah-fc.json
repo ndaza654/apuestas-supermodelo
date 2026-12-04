@@ -4,20 +4,44 @@
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WWWLW",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WWLWW",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local ninguna reportada; visitante ninguna reportada. Sin onces oficiales."
+ "previa_flashscore": "Previa generada con IA de Flashscore (sin apuesta recomendada): 2.º (Qadsiah, 34:12) contra 3.º (Nassr, 30:14), 31 puntos cada uno; Qadsiah ganó los últimos 5 duelos; Nassr es el que más córners saca de la liga (7,5 por partido); Ronaldo 8 goles (4 en 2 de sus últimos 3 partidos), Reijnders 8 goles. Over 2,5 al 67 %, ambos marcan 68 %, goles implícitos 3,5.",
+ "onces": "Flashscore no trae once ni bajas de este partido. Samu Costa (Nassr) con 4 amarillas en 9 partidos. Sin árbitro anunciado.",
+ "importancia": "alta",
+ "guion": {
+  "resumen": "Choque directo por el liderato (2.º y 3.º con 31 pts): ataques fuertes (Ronaldo, Reijnders), defensas que bajan el rendimiento, goles de ambos lados y muchos córners del Nassr. Sin árbitro ni once leídos: guion de goles y córners, sin apostar por ganador.",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "ambos_si"
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5
+   },
+   {
+    "tipo": "corners_mas",
+    "linea": 9.5
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ },
+ "arbitro": "Sin árbitro anunciado en Flashscore ni ValueStats (leído 3-dic ~23:40)."
 }

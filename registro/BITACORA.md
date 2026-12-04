@@ -669,3 +669,6 @@ Con los 5 agentes por mercado (goles, partido, córners, tarjetas, jugadores). S
 
 ## 3-dic-2026 23:40 · Selección y recolección del 4-dic
 11 partidos elegidos de 17 leídos (303 en Betano; solo 14 de los 45 con ≥ 200 mercados traen goles+córners+tarjetas+remates de equipo). Betano (una lectura ~22:30), Sofascore principal (10/10 + directos), árbitros ValueStats 9 de 11, historial de jugadores en los 11 (Farul–FCSB con datos 36 < 60). Sin previa/tabla/once de Flashscore, sin `guion` y sin noticias web (límite semanal): ranking «reserva» por situación sin leer. `registro/lineas.csv` +12.024 líneas; `sugerencias.py` no corrido.
+
+## 4-dic-2026 00:25 · Recolección completa del 4-dic (14 partidos)
+A pedido del usuario se sumaron Pisa–Sampdoria y la Copa de Bélgica (Brugge–Beveren, Union–Westerlo) y se completó lo que faltaba: Flashscore de los 14 (previa, once probable, bajas con motivo; previas humanas con apuesta en Bayern, Toulouse–PSG, Bologna–Roma y Alavés → `previas_flashscore/`), `guion` comprobable en las 14 `notas/`, `enfoque.md`, informe interactivo verificado en el navegador (sin errores), `registro/lineas.csv` con 12.889 líneas de los 14. Pendiente: árbitro de Nassr–Qadsiah y Ahli–Faisaly, onces oficiales, noticias de pronósticos (límite web), relectura de cuotas.

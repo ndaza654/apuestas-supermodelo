@@ -363,9 +363,9 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Marcenaro M.; derbi: False; importancia: normal; clima: None
+- Árbitro: Marcenaro M.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Contraste con Flashscore (20 partidos comunes): 317/318 cifras iguales, 0 con diferencia > 1', 'Historial: sin casar con Betano → Miranda J., El Azzouzi O., Enem J., De Silvestri L., Holm E., Hermoso M., Wesley, Vásquez D., Rensch D., Pellegrini L., Di Nunzio A.', 'Alineación probable: sin casar con Betano → Miranda J., Hermoso M., Wesley']

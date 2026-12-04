@@ -4,21 +4,49 @@
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WDWDD",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": false,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WDDLW",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local Kimmich J., Kane H., Saibari I., Musiala J., Urbig J., Laimer K., Neuer M., Upamecano D.; visitante Ulrich L.. Sin onces oficiales.",
- "arbitro": "Dingert C. (ValueStats): 4.46 amarillas y 0.09 rojas por partido en 93 partidos de carrera."
+ "previa_flashscore": "Previa humana de Flashscore (Ben Olawumi): Bayern llega sin ganar en 2 ligas y con lista larga de bajas; 21 partidos invicto en casa; Paderborn sin ganar de visitante (D3, L2), 6 puntos por encima del repechaje. Apuesta de la previa: Bayern gana y ambos marcan.",
+ "onces": "Bajas (Flashscore, con motivo): Bayern: Davies (isquios), Gnabry (muscular), Kane (tobillo), Kimmich (roja), Laimer (tobillo), Musiala (muscular), Neuer (pie), Urbig (cabeza); Saibari (tobillo) y Gayret (rodilla) también figuran en la lista. Once probable local con Ulreich en el arco, Upamecano, Olise, Diaz; visitante Scheller, Hansen. Sin onces oficiales.",
+ "arbitro": "Dingert C. (ValueStats): 4.46 amarillas y 0.09 rojas por partido en 93 partidos de carrera.",
+ "importancia": "alta",
+ "guion": {
+  "resumen": "Bayern local, 82 % favorito, sin Kane, Musiala, Kimmich ni Neuer pero con 21 partidos invicto en casa y 5+ goles en cada victoria local del año; Paderborn viene de 8-1 al Schalke y no ha ganado fuera. Se espera dominio local, goles de ambos lados (6 de los últimos 7 de Bayern) y pocas tarjetas visitantes.",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "gana",
+    "equipo": "local"
+   },
+   {
+    "tipo": "mas_remates",
+    "equipo": "local"
+   },
+   {
+    "tipo": "mas_tiros_arco",
+    "equipo": "local"
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ }
 }

@@ -192,7 +192,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 - Árbitro: Bourdeaud'hui S.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 301/308 cifras iguales, 3 con diferencia > 1 → 2026-10-17 KSC Lokeren sh[0] Sofascore 26 · Flashscore 20; 2026-10-17 KSC Lokeren sh[1] Sofascore 10 · Flashscore 7; 2026-10-16 RSC Habay sh[0] Sofascore 25 · Flashscore 22', 'Historial: sin casar con Betano → Kaboré M., Tshiolola J.']

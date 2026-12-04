@@ -5,34 +5,11 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners Más 7.0",
-   "partidos": "FK Pardubice - SK Slavia Praha",
-   "cuota": 1.21,
-   "p": 0.8414,
-   "p_modelo": 0.8414,
-   "patas": [
-    {
-     "partido": "FK Pardubice - SK Slavia Praha",
-     "texto": "Córners Más 7.0",
-     "cuota": 1.21,
-     "clave": [
-      "FK Pardubice - SK Slavia Praha",
-      "corners",
-      "total",
-      "7.0",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Córners Más 6.0",
    "partidos": "Toulouse FC - Paris Saint-Germain",
    "cuota": 1.22,
-   "p": 0.8379,
-   "p_modelo": 0.8379,
+   "p": 0.8441,
+   "p_modelo": 0.8441,
    "patas": [
     {
      "partido": "Toulouse FC - Paris Saint-Germain",
@@ -51,20 +28,43 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tarjetas Menos 4.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.2,
-   "p": 0.8232,
-   "p_modelo": 0.8232,
+   "nombre": "Córners Más 7.0",
+   "partidos": "FK Pardubice - SK Slavia Praha",
+   "cuota": 1.21,
+   "p": 0.8388,
+   "p_modelo": 0.8388,
    "patas": [
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tarjetas Menos 4.5",
+     "partido": "FK Pardubice - SK Slavia Praha",
+     "texto": "Córners Más 7.0",
+     "cuota": 1.21,
+     "clave": [
+      "FK Pardubice - SK Slavia Praha",
+      "corners",
+      "total",
+      "7.0",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Goles local Menos 4.5",
+   "partidos": "Club Brugge KV - KV RS Waasland Beveren",
+   "cuota": 1.2,
+   "p": 0.8199,
+   "p_modelo": 0.8199,
+   "patas": [
+    {
+     "partido": "Club Brugge KV - KV RS Waasland Beveren",
+     "texto": "Goles local Menos 4.5",
      "cuota": 1.2,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "tarjetas",
-      "total",
+      "Club Brugge KV - KV RS Waasland Beveren",
+      "goles",
+      "local",
       "4.5",
       "Menos"
      ]
@@ -77,8 +77,8 @@
    "nombre": "Goles Menos 4.5",
    "partidos": "FK Pardubice - SK Slavia Praha",
    "cuota": 1.2,
-   "p": 0.8181,
-   "p_modelo": 0.8181,
+   "p": 0.8193,
+   "p_modelo": 0.8193,
    "patas": [
     {
      "partido": "FK Pardubice - SK Slavia Praha",
@@ -87,6 +87,29 @@
      "clave": [
       "FK Pardubice - SK Slavia Praha",
       "goles",
+      "total",
+      "4.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tarjetas Menos 4.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.2,
+   "p": 0.8086,
+   "p_modelo": 0.8086,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tarjetas Menos 4.5",
+     "cuota": 1.2,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "tarjetas",
       "total",
       "4.5",
       "Menos"
@@ -143,68 +166,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Goles Más 1.5",
-   "partidos": "FK Pardubice - SK Slavia Praha",
+   "nombre": "Córners visitante Más 2.5",
+   "partidos": "AC Pisa 1909 - UC Sampdoria",
    "cuota": 1.23,
-   "p": 0.7968,
-   "p_modelo": 0.8011,
+   "p": 0.7962,
+   "p_modelo": 0.7962,
    "patas": [
     {
-     "partido": "FK Pardubice - SK Slavia Praha",
-     "texto": "Goles Más 1.5",
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Córners visitante Más 2.5",
      "cuota": 1.23,
      "clave": [
-      "FK Pardubice - SK Slavia Praha",
-      "goles",
-      "total",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tarjetas visitante Menos 2.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.2,
-   "p": 0.7956,
-   "p_modelo": 0.7956,
-   "patas": [
-    {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Tarjetas visitante Menos 2.5",
-     "cuota": 1.2,
-     "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "tarjetas",
+      "AC Pisa 1909 - UC Sampdoria",
+      "corners",
       "visitante",
       "2.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners Menos 11.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.2,
-   "p": 0.7927,
-   "p_modelo": 0.8022,
-   "patas": [
-    {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Córners Menos 11.5",
-     "cuota": 1.2,
-     "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "corners",
-      "total",
-      "11.5",
-      "Menos"
+      "Más"
      ]
     }
    ]
@@ -215,8 +192,8 @@
    "nombre": "Remates Más 21.5",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.2,
-   "p": 0.7916,
-   "p_modelo": 0.7916,
+   "p": 0.7941,
+   "p_modelo": 0.7941,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -236,17 +213,17 @@
    "tipo": "sencilla",
    "etiqueta": "protección",
    "nombre": "Goles Más 1.5",
-   "partidos": "Bologna FC - AS Roma",
+   "partidos": "FK Pardubice - SK Slavia Praha",
    "cuota": 1.23,
-   "p": 0.787,
-   "p_modelo": 0.7913,
+   "p": 0.7935,
+   "p_modelo": 0.7978,
    "patas": [
     {
-     "partido": "Bologna FC - AS Roma",
+     "partido": "FK Pardubice - SK Slavia Praha",
      "texto": "Goles Más 1.5",
      "cuota": 1.23,
      "clave": [
-      "Bologna FC - AS Roma",
+      "FK Pardubice - SK Slavia Praha",
       "goles",
       "total",
       "1.5",
@@ -258,11 +235,34 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates local Más 7.5",
+   "partidos": "Toulouse FC - Paris Saint-Germain",
+   "cuota": 1.21,
+   "p": 0.7894,
+   "p_modelo": 0.7894,
+   "patas": [
+    {
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Remates local Más 7.5",
+     "cuota": 1.21,
+     "clave": [
+      "Toulouse FC - Paris Saint-Germain",
+      "remates",
+      "local",
+      "7.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tiros al arco Más 7.5",
    "partidos": "Toulouse FC - Paris Saint-Germain",
    "cuota": 1.23,
-   "p": 0.7867,
-   "p_modelo": 0.7867,
+   "p": 0.7887,
+   "p_modelo": 0.7887,
    "patas": [
     {
      "partido": "Toulouse FC - Paris Saint-Germain",
@@ -281,21 +281,113 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tiros al arco Menos 12.5",
-   "partidos": "Al-Ahli SFC - Al Faisaly",
-   "cuota": 1.23,
-   "p": 0.7846,
-   "p_modelo": 0.7897,
+   "nombre": "Resultado: gana alguno (sin empate)",
+   "partidos": "FK Pardubice - SK Slavia Praha",
+   "cuota": 1.22,
+   "p": 0.7881,
+   "p_modelo": 0.7881,
    "patas": [
     {
-     "partido": "Al-Ahli SFC - Al Faisaly",
-     "texto": "Tiros al arco Menos 12.5",
-     "cuota": 1.23,
+     "partido": "FK Pardubice - SK Slavia Praha",
+     "texto": "Resultado: gana alguno (sin empate)",
+     "cuota": 1.22,
      "clave": [
-      "Al-Ahli SFC - Al Faisaly",
+      "FK Pardubice - SK Slavia Praha",
+      "resultado",
+      "total",
+      "",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates local Más 9.5",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.21,
+   "p": 0.7877,
+   "p_modelo": 0.7877,
+   "patas": [
+    {
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Remates local Más 9.5",
+     "cuota": 1.21,
+     "clave": [
+      "Bologna FC - AS Roma",
+      "remates",
+      "local",
+      "9.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco visitante Más 1.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.22,
+   "p": 0.787,
+   "p_modelo": 0.787,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tiros al arco visitante Más 1.5",
+     "cuota": 1.22,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "al_arco",
+      "visitante",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Menos 11.5",
+   "partidos": "Toulouse FC - Paris Saint-Germain",
+   "cuota": 1.2,
+   "p": 0.7866,
+   "p_modelo": 0.796,
+   "patas": [
+    {
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Córners Menos 11.5",
+     "cuota": 1.2,
+     "clave": [
+      "Toulouse FC - Paris Saint-Germain",
+      "corners",
+      "total",
+      "11.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco Menos 13.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.22,
+   "p": 0.7858,
+   "p_modelo": 0.7909,
+   "patas": [
+    {
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Tiros al arco Menos 13.5",
+     "cuota": 1.22,
+     "clave": [
+      "Galatasaray SK - Caykur Rizespor",
       "al_arco",
       "total",
-      "12.5",
+      "13.5",
       "Menos"
      ]
     }
@@ -307,8 +399,8 @@
    "nombre": "Tiros al arco local Menos 9.5",
    "partidos": "Galatasaray SK - Caykur Rizespor",
    "cuota": 1.21,
-   "p": 0.784,
-   "p_modelo": 0.7891,
+   "p": 0.7857,
+   "p_modelo": 0.7908,
    "patas": [
     {
      "partido": "Galatasaray SK - Caykur Rizespor",
@@ -327,21 +419,90 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates local Más 7.5",
+   "nombre": "Tiros al arco Menos 12.5",
+   "partidos": "Al-Ahli SFC - Al Faisaly",
+   "cuota": 1.23,
+   "p": 0.7851,
+   "p_modelo": 0.7902,
+   "patas": [
+    {
+     "partido": "Al-Ahli SFC - Al Faisaly",
+     "texto": "Tiros al arco Menos 12.5",
+     "cuota": 1.23,
+     "clave": [
+      "Al-Ahli SFC - Al Faisaly",
+      "al_arco",
+      "total",
+      "12.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Goles Menos 5.5",
+   "partidos": "Club Brugge KV - KV RS Waasland Beveren",
+   "cuota": 1.24,
+   "p": 0.7837,
+   "p_modelo": 0.7837,
+   "patas": [
+    {
+     "partido": "Club Brugge KV - KV RS Waasland Beveren",
+     "texto": "Goles Menos 5.5",
+     "cuota": 1.24,
+     "clave": [
+      "Club Brugge KV - KV RS Waasland Beveren",
+      "goles",
+      "total",
+      "5.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tarjetas visitante Menos 2.5",
    "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.21,
-   "p": 0.7796,
-   "p_modelo": 0.7796,
+   "cuota": 1.2,
+   "p": 0.782,
+   "p_modelo": 0.782,
    "patas": [
     {
      "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Remates local Más 7.5",
-     "cuota": 1.21,
+     "texto": "Tarjetas visitante Menos 2.5",
+     "cuota": 1.2,
      "clave": [
       "Toulouse FC - Paris Saint-Germain",
-      "remates",
+      "tarjetas",
+      "visitante",
+      "2.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners local Más 2.5",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.23,
+   "p": 0.7799,
+   "p_modelo": 0.7799,
+   "patas": [
+    {
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Córners local Más 2.5",
+     "cuota": 1.23,
+     "clave": [
+      "Bologna FC - AS Roma",
+      "corners",
       "local",
-      "7.5",
+      "2.5",
       "Más"
      ]
     }
@@ -373,11 +534,57 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Tiros al arco Menos 14.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.22,
+   "p": 0.7762,
+   "p_modelo": 0.7813,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tiros al arco Menos 14.5",
+     "cuota": 1.22,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "al_arco",
+      "total",
+      "14.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners visitante Menos 7.5",
+   "partidos": "Toulouse FC - Paris Saint-Germain",
+   "cuota": 1.22,
+   "p": 0.7755,
+   "p_modelo": 0.7848,
+   "patas": [
+    {
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Córners visitante Menos 7.5",
+     "cuota": 1.22,
+     "clave": [
+      "Toulouse FC - Paris Saint-Germain",
+      "corners",
+      "visitante",
+      "7.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tiros al arco Menos 12.5",
    "partidos": "Sporting CP - CS Marítimo",
    "cuota": 1.23,
-   "p": 0.7785,
-   "p_modelo": 0.7836,
+   "p": 0.7754,
+   "p_modelo": 0.7805,
    "patas": [
     {
      "partido": "Sporting CP - CS Marítimo",
@@ -396,113 +603,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tiros al arco Menos 13.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.22,
-   "p": 0.7776,
-   "p_modelo": 0.7827,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Tiros al arco Menos 13.5",
-     "cuota": 1.22,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "al_arco",
-      "total",
-      "13.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco visitante Más 1.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.22,
-   "p": 0.7772,
-   "p_modelo": 0.7772,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tiros al arco visitante Más 1.5",
-     "cuota": 1.22,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "al_arco",
-      "visitante",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Resultado: gana alguno (sin empate)",
-   "partidos": "FK Pardubice - SK Slavia Praha",
-   "cuota": 1.22,
-   "p": 0.777,
-   "p_modelo": 0.777,
-   "patas": [
-    {
-     "partido": "FK Pardubice - SK Slavia Praha",
-     "texto": "Resultado: gana alguno (sin empate)",
-     "cuota": 1.22,
-     "clave": [
-      "FK Pardubice - SK Slavia Praha",
-      "resultado",
-      "total",
-      "",
-      "12"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates local Más 9.5",
-   "partidos": "Bologna FC - AS Roma",
-   "cuota": 1.21,
-   "p": 0.7767,
-   "p_modelo": 0.7767,
-   "patas": [
-    {
-     "partido": "Bologna FC - AS Roma",
-     "texto": "Remates local Más 9.5",
-     "cuota": 1.21,
-     "clave": [
-      "Bologna FC - AS Roma",
-      "remates",
-      "local",
-      "9.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners local Más 2.5",
+   "nombre": "Goles Más 1.5",
    "partidos": "Bologna FC - AS Roma",
    "cuota": 1.23,
-   "p": 0.7744,
-   "p_modelo": 0.7744,
+   "p": 0.7749,
+   "p_modelo": 0.7791,
    "patas": [
     {
      "partido": "Bologna FC - AS Roma",
-     "texto": "Córners local Más 2.5",
+     "texto": "Goles Más 1.5",
      "cuota": 1.23,
      "clave": [
       "Bologna FC - AS Roma",
-      "corners",
-      "local",
-      "2.5",
+      "goles",
+      "total",
+      "1.5",
       "Más"
      ]
     }
@@ -534,52 +649,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners visitante Menos 7.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.22,
-   "p": 0.7701,
-   "p_modelo": 0.7793,
-   "patas": [
-    {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Córners visitante Menos 7.5",
-     "cuota": 1.22,
-     "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "corners",
-      "visitante",
-      "7.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Fueras de juego Menos 4.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.24,
-   "p": 0.77,
-   "p_modelo": 0.77,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Fueras de juego Menos 4.5",
-     "cuota": 1.24,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "fueras",
-      "total",
-      "4.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tarjetas visitante Menos 4.5",
    "partidos": "Deportivo Alavés - RCD Espanyol",
    "cuota": 1.24,
@@ -603,21 +672,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners Menos 11.5",
-   "partidos": "Sporting CP - CS Marítimo",
-   "cuota": 1.23,
-   "p": 0.7693,
-   "p_modelo": 0.7785,
+   "nombre": "Goles local Menos 2.5",
+   "partidos": "AC Pisa 1909 - UC Sampdoria",
+   "cuota": 1.25,
+   "p": 0.769,
+   "p_modelo": 0.769,
    "patas": [
     {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Córners Menos 11.5",
-     "cuota": 1.23,
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Goles local Menos 2.5",
+     "cuota": 1.25,
      "clave": [
-      "Sporting CP - CS Marítimo",
-      "corners",
-      "total",
-      "11.5",
+      "AC Pisa 1909 - UC Sampdoria",
+      "goles",
+      "local",
+      "2.5",
       "Menos"
      ]
     }
@@ -626,21 +695,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tarjetas visitante Menos 2.5",
+   "nombre": "Goles local Menos 4.5",
    "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.28,
-   "p": 0.7689,
-   "p_modelo": 0.7689,
+   "cuota": 1.31,
+   "p": 0.7685,
+   "p_modelo": 0.7685,
    "patas": [
     {
      "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tarjetas visitante Menos 2.5",
-     "cuota": 1.28,
+     "texto": "Goles local Menos 4.5",
+     "cuota": 1.31,
      "clave": [
       "FC Bayern Munchen - SC Paderborn 07",
-      "tarjetas",
-      "visitante",
-      "2.5",
+      "goles",
+      "local",
+      "4.5",
       "Menos"
      ]
     }
@@ -675,8 +744,8 @@
    "nombre": "Tiros al arco visitante Más 1.5",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.24,
-   "p": 0.7676,
-   "p_modelo": 0.7676,
+   "p": 0.7673,
+   "p_modelo": 0.7673,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -695,11 +764,34 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Resultado: gana alguno (sin empate)",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.25,
+   "p": 0.767,
+   "p_modelo": 0.767,
+   "patas": [
+    {
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Resultado: gana alguno (sin empate)",
+     "cuota": 1.25,
+     "clave": [
+      "Bologna FC - AS Roma",
+      "resultado",
+      "total",
+      "",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Córners Más 8.0",
    "partidos": "Al-Nassr FC - Al-Qadsiah FC",
    "cuota": 1.35,
-   "p": 0.7667,
-   "p_modelo": 0.7667,
+   "p": 0.7662,
+   "p_modelo": 0.7662,
    "patas": [
     {
      "partido": "Al-Nassr FC - Al-Qadsiah FC",
@@ -718,11 +810,57 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Goles local Más 1.5",
+   "partidos": "Al-Ahli SFC - Al Faisaly",
+   "cuota": 1.28,
+   "p": 0.7661,
+   "p_modelo": 0.7703,
+   "patas": [
+    {
+     "partido": "Al-Ahli SFC - Al Faisaly",
+     "texto": "Goles local Más 1.5",
+     "cuota": 1.28,
+     "clave": [
+      "Al-Ahli SFC - Al Faisaly",
+      "goles",
+      "local",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Menos 11.5",
+   "partidos": "Sporting CP - CS Marítimo",
+   "cuota": 1.23,
+   "p": 0.7658,
+   "p_modelo": 0.7749,
+   "patas": [
+    {
+     "partido": "Sporting CP - CS Marítimo",
+     "texto": "Córners Menos 11.5",
+     "cuota": 1.23,
+     "clave": [
+      "Sporting CP - CS Marítimo",
+      "corners",
+      "total",
+      "11.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tiros al arco Más 6.5",
    "partidos": "FK Pardubice - SK Slavia Praha",
    "cuota": 1.26,
-   "p": 0.7658,
-   "p_modelo": 0.7658,
+   "p": 0.7656,
+   "p_modelo": 0.7656,
    "patas": [
     {
      "partido": "FK Pardubice - SK Slavia Praha",
@@ -744,8 +882,8 @@
    "nombre": "Remates visitante Más 5.5",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.24,
-   "p": 0.7634,
-   "p_modelo": 0.7634,
+   "p": 0.7645,
+   "p_modelo": 0.7645,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -764,34 +902,11 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Goles local Más 1.5",
-   "partidos": "Al-Ahli SFC - Al Faisaly",
-   "cuota": 1.28,
-   "p": 0.7634,
-   "p_modelo": 0.7675,
-   "patas": [
-    {
-     "partido": "Al-Ahli SFC - Al Faisaly",
-     "texto": "Goles local Más 1.5",
-     "cuota": 1.28,
-     "clave": [
-      "Al-Ahli SFC - Al Faisaly",
-      "goles",
-      "local",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tiros al arco local Menos 9.5",
    "partidos": "Sporting CP - CS Marítimo",
    "cuota": 1.25,
-   "p": 0.7622,
-   "p_modelo": 0.7672,
+   "p": 0.7619,
+   "p_modelo": 0.7669,
    "patas": [
     {
      "partido": "Sporting CP - CS Marítimo",
@@ -803,52 +918,6 @@
       "local",
       "9.5",
       "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates local Menos 15.5",
-   "partidos": "Bologna FC - AS Roma",
-   "cuota": 1.21,
-   "p": 0.7619,
-   "p_modelo": 0.7849,
-   "patas": [
-    {
-     "partido": "Bologna FC - AS Roma",
-     "texto": "Remates local Menos 15.5",
-     "cuota": 1.21,
-     "clave": [
-      "Bologna FC - AS Roma",
-      "remates",
-      "local",
-      "15.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates Más 23.5",
-   "partidos": "FK Pardubice - SK Slavia Praha",
-   "cuota": 1.25,
-   "p": 0.7608,
-   "p_modelo": 0.7608,
-   "patas": [
-    {
-     "partido": "FK Pardubice - SK Slavia Praha",
-     "texto": "Remates Más 23.5",
-     "cuota": 1.25,
-     "clave": [
-      "FK Pardubice - SK Slavia Praha",
-      "remates",
-      "total",
-      "23.5",
-      "Más"
      ]
     }
    ]
@@ -902,29 +971,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Resultado: gana alguno (sin empate)",
-   "partidos": "Bologna FC - AS Roma",
-   "cuota": 1.25,
-   "p": 0.759,
-   "p_modelo": 0.759,
-   "patas": [
-    {
-     "partido": "Bologna FC - AS Roma",
-     "texto": "Resultado: gana alguno (sin empate)",
-     "cuota": 1.25,
-     "clave": [
-      "Bologna FC - AS Roma",
-      "resultado",
-      "total",
-      "",
-      "12"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tiros al arco visitante Más 3.5",
    "partidos": "Farul Constanta - FCSB",
    "cuota": 1.26,
@@ -948,18 +994,87 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates Más 23.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.26,
+   "nombre": "Fueras de juego Menos 4.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.24,
+   "p": 0.7579,
+   "p_modelo": 0.7579,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Fueras de juego Menos 4.5",
+     "cuota": 1.24,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "fueras",
+      "total",
+      "4.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Menos 12.5",
+   "partidos": "Union Saint-Gilloise - KVC Westerlo",
+   "cuota": 1.25,
+   "p": 0.7569,
+   "p_modelo": 0.7659,
+   "patas": [
+    {
+     "partido": "Union Saint-Gilloise - KVC Westerlo",
+     "texto": "Córners Menos 12.5",
+     "cuota": 1.25,
+     "clave": [
+      "Union Saint-Gilloise - KVC Westerlo",
+      "corners",
+      "total",
+      "12.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tarjetas Más 1.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.29,
    "p": 0.7566,
    "p_modelo": 0.7566,
    "patas": [
     {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Remates Más 23.5",
-     "cuota": 1.26,
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tarjetas Más 1.5",
+     "cuota": 1.29,
      "clave": [
-      "Toulouse FC - Paris Saint-Germain",
+      "FC Bayern Munchen - SC Paderborn 07",
+      "tarjetas",
+      "total",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates Más 23.5",
+   "partidos": "FK Pardubice - SK Slavia Praha",
+   "cuota": 1.25,
+   "p": 0.7565,
+   "p_modelo": 0.7565,
+   "patas": [
+    {
+     "partido": "FK Pardubice - SK Slavia Praha",
+     "texto": "Remates Más 23.5",
+     "cuota": 1.25,
+     "clave": [
+      "FK Pardubice - SK Slavia Praha",
       "remates",
       "total",
       "23.5",
@@ -971,22 +1086,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates visitante Menos 20.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.22,
-   "p": 0.755,
-   "p_modelo": 0.7778,
+   "nombre": "Tiros al arco Más 8.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.29,
+   "p": 0.7532,
+   "p_modelo": 0.7532,
    "patas": [
     {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Remates visitante Menos 20.5",
-     "cuota": 1.22,
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Tiros al arco Más 8.5",
+     "cuota": 1.29,
      "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "remates",
-      "visitante",
-      "20.5",
-      "Menos"
+      "Galatasaray SK - Caykur Rizespor",
+      "al_arco",
+      "total",
+      "8.5",
+      "Más"
      ]
     }
    ]
@@ -994,22 +1109,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Resultado: gana alguno (sin empate)",
-   "partidos": "Al-Nassr FC - Al-Qadsiah FC",
-   "cuota": 1.26,
-   "p": 0.7538,
-   "p_modelo": 0.7538,
+   "nombre": "Tarjetas visitante Menos 2.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.28,
+   "p": 0.7531,
+   "p_modelo": 0.7531,
    "patas": [
     {
-     "partido": "Al-Nassr FC - Al-Qadsiah FC",
-     "texto": "Resultado: gana alguno (sin empate)",
-     "cuota": 1.26,
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tarjetas visitante Menos 2.5",
+     "cuota": 1.28,
      "clave": [
-      "Al-Nassr FC - Al-Qadsiah FC",
-      "resultado",
-      "total",
-      "",
-      "12"
+      "FC Bayern Munchen - SC Paderborn 07",
+      "tarjetas",
+      "visitante",
+      "2.5",
+      "Menos"
      ]
     }
    ]
@@ -1040,11 +1155,57 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates local Menos 15.5",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.21,
+   "p": 0.7527,
+   "p_modelo": 0.7754,
+   "patas": [
+    {
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Remates local Menos 15.5",
+     "cuota": 1.21,
+     "clave": [
+      "Bologna FC - AS Roma",
+      "remates",
+      "local",
+      "15.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Goles local Menos 3.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.32,
+   "p": 0.752,
+   "p_modelo": 0.752,
+   "patas": [
+    {
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Goles local Menos 3.5",
+     "cuota": 1.32,
+     "clave": [
+      "Galatasaray SK - Caykur Rizespor",
+      "goles",
+      "local",
+      "3.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Córners local Menos 10.5",
    "partidos": "FC Bayern Munchen - SC Paderborn 07",
    "cuota": 1.24,
-   "p": 0.7525,
-   "p_modelo": 0.7615,
+   "p": 0.7495,
+   "p_modelo": 0.7584,
    "patas": [
     {
      "partido": "FC Bayern Munchen - SC Paderborn 07",
@@ -1056,29 +1217,6 @@
       "local",
       "10.5",
       "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco Más 8.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.29,
-   "p": 0.7502,
-   "p_modelo": 0.7502,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Tiros al arco Más 8.5",
-     "cuota": 1.29,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "al_arco",
-      "total",
-      "8.5",
-      "Más"
      ]
     }
    ]
@@ -1109,11 +1247,103 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Resultado: gana alguno (sin empate)",
+   "partidos": "Al-Nassr FC - Al-Qadsiah FC",
+   "cuota": 1.26,
+   "p": 0.7484,
+   "p_modelo": 0.7484,
+   "patas": [
+    {
+     "partido": "Al-Nassr FC - Al-Qadsiah FC",
+     "texto": "Resultado: gana alguno (sin empate)",
+     "cuota": 1.26,
+     "clave": [
+      "Al-Nassr FC - Al-Qadsiah FC",
+      "resultado",
+      "total",
+      "",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Menos 12.5",
+   "partidos": "Club Brugge KV - KV RS Waasland Beveren",
+   "cuota": 1.26,
+   "p": 0.7481,
+   "p_modelo": 0.757,
+   "patas": [
+    {
+     "partido": "Club Brugge KV - KV RS Waasland Beveren",
+     "texto": "Córners Menos 12.5",
+     "cuota": 1.26,
+     "clave": [
+      "Club Brugge KV - KV RS Waasland Beveren",
+      "corners",
+      "total",
+      "12.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates Más 23.5",
+   "partidos": "Toulouse FC - Paris Saint-Germain",
+   "cuota": 1.26,
+   "p": 0.7481,
+   "p_modelo": 0.7481,
+   "patas": [
+    {
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Remates Más 23.5",
+     "cuota": 1.26,
+     "clave": [
+      "Toulouse FC - Paris Saint-Germain",
+      "remates",
+      "total",
+      "23.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Fueras de juego visitante Más 0.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.27,
+   "p": 0.7464,
+   "p_modelo": 0.754,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Fueras de juego visitante Más 0.5",
+     "cuota": 1.27,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "fueras",
+      "visitante",
+      "0.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Córners Menos 11.5",
    "partidos": "Bologna FC - AS Roma",
    "cuota": 1.26,
-   "p": 0.7443,
-   "p_modelo": 0.7532,
+   "p": 0.7449,
+   "p_modelo": 0.7538,
    "patas": [
     {
      "partido": "Bologna FC - AS Roma",
@@ -1132,67 +1362,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners Menos 12.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.27,
-   "p": 0.7438,
-   "p_modelo": 0.7527,
+   "nombre": "Remates local Menos 21.5",
+   "partidos": "Al-Ahli SFC - Al Faisaly",
+   "cuota": 1.24,
+   "p": 0.7437,
+   "p_modelo": 0.7661,
    "patas": [
     {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Córners Menos 12.5",
-     "cuota": 1.27,
+     "partido": "Al-Ahli SFC - Al Faisaly",
+     "texto": "Remates local Menos 21.5",
+     "cuota": 1.24,
      "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "corners",
-      "total",
-      "12.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco visitante Más 3.5",
-   "partidos": "FK Pardubice - SK Slavia Praha",
-   "cuota": 1.29,
-   "p": 0.7432,
-   "p_modelo": 0.7432,
-   "patas": [
-    {
-     "partido": "FK Pardubice - SK Slavia Praha",
-     "texto": "Tiros al arco visitante Más 3.5",
-     "cuota": 1.29,
-     "clave": [
-      "FK Pardubice - SK Slavia Praha",
-      "al_arco",
-      "visitante",
-      "3.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Goles local Menos 4.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.31,
-   "p": 0.7426,
-   "p_modelo": 0.7426,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Goles local Menos 4.5",
-     "cuota": 1.31,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "goles",
+      "Al-Ahli SFC - Al Faisaly",
+      "remates",
       "local",
-      "4.5",
+      "21.5",
       "Menos"
      ]
     }
@@ -1224,45 +1408,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tarjetas Más 1.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.29,
-   "p": 0.7408,
-   "p_modelo": 0.7408,
+   "nombre": "Goles Menos 4.5",
+   "partidos": "Sporting CP - CS Marítimo",
+   "cuota": 1.32,
+   "p": 0.7406,
+   "p_modelo": 0.7406,
    "patas": [
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tarjetas Más 1.5",
-     "cuota": 1.29,
+     "partido": "Sporting CP - CS Marítimo",
+     "texto": "Goles Menos 4.5",
+     "cuota": 1.32,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "tarjetas",
+      "Sporting CP - CS Marítimo",
+      "goles",
       "total",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Fueras de juego visitante Más 0.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.27,
-   "p": 0.7405,
-   "p_modelo": 0.7481,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Fueras de juego visitante Más 0.5",
-     "cuota": 1.27,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "fueras",
-      "visitante",
-      "0.5",
-      "Más"
+      "4.5",
+      "Menos"
      ]
     }
    ]
@@ -1293,21 +1454,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates local Menos 21.5",
-   "partidos": "Al-Ahli SFC - Al Faisaly",
-   "cuota": 1.24,
-   "p": 0.7397,
-   "p_modelo": 0.762,
+   "nombre": "Córners Menos 12.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.27,
+   "p": 0.7392,
+   "p_modelo": 0.748,
    "patas": [
     {
-     "partido": "Al-Ahli SFC - Al Faisaly",
-     "texto": "Remates local Menos 21.5",
-     "cuota": 1.24,
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Córners Menos 12.5",
+     "cuota": 1.27,
      "clave": [
-      "Al-Ahli SFC - Al Faisaly",
-      "remates",
-      "local",
-      "21.5",
+      "Galatasaray SK - Caykur Rizespor",
+      "corners",
+      "total",
+      "12.5",
       "Menos"
      ]
     }
@@ -1316,21 +1477,67 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Goles Menos 4.5",
-   "partidos": "Sporting CP - CS Marítimo",
+   "nombre": "Goles Más 1.5",
+   "partidos": "AC Pisa 1909 - UC Sampdoria",
    "cuota": 1.32,
-   "p": 0.7393,
-   "p_modelo": 0.7393,
+   "p": 0.7391,
+   "p_modelo": 0.7431,
    "patas": [
     {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Goles Menos 4.5",
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Goles Más 1.5",
      "cuota": 1.32,
      "clave": [
-      "Sporting CP - CS Marítimo",
+      "AC Pisa 1909 - UC Sampdoria",
       "goles",
       "total",
-      "4.5",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco visitante Más 3.5",
+   "partidos": "FK Pardubice - SK Slavia Praha",
+   "cuota": 1.29,
+   "p": 0.7379,
+   "p_modelo": 0.7379,
+   "patas": [
+    {
+     "partido": "FK Pardubice - SK Slavia Praha",
+     "texto": "Tiros al arco visitante Más 3.5",
+     "cuota": 1.29,
+     "clave": [
+      "FK Pardubice - SK Slavia Praha",
+      "al_arco",
+      "visitante",
+      "3.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Menos 11.0",
+   "partidos": "Al-Ahli SFC - Al Faisaly",
+   "cuota": 1.38,
+   "p": 0.7375,
+   "p_modelo": 0.7463,
+   "patas": [
+    {
+     "partido": "Al-Ahli SFC - Al Faisaly",
+     "texto": "Córners Menos 11.0",
+     "cuota": 1.38,
+     "clave": [
+      "Al-Ahli SFC - Al Faisaly",
+      "corners",
+      "total",
+      "11.0",
       "Menos"
      ]
     }
@@ -1388,8 +1595,8 @@
    "nombre": "Remates Menos 30.5",
    "partidos": "Sporting CP - CS Marítimo",
    "cuota": 1.26,
-   "p": 0.7356,
-   "p_modelo": 0.7578,
+   "p": 0.7319,
+   "p_modelo": 0.754,
    "patas": [
     {
      "partido": "Sporting CP - CS Marítimo",
@@ -1400,75 +1607,6 @@
       "remates",
       "total",
       "30.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners Menos 11.0",
-   "partidos": "Al-Ahli SFC - Al Faisaly",
-   "cuota": 1.38,
-   "p": 0.7355,
-   "p_modelo": 0.7443,
-   "patas": [
-    {
-     "partido": "Al-Ahli SFC - Al Faisaly",
-     "texto": "Córners Menos 11.0",
-     "cuota": 1.38,
-     "clave": [
-      "Al-Ahli SFC - Al Faisaly",
-      "corners",
-      "total",
-      "11.0",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Goles Menos 5.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.33,
-   "p": 0.7334,
-   "p_modelo": 0.7334,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Goles Menos 5.5",
-     "cuota": 1.33,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "goles",
-      "total",
-      "5.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Fueras de juego Menos 4.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.3,
-   "p": 0.7292,
-   "p_modelo": 0.7292,
-   "patas": [
-    {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Fueras de juego Menos 4.5",
-     "cuota": 1.3,
-     "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "fueras",
-      "total",
-      "4.5",
       "Menos"
      ]
     }
@@ -1500,22 +1638,45 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners visitante Más 1.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "nombre": "Córners Menos 12.0",
+   "partidos": "FK Pardubice - SK Slavia Praha",
+   "cuota": 1.4,
+   "p": 0.7289,
+   "p_modelo": 0.7376,
+   "patas": [
+    {
+     "partido": "FK Pardubice - SK Slavia Praha",
+     "texto": "Córners Menos 12.0",
+     "cuota": 1.4,
+     "clave": [
+      "FK Pardubice - SK Slavia Praha",
+      "corners",
+      "total",
+      "12.0",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Fueras de juego Menos 4.5",
+   "partidos": "Toulouse FC - Paris Saint-Germain",
    "cuota": 1.3,
    "p": 0.7289,
    "p_modelo": 0.7289,
    "patas": [
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Córners visitante Más 1.5",
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Fueras de juego Menos 4.5",
      "cuota": 1.3,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "corners",
-      "visitante",
-      "1.5",
-      "Más"
+      "Toulouse FC - Paris Saint-Germain",
+      "fueras",
+      "total",
+      "4.5",
+      "Menos"
      ]
     }
    ]
@@ -1526,8 +1687,8 @@
    "nombre": "Córners Menos 13.0",
    "partidos": "FC Bayern Munchen - SC Paderborn 07",
    "cuota": 1.39,
-   "p": 0.727,
-   "p_modelo": 0.7357,
+   "p": 0.7258,
+   "p_modelo": 0.7345,
    "patas": [
     {
      "partido": "FC Bayern Munchen - SC Paderborn 07",
@@ -1538,6 +1699,29 @@
       "corners",
       "total",
       "13.0",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates Menos 29.5",
+   "partidos": "Al-Ahli SFC - Al Faisaly",
+   "cuota": 1.27,
+   "p": 0.7256,
+   "p_modelo": 0.7475,
+   "patas": [
+    {
+     "partido": "Al-Ahli SFC - Al Faisaly",
+     "texto": "Remates Menos 29.5",
+     "cuota": 1.27,
+     "clave": [
+      "Al-Ahli SFC - Al Faisaly",
+      "remates",
+      "total",
+      "29.5",
       "Menos"
      ]
     }
@@ -1569,114 +1753,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Fueras de juego visitante Menos 2.5",
-   "partidos": "Bologna FC - AS Roma",
-   "cuota": 1.32,
-   "p": 0.725,
-   "p_modelo": 0.725,
+   "nombre": "Córners visitante Más 1.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.3,
+   "p": 0.7252,
+   "p_modelo": 0.7252,
    "patas": [
     {
-     "partido": "Bologna FC - AS Roma",
-     "texto": "Fueras de juego visitante Menos 2.5",
-     "cuota": 1.32,
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Córners visitante Más 1.5",
+     "cuota": 1.3,
      "clave": [
-      "Bologna FC - AS Roma",
-      "fueras",
-      "visitante",
-      "2.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates local Menos 23.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.26,
-   "p": 0.7248,
-   "p_modelo": 0.7467,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Remates local Menos 23.5",
-     "cuota": 1.26,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "remates",
-      "local",
-      "23.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners Menos 12.0",
-   "partidos": "FK Pardubice - SK Slavia Praha",
-   "cuota": 1.4,
-   "p": 0.7246,
-   "p_modelo": 0.7333,
-   "patas": [
-    {
-     "partido": "FK Pardubice - SK Slavia Praha",
-     "texto": "Córners Menos 12.0",
-     "cuota": 1.4,
-     "clave": [
-      "FK Pardubice - SK Slavia Praha",
+      "FC Bayern Munchen - SC Paderborn 07",
       "corners",
-      "total",
-      "12.0",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates Menos 29.5",
-   "partidos": "Al-Ahli SFC - Al Faisaly",
-   "cuota": 1.27,
-   "p": 0.7244,
-   "p_modelo": 0.7463,
-   "patas": [
-    {
-     "partido": "Al-Ahli SFC - Al Faisaly",
-     "texto": "Remates Menos 29.5",
-     "cuota": 1.27,
-     "clave": [
-      "Al-Ahli SFC - Al Faisaly",
-      "remates",
-      "total",
-      "29.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Goles local Menos 3.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.32,
-   "p": 0.7244,
-   "p_modelo": 0.7244,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Goles local Menos 3.5",
-     "cuota": 1.32,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "goles",
-      "local",
-      "3.5",
-      "Menos"
+      "visitante",
+      "1.5",
+      "Más"
      ]
     }
    ]
@@ -1687,8 +1779,8 @@
    "nombre": "Remates visitante Más 8.5",
    "partidos": "Galatasaray SK - Caykur Rizespor",
    "cuota": 1.31,
-   "p": 0.7207,
-   "p_modelo": 0.7207,
+   "p": 0.7247,
+   "p_modelo": 0.7247,
    "patas": [
     {
      "partido": "Galatasaray SK - Caykur Rizespor",
@@ -1707,21 +1799,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tiros al arco local Menos 10.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.32,
-   "p": 0.7191,
-   "p_modelo": 0.7238,
+   "nombre": "Tiros al arco local Menos 6.5",
+   "partidos": "Al-Nassr FC - Al-Qadsiah FC",
+   "cuota": 1.33,
+   "p": 0.7207,
+   "p_modelo": 0.7254,
    "patas": [
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tiros al arco local Menos 10.5",
-     "cuota": 1.32,
+     "partido": "Al-Nassr FC - Al-Qadsiah FC",
+     "texto": "Tiros al arco local Menos 6.5",
+     "cuota": 1.33,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
+      "Al-Nassr FC - Al-Qadsiah FC",
       "al_arco",
       "local",
-      "10.5",
+      "6.5",
       "Menos"
      ]
     }
@@ -1733,8 +1825,8 @@
    "nombre": "Goles local Menos 3.5",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.35,
-   "p": 0.7186,
-   "p_modelo": 0.7186,
+   "p": 0.7168,
+   "p_modelo": 0.7168,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -1745,6 +1837,52 @@
       "goles",
       "local",
       "3.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates visitante Más 7.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.32,
+   "p": 0.7165,
+   "p_modelo": 0.7165,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Remates visitante Más 7.5",
+     "cuota": 1.32,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "remates",
+      "visitante",
+      "7.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco local Menos 10.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.32,
+   "p": 0.7157,
+   "p_modelo": 0.7204,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tiros al arco local Menos 10.5",
+     "cuota": 1.32,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "al_arco",
+      "local",
+      "10.5",
       "Menos"
      ]
     }
@@ -1776,6 +1914,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates Más 23.5",
+   "partidos": "Al-Nassr FC - Al-Qadsiah FC",
+   "cuota": 1.33,
+   "p": 0.7154,
+   "p_modelo": 0.7154,
+   "patas": [
+    {
+     "partido": "Al-Nassr FC - Al-Qadsiah FC",
+     "texto": "Remates Más 23.5",
+     "cuota": 1.33,
+     "clave": [
+      "Al-Nassr FC - Al-Qadsiah FC",
+      "remates",
+      "total",
+      "23.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Remates Más 22.5",
    "partidos": "Deportivo Alavés - RCD Espanyol",
    "cuota": 1.33,
@@ -1799,22 +1960,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates Más 23.5",
-   "partidos": "Al-Nassr FC - Al-Qadsiah FC",
-   "cuota": 1.33,
-   "p": 0.7143,
-   "p_modelo": 0.7143,
+   "nombre": "Fueras de juego visitante Menos 2.5",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.32,
+   "p": 0.7146,
+   "p_modelo": 0.7146,
    "patas": [
     {
-     "partido": "Al-Nassr FC - Al-Qadsiah FC",
-     "texto": "Remates Más 23.5",
-     "cuota": 1.33,
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Fueras de juego visitante Menos 2.5",
+     "cuota": 1.32,
      "clave": [
-      "Al-Nassr FC - Al-Qadsiah FC",
-      "remates",
-      "total",
-      "23.5",
-      "Más"
+      "Bologna FC - AS Roma",
+      "fueras",
+      "visitante",
+      "2.5",
+      "Menos"
      ]
     }
    ]
@@ -1845,22 +2006,68 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tiros al arco local Menos 6.5",
-   "partidos": "Al-Nassr FC - Al-Qadsiah FC",
-   "cuota": 1.33,
-   "p": 0.7133,
-   "p_modelo": 0.718,
+   "nombre": "Remates local Menos 23.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.26,
+   "p": 0.7139,
+   "p_modelo": 0.7354,
    "patas": [
     {
-     "partido": "Al-Nassr FC - Al-Qadsiah FC",
-     "texto": "Tiros al arco local Menos 6.5",
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Remates local Menos 23.5",
+     "cuota": 1.26,
+     "clave": [
+      "Galatasaray SK - Caykur Rizespor",
+      "remates",
+      "local",
+      "23.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco local Más 2.5",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.33,
+   "p": 0.7127,
+   "p_modelo": 0.7127,
+   "patas": [
+    {
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Tiros al arco local Más 2.5",
      "cuota": 1.33,
      "clave": [
-      "Al-Nassr FC - Al-Qadsiah FC",
+      "Bologna FC - AS Roma",
       "al_arco",
       "local",
-      "6.5",
-      "Menos"
+      "2.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco visitante Más 1.5",
+   "partidos": "Sporting CP - CS Marítimo",
+   "cuota": 1.35,
+   "p": 0.7125,
+   "p_modelo": 0.7125,
+   "patas": [
+    {
+     "partido": "Sporting CP - CS Marítimo",
+     "texto": "Tiros al arco visitante Más 1.5",
+     "cuota": 1.35,
+     "clave": [
+      "Sporting CP - CS Marítimo",
+      "al_arco",
+      "visitante",
+      "1.5",
+      "Más"
      ]
     }
    ]
@@ -1883,6 +2090,29 @@
       "corners",
       "total",
       "11.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco local Menos 8.5",
+   "partidos": "Al-Ahli SFC - Al Faisaly",
+   "cuota": 1.35,
+   "p": 0.7109,
+   "p_modelo": 0.7156,
+   "patas": [
+    {
+     "partido": "Al-Ahli SFC - Al Faisaly",
+     "texto": "Tiros al arco local Menos 8.5",
+     "cuota": 1.35,
+     "clave": [
+      "Al-Ahli SFC - Al Faisaly",
+      "al_arco",
+      "local",
+      "8.5",
       "Menos"
      ]
     }
@@ -1914,52 +2144,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates Menos 36.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.29,
-   "p": 0.7092,
-   "p_modelo": 0.7306,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Remates Menos 36.5",
-     "cuota": 1.29,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "remates",
-      "total",
-      "36.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco local Menos 8.5",
-   "partidos": "Al-Ahli SFC - Al Faisaly",
-   "cuota": 1.35,
-   "p": 0.7089,
-   "p_modelo": 0.7135,
-   "patas": [
-    {
-     "partido": "Al-Ahli SFC - Al Faisaly",
-     "texto": "Tiros al arco local Menos 8.5",
-     "cuota": 1.35,
-     "clave": [
-      "Al-Ahli SFC - Al Faisaly",
-      "al_arco",
-      "local",
-      "8.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tarjetas Menos 5.5",
    "partidos": "Farul Constanta - FCSB",
    "cuota": 1.35,
@@ -1983,180 +2167,65 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates Menos 34.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.29,
-   "p": 0.7071,
-   "p_modelo": 0.7284,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Remates Menos 34.5",
-     "cuota": 1.29,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "remates",
-      "total",
-      "34.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco local Más 2.5",
-   "partidos": "Bologna FC - AS Roma",
-   "cuota": 1.33,
-   "p": 0.7063,
-   "p_modelo": 0.7063,
-   "patas": [
-    {
-     "partido": "Bologna FC - AS Roma",
-     "texto": "Tiros al arco local Más 2.5",
-     "cuota": 1.33,
-     "clave": [
-      "Bologna FC - AS Roma",
-      "al_arco",
-      "local",
-      "2.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates visitante Más 7.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.32,
-   "p": 0.7058,
-   "p_modelo": 0.7058,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Remates visitante Más 7.5",
-     "cuota": 1.32,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "remates",
-      "visitante",
-      "7.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco visitante Más 1.5",
-   "partidos": "Sporting CP - CS Marítimo",
-   "cuota": 1.35,
-   "p": 0.7058,
-   "p_modelo": 0.7058,
-   "patas": [
-    {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Tiros al arco visitante Más 1.5",
-     "cuota": 1.35,
-     "clave": [
-      "Sporting CP - CS Marítimo",
-      "al_arco",
-      "visitante",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco Menos 13.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.36,
-   "p": 0.7044,
-   "p_modelo": 0.709,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tiros al arco Menos 13.5",
-     "cuota": 1.36,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "al_arco",
-      "total",
-      "13.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates local Menos 26.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.29,
-   "p": 0.7037,
-   "p_modelo": 0.7249,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Remates local Menos 26.5",
-     "cuota": 1.29,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "remates",
-      "local",
-      "26.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates local Menos 22.5",
-   "partidos": "Sporting CP - CS Marítimo",
-   "cuota": 1.31,
-   "p": 0.7006,
-   "p_modelo": 0.7217,
-   "patas": [
-    {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Remates local Menos 22.5",
-     "cuota": 1.31,
-     "clave": [
-      "Sporting CP - CS Marítimo",
-      "remates",
-      "local",
-      "22.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tarjetas Menos 4.5",
+   "nombre": "Remates visitante Menos 19.5",
    "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.33,
-   "p": 0.7003,
-   "p_modelo": 0.7003,
+   "cuota": 1.32,
+   "p": 0.7072,
+   "p_modelo": 0.7285,
    "patas": [
     {
      "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Tarjetas Menos 4.5",
-     "cuota": 1.33,
+     "texto": "Remates visitante Menos 19.5",
+     "cuota": 1.32,
      "clave": [
       "Toulouse FC - Paris Saint-Germain",
-      "tarjetas",
+      "remates",
+      "visitante",
+      "19.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Goles Menos 5.0",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.44,
+   "p": 0.7066,
+   "p_modelo": 0.7066,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Goles Menos 5.0",
+     "cuota": 1.44,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "goles",
+      "total",
+      "5.0",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Goles Menos 4.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.42,
+   "p": 0.7022,
+   "p_modelo": 0.7022,
+   "patas": [
+    {
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Goles Menos 4.5",
+     "cuota": 1.42,
+     "clave": [
+      "Galatasaray SK - Caykur Rizespor",
+      "goles",
       "total",
       "4.5",
       "Menos"
@@ -2170,8 +2239,8 @@
    "nombre": "Córners Más 9.0",
    "partidos": "Al-Nassr FC - Al-Qadsiah FC",
    "cuota": 1.6,
-   "p": 0.6521,
-   "p_modelo": 0.6521,
+   "p": 0.6503,
+   "p_modelo": 0.6503,
    "patas": [
     {
      "partido": "Al-Nassr FC - Al-Qadsiah FC",
@@ -2193,8 +2262,8 @@
    "nombre": "Fueras de juego visitante Menos 1.5",
    "partidos": "Toulouse FC - Paris Saint-Germain",
    "cuota": 1.5,
-   "p": 0.6363,
-   "p_modelo": 0.6363,
+   "p": 0.642,
+   "p_modelo": 0.642,
    "patas": [
     {
      "partido": "Toulouse FC - Paris Saint-Germain",
@@ -2206,6 +2275,75 @@
       "visitante",
       "1.5",
       "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Córners visitante Más 3.5",
+   "partidos": "AC Pisa 1909 - UC Sampdoria",
+   "cuota": 1.57,
+   "p": 0.6413,
+   "p_modelo": 0.6413,
+   "patas": [
+    {
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Córners visitante Más 3.5",
+     "cuota": 1.57,
+     "clave": [
+      "AC Pisa 1909 - UC Sampdoria",
+      "corners",
+      "visitante",
+      "3.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Goles local Menos 3.5",
+   "partidos": "Club Brugge KV - KV RS Waasland Beveren",
+   "cuota": 1.5,
+   "p": 0.6406,
+   "p_modelo": 0.6406,
+   "patas": [
+    {
+     "partido": "Club Brugge KV - KV RS Waasland Beveren",
+     "texto": "Goles local Menos 3.5",
+     "cuota": 1.5,
+     "clave": [
+      "Club Brugge KV - KV RS Waasland Beveren",
+      "goles",
+      "local",
+      "3.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Goles visitante Más 0.5",
+   "partidos": "AC Pisa 1909 - UC Sampdoria",
+   "cuota": 1.52,
+   "p": 0.6345,
+   "p_modelo": 0.6379,
+   "patas": [
+    {
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Goles visitante Más 0.5",
+     "cuota": 1.52,
+     "clave": [
+      "AC Pisa 1909 - UC Sampdoria",
+      "goles",
+      "visitante",
+      "0.5",
+      "Más"
      ]
     }
    ]
@@ -2259,22 +2397,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates Menos 28.5",
-   "partidos": "Sporting CP - CS Marítimo",
+   "nombre": "Goles visitante Más 0.5",
+   "partidos": "Club Brugge KV - KV RS Waasland Beveren",
    "cuota": 1.5,
-   "p": 0.6142,
-   "p_modelo": 0.6327,
+   "p": 0.6247,
+   "p_modelo": 0.6281,
    "patas": [
     {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Remates Menos 28.5",
+     "partido": "Club Brugge KV - KV RS Waasland Beveren",
+     "texto": "Goles visitante Más 0.5",
      "cuota": 1.5,
      "clave": [
-      "Sporting CP - CS Marítimo",
-      "remates",
-      "total",
-      "28.5",
-      "Menos"
+      "Club Brugge KV - KV RS Waasland Beveren",
+      "goles",
+      "visitante",
+      "0.5",
+      "Más"
      ]
     }
    ]
@@ -2282,21 +2420,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Tiros al arco local Menos 9.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.55,
-   "p": 0.6129,
-   "p_modelo": 0.6169,
+   "nombre": "Tarjetas Menos 5.5",
+   "partidos": "AC Pisa 1909 - UC Sampdoria",
+   "cuota": 1.6,
+   "p": 0.6239,
+   "p_modelo": 0.6239,
    "patas": [
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tiros al arco local Menos 9.5",
-     "cuota": 1.55,
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Tarjetas Menos 5.5",
+     "cuota": 1.6,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "al_arco",
-      "local",
-      "9.5",
+      "AC Pisa 1909 - UC Sampdoria",
+      "tarjetas",
+      "total",
+      "5.5",
       "Menos"
      ]
     }
@@ -2308,8 +2446,8 @@
    "nombre": "Remates visitante Más 9.5",
    "partidos": "Galatasaray SK - Caykur Rizespor",
    "cuota": 1.53,
-   "p": 0.6118,
-   "p_modelo": 0.6118,
+   "p": 0.6202,
+   "p_modelo": 0.6202,
    "patas": [
     {
      "partido": "Galatasaray SK - Caykur Rizespor",
@@ -2351,11 +2489,57 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Remates Menos 28.5",
+   "partidos": "Sporting CP - CS Marítimo",
+   "cuota": 1.5,
+   "p": 0.6093,
+   "p_modelo": 0.6277,
+   "patas": [
+    {
+     "partido": "Sporting CP - CS Marítimo",
+     "texto": "Remates Menos 28.5",
+     "cuota": 1.5,
+     "clave": [
+      "Sporting CP - CS Marítimo",
+      "remates",
+      "total",
+      "28.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Tiros al arco local Menos 9.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.55,
+   "p": 0.6091,
+   "p_modelo": 0.6131,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tiros al arco local Menos 9.5",
+     "cuota": 1.55,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "al_arco",
+      "local",
+      "9.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Remates local Menos 19.5",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.52,
-   "p": 0.6035,
-   "p_modelo": 0.6217,
+   "p": 0.6073,
+   "p_modelo": 0.6256,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -2377,8 +2561,8 @@
    "nombre": "Remates Menos 27.5",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.52,
-   "p": 0.603,
-   "p_modelo": 0.6212,
+   "p": 0.6042,
+   "p_modelo": 0.6224,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -2397,11 +2581,34 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Remates visitante Más 8.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.57,
+   "p": 0.5968,
+   "p_modelo": 0.5968,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Remates visitante Más 8.5",
+     "cuota": 1.57,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "remates",
+      "visitante",
+      "8.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Tiros al arco Menos 12.5",
    "partidos": "FC Bayern Munchen - SC Paderborn 07",
    "cuota": 1.57,
-   "p": 0.6026,
-   "p_modelo": 0.6065,
+   "p": 0.5964,
+   "p_modelo": 0.6003,
    "patas": [
     {
      "partido": "FC Bayern Munchen - SC Paderborn 07",
@@ -2412,52 +2619,6 @@
       "al_arco",
       "total",
       "12.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates Menos 34.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.52,
-   "p": 0.6023,
-   "p_modelo": 0.6205,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Remates Menos 34.5",
-     "cuota": 1.52,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "remates",
-      "total",
-      "34.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates local Menos 21.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.53,
-   "p": 0.6012,
-   "p_modelo": 0.6193,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Remates local Menos 21.5",
-     "cuota": 1.53,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "remates",
-      "local",
-      "21.5",
       "Menos"
      ]
     }
@@ -2489,34 +2650,11 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates Menos 32.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.53,
-   "p": 0.5929,
-   "p_modelo": 0.6108,
-   "patas": [
-    {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Remates Menos 32.5",
-     "cuota": 1.53,
-     "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "remates",
-      "total",
-      "32.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Goles Más 3.0",
    "partidos": "Al-Ahli SFC - Al Faisaly",
    "cuota": 1.65,
-   "p": 0.5901,
-   "p_modelo": 0.5933,
+   "p": 0.5933,
+   "p_modelo": 0.5965,
    "patas": [
     {
      "partido": "Al-Ahli SFC - Al Faisaly",
@@ -2535,22 +2673,45 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates visitante Más 8.5",
+   "nombre": "Goles Menos 4.5",
    "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.57,
-   "p": 0.5889,
-   "p_modelo": 0.5889,
+   "cuota": 1.7,
+   "p": 0.5915,
+   "p_modelo": 0.5915,
    "patas": [
     {
      "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Remates visitante Más 8.5",
-     "cuota": 1.57,
+     "texto": "Goles Menos 4.5",
+     "cuota": 1.7,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "goles",
+      "total",
+      "4.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Remates Menos 34.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.52,
+   "p": 0.5907,
+   "p_modelo": 0.6085,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Remates Menos 34.5",
+     "cuota": 1.52,
      "clave": [
       "FC Bayern Munchen - SC Paderborn 07",
       "remates",
-      "visitante",
-      "8.5",
-      "Más"
+      "total",
+      "34.5",
+      "Menos"
      ]
     }
    ]
@@ -2604,6 +2765,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Remates local Menos 21.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.53,
+   "p": 0.586,
+   "p_modelo": 0.6037,
+   "patas": [
+    {
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Remates local Menos 21.5",
+     "cuota": 1.53,
+     "clave": [
+      "Galatasaray SK - Caykur Rizespor",
+      "remates",
+      "local",
+      "21.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Remates visitante Más 14.5",
    "partidos": "Farul Constanta - FCSB",
    "cuota": 1.6,
@@ -2627,21 +2811,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates local Menos 24.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.55,
-   "p": 0.5844,
-   "p_modelo": 0.602,
+   "nombre": "Remates Menos 32.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.53,
+   "p": 0.5788,
+   "p_modelo": 0.5963,
    "patas": [
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Remates local Menos 24.5",
-     "cuota": 1.55,
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Remates Menos 32.5",
+     "cuota": 1.53,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
+      "Galatasaray SK - Caykur Rizespor",
       "remates",
-      "local",
-      "24.5",
+      "total",
+      "32.5",
       "Menos"
      ]
     }
@@ -2673,34 +2857,11 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Córners Menos 11.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.65,
-   "p": 0.5693,
-   "p_modelo": 0.5761,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Córners Menos 11.5",
-     "cuota": 1.65,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "corners",
-      "total",
-      "11.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Tiros al arco local Menos 5.5",
    "partidos": "Al-Nassr FC - Al-Qadsiah FC",
    "cuota": 1.65,
-   "p": 0.5668,
-   "p_modelo": 0.5705,
+   "p": 0.5775,
+   "p_modelo": 0.5813,
    "patas": [
     {
      "partido": "Al-Nassr FC - Al-Qadsiah FC",
@@ -2719,21 +2880,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Goles Menos 4.5",
+   "nombre": "Goles local Menos 3.5",
    "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.7,
-   "p": 0.5668,
-   "p_modelo": 0.5668,
+   "cuota": 1.72,
+   "p": 0.5769,
+   "p_modelo": 0.5769,
    "patas": [
     {
      "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Goles Menos 4.5",
-     "cuota": 1.7,
+     "texto": "Goles local Menos 3.5",
+     "cuota": 1.72,
      "clave": [
       "FC Bayern Munchen - SC Paderborn 07",
       "goles",
-      "total",
-      "4.5",
+      "local",
+      "3.5",
       "Menos"
      ]
     }
@@ -2742,21 +2903,90 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates local Menos 20.5",
-   "partidos": "Sporting CP - CS Marítimo",
-   "cuota": 1.62,
-   "p": 0.5637,
-   "p_modelo": 0.5807,
+   "nombre": "Remates local Menos 24.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.55,
+   "p": 0.5767,
+   "p_modelo": 0.5941,
    "patas": [
     {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Remates local Menos 20.5",
-     "cuota": 1.62,
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Remates local Menos 24.5",
+     "cuota": 1.55,
      "clave": [
-      "Sporting CP - CS Marítimo",
+      "FC Bayern Munchen - SC Paderborn 07",
       "remates",
       "local",
-      "20.5",
+      "24.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Córners Menos 11.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.65,
+   "p": 0.5699,
+   "p_modelo": 0.5767,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Córners Menos 11.5",
+     "cuota": 1.65,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "corners",
+      "total",
+      "11.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Tiros al arco visitante Más 2.5",
+   "partidos": "FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 1.65,
+   "p": 0.5675,
+   "p_modelo": 0.5675,
+   "patas": [
+    {
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Tiros al arco visitante Más 2.5",
+     "cuota": 1.65,
+     "clave": [
+      "FC Bayern Munchen - SC Paderborn 07",
+      "al_arco",
+      "visitante",
+      "2.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Tiros al arco local Menos 7.5",
+   "partidos": "Galatasaray SK - Caykur Rizespor",
+   "cuota": 1.67,
+   "p": 0.56,
+   "p_modelo": 0.5637,
+   "patas": [
+    {
+     "partido": "Galatasaray SK - Caykur Rizespor",
+     "texto": "Tiros al arco local Menos 7.5",
+     "cuota": 1.67,
+     "clave": [
+      "Galatasaray SK - Caykur Rizespor",
+      "al_arco",
+      "local",
+      "7.5",
       "Menos"
      ]
     }
@@ -2788,21 +3018,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Tiros al arco local Menos 7.5",
-   "partidos": "Galatasaray SK - Caykur Rizespor",
-   "cuota": 1.67,
-   "p": 0.5576,
-   "p_modelo": 0.5612,
+   "nombre": "Remates local Menos 20.5",
+   "partidos": "Sporting CP - CS Marítimo",
+   "cuota": 1.62,
+   "p": 0.5594,
+   "p_modelo": 0.5763,
    "patas": [
     {
-     "partido": "Galatasaray SK - Caykur Rizespor",
-     "texto": "Tiros al arco local Menos 7.5",
-     "cuota": 1.67,
+     "partido": "Sporting CP - CS Marítimo",
+     "texto": "Remates local Menos 20.5",
+     "cuota": 1.62,
      "clave": [
-      "Galatasaray SK - Caykur Rizespor",
-      "al_arco",
+      "Sporting CP - CS Marítimo",
+      "remates",
       "local",
-      "7.5",
+      "20.5",
       "Menos"
      ]
     }
@@ -2834,57 +3064,11 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Tiros al arco visitante Más 2.5",
-   "partidos": "FC Bayern Munchen - SC Paderborn 07",
-   "cuota": 1.65,
-   "p": 0.5546,
-   "p_modelo": 0.5546,
-   "patas": [
-    {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tiros al arco visitante Más 2.5",
-     "cuota": 1.65,
-     "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "al_arco",
-      "visitante",
-      "2.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Goles Menos 3.5",
-   "partidos": "Sporting CP - CS Marítimo",
-   "cuota": 1.75,
-   "p": 0.5527,
-   "p_modelo": 0.5527,
-   "patas": [
-    {
-     "partido": "Sporting CP - CS Marítimo",
-     "texto": "Goles Menos 3.5",
-     "cuota": 1.75,
-     "clave": [
-      "Sporting CP - CS Marítimo",
-      "goles",
-      "total",
-      "3.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Fueras de juego Menos 3.5",
    "partidos": "Toulouse FC - Paris Saint-Germain",
    "cuota": 1.7,
-   "p": 0.551,
-   "p_modelo": 0.551,
+   "p": 0.5532,
+   "p_modelo": 0.5532,
    "patas": [
     {
      "partido": "Toulouse FC - Paris Saint-Germain",
@@ -2901,13 +3085,71 @@
    ]
   },
   {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Goles Menos 3.5",
+   "partidos": "Sporting CP - CS Marítimo",
+   "cuota": 1.75,
+   "p": 0.55,
+   "p_modelo": 0.55,
+   "patas": [
+    {
+     "partido": "Sporting CP - CS Marítimo",
+     "texto": "Goles Menos 3.5",
+     "cuota": 1.75,
+     "clave": [
+      "Sporting CP - CS Marítimo",
+      "goles",
+      "total",
+      "3.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "combinada mismo partido",
+   "etiqueta": "combinada de 2 patas",
+   "nombre": "Córners Más 6.0 + Tiros al arco Más 7.5",
+   "partidos": "Toulouse FC - Paris Saint-Germain",
+   "cuota": 1.5,
+   "p": 0.5438,
+   "p_modelo": 0.6797,
+   "patas": [
+    {
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Córners Más 6.0",
+     "cuota": 1.22,
+     "clave": [
+      "Toulouse FC - Paris Saint-Germain",
+      "corners",
+      "total",
+      "6.0",
+      "Más"
+     ]
+    },
+    {
+     "partido": "Toulouse FC - Paris Saint-Germain",
+     "texto": "Tiros al arco Más 7.5",
+     "cuota": 1.23,
+     "clave": [
+      "Toulouse FC - Paris Saint-Germain",
+      "al_arco",
+      "total",
+      "7.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
    "tipo": "combinada mismo partido",
    "etiqueta": "combinada de 2 patas",
    "nombre": "Goles Más 1.5 + Tiros al arco Más 6.5",
    "partidos": "FK Pardubice - SK Slavia Praha",
    "cuota": 1.55,
-   "p": 0.5379,
-   "p_modelo": 0.6724,
+   "p": 0.5338,
+   "p_modelo": 0.6673,
    "patas": [
     {
      "partido": "FK Pardubice - SK Slavia Praha",
@@ -2973,33 +3215,33 @@
   {
    "tipo": "combinada mismo partido",
    "etiqueta": "combinada de 2 patas",
-   "nombre": "Córners Más 6.0 + Remates Más 23.5",
-   "partidos": "Toulouse FC - Paris Saint-Germain",
-   "cuota": 1.54,
-   "p": 0.5299,
-   "p_modelo": 0.6624,
+   "nombre": "Remates local Más 9.5 + Córners local Más 2.5",
+   "partidos": "Bologna FC - AS Roma",
+   "cuota": 1.49,
+   "p": 0.5186,
+   "p_modelo": 0.6483,
    "patas": [
     {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Córners Más 6.0",
-     "cuota": 1.22,
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Remates local Más 9.5",
+     "cuota": 1.21,
      "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "corners",
-      "total",
-      "6.0",
+      "Bologna FC - AS Roma",
+      "remates",
+      "local",
+      "9.5",
       "Más"
      ]
     },
     {
-     "partido": "Toulouse FC - Paris Saint-Germain",
-     "texto": "Remates Más 23.5",
-     "cuota": 1.26,
+     "partido": "Bologna FC - AS Roma",
+     "texto": "Córners local Más 2.5",
+     "cuota": 1.23,
      "clave": [
-      "Toulouse FC - Paris Saint-Germain",
-      "remates",
-      "total",
-      "23.5",
+      "Bologna FC - AS Roma",
+      "corners",
+      "local",
+      "2.5",
       "Más"
      ]
     }
@@ -3011,8 +3253,8 @@
    "nombre": "Tiros al arco Menos 12.5 + Goles Menos 4.5",
    "partidos": "Sporting CP - CS Marítimo",
    "cuota": 1.62,
-   "p": 0.5166,
-   "p_modelo": 0.6458,
+   "p": 0.5162,
+   "p_modelo": 0.6452,
    "patas": [
     {
      "partido": "Sporting CP - CS Marítimo",
@@ -3079,10 +3321,10 @@
    "tipo": "combinada entre partidos",
    "etiqueta": "lotería (stake mínimo)",
    "nombre": "Lotería de 3 protecciones",
-   "partidos": "Farul Constanta - FCSB | FC Bayern Munchen - SC Paderborn 07 | Deportivo Alavés - RCD Espanyol",
-   "cuota": 2.02,
-   "p": 0.4599,
-   "p_modelo": 0.4635,
+   "partidos": "Farul Constanta - FCSB | AC Pisa 1909 - UC Sampdoria | FC Bayern Munchen - SC Paderborn 07",
+   "cuota": 2.05,
+   "p": 0.4601,
+   "p_modelo": 0.4601,
    "patas": [
     {
      "partido": "Farul Constanta - FCSB",
@@ -3097,27 +3339,27 @@
      ]
     },
     {
-     "partido": "FC Bayern Munchen - SC Paderborn 07",
-     "texto": "Tarjetas visitante Menos 2.5",
-     "cuota": 1.28,
+     "partido": "AC Pisa 1909 - UC Sampdoria",
+     "texto": "Goles local Menos 2.5",
+     "cuota": 1.25,
      "clave": [
-      "FC Bayern Munchen - SC Paderborn 07",
-      "tarjetas",
-      "visitante",
+      "AC Pisa 1909 - UC Sampdoria",
+      "goles",
+      "local",
       "2.5",
       "Menos"
      ]
     },
     {
-     "partido": "Deportivo Alavés - RCD Espanyol",
-     "texto": "Resultado: Deportivo Alavés o empate",
-     "cuota": 1.26,
+     "partido": "FC Bayern Munchen - SC Paderborn 07",
+     "texto": "Goles local Menos 4.5",
+     "cuota": 1.31,
      "clave": [
-      "Deportivo Alavés - RCD Espanyol",
-      "resultado",
-      "total",
-      "",
-      "1X"
+      "FC Bayern Munchen - SC Paderborn 07",
+      "goles",
+      "local",
+      "4.5",
+      "Menos"
      ]
     }
    ]

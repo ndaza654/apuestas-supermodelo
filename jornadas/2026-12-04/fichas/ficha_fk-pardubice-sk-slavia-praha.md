@@ -349,7 +349,7 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
 - Árbitro: Berka O.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Contraste con Flashscore (20 partidos comunes): 286/298 cifras iguales, 6 con diferencia > 1 → 2026-10-28 1. FC Slovácko off[1] Sofascore 0 · Flashscore 3; 2026-10-28 1. FC Slovácko ti[0] Sofascore 6 · Flashscore 11; 2026-10-28 1. FC Slovácko ti[1] Sofascore 12 · Flashscore 19; 2026-10-27 FC Zbrojovka Brno off[0] Sofascore 3 · Flashscore 5', 'Historial: sin casar con Betano → Kahuan, Šimek S., Moses D., Šturm D., Chaloupek Š., Provod L., Diakite T., Chorý T.']

@@ -4,21 +4,49 @@
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): WWWWD",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": false,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): LDWWW",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local Leão R.; visitante Bozdoğan C., Fofana Y., Şahin T.. Sin onces oficiales.",
- "arbitro": "Ergun O. (ValueStats): 4.98 amarillas y 0.1 rojas por partido en 48 partidos de carrera."
+ "previa_flashscore": "Previa generada con IA de Flashscore (sin apuesta recomendada): Galatasaray 69 % favorito, líder (32 pts, 30:17) con 19,8 tiros por partido (mejor de la liga) y 8 victorias seguidas ante Rizespor; sin Osimhen, Leão ni Sallai. Over 2,5 al 71 %, ambos marcan 62 %.",
+ "onces": "Bajas (Flashscore): Galatasaray: Leão (muscular), Osimhen (rodilla), Sallai (isquios); Rizespor: Bozdogan (salud); Mihaila (gemelo, duda) y Sahin (inactivo) figuran sin equipo asignado. Sin onces oficiales.",
+ "arbitro": "Ergun O. (ValueStats): 4.98 amarillas y 0.1 rojas por partido en 48 partidos de carrera.",
+ "importancia": "alta",
+ "guion": {
+  "resumen": "Galatasaray líder y local, sin Osimhen ni Leão pero con 8 victorias seguidas ante Rizespor (promedio 4,6 goles en los duelos); Rizespor 9.º y con 4 sin perder. Se espera dominio local y partido de goles y tarjetas (árbitro de 4,98 amarillas por partido).",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "gana",
+    "equipo": "local"
+   },
+   {
+    "tipo": "mas_remates",
+    "equipo": "local"
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ }
 }

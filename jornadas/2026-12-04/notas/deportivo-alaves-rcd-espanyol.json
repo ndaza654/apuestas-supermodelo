@@ -4,21 +4,45 @@
  "local": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): DLDWW",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "visitante": {
   "animo": "forma últimos 5 (Sofascore, más reciente al final): LWDWD",
   "necesita_ganar": false,
-  "le_sirve_empate": false
+  "le_sirve_empate": true,
+  "rotacion": false
  },
  "fuentes": [
   "Sofascore: tabla, forma y ausentes leídos el 3-dic ~22:50 Bogotá (víspera)",
   "ValueStats (árbitros) leído el 3-dic ~22:37 Bogotá",
-  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)"
+  "Betano: cuotas leídas el 3-dic ~22:30 Bogotá (una lectura)",
+  "Flashscore (edición UK, inglés): previa, once probable y bajas leídos el 3-dic ~23:40 Bogotá (víspera)"
  ],
  "decisivo": false,
  "derbi": false,
- "previa_flashscore": "sin leer",
- "onces": "Probables/ausentes de Sofascore (sin motivo): local Guevara A., Benavídez C., Garcés F., Novoa H., Rodriguez M.; visitante González U., Calatrava Á.. Sin onces oficiales.",
- "arbitro": "Hernandez A. (ValueStats): 5.17 amarillas y 0.16 rojas por partido en 130 partidos de carrera."
+ "previa_flashscore": "Previa humana de Flashscore (Aaron Murphy): Alavés viene de ganar en el Bernabéu y de marcar en los 4 tiempos recientes, pero ganó solo 1 de sus últimos 4 en casa; Espanyol invicto con Sarabia (G2 E2), 4 de sus 6 porterías a cero, 2 victorias seguidas de visitante. 14 de los últimos 15 H2H terminaron en empate o por un gol. Apuesta de la previa: ambos marcan.",
+ "onces": "Bajas (Flashscore): Alavés sin lesiones nuevas tras el Bernabéu; Espanyol sin Urko González de Zárate (lesión) y Calatrava (cruzado); Garcés (cruzado), Novoa (isquios), Rodríguez (cruzado) y K. García (isquios) figuran sin equipo asignado. Sin onces oficiales.",
+ "arbitro": "Hernandez A. (ValueStats): 5.17 amarillas y 0.16 rojas por partido en 130 partidos de carrera.",
+ "importancia": "normal",
+ "guion": {
+  "resumen": "Duelo parejo de mitad de tabla: Espanyol con la defensa en racha (4 porterías a cero con Sarabia, 2 goles por partido en sus ligas), Alavés marcando; los H2H se deciden por un gol o por empate. Espanyol con 4+ amarillas en los últimos 14 partidos seguidos y árbitro de 5,17.",
+  "domina": "parejo",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 4.5
+   },
+   {
+    "tipo": "no_pierde",
+    "equipo": "local"
+   }
+  ],
+  "escrito": "2026-12-03 ~23:55 Bogotá, antes del partido; ficha de 10 (Sofascore), tabla/previa/onces probables (Flashscore) y cuotas (Betano 22:30 del 3-dic); sin onces oficiales"
+ }
 }
