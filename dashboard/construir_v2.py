@@ -9,7 +9,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import datos
 
-SRC = ['core.js', 'charts.js', 'ui.js', 'pag_inicio.js', 'pag_partido.js', 'pag_estrategia.js', 'pag_cupon.js', 'pag_bb.js', 'pag_pronosticos.js', 'pag_aprender.js', 'pag_historico.js', 'pag_datos.js', 'pag_backtest.js', 'app.js']
+SRC = ['core.js', 'charts.js', 'ui.js', 'pag_inicio.js', 'pag_partido.js', 'pag_estrategia.js', 'pag_cupon.js', 'pag_bb.js', 'pag_bbbalance.js', 'pag_pronosticos.js', 'pag_aprender.js', 'pag_historico.js', 'pag_datos.js', 'pag_backtest.js', 'app.js']
 
 
 
@@ -81,6 +81,10 @@ def extras(d):
         fb = os.path.join(datos.RAIZ, 'jornadas', j, 'bb', 'bb_boost_resumen.json')
         if os.path.exists(fb):
             BB[j] = json.load(open(fb, encoding='utf8'))
+    BBB = None
+    fbb = os.path.join(datos.RAIZ, 'registro', 'balance_bb.json')
+    if os.path.exists(fbb):
+        BBB = json.load(open(fbb, encoding='utf8'))
     MIS = {}
     for j in d['jors']:
         fm = os.path.join(datos.RAIZ, 'jornadas', j, 'misiones', 'misiones.json')
@@ -101,7 +105,7 @@ def extras(d):
         if ent['previas'] or ent['noticias'] or ent['lista']:
             PRON[j] = ent
     d['PRON'] = PRON
-    d.update({'AN': AN, 'XI': XI, 'EST': EST, 'BB': BB, 'MIS': MIS})
+    d.update({'AN': AN, 'XI': XI, 'EST': EST, 'BB': BB, 'BBB': BBB, 'MIS': MIS})
     fca = os.path.join(datos.RAIZ, 'registro', 'aprendizaje_combos.json')
     d['CA'] = json.load(open(fca, encoding='utf8')) if os.path.exists(fca) else None
     fhb = os.path.join(datos.RAIZ, 'registro', 'analisis_historial_boletos.json')

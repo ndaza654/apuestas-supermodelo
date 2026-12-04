@@ -186,7 +186,19 @@ def construir(jornadas=None):
                                     gcal = (json.load(open(pgc, encoding='utf8')).get('partidos') or {}).get(sl)
                                 except Exception:
                                     gcal = None
-                            p['gu'] = {'r': gj.get('resumen', ''), 'd': gj.get('domina', ''), 'ri': gj.get('ritmo', ''), 'pr': gj.get('predicciones', []) or [],
+                            prs = [dict(q) for q in (gj.get('predicciones', []) or [])]
+                            pcg = os.path.join(base, 'cuotas_guion.json')
+                            if os.path.exists(pcg):
+                                try:
+                                    cg = (json.load(open(pcg, encoding='utf8')).get('partidos') or {}).get(sl) or []
+                                    for i, q in enumerate(prs):
+                                        if i < len(cg):
+                                            for k in ('cuota', 'banda', 'mercado_directo', 'cumple', 'reg_local', 'reg_visitante', 'alt'):
+                                                if cg[i].get(k) is not None:
+                                                    q['_' + k] = cg[i][k]
+                                except Exception:
+                                    pass
+                            p['gu'] = {'r': gj.get('resumen', ''), 'd': gj.get('domina', ''), 'ri': gj.get('ritmo', ''), 'pr': prs,
                                        'e': gj.get('escrito', ''), 'pf': ntj.get('previa_flashscore', ''), 'on': ntj.get('onces', ''), 'cal': gcal}
                     except Exception:
                         pass

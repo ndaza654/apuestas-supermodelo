@@ -63,6 +63,11 @@ def main(argv):
             CC.main([base])
     except Exception as e:
         print('contexto/cambios no generados:', e)
+    try:                                                              # cuota de Betano de cada predicción del guion (banda: polvo de leche / justa / aceptable / vale revisar)
+        import cuotas_guion as CG
+        CG.hacer([base])
+    except Exception as e:
+        print('cuotas_guion no generado:', e)
     try:
         AJ.main([base])                                               # sugerencias con las reglas de la auditoría -> analisis.json, sugerencias.json, informe_final.md
     except Exception as e:                                            # el análisis no debe tumbar el registro ni el informe
