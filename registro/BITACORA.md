@@ -687,3 +687,6 @@ Backtest de empates en 50.408 partidos (`pruebas/empates/`, ficha `estrategias/e
 
 ### 4-dic-2026 10:40 — historial de jugadores solo con once + dudosos
 Decisión del usuario: sin comprimir el archivo de `lineas.csv` (se sigue archivando); el historial por jugador se limita al once probable/oficial + dudosos (`sofascore_decod.py → filtrar_plantel`, −47 % de jugadores guardados en el 4-dic). Regla en `CLAUDE.md`.
+
+## 4-dic-2026 10:50 · Balance de combos de UN partido con cuota ≥ 3
+Nuevo `recoleccion/balance_bb3.py` → `registro/balance_bb3.json` (junta BB Boost 19-nov→3-dic, combos manuales 13–16-nov y misiones). 72 partidos: 19 se dieron (26,4 %, IC 17,6–37,6) frente a 19,6 % del precio; BB con precio real (50): ROI sin boost +40,6 % (IC −24 a +108), con boost +54,2 %; patas 60,6 % vs 58,4 % del precio; solo 13 partidos en la banda 3,0–4,9 (12 con cuota estimada). Hacen falta ≈ 200 partidos para confirmar. Detalle: `entregas/2026-12-04/1050_balance_combos_un_partido_cuota3.md`.
