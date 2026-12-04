@@ -38,6 +38,23 @@ def jugadores_flat(q):
     return out
 
 
+def filtrar_plantel(q, jug):
+    """Regla del usuario (4-dic-2026): del historial por jugador solo se guardan los once probables/oficiales de cada equipo
+    + los jugadores en duda («doubtful» de Sofascore). Los que no están en ese grupo (banca, bajas confirmadas, rotación) se omiten.
+    Sin once publicado para algún equipo NO se filtra (se guarda todo y se declara): sin alineación no hay a quién recortar.
+    Devuelve (jug_filtrado, omitidos[(nombre, pid)], motivo)."""
+    a = q.get('alineacion')
+    if not a or not a['local']['xi'] or not a['visitante']['xi']:
+        return jug, [], 'sin once publicado: se guardó todo el historial'
+    quedan = set()
+    for l in ('local', 'visitante'):
+        quedan |= {'s' + str(pid) for _, pid, _pos in a[l]['xi']}
+        quedan |= {'s' + str(pid) for _, pid, tipo, _r in a[l]['ausentes'] if tipo == 'doubtful'}
+    ok = {k: v for k, v in jug.items() if v['pid'] in quedan}
+    om = [(v['nombre'], v['pid']) for k, v in jug.items() if v['pid'] not in quedan]
+    return ok, om, ('once ' + ('oficial' if a.get('confirmada') else 'probable') + ' + dudosos')
+
+
 def alineacion_flashscore(q):
     """alineacion de Sofascore → forma de alineaciones/<clave>.json (probables L/V = [nombre, num, pid, es_portero]; bajas = [nombre, pid, motivo])."""
     a = q.get('alineacion')
@@ -90,6 +107,10 @@ def main(jor, export):
             continue
         sal = {k: v for k, v in d.items() if k != 'jugadores'}
         jug = jugadores_flat(d)
+        if '--todos' not in sys.argv:
+            jug, omit, motivo = filtrar_plantel(d, jug)
+            sal['jugadores_filtro'] = motivo
+            sal['jugadores_omitidos'] = omit
         sal['jugadores_n'] = len(jug)
         json.dump(sal, open(os.path.join(jor, 'sofascore', clave + '.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         json.dump(jug, open(os.path.join(jor, 'jugadores_sofascore', clave + '.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
@@ -109,8 +130,9 @@ def main(jor, export):
     json.dump(ctr, open(os.path.join(jor, 'sofascore', 'contraste.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     L = ['# Sofascore — cobertura de la recolección', '',
          f"Fuente: Sofascore `/api/v1` desde una pestaña de www.sofascore.com · generado {q.get('generado', '')[:16]}Z · partidos oficiales terminados, últimos 10 de cada equipo.", '',
-         '| partido | forma L/V | directos | jugadores con ≥5 apariciones / total | once · árbitro | contraste con Flashscore |', '|---|---|---|---|---|---|'] + filas
-    L += ['', '**Límites que se declaran:** API no oficial de Sofascore (puede cambiar o bloquear); el marcador y los datos de jugadores de Betano se liquidan con Opta, que no es esta fuente;',
+         '| partido | forma L/V | directos | jugadores con ≥5 apariciones / guardados | once · árbitro | contraste con Flashscore |', '|---|---|---|---|---|---|'] + filas
+    L += ['', '**Historial por jugador (regla del 4-dic-2026):** solo el once probable/oficial de cada equipo + los dudosos de Sofascore; banca, bajas confirmadas y rotación se omiten (nombres en `sofascore/<clave>.json` → `jugadores_omitidos`). Sin once publicado se guarda todo. `--todos` desactiva el filtro. Si el once oficial trae a alguien omitido, ese jugador queda sin historial: no se recomiendan sus líneas hasta releerlo.', '',
+          '**Límites que se declaran:** API no oficial de Sofascore (puede cambiar o bloquear); el marcador y los datos de jugadores de Betano se liquidan con Opta, que no es esta fuente;',
           'el árbitro viene de Sofascore (ficha corta: partidos, amarillas, rojas): las faltas por partido del árbitro siguen en ValueStats; «entradas» = entradas totales y ganadas de Sofascore (Betano cuenta totales);',
           'las tarjetas por jugador salen de los incidentes del partido; una fila de jugador solo existe si jugó minutos. Diferencias > 1 con Flashscore se listan en `contraste.json`.']
     open(os.path.join(jor, 'sofascore', 'LEEME.md'), 'w', encoding='utf8').write('\n'.join(L) + '\n')

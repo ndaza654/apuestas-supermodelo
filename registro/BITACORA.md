@@ -684,3 +684,6 @@ Mi cambio de las cuotas del guion pisó la variable `i` (índice del partido) en
 
 ## 4-dic-2026 10:20 · Empates en papel, monitoreo BB y archivo de lineas.csv
 Backtest de empates en 50.408 partidos (`pruebas/empates/`, ficha `estrategias/empates.md`): plano −7,6 %, filtro parejo + Menos 2,5 +1,3 % sin significancia, la progresión no cambia el valor esperado. Seguimiento en papel (`recoleccion/empates_papel.py`). `balance_bb.py` guarda historial (`registro/balance_bb_historial.csv`). `lineas.csv` (98 MB) pasó a 58 MB al archivar 12–25-nov en `registro/lineas_archivo/` (lector común `lineas_io.py`; dashboard idéntico).
+
+### 4-dic-2026 10:40 — historial de jugadores solo con once + dudosos
+Decisión del usuario: sin comprimir el archivo de `lineas.csv` (se sigue archivando); el historial por jugador se limita al once probable/oficial + dudosos (`sofascore_decod.py → filtrar_plantel`, −47 % de jugadores guardados en el 4-dic). Regla en `CLAUDE.md`.
