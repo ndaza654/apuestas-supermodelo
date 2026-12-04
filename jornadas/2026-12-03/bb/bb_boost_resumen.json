@@ -34,7 +34,7 @@
     "cumple": true,
     "tipo": "principal",
     "tag": "principal",
-    "resultado": null,
+    "resultado": "cumplió",
     "jugada": null,
     "monto_sugerido_u": 1,
     "ids": [
@@ -42,7 +42,21 @@
      "10935675033",
      "10943359072"
     ],
-    "nota_onces": "14:15 Bogotá (prensa por web, sin Sofascore/Betano): onces rotados. Sassuolo sin Berardi (ni en el banco), Volpato ni Adžić; Idzes y Thorstvedt fuera del once (sosfanta 14:05 «ufficiali»; Virgilio coincide en Berardi y Esposito, difiere en el portero y el esquema). Pata de remates Sassuolo Más 8,5 pierde respaldo. Precio no releído."
+    "nota_onces": "14:15 Bogotá (prensa por web, sin Sofascore/Betano): onces rotados. Sassuolo sin Berardi (ni en el banco), Volpato ni Adžić; Idzes y Thorstvedt fuera del once (sosfanta 14:05 «ufficiali»; Virgilio coincide en Berardi y Esposito, difiere en el portero y el esquema). Pata de remates Sassuolo Más 8,5 pierde respaldo. Precio no releído.",
+    "patas_real": [
+     [
+      true,
+      "16 remates (visitante)"
+     ],
+     [
+      true,
+      "12 faltas (visitante)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ]
    }
   ]
  },
@@ -80,7 +94,7 @@
     "cumple": true,
     "tipo": "principal",
     "tag": "principal",
-    "resultado": null,
+    "resultado": "falló",
     "jugada": null,
     "monto_sugerido_u": 1,
     "ids": [
@@ -88,7 +102,21 @@
      "10929640260",
      "10950130536"
     ],
-    "nota_onces": "14:15 Bogotá (prensa por web): once oficial Tottenham: Kinský; Porro, Van Hecke, Van de Ven, Udogie; Tonali, Gray; Fernandes, Gallagher, Williams-Barnett; Marmoush (Solanke, Kudus, Maddison al banco). Fulham: Leno, Tete, Affengruber, Bassey, Robinson; Berge, Charles; Iwobi, King, Sessegnon; Muniz. Guion sin cambios. Precio no releído."
+    "nota_onces": "14:15 Bogotá (prensa por web): once oficial Tottenham: Kinský; Porro, Van Hecke, Van de Ven, Udogie; Tonali, Gray; Fernandes, Gallagher, Williams-Barnett; Marmoush (Solanke, Kudus, Maddison al banco). Fulham: Leno, Tete, Affengruber, Bassey, Robinson; Berge, Charles; Iwobi, King, Sessegnon; Muniz. Guion sin cambios. Precio no releído.",
+    "patas_real": [
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      false,
+      "3 puntos de tarjetas"
+     ],
+     [
+      true,
+      "11 saques de meta"
+     ]
+    ]
    },
    {
     "patas": [
@@ -116,13 +144,27 @@
     "cumple": true,
     "tipo": "alternativa",
     "tag": "alternativa (no jugar las dos)",
-    "resultado": null,
+    "resultado": "falló",
     "jugada": null,
     "monto_sugerido_u": 1,
     "ids": [
      "10876078793",
      "10929640330",
      "10929640354"
+    ],
+    "patas_real": [
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      true,
+      "4 tiros al arco (visitante)"
+     ],
+     [
+      false,
+      "9 remates (visitante)"
+     ]
     ]
    }
   ]
@@ -157,10 +199,24 @@
     "cumple": false,
     "tipo": "principal",
     "tag": "principal (1 de 3 patas cumple; precio sin leer)",
-    "resultado": null,
+    "resultado": "cumplió",
     "jugada": null,
     "monto_sugerido_u": 0.5,
-    "ids": null
+    "ids": null,
+    "patas_real": [
+     [
+      true,
+      "17 remates (visitante)"
+     ],
+     [
+      true,
+      "11 córners"
+     ],
+     [
+      true,
+      "5 puntos de tarjetas"
+     ]
+    ]
    },
    {
     "patas": [
@@ -186,10 +242,28 @@
     "cumple": false,
     "tipo": "alternativa",
     "tag": "alternativa (4 patas = lotería; no jugar las dos)",
-    "resultado": null,
+    "resultado": "falló",
     "jugada": null,
     "monto_sugerido_u": 0.5,
-    "ids": null
+    "ids": null,
+    "patas_real": [
+     [
+      true,
+      "17 remates (visitante)"
+     ],
+     [
+      false,
+      "17 remates (local)"
+     ],
+     [
+      true,
+      "6 córners (local)"
+     ],
+     [
+      true,
+      "11 córners"
+     ]
+    ]
    }
   ]
  }
