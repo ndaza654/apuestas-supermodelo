@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 12:15 | Backtest en plata (10.000 por apuesta): filtro goles 2,5 ≈ −$130.000 en 407 apuestas; prueba del armado BB Boost con precios supuestos (47 combos que cumplen la regla, inconcluso) | histórico | entregas/2026-12-05/1215_backtest_en_plata_y_prueba_bb.md |
 | 2026-12-05 | 11:40 | Backtest del filtro con cuotas reales de goles 2,5 en 37.186 partidos (6 ligas, 2000–2026): filtro completo acierto 51,6 % vs precio 53,2 %, ROI plano −3,2 % (IC −12,5 a +6,1); córners/remates/BB sin cuota histórica | histórico | entregas/2026-12-05/1140_backtest_filtro_con_cuotas_reales.md |
 | 2026-12-05 | 11:35 | Simulación histórica 10k por línea del filtro (1,80–2,00 · 7 de 10 · colchón ≥10 %) + 10k por BB Boost: filtro +$435.200 (ROI +11,9 %, IC +0,4 a +22,3 %), BB con boost +$316.250 | 12-nov a 5-dic | entregas/2026-12-05/1135_simulacion_10k_filtro_y_bb.md · recoleccion/simular_filtro_plano.py |
 | 2026-12-05 | 10:50 | Balance parcial de la mañana del 5-dic: 15 partidos, 2.489 líneas de equipo calificadas, sugerencias, combinada asiática, guion; con tus boletos (3 perdidos, neto −$33.425; 3 abiertos) | los 15 de 00:00–08:00 | entregas/2026-12-05/1050_balance_parcial_manana_5dic.md · jornadas/2026-12-05/balance/balance.html |
