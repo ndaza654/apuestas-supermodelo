@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 18:35 | Onces oficiales (capturas del usuario) y efecto en BB 19:00: sin cambios en Buc–Mill; Cali–América con 5 cambios en América | 2 partidos | entregas/2026-12-05/1835_onces_oficiales_bb_19h.md |
 | 2026-12-05 | 18:30 | BB Boost 19:00 revisión final: Buc–Mill principal 5,40 (Millonarios o empate + córners Menos 9,5 + tarj. Mill Más 3,5), alternativa 5,70; Cali–América 6,10 / 6,50; onces siguen probables | 2 partidos | entregas/2026-12-05/1830_bb_boost_revision_final.md |
 | 2026-12-05 | 17:35 | BB Boost de las 19:00: Buc–Mill 5,70 (córners Menos 9,5 + goles Menos 2,5 + tarjetas Mill Más 3,5) y Cali–América 6,10 (América o empate + tarj. América Menos 4,5 + córners 1T Menos 4,5 + goles Menos 2,5), con alternativas; onces probables | 2 partidos | entregas/2026-12-05/1735_bb_boost_buc-mill_y_cali-america.md |
 | 2026-12-05 | 14:05 | Alineaciones 14:01 y estado de los mini BB cuota27 de la tarde (Barça–Celta, Brentford–City, Fortuna–Zwolle vivos; Lens vivo; Paris FC no jugar) | 5 partidos | entregas/2026-12-05/1405_alineaciones_mini_bb_tarde.md |
