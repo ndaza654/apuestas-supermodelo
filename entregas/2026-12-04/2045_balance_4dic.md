@@ -1,13 +1,25 @@
-# Balance del 4-dic-2026 (cierre ≈ 19:10 Bogotá)
+# Balance del 4-dic-2026 (cierre ≈ 20:45 Bogotá)
 
-- **Fecha y hora de la entrega:** 4-dic-2026 19:10 (Bogotá).
-- **Fuentes:** Sofascore `/api/v1` (marcador, estadísticas, alineaciones, incidentes) contrastado con Flashscore `df_st_1`; cuotas de los combos: Betano `mc-leg` leído a las 11:38 (BB Boost) y producto de cuotas (cuota27).
-- **Límites:** boletos de Betano no leídos (navegador integrado sin sesión); Brujas–Beveren y Union–Westerlo sin estadística de jugador (357 líneas sin resultado).
+- **Fecha y hora de la entrega:** 4-dic-2026 20:45 (Bogotá).
+- **Fuentes:** Sofascore `/api/v1` (marcador, estadísticas, alineaciones, incidentes) contrastado con Flashscore `df_st_1`; boletos: Betano → Mis apuestas (Resueltas 25, Abiertas 0) leído ≈ 20:30 con la sesión del usuario; precios de los combos: Betano `mc-leg` 11:38 (BB Boost) y producto de cuotas (cuota27).
+- **Límites:** Brujas–Beveren y Union–Westerlo sin estadística de jugador (357 líneas sin resultado); boletos numerados por orden de lista (Betano no muestra fecha ni número).
 - Informe interactivo: `jornadas/2026-12-04/balance/balance.html`.
 
 ## Balance del 4-dic (cierre ≈ 19:10 Bogotá)
 
-**Completo en resultados, incompleto en boletos:** los 14 partidos del pipeline terminaron y están calificados (equipo, partido, jugador, BB Boost, cuota27, guion, previas). **Los boletos que apostaste NO están leídos:** el navegador integrado entró a Betano sin sesión iniciada («Iniciar sesión» visible, «Mis apuestas» vacío) y no escribo claves. Por eso este balance no trae plata propia ni marca «apostada» en las líneas; se completa en cuanto entres a Betano en ese navegador o me pases los boletos (ver Pendientes).
+**Completo:** los 14 partidos del pipeline terminaron y están calificados (equipo, partido, jugador, BB Boost, cuota27, guion, previas) y tus boletos de Betano ya están leídos (Resueltas 25, Abiertas 0; leído a las ≈ 20:30 con tu sesión). Las únicas lagunas están en «Límites».
+
+
+## Cómo nos fue en plata
+
+
+- **8 boletos con dinero real, 2 ganados y 6 perdidos.** Apostado $123.500, cobrado $96.925. **Neto −$26.575 (ROI −21,5 %)**. Acumulado desde el 4-nov: **260 boletos, neto +$326.035, ROI +7,2 %** (antes +$352.610, +8,0 %).
+- **Los ganados:** Bet Builder Sporting–Marítimo (260) a 2,67, $27.500 → $73.425: Marítimo tiros al arco Más 1,5 (2), Marítimo remates Más 6,5 (12), Sporting goles Menos 3,5 (3) y tarjetas Más 2,5 (9 puntos); es tu versión del «cuota27» (cambiaste una pata de goles y añadiste tarjetas) y es lo que más pesó en el día. Al-Ahli–Al Faisaly (254) a 1,88, $12.500 → $23.500: goles Más 2,5 (3) y Al Faisaly remates Más 6,5 (9).
+- **Los 6 perdidos:** 4 cayeron por **una sola pata**: Galatasaray–Rizespor 4,55 (255, $11.000; tarjetas Más 3,5 y hubo 3 puntos), Bologna–Roma 5,90 (257, $21.500; ambos marcan, 1-0), la combinada de 4 (258, $12.500; Bologna–Roma goles Más 1,5, hubo 1) y Alavés–Espanyol 5,90 (259, $16.000; córners Menos 10,5, hubo 16). Al-Nassr (256, $12.500) cayó por **dos** (ambos marcan con 1-0 y Quiñones 2+ tiros al arco: Al-Qadsiah tuvo un solo tiro al arco en el partido). La combinada de 5 (253, $10.000) cayó por tres patas (Tokyo goles Más 1,5 con 1 gol; Syunik Más 2,5 con 2; Neom perdió 1-3); sus partidos no están en el pipeline.
+- **Concentración:** $34.000 (28 % de lo apostado) quedó atado a «Bologna–Roma con más de un gol»: el BB 257 y la pata de goles de la combinada 258 murieron con el mismo 1-0. Y «ambos marcan Sí» cayó con 1-0 en dos boletos distintos (Al-Nassr 256 y Bologna 257: $34.000). Con partidos de un solo gol, tus boletos más grandes dependían de lo mismo.
+- **Tus patas del pipeline (23 con línea en el repo): 17 de 23 (74 %).** Con «cumple» 11 de 13 (85 %); sin «cumple» 6 de 10 (60 %). Con n tan chico es una pista. Acumulado 4-nov→4-dic: Bet Builder de un partido +29,4 % (115 boletos), combinadas entre partidos −20,9 % (131).
+- **Lo mío frente a lo tuyo:** jugaste mi principal de Roma (21.500, cayó por ambos marcan) y mi principal del Espanyol (16.000, cayó por córners Menos 10,5): lo que yo envié como BB Boost perdió 0 de 2 y tú pusiste en ellos $37.500. Los tres «cuota27» restantes (Bayern, Toulouse–PSG, Farul) no los jugaste: dos se dieron en papel (Bayern, Farul) y uno cayó.
+
 
 
 ## Resultados y fuentes
@@ -49,14 +61,14 @@ Las líneas **jugador:tarjeta** desde el 22-nov traen cuotas de 15–30 (mediana
 
 - **Funcionó:** «Más» en goles, remates y tiros al arco; tarjetas (9 de 10); el contraste de dos fuentes encontró la amarilla perdida de Brujas antes de calificar.
 - **Falló:** «Menos» de volumen en partidos desiguales; córners Menos (6 sugeridas caídas de 23 en córners); los dos BB perdieron por una pata: en los dos, la pata que cayó era la que llevaba el guion contrario al partido (Roma ambos marcan con Bologna cerrado; Espanyol córners Menos en un partido de 16).
-- **Mejorar:** (1) en los BB con córners «Menos» y goles «Más» a la vez, el guion es contradictorio (partido abierto y pocos córners): ya es regla de máximo una «córners Más + goles Menos» por día, falta la simétrica «córners Menos + ambos marcan/goles Más». (2) Leer la sesión de Betano para los boletos antes de dar por cerrado el balance. (3) Verificar el mercado «tarjeta» de jugador.
+- **Mejorar:** (1) en los BB con córners «Menos» y goles «Más» a la vez, el guion es contradictorio (partido abierto y pocos córners): ya es regla de máximo una «córners Más + goles Menos» por día, falta la simétrica «córners Menos + ambos marcan/goles Más». (2) Leer la sesión de Betano para los boletos antes de dar por cerrado el balance. (3) Verificar el mercado «tarjeta» de jugador. (4) No juntar en un mismo día tres boletos que dependen del mismo resultado (Bologna con 2+ goles / ambos marcan).
 
 
 
 ## Límites
 
 
-- Sin boletos de Betano (sin sesión): no hay neto, ROI propio ni marca «apostada»; tampoco se calificaron combinadas propias del usuario.
+- Betano no muestra fecha ni número de boleto: 253–260 se asignan por el orden de la lista (más antiguo a más nuevo). Los boletos 253 (Asia, Armenia) y la pata Neom no tienen línea en el repo: se califican con el marcador de Betano.
 - Brujas–Beveren y Union–Westerlo: jugadores sin minutos ni estadística (solo incidentes); 357 líneas sin resultado.
 - Las cuotas de los combos «cuota27» son estimadas (producto); los BB Boost sí traen precio real de `mc-leg` leído a las 11:38.
 - Lo recogido pasa transcrito por el chat; el archivo de resultados verificó su hash (3021407076) tras corregir un bloque dañado.
