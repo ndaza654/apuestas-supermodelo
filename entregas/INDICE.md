@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-04 | 19:10 | Balance del 4-dic (equipo, partido, jugador, BB Boost Roma/Espanyol 0 de 2 por una pata, cuota27 3 de 4, guion; boletos de Betano pendientes por falta de sesión) | los 14 del 4-dic | entregas/2026-12-04/1910_balance_4dic.md · jornadas/2026-12-04/balance/balance.html |
 | 2026-12-04 | 11:45 | BB Boost Bologna–Roma y Alavés–Espanyol (precio real mc-leg 11:38; ninguna línea de Roma cumple 7 de 10) | Bologna–Roma, Alavés–Espanyol | entregas/2026-12-04/1145_bb_boost_roma_espanyol.md |
 | 2026-12-04 | 11:05 | Combos de un partido a ~2,7 (3 patas 1,35–1,50): qué rango de cuota conviene + análisis y X de 10 conjunto de Bayern, PSG, Sporting y Farul | Bayern–Paderborn, Toulouse–PSG, Sporting–Marítimo, Farul–FCSB | entregas/2026-12-04/1105_combos_cuota27_un_partido.md |
 | 2026-12-04 | 10:50 | Balance de los combos de UN partido con cuota ≥ 3 que armó Claude (72 partidos: 26 % de acierto vs 18–20 % del precio; ROI sin boost +41 %, intervalo cruza cero) | BB Boost + 13–16-nov + misiones | entregas/2026-12-04/1050_balance_combos_un_partido_cuota3.md |

@@ -30,7 +30,23 @@
     "tipo": "principal",
     "tag": "principal",
     "monto_sugerido_u": 1,
-    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)"
+    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "2 puntos de tarjetas (local)"
+     ],
+     [
+      true,
+      "11 córners"
+     ],
+     [
+      true,
+      "23 remates (local)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -54,7 +70,23 @@
     "tipo": "variante",
     "tag": "variante (cambia remates por tiros al arco)",
     "monto_sugerido_u": 1,
-    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)"
+    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2 puntos de tarjetas (local)"
+     ],
+     [
+      true,
+      "11 córners"
+     ],
+     [
+      false,
+      "14 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -88,7 +120,23 @@
     "tipo": "principal",
     "tag": "principal",
     "monto_sugerido_u": 1,
-    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)"
+    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2 tiros al arco (local)"
+     ],
+     [
+      true,
+      "5 córners (local)"
+     ],
+     [
+      false,
+      "5 fueras de juego"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -122,7 +170,23 @@
     "tipo": "principal",
     "tag": "principal",
     "monto_sugerido_u": 1,
-    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)"
+    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "12 remates (visitante)"
+     ],
+     [
+      true,
+      "2 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "3 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -156,7 +220,23 @@
     "tipo": "principal",
     "tag": "principal (con reservas)",
     "monto_sugerido_u": 0.5,
-    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)"
+    "modo": "pedido_usuario (BB sin condiciones, patas 1,35–1,50, ~2,7)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "26 remates"
+     ],
+     [
+      true,
+      "11 tiros al arco"
+     ],
+     [
+      true,
+      "5 córners (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -202,7 +282,23 @@
      "10924443818",
      "10946110824"
     ],
-    "modo": "pedido_usuario (BB Boost +25 %)"
+    "modo": "pedido_usuario (BB Boost +25 %)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "1-0"
+     ],
+     [
+      true,
+      "13 córners"
+     ],
+     [
+      true,
+      "6 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -238,7 +334,23 @@
      "10924443818",
      "10946110824"
     ],
-    "modo": "pedido_usuario (BB Boost +25 %)"
+    "modo": "pedido_usuario (BB Boost +25 %)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "1 goles"
+     ],
+     [
+      true,
+      "13 córners"
+     ],
+     [
+      true,
+      "6 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -288,7 +400,27 @@
      "10949732933",
      "10935853773"
     ],
-    "modo": "pedido_usuario (BB Boost +25 %)"
+    "modo": "pedido_usuario (BB Boost +25 %)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "4 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "2 goles (visitante)"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas (local)"
+     ],
+     [
+      false,
+      "16 córners"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -324,7 +456,23 @@
      "10935853773",
      "10949732933"
     ],
-    "modo": "pedido_usuario (BB Boost +25 %)"
+    "modo": "pedido_usuario (BB Boost +25 %)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2-2"
+     ],
+     [
+      false,
+      "16 córners"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

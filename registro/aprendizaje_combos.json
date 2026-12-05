@@ -1,87 +1,87 @@
 {
  "generado": "recoleccion/aprender_combos.py",
- "n_combinadas": 664,
- "se_dieron": 221,
- "perdidas": 443,
- "perdidas_por_una_pata": 236,
+ "n_combinadas": 680,
+ "se_dieron": 227,
+ "perdidas": 453,
+ "perdidas_por_una_pata": 245,
  "patas": {
-  "n": 2151,
-  "hit": 0.65,
-  "con_dato_previo": 1465
+  "n": 2194,
+  "hit": 0.652,
+  "con_dato_previo": 1501
  },
  "pata_mas_floja": {
-  "combinadas_perdidas_por_una_pata_con_dato": 122,
-  "la_que_cayo_era_la_mas_floja": 49,
-  "por_azar_esperado": 46.1
+  "combinadas_perdidas_por_una_pata_con_dato": 128,
+  "la_que_cayo_era_la_mas_floja": 51,
+  "por_azar_esperado": 48.5
  },
  "por_banda_colchon": {
   "10–20 %": {
-   "n": 238,
-   "hit": 0.454
+   "n": 242,
+   "hit": 0.463
   },
   "5–10 %": {
-   "n": 86,
-   "hit": 0.733
+   "n": 88,
+   "hit": 0.716
   },
   "< 5 %": {
-   "n": 150,
-   "hit": 0.7
+   "n": 153,
+   "hit": 0.699
   },
   "sin dato": {
-   "n": 686,
-   "hit": 0.633
+   "n": 693,
+   "hit": 0.635
   },
   "≥ 20 %": {
-   "n": 991,
-   "hit": 0.695
+   "n": 1018,
+   "hit": 0.696
   }
  },
  "por_cumple": {
   "no": {
-   "n": 394,
-   "hit": 0.518
+   "n": 406,
+   "hit": 0.52
   },
   "sí": {
-   "n": 882,
-   "hit": 0.712
+   "n": 906,
+   "hit": 0.713
   }
  },
  "por_mercado_lado": {
   "corners Más": {
-   "n": 244,
-   "hit": 0.713
+   "n": 250,
+   "hit": 0.72
   },
   "goles Más": {
-   "n": 185,
-   "hit": 0.762
+   "n": 188,
+   "hit": 0.755
   },
   "goles Menos": {
-   "n": 155,
-   "hit": 0.658
+   "n": 158,
+   "hit": 0.652
   },
   "al_arco Más": {
-   "n": 133,
-   "hit": 0.624
-  },
-  "remates Menos": {
-   "n": 124,
-   "hit": 0.613
-  },
-  "corners Menos": {
-   "n": 123,
-   "hit": 0.423
+   "n": 140,
+   "hit": 0.629
   },
   "tarjetas Más": {
-   "n": 123,
-   "hit": 0.675
+   "n": 129,
+   "hit": 0.69
+  },
+  "corners Menos": {
+   "n": 127,
+   "hit": 0.425
+  },
+  "remates Menos": {
+   "n": 125,
+   "hit": 0.616
   },
   "remates Más": {
-   "n": 110,
-   "hit": 0.6
+   "n": 113,
+   "hit": 0.611
   },
   "al_arco Menos": {
-   "n": 80,
-   "hit": 0.6
+   "n": 82,
+   "hit": 0.598
   },
   "tarjetas Menos": {
    "n": 61,
@@ -92,8 +92,8 @@
    "hit": 0.811
   },
   "fueras Menos": {
-   "n": 28,
-   "hit": 0.643
+   "n": 29,
+   "hit": 0.621
   },
   "saques_meta Más": {
    "n": 17,
@@ -103,13 +103,13 @@
    "n": 16,
    "hit": 0.562
   },
+  "ambos Sí": {
+   "n": 15,
+   "hit": 0.533
+  },
   "saques_meta Menos": {
    "n": 15,
    "hit": 0.933
-  },
-  "ambos Sí": {
-   "n": 13,
-   "hit": 0.538
   },
   "saques_banda Menos": {
    "n": 10,
@@ -118,33 +118,33 @@
  },
  "por_n_patas": {
   "2": {
-   "combinadas": 216,
-   "se_dieron": 123,
-   "hit": 0.569,
-   "hit_pata": 0.738,
-   "si_independientes": 0.545
+   "combinadas": 222,
+   "se_dieron": 125,
+   "hit": 0.563,
+   "hit_pata": 0.736,
+   "si_independientes": 0.542
   },
   "3": {
-   "combinadas": 254,
-   "se_dieron": 73,
-   "hit": 0.287,
-   "hit_pata": 0.627,
-   "si_independientes": 0.247
+   "combinadas": 263,
+   "se_dieron": 77,
+   "hit": 0.293,
+   "hit_pata": 0.632,
+   "si_independientes": 0.253
   },
   "4+": {
-   "combinadas": 194,
+   "combinadas": 195,
    "se_dieron": 25,
-   "hit": 0.129,
+   "hit": 0.128,
    "hit_pata": 0.63,
    "si_independientes": 0.108
   }
  },
  "por_fuente": {
   "BB Boost": {
-   "combinadas": 178,
-   "se_dieron": 36,
+   "combinadas": 187,
+   "se_dieron": 39,
    "patas_prom": 3.4,
-   "hit_pata": 0.548
+   "hit_pata": 0.557
   },
   "Misión": {
    "combinadas": 12,
@@ -153,8 +153,8 @@
    "hit_pata": 0.788
   },
   "sugerida": {
-   "combinadas": 302,
-   "se_dieron": 146,
+   "combinadas": 309,
+   "se_dieron": 149,
    "patas_prom": 2.5,
    "hit_pata": 0.728
   },
@@ -167,27 +167,27 @@
  },
  "por_cuota_pata": {
   "< 1,30": {
-   "n": 321,
-   "hit": 0.766
+   "n": 332,
+   "hit": 0.768
   },
   "1,50–1,79": {
-   "n": 432,
+   "n": 439,
    "hit": 0.56
   },
   "1,30–1,49": {
-   "n": 237,
-   "hit": 0.759
+   "n": 241,
+   "hit": 0.755
   },
   "1,80 o más": {
-   "n": 114,
-   "hit": 0.465
+   "n": 120,
+   "hit": 0.483
   }
  },
  "causas": {
-  "sin_cumplir": 184,
-  "atipico": 302,
+  "sin_cumplir": 188,
+  "atipico": 308,
   "sin_datos": 241,
-  "ambos": 6,
+  "ambos": 7,
   "mediana": 10
  },
  "postmortem": [
@@ -3525,6 +3525,146 @@
      "pata": "Córners Más 8.0 (Tottenham Hotspur - Fulham)",
      "causa": "sin datos previos de la pata (no casó con lineas.csv)",
      "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "S5469",
+   "fuente": "sugerida",
+   "jornada": "2026-12-04",
+   "tipo": "combinada mismo partido",
+   "nombre": "Córners Más 6.0 + Tiros al arco Más 7.5",
+   "cuota": 1.5,
+   "n_patas": 2,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Córners Más 6.0",
+     "ok": true,
+     "real": "13 (Sofascore)",
+     "colchon_rel": 0.483,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Tiros al arco Más 7.5",
+     "ok": false,
+     "real": "7 (Sofascore)",
+     "colchon_rel": 0.54,
+     "x10": 0.7,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Tiros al arco Más 7.5",
+     "causa": "cumplía y tenía colchón (54 %) pero el partido salió atípico: real 7 (Sofascore) frente a esperado 11.55",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5470",
+   "fuente": "sugerida",
+   "jornada": "2026-12-04",
+   "tipo": "combinada mismo partido",
+   "nombre": "Goles Más 1.5 + Tiros al arco Más 6.5",
+   "cuota": 1.55,
+   "n_patas": 2,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Goles Más 1.5",
+     "ok": false,
+     "real": "1 (Sofascore)",
+     "colchon_rel": 1.133,
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Tiros al arco Más 6.5",
+     "ok": true,
+     "real": "12 (Sofascore)",
+     "colchon_rel": 0.462,
+     "x10": 0.7,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Goles Más 1.5",
+     "causa": "cumplía y tenía colchón (113 %) pero el partido salió atípico: real 1 (Sofascore) frente a esperado 3.2",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5471",
+   "fuente": "sugerida",
+   "jornada": "2026-12-04",
+   "tipo": "combinada mismo partido",
+   "nombre": "Resultado: Deportivo Alavés o empate + Goles visitante Menos 1.5",
+   "cuota": 1.65,
+   "n_patas": 2,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Resultado: Deportivo Alavés o empate",
+     "ok": true,
+     "real": "2-2 (Sofascore)",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Goles visitante Menos 1.5",
+     "ok": false,
+     "real": "2 (Sofascore)",
+     "colchon_rel": -0.667,
+     "x10": 0.2,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Goles visitante Menos 1.5",
+     "causa": "no cumplía el 7 de 10 (0.2); era una pata que el filtro ya dudaba",
+     "tipo": "sin_cumplir"
+    }
+   ]
+  },
+  {
+   "id": "S5473",
+   "fuente": "sugerida",
+   "jornada": "2026-12-04",
+   "tipo": "combinada mismo partido",
+   "nombre": "Tiros al arco Menos 12.5 + Goles Menos 4.5",
+   "cuota": 1.62,
+   "n_patas": 2,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Tiros al arco Menos 12.5",
+     "ok": true,
+     "real": "9 (Sofascore)",
+     "colchon_rel": 0.251,
+     "x10": 0.9,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Goles Menos 4.5",
+     "ok": false,
+     "real": "5 (Sofascore)",
+     "colchon_rel": 0.389,
+     "x10": 0.9,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Goles Menos 4.5",
+     "causa": "cumplía y tenía colchón (39 %) pero el partido salió atípico: real 5 (Sofascore) frente a esperado 2.75",
+     "tipo": "atipico"
     }
    ]
   },
@@ -10821,6 +10961,277 @@
   },
   {
    "id": "S5664",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-04",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost variante (cambia remates por tiros al arco) · FC Bayern Munchen–SC Paderborn 07",
+   "cuota": null,
+   "n_patas": 3,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "FC Bayern Munchen Tarjetas Más 0.5",
+     "ok": true,
+     "real": "2 puntos de tarjetas (local)",
+     "colchon_rel": 2.1,
+     "x10": 0.9,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Córners totales Menos 12.5",
+     "ok": true,
+     "real": "11 córners",
+     "colchon_rel": 0.288,
+     "x10": 0.9,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Tiros al arco totales Menos 13.5",
+     "ok": false,
+     "real": "14 tiros al arco",
+     "colchon_rel": 0.241,
+     "x10": 0.7,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Tiros al arco totales Menos 13.5",
+     "causa": "cumplía y tenía colchón (24 %) pero el partido salió atípico: real 14 tiros al arco frente a esperado 10.25",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5665",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-04",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost principal · Toulouse FC–Paris Saint-Germain",
+   "cuota": null,
+   "n_patas": 3,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Toulouse FC Tiros al arco Más 2.5",
+     "ok": false,
+     "real": "2 tiros al arco (local)",
+     "colchon_rel": 0.94,
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Toulouse FC Córners Más 2.5",
+     "ok": true,
+     "real": "5 córners (local)",
+     "colchon_rel": 0.64,
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Fueras de juego totales Menos 4.5",
+     "ok": false,
+     "real": "5 fueras de juego",
+     "colchon_rel": 0.333,
+     "x10": 0.8,
+     "cumple": "sí"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Toulouse FC Tiros al arco Más 2.5",
+     "causa": "cumplía y tenía colchón (94 %) pero el partido salió atípico: real 2 tiros al arco (local) frente a esperado 4.85",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Fueras de juego totales Menos 4.5",
+     "causa": "cumplía y tenía colchón (33 %) pero el partido salió atípico: real 5 fueras de juego frente a esperado 3.0",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "S5668",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-04",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost principal · Bologna FC–AS Roma",
+   "cuota": 5.9,
+   "n_patas": 3,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Ambos equipos marcan: Sí",
+     "ok": false,
+     "real": "1-0",
+     "colchon_rel": "",
+     "x10": 0.6,
+     "cumple": "no"
+    },
+    {
+     "pata": "Córners totales Más 9.5",
+     "ok": true,
+     "real": "13 córners",
+     "colchon_rel": 0.011,
+     "x10": 0.4,
+     "cumple": "no"
+    },
+    {
+     "pata": "Tarjetas totales Más 3.5",
+     "ok": true,
+     "real": "6 puntos de tarjetas",
+     "colchon_rel": 0.151,
+     "x10": 0.33,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Ambos equipos marcan: Sí",
+     "causa": "«Ambos marcan» exige que anoten los dos: aquí 1-0; el equipo que menos anota (0.6 de 10) lo rompió",
+     "tipo": "ambos"
+    }
+   ]
+  },
+  {
+   "id": "S5669",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-04",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost alternativa (cambia ambos marcan por goles Más 2,5; misma idea) · Bologna FC–AS Roma",
+   "cuota": 6.1,
+   "n_patas": 3,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Goles totales Más 2.5",
+     "ok": false,
+     "real": "1 goles",
+     "colchon_rel": 0.46,
+     "x10": 0.5,
+     "cumple": "no"
+    },
+    {
+     "pata": "Córners totales Más 9.5",
+     "ok": true,
+     "real": "13 córners",
+     "colchon_rel": 0.011,
+     "x10": 0.4,
+     "cumple": "no"
+    },
+    {
+     "pata": "Tarjetas totales Más 3.5",
+     "ok": true,
+     "real": "6 puntos de tarjetas",
+     "colchon_rel": 0.151,
+     "x10": 0.33,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Goles totales Más 2.5",
+     "causa": "no cumplía el 7 de 10 (0.5); era una pata que el filtro ya dudaba",
+     "tipo": "sin_cumplir"
+    }
+   ]
+  },
+  {
+   "id": "S5670",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-04",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost principal · Deportivo Alavés–RCD Espanyol",
+   "cuota": 5.8,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "RCD Espanyol Tiros al arco Más 2.5",
+     "ok": true,
+     "real": "4 tiros al arco (visitante)",
+     "colchon_rel": 0.56,
+     "x10": 0.8,
+     "cumple": "sí"
+    },
+    {
+     "pata": "RCD Espanyol Goles Más 0.5",
+     "ok": true,
+     "real": "2 goles (visitante)",
+     "colchon_rel": 1.2,
+     "x10": 0.7,
+     "cumple": "sí"
+    },
+    {
+     "pata": "Deportivo Alavés Tarjetas Más 2.5",
+     "ok": true,
+     "real": "4 puntos de tarjetas (local)",
+     "colchon_rel": 0.12,
+     "x10": 0.5,
+     "cumple": "no"
+    },
+    {
+     "pata": "Córners totales Menos 10.5",
+     "ok": false,
+     "real": "16 córners",
+     "colchon_rel": 0.067,
+     "x10": 0.5,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Córners totales Menos 10.5",
+     "causa": "no cumplía el 7 de 10 (0.5); era una pata que el filtro ya dudaba",
+     "tipo": "sin_cumplir"
+    }
+   ]
+  },
+  {
+   "id": "S5671",
+   "fuente": "BB Boost",
+   "jornada": "2026-12-04",
+   "tipo": "Bet Builder (BB Boost)",
+   "nombre": "BB Boost alternativa (3 patas, apoyada en la previa; 0 patas con cumple) · Deportivo Alavés–RCD Espanyol",
+   "cuota": 5.5,
+   "n_patas": 3,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Ambos equipos marcan: Sí",
+     "ok": true,
+     "real": "2-2",
+     "colchon_rel": "",
+     "x10": 0.5,
+     "cumple": "no"
+    },
+    {
+     "pata": "Córners totales Menos 10.5",
+     "ok": false,
+     "real": "16 córners",
+     "colchon_rel": 0.067,
+     "x10": 0.5,
+     "cumple": "no"
+    },
+    {
+     "pata": "Deportivo Alavés Tarjetas Más 2.5",
+     "ok": true,
+     "real": "4 puntos de tarjetas (local)",
+     "colchon_rel": 0.12,
+     "x10": 0.5,
+     "cumple": "no"
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Córners totales Menos 10.5",
+     "causa": "no cumplía el 7 de 10 (0.5); era una pata que el filtro ya dudaba",
+     "tipo": "sin_cumplir"
+    }
+   ]
+  },
+  {
+   "id": "S5673",
    "fuente": "Misión",
    "jornada": "2026-11-19",
    "tipo": "Misión 1 · Bet Builder",
@@ -10868,7 +11279,7 @@
    ]
   },
   {
-   "id": "S5665",
+   "id": "S5674",
    "fuente": "Misión",
    "jornada": "2026-11-19",
    "tipo": "Misión 1 · Bet Builder",
@@ -10911,7 +11322,7 @@
    ]
   },
   {
-   "id": "S5671",
+   "id": "S5680",
    "fuente": "Misión",
    "jornada": "2026-11-26",
    "tipo": "Misión 1 · Bet Builder",
@@ -10954,7 +11365,7 @@
    ]
   },
   {
-   "id": "S5672",
+   "id": "S5681",
    "fuente": "Misión",
    "jornada": "2026-11-26",
    "tipo": "Misión 1 · Bet Builder",
@@ -11005,7 +11416,7 @@
    ]
   },
   {
-   "id": "S5674",
+   "id": "S5683",
    "fuente": "Misión",
    "jornada": "2026-11-28",
    "tipo": "Misión 1 · Bet Builder",
@@ -11045,7 +11456,7 @@
    ]
   },
   {
-   "id": "S5681",
+   "id": "S5690",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -11080,7 +11491,7 @@
    ]
   },
   {
-   "id": "S5685",
+   "id": "S5694",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -11115,7 +11526,7 @@
    ]
   },
   {
-   "id": "S5686",
+   "id": "S5695",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -11150,7 +11561,7 @@
    ]
   },
   {
-   "id": "S5690",
+   "id": "S5699",
    "fuente": "sugerida",
    "jornada": "2026-11-20",
    "tipo": "combinada entre partidos",
@@ -11193,7 +11604,7 @@
    ]
   },
   {
-   "id": "S5691",
+   "id": "S5700",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11228,7 +11639,7 @@
    ]
   },
   {
-   "id": "S5692",
+   "id": "S5701",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11268,7 +11679,7 @@
    ]
   },
   {
-   "id": "S5693",
+   "id": "S5702",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11308,7 +11719,7 @@
    ]
   },
   {
-   "id": "S5694",
+   "id": "S5703",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11343,7 +11754,7 @@
    ]
   },
   {
-   "id": "S5695",
+   "id": "S5704",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11391,7 +11802,7 @@
    ]
   },
   {
-   "id": "S5696",
+   "id": "S5705",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11434,7 +11845,7 @@
    ]
   },
   {
-   "id": "S5697",
+   "id": "S5706",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11482,7 +11893,7 @@
    ]
   },
   {
-   "id": "S5698",
+   "id": "S5707",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11543,7 +11954,7 @@
    ]
   },
   {
-   "id": "S5700",
+   "id": "S5709",
    "fuente": "sugerida",
    "jornada": "2026-11-21",
    "tipo": "combinada entre partidos",
@@ -11578,7 +11989,7 @@
    ]
   },
   {
-   "id": "S5702",
+   "id": "S5711",
    "fuente": "sugerida",
    "jornada": "2026-11-23",
    "tipo": "combinada entre partidos",
@@ -11613,7 +12024,7 @@
    ]
   },
   {
-   "id": "S5705",
+   "id": "S5714",
    "fuente": "sugerida",
    "jornada": "2026-11-23",
    "tipo": "combinada entre partidos",
@@ -11656,7 +12067,7 @@
    ]
   },
   {
-   "id": "S5706",
+   "id": "S5715",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11704,7 +12115,7 @@
    ]
   },
   {
-   "id": "S5707",
+   "id": "S5716",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11760,7 +12171,7 @@
    ]
   },
   {
-   "id": "S5708",
+   "id": "S5717",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11795,7 +12206,7 @@
    ]
   },
   {
-   "id": "S5711",
+   "id": "S5720",
    "fuente": "sugerida",
    "jornada": "2026-11-24",
    "tipo": "combinada entre partidos",
@@ -11838,7 +12249,7 @@
    ]
   },
   {
-   "id": "S5712",
+   "id": "S5721",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11923,7 +12334,7 @@
    ]
   },
   {
-   "id": "S5714",
+   "id": "S5723",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11958,7 +12369,7 @@
    ]
   },
   {
-   "id": "S5715",
+   "id": "S5724",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -11993,7 +12404,7 @@
    ]
   },
   {
-   "id": "S5716",
+   "id": "S5725",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -12028,7 +12439,7 @@
    ]
   },
   {
-   "id": "S5717",
+   "id": "S5726",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -12071,7 +12482,7 @@
    ]
   },
   {
-   "id": "S5718",
+   "id": "S5727",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -12119,7 +12530,7 @@
    ]
   },
   {
-   "id": "S5719",
+   "id": "S5728",
    "fuente": "sugerida",
    "jornada": "2026-11-25",
    "tipo": "combinada entre partidos",
@@ -12162,7 +12573,7 @@
    ]
   },
   {
-   "id": "S5720",
+   "id": "S5729",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12234,7 +12645,7 @@
    ]
   },
   {
-   "id": "S5721",
+   "id": "S5730",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12293,7 +12704,7 @@
    ]
   },
   {
-   "id": "S5722",
+   "id": "S5731",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12357,7 +12768,7 @@
    ]
   },
   {
-   "id": "S5723",
+   "id": "S5732",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12392,7 +12803,7 @@
    ]
   },
   {
-   "id": "S5725",
+   "id": "S5734",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12427,7 +12838,7 @@
    ]
   },
   {
-   "id": "S5726",
+   "id": "S5735",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12462,7 +12873,7 @@
    ]
   },
   {
-   "id": "S5727",
+   "id": "S5736",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12510,7 +12921,7 @@
    ]
   },
   {
-   "id": "S5728",
+   "id": "S5737",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12553,7 +12964,7 @@
    ]
   },
   {
-   "id": "S5731",
+   "id": "S5740",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12588,7 +12999,7 @@
    ]
   },
   {
-   "id": "S5732",
+   "id": "S5741",
    "fuente": "sugerida",
    "jornada": "2026-11-26",
    "tipo": "combinada entre partidos",
@@ -12623,7 +13034,7 @@
    ]
   },
   {
-   "id": "S5738",
+   "id": "S5747",
    "fuente": "sugerida",
    "jornada": "2026-11-27",
    "tipo": "combinada entre partidos",
@@ -12666,7 +13077,7 @@
    ]
   },
   {
-   "id": "S5742",
+   "id": "S5751",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12706,7 +13117,7 @@
    ]
   },
   {
-   "id": "S5746",
+   "id": "S5755",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12741,7 +13152,7 @@
    ]
   },
   {
-   "id": "S5747",
+   "id": "S5756",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12808,7 +13219,7 @@
    ]
   },
   {
-   "id": "S5748",
+   "id": "S5757",
    "fuente": "sugerida",
    "jornada": "2026-11-28",
    "tipo": "combinada entre partidos",
@@ -12875,7 +13286,7 @@
    ]
   },
   {
-   "id": "S5749",
+   "id": "S5758",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12918,7 +13329,7 @@
    ]
   },
   {
-   "id": "S5752",
+   "id": "S5761",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -12961,7 +13372,7 @@
    ]
   },
   {
-   "id": "S5754",
+   "id": "S5763",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -13025,7 +13436,7 @@
    ]
   },
   {
-   "id": "S5755",
+   "id": "S5764",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -13068,7 +13479,7 @@
    ]
   },
   {
-   "id": "S5756",
+   "id": "S5765",
    "fuente": "sugerida",
    "jornada": "2026-11-29",
    "tipo": "combinada entre partidos",
@@ -13124,7 +13535,7 @@
    ]
   },
   {
-   "id": "S5757",
+   "id": "S5766",
    "fuente": "sugerida",
    "jornada": "2026-11-30",
    "tipo": "combinada entre partidos",
@@ -13175,7 +13586,7 @@
    ]
   },
   {
-   "id": "S5758",
+   "id": "S5767",
    "fuente": "sugerida",
    "jornada": "2026-12-01",
    "tipo": "combinada entre partidos",
@@ -13242,7 +13653,7 @@
    ]
   },
   {
-   "id": "S5759",
+   "id": "S5768",
    "fuente": "sugerida",
    "jornada": "2026-12-01",
    "tipo": "combinada entre partidos",
@@ -13309,7 +13720,7 @@
    ]
   },
   {
-   "id": "S5760",
+   "id": "S5769",
    "fuente": "sugerida",
    "jornada": "2026-12-01",
    "tipo": "combinada entre partidos",
@@ -13386,7 +13797,7 @@
    ]
   },
   {
-   "id": "S5764",
+   "id": "S5773",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13421,7 +13832,7 @@
    ]
   },
   {
-   "id": "S5766",
+   "id": "S5775",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13485,7 +13896,7 @@
    ]
   },
   {
-   "id": "S5770",
+   "id": "S5779",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13541,7 +13952,7 @@
    ]
   },
   {
-   "id": "S5771",
+   "id": "S5780",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13605,7 +14016,7 @@
    ]
   },
   {
-   "id": "S5772",
+   "id": "S5781",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13648,7 +14059,7 @@
    ]
   },
   {
-   "id": "S5773",
+   "id": "S5782",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13691,7 +14102,7 @@
    ]
   },
   {
-   "id": "S5774",
+   "id": "S5783",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13739,7 +14150,7 @@
    ]
   },
   {
-   "id": "S5775",
+   "id": "S5784",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13782,7 +14193,7 @@
    ]
   },
   {
-   "id": "S5777",
+   "id": "S5786",
    "fuente": "sugerida",
    "jornada": "2026-12-02",
    "tipo": "combinada entre partidos",
@@ -13825,7 +14236,7 @@
    ]
   },
   {
-   "id": "S5835",
+   "id": "S5844",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -13876,7 +14287,7 @@
    ]
   },
   {
-   "id": "S5836",
+   "id": "S5845",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -13919,7 +14330,7 @@
    ]
   },
   {
-   "id": "S5838",
+   "id": "S5847",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -13962,7 +14373,7 @@
    ]
   },
   {
-   "id": "S5839",
+   "id": "S5848",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada entre partidos",
@@ -14005,7 +14416,7 @@
    ]
   },
   {
-   "id": "S5841",
+   "id": "S5850",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada mismo partido",
@@ -14053,7 +14464,7 @@
    ]
   },
   {
-   "id": "S5842",
+   "id": "S5851",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada mismo partido",
@@ -14096,7 +14507,7 @@
    ]
   },
   {
-   "id": "S5843",
+   "id": "S5852",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "combinada mismo partido",
@@ -14139,7 +14550,7 @@
    ]
   },
   {
-   "id": "S5851",
+   "id": "S5860",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "Bet Builder",
@@ -14182,7 +14593,7 @@
    ]
   },
   {
-   "id": "S5852",
+   "id": "S5861",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "Bet Builder",
@@ -14225,7 +14636,7 @@
    ]
   },
   {
-   "id": "S5853",
+   "id": "S5862",
    "fuente": "sugerida",
    "jornada": "2026-11-15",
    "tipo": "Bet Builder",
@@ -14286,7 +14697,7 @@
    ]
   },
   {
-   "id": "S5878",
+   "id": "S5887",
    "fuente": "sugerida",
    "jornada": "2026-11-14",
    "tipo": "combinada mismo partido",
@@ -14321,7 +14732,7 @@
    ]
   },
   {
-   "id": "S5879",
+   "id": "S5888",
    "fuente": "sugerida",
    "jornada": "2026-11-14",
    "tipo": "combinada",
@@ -14356,7 +14767,7 @@
    ]
   },
   {
-   "id": "S5881",
+   "id": "S5890",
    "fuente": "sugerida",
    "jornada": "2026-11-14",
    "tipo": "combinada",
@@ -22529,43 +22940,43 @@
    "id": "pata_mediana",
    "texto": "En una combinada, evitar la pata con colchón < 10 % de la línea (la «pata en la mediana»): es la que más se cae.",
    "umbral_colchon_rel": 0.1,
-   "n_baja": 236,
-   "hit_baja": 0.712,
-   "n_alta": 1229,
-   "hit_alta": 0.648,
+   "n_baja": 241,
+   "hit_baja": 0.705,
+   "n_alta": 1260,
+   "hit_alta": 0.651,
    "estado": "en observación"
   },
   {
    "id": "pata_sin_cumplir",
    "texto": "En una combinada, todas las patas deben cumplir el 7 de 10 en ambos equipos.",
-   "n_no": 394,
-   "hit_no": 0.518,
-   "n_si": 882,
-   "hit_si": 0.712,
+   "n_no": 406,
+   "hit_no": 0.52,
+   "n_si": 906,
+   "hit_si": 0.713,
    "estado": "activa"
   },
   {
    "id": "ambos_si",
    "texto": "«Ambos marcan: Sí» dentro de una combinada solo si los dos equipos marcan en ≥ 7 de 10.",
-   "n": 13,
-   "hit": 0.538,
+   "n": 15,
+   "hit": 0.533,
    "estado": "en observación"
   },
   {
    "id": "patas_max",
    "texto": "Máximo 2 patas por combinada (3 solo como lotería de stake mínimo); 4 o más patas casi nunca se dan.",
-   "n_4mas": 194,
-   "hit_4mas": 0.129,
-   "hit_2": 0.569,
-   "hit_3": 0.287,
+   "n_4mas": 195,
+   "hit_4mas": 0.128,
+   "hit_2": 0.563,
+   "hit_3": 0.293,
    "estado": "activa"
   }
  ],
  "lecciones": [
-  "664 combinadas calificadas (las que te envié y las que jugaste): 221 se dieron (33 %). 236 de 443 perdidas (53 %) cayeron por una sola pata.",
-  "Tamaño: 2 patas se dieron 123 de 216, 3 patas 73 de 254, 4 o más 25 de 194. Cada pata extra pesa más de lo que parece.",
-  "La pata de menor colchón cayó 49 veces de 122 (por azar se esperarían ≈ 46.1): el colchón no predice cuál pata se cae.",
-  "Patas que cumplían el 7 de 10 se dieron 71 % (n 882) frente a 52 % de las que no (n 394): esta sí separa.",
-  "De las patas caídas con dato previo, 302 de 502 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 184 no cumplían el 7 de 10 y 10 estaban en la mediana."
+  "680 combinadas calificadas (las que te envié y las que jugaste): 227 se dieron (33 %). 245 de 453 perdidas (54 %) cayeron por una sola pata.",
+  "Tamaño: 2 patas se dieron 125 de 222, 3 patas 77 de 263, 4 o más 25 de 195. Cada pata extra pesa más de lo que parece.",
+  "La pata de menor colchón cayó 51 veces de 128 (por azar se esperarían ≈ 48.5): el colchón no predice cuál pata se cae.",
+  "Patas que cumplían el 7 de 10 se dieron 71 % (n 906) frente a 52 % de las que no (n 406): esta sí separa.",
+  "De las patas caídas con dato previo, 308 de 513 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 188 no cumplían el 7 de 10 y 10 estaban en la mediana."
  ]
 }

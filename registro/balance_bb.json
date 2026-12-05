@@ -14,28 +14,16 @@
    "slug": "america-de-cali-millonarios-fc",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "falló"
-  },
-  {
-   "j": "2026-12-04",
-   "slug": "bologna-fc-as-roma",
-   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
-   "res": null
-  },
-  {
-   "j": "2026-12-04",
-   "slug": "deportivo-alaves-rcd-espanyol",
-   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
-   "res": null
   }
  ],
  "agregados": {
   "todos": {
-   "partidos": 53,
+   "partidos": 55,
    "ganados": 13,
-   "acierto": 0.245,
-   "con_precio": 49,
-   "retorno_por_unidad": 1.64,
-   "roi": 0.64
+   "acierto": 0.236,
+   "con_precio": 51,
+   "retorno_por_unidad": 1.576,
+   "roi": 0.576
   },
   "por_dia": {
    "2026-11-19": {
@@ -181,24 +169,32 @@
     "con_precio": 2,
     "retorno_por_unidad": 3.562,
     "roi": 2.562
+   },
+   "2026-12-04": {
+    "partidos": 2,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 2,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
    }
   },
   "por_patas": {
    "3": {
-    "partidos": 34,
+    "partidos": 35,
     "ganados": 9,
-    "acierto": 0.265,
-    "con_precio": 31,
-    "retorno_por_unidad": 1.734,
-    "roi": 0.734
+    "acierto": 0.257,
+    "con_precio": 32,
+    "retorno_por_unidad": 1.68,
+    "roi": 0.68
    },
    "4": {
-    "partidos": 19,
+    "partidos": 20,
     "ganados": 4,
-    "acierto": 0.211,
-    "con_precio": 18,
-    "retorno_por_unidad": 1.479,
-    "roi": 0.479
+    "acierto": 0.2,
+    "con_precio": 19,
+    "retorno_por_unidad": 1.401,
+    "roi": 0.401
    }
   },
   "por_precio": {
@@ -211,12 +207,12 @@
     "roi": 1.056
    },
    "5,5–5,9": {
-    "partidos": 19,
+    "partidos": 21,
     "ganados": 4,
-    "acierto": 0.211,
-    "con_precio": 19,
-    "retorno_por_unidad": 1.447,
-    "roi": 0.447
+    "acierto": 0.19,
+    "con_precio": 21,
+    "retorno_por_unidad": 1.31,
+    "roi": 0.31
    },
    "6,0+": {
     "partidos": 12,
@@ -229,9 +225,9 @@
   },
   "patas": {
    "Córners": {
-    "ok": 15,
-    "n": 37,
-    "acierto": 0.405
+    "ok": 16,
+    "n": 39,
+    "acierto": 0.41
    },
    "Remates": {
     "ok": 19,
@@ -239,54 +235,54 @@
     "acierto": 0.679
    },
    "Goles": {
-    "ok": 16,
-    "n": 27,
-    "acierto": 0.593
+    "ok": 17,
+    "n": 28,
+    "acierto": 0.607
    },
    "Tiros al arco": {
-    "ok": 14,
-    "n": 26,
-    "acierto": 0.538
+    "ok": 15,
+    "n": 27,
+    "acierto": 0.556
    },
    "Tarjetas": {
-    "ok": 16,
-    "n": 23,
-    "acierto": 0.696
+    "ok": 18,
+    "n": 25,
+    "acierto": 0.72
    },
    "Córners · Más": {
-    "ok": 12,
-    "n": 22,
-    "acierto": 0.545
+    "ok": 13,
+    "n": 23,
+    "acierto": 0.565
    },
    "Tarjetas · Más": {
+    "ok": 11,
+    "n": 18,
+    "acierto": 0.611
+   },
+   "Tiros al arco · Más": {
     "ok": 9,
     "n": 16,
     "acierto": 0.562
+   },
+   "Córners · Menos": {
+    "ok": 3,
+    "n": 16,
+    "acierto": 0.188
    },
    "Remates · Más": {
     "ok": 11,
     "n": 15,
     "acierto": 0.733
    },
-   "Tiros al arco · Más": {
-    "ok": 8,
-    "n": 15,
-    "acierto": 0.533
-   },
-   "Córners · Menos": {
-    "ok": 3,
-    "n": 15,
-    "acierto": 0.2
+   "Goles · Más": {
+    "ok": 11,
+    "n": 14,
+    "acierto": 0.786
    },
    "Remates · Menos": {
     "ok": 8,
     "n": 13,
     "acierto": 0.615
-   },
-   "Goles · Más": {
-    "ok": 10,
-    "n": 13,
-    "acierto": 0.769
    },
    "Fueras de juego": {
     "ok": 10,
@@ -367,39 +363,50 @@
     "ok": 1,
     "n": 1,
     "acierto": 1.0
+   },
+   "Ambos marcan · Otro": {
+    "ok": 0,
+    "n": 1,
+    "acierto": 0.0
+   },
+   "Ambos marcan": {
+    "ok": 0,
+    "n": 1,
+    "acierto": 0.0
    }
   },
   "patas_total": {
-   "ok": 104,
-   "n": 175
+   "ok": 109,
+   "n": 182
   },
   "perdidos": {
-   "n": 40,
-   "una_pata": 17,
+   "n": 42,
+   "una_pata": 19,
    "dos_patas": 16,
    "tres_mas": 7,
    "familia_de_la_unica_pata": {
     "Tiros al arco": 6,
-    "Córners": 5,
+    "Córners": 6,
     "Goles": 2,
     "Tarjetas": 2,
-    "Faltas": 2
+    "Faltas": 2,
+    "Ambos marcan": 1
    }
   },
   "calibracion": {
-   "n": 48,
+   "n": 50,
    "p_prudente_media": 0.157,
    "ganados": 10,
-   "acierto": 0.208,
+   "acierto": 0.2,
    "p_equilibrio_media": 0.147
   },
   "recomendados": {
-   "partidos": 43,
+   "partidos": 45,
    "ganados": 11,
-   "acierto": 0.256,
-   "con_precio": 42,
-   "retorno_por_unidad": 1.732,
-   "roi": 0.732
+   "acierto": 0.244,
+   "con_precio": 44,
+   "retorno_por_unidad": 1.653,
+   "roi": 0.653
   },
   "no_recomendados": {
    "partidos": 10,
@@ -3965,16 +3972,16 @@
    "como": "tipo principal",
    "n_combos": 2,
    "precio": 5.9,
-   "res": null,
-   "jugada": null,
+   "res": "falló",
+   "jugada": false,
    "patas": [
     {
      "t": "Ambos equipos marcan: Sí",
      "fam": "Ambos marcan",
      "lado": "Otro",
      "amb": "equipo",
-     "ok": null,
-     "real": "",
+     "ok": false,
+     "real": "1-0",
      "cuota": 1.75
     },
     {
@@ -3982,8 +3989,8 @@
      "fam": "Córners",
      "lado": "Más",
      "amb": "total",
-     "ok": null,
-     "real": "",
+     "ok": true,
+     "real": "13 córners",
      "cuota": 2.02
     },
     {
@@ -3991,14 +3998,14 @@
      "fam": "Tarjetas",
      "lado": "Más",
      "amb": "total",
-     "ok": null,
-     "real": "",
+     "ok": true,
+     "real": "6 puntos de tarjetas",
      "cuota": 1.7
     }
    ],
    "n": 3,
-   "ok": 0,
-   "fal": 0,
+   "ok": 2,
+   "fal": 1,
    "p_prud": 0.15,
    "p_mod": 0.15,
    "eq": 0.14,
@@ -4008,7 +4015,7 @@
    "alt": [
     {
      "tag": "alternativa (cambia ambos marcan por goles Más 2,5; misma idea)",
-     "res": null,
+     "res": "falló",
      "precio": 6.1
     }
    ]
@@ -4020,16 +4027,16 @@
    "como": "tipo principal",
    "n_combos": 2,
    "precio": 5.8,
-   "res": null,
-   "jugada": null,
+   "res": "falló",
+   "jugada": false,
    "patas": [
     {
      "t": "RCD Espanyol Tiros al arco Más 2.5",
      "fam": "Tiros al arco",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "",
+     "ok": true,
+     "real": "4 tiros al arco (visitante)",
      "cuota": 1.5
     },
     {
@@ -4037,8 +4044,8 @@
      "fam": "Goles",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "",
+     "ok": true,
+     "real": "2 goles (visitante)",
      "cuota": 1.55
     },
     {
@@ -4046,8 +4053,8 @@
      "fam": "Tarjetas",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "",
+     "ok": true,
+     "real": "4 puntos de tarjetas (local)",
      "cuota": 1.87
     },
     {
@@ -4055,14 +4062,14 @@
      "fam": "Córners",
      "lado": "Menos",
      "amb": "total",
-     "ok": null,
-     "real": "",
+     "ok": false,
+     "real": "16 córners",
      "cuota": 1.55
     }
    ],
    "n": 4,
-   "ok": 0,
-   "fal": 0,
+   "ok": 3,
+   "fal": 1,
    "p_prud": 0.12,
    "p_mod": 0.12,
    "eq": 0.143,
@@ -4072,7 +4079,7 @@
    "alt": [
     {
      "tag": "alternativa (3 patas, apoyada en la previa; 0 patas con cumple)",
-     "res": null,
+     "res": "falló",
      "precio": 5.5
     }
    ]
