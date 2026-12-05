@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 08:10 | Lectura en vivo hacia el 2T (sin cuotas en vivo) | Chelsea FC – Liverpool FC | entregas/2026-12-05/0810_lectura_vivo_chelsea-liverpool_2T.md |
 | 2026-12-04 | 23:55 | Combinada ligas asiáticas 5-dic (Gwangju marca, Chonburi goles Más 2,5, Wellington córners Más 8,0; cuota ≈ 2,84) | Anyang–Gwangju, Chonburi–Rasisalai, Wellington–Adelaide | entregas/2026-12-04/2355_combi_ligas_asiaticas_5dic.md |
 | 2026-12-04 | 23:00 | Sábado 5-dic versión final: árbitros (31 de 45), previas Flashscore (14), relectura de cuotas (sin movimientos relevantes), guion de los 45 y enfoque actualizado | los 45 del 5-dic | entregas/2026-12-04/2300_sabado_5dic_completo.md · jornadas/2026-12-05/informe.html |
 | 2026-12-04 | 21:35 | Selección del sábado 5-dic: 45 partidos en 3 franjas (15/20/10), enfoque de mercados, mejores líneas por partido y estado de lo leído (sin jugadores) | los 45 del 5-dic | entregas/2026-12-04/2135_seleccion_sabado_5dic.md · jornadas/2026-12-05/informe.html |
