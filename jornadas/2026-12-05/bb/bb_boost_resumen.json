@@ -768,11 +768,11 @@
     ],
     "precio_bb": 5.7,
     "precio_producto": 5.7,
-    "p_modelo": 0.162,
+    "p_modelo": 0.1621,
     "p_prudente": 0.162,
     "conjunto": "Buc 2 de 10 · Mill 5 de 10 juntos",
     "x_de_10": "córners ≤9: 7/10 y 7/10; goles ≤2: 4/10 y 7/10; Mill tarjetas ≥4: 5/10 y 7/10",
-    "cumple": false,
+    "cumple": true,
     "tipo": "principal",
     "tag": "principal",
     "monto_sugerido_u": 0.5,
@@ -783,7 +783,30 @@
      10960596104,
      10944283324,
      10951881439
-    ]
+    ],
+    "cuotas_catalogo": [
+     1.55,
+     1.72,
+     2.2
+    ],
+    "producto_cupon": 5.7,
+    "p_stress": 0.1444,
+    "p_patas": [
+     0.6097,
+     0.5562,
+     0.4576
+    ],
+    "solidez_patas": [
+     1,
+     0,
+     0
+    ],
+    "solidez": 0.33,
+    "pago_boost": 6.88,
+    "ev_sin_boost": -0.076,
+    "ev_con_boost": 0.114,
+    "p_equilibrio_boost": 0.1455,
+    "nota": "Cumple las condiciones del boost (precio real 5,70 ≥ 5,00; patas ≥ 1,50) con margen de solo 0,70: si la cuota de tarjetas o córners baja, puede caer de 5,00. Del 7 de 10 solo cumple la pata de córners; goles (4 y 7) y tarjetas de Mill (5 y 7) no, pero el contexto las respalda."
    },
    {
     "patas": [
@@ -792,14 +815,19 @@
      "Atlético Bucaramanga tarjetas 2.5 Más",
      "Millonarios FC tarjetas 3.5 Más"
     ],
-    "cuotas_cupon": null,
+    "cuotas_cupon": [
+     1.6,
+     1.91,
+     1.57,
+     2.07
+    ],
     "precio_bb": 6.1,
-    "precio_producto": null,
-    "p_modelo": 0.157,
-    "p_prudente": 0.157,
+    "precio_producto": 9.93,
+    "p_modelo": 0.1571,
+    "p_prudente": 0.156,
     "conjunto": "Buc 3 de 10 · Mill 4 de 10 juntos",
     "x_de_10": "córners ≤9 7/10 y 7/10; 2T ≤4: 7/10 y 8/10; Buc tarj ≥3: 7/10 y 6/10; Mill ≥4: 5/10 y 7/10",
-    "cumple": false,
+    "cumple": true,
     "tipo": "alternativa",
     "tag": "alternativa (más patas que cumplen: córners total y 2T + tarjetas de los dos equipos; 4 patas)",
     "monto_sugerido_u": 0.5,
@@ -811,7 +839,33 @@
      10960596110,
      10951881437,
      10951881439
-    ]
+    ],
+    "cuotas_catalogo": [
+     1.55,
+     1.85,
+     1.57,
+     2.2
+    ],
+    "producto_cupon": 9.93,
+    "p_stress": 0.14,
+    "p_patas": [
+     0.6097,
+     0.4885,
+     0.6576,
+     0.4576
+    ],
+    "solidez_patas": [
+     1,
+     1,
+     0.6,
+     0
+    ],
+    "solidez": 0.65,
+    "pago_boost": 7.38,
+    "ev_sin_boost": -0.042,
+    "ev_con_boost": 0.159,
+    "p_equilibrio_boost": 0.1356,
+    "nota": "Cumple las condiciones (precio real 6,10). Betano paga 6,10 aunque el producto de las cuotas es 9,93: las patas de córners y de tarjetas están muy correlacionadas y el precio se descuenta. La cuota de la pata de tarjetas de Buc (1,57) es la del catálogo de las 17:05; no se releyó a las 17:31. Del 7 de 10 cumplen córners total y 2T; Buc tarjetas casi (7 y 6); Mill no (5 y 7)."
    }
   ]
  },
@@ -839,8 +893,8 @@
     ],
     "precio_bb": 6.1,
     "precio_producto": 6.69,
-    "p_modelo": 0.15,
-    "p_prudente": 0.15,
+    "p_modelo": 0.152,
+    "p_prudente": 0.152,
     "conjunto": "Cali 4 de 10 · América 2 de 8 juntos",
     "x_de_10": "América no pierde: 8/9 y 5/5 directos; Am tarj ≤4: 7/10 y 7/10; córners 1T ≤4: 8/10 y 6/8; goles ≤2: 6/10 y 6/10",
     "cumple": true,
@@ -855,7 +909,33 @@
      10969885658,
      10960788536,
      10944276800
-    ]
+    ],
+    "cuotas_catalogo": [
+     1.57,
+     1.67,
+     1.7,
+     1.5
+    ],
+    "producto_cupon": 6.69,
+    "p_stress": 0.139,
+    "p_patas": [
+     0.6131,
+     0.6,
+     0.5751,
+     0.646
+    ],
+    "solidez_patas": [
+     1,
+     1,
+     0.6,
+     0.6
+    ],
+    "solidez": 0.8,
+    "pago_boost": 7.38,
+    "ev_sin_boost": -0.073,
+    "ev_con_boost": 0.121,
+    "p_equilibrio_boost": 0.1356,
+    "nota": "Cumple las condiciones (precio real 6,10; pata de goles justo en 1,50). El modelo NO calcula las tarjetas de América: la p es la de las otras 3 patas (25 %) por ≈ 0,6 para esa pata (estimación mía, sin validar), igual el estrés y la p de esa pata. Del 7 de 10 cumplen América o empate y las tarjetas de América; córners 1T y goles Menos 2,5 casi (6 de 8 / 6 y 6)."
    },
    {
     "patas": [
@@ -872,11 +952,11 @@
     ],
     "precio_bb": 6.4,
     "precio_producto": 6.88,
-    "p_modelo": 0.14,
+    "p_modelo": 0.1395,
     "p_prudente": 0.14,
     "conjunto": "Cali 2 de 10 · América 1 de 10 juntos",
     "x_de_10": "goles ≤2 6/10 y 6/10; tarjetas ≥8 3/10 y 4/10; córners ≥9 6/10 y 6/10; América no pierde 8/9",
-    "cumple": false,
+    "cumple": true,
     "tipo": "alternativa",
     "tag": "alternativa «clásico caliente, Cali empuja» (ninguna pata cumple; contexto de derbi, directos 7,7 tarjetas y Cali necesita ganar)",
     "monto_sugerido_u": 0.5,
@@ -888,7 +968,33 @@
      10951878252,
      10960788558,
      10940524994
-    ]
+    ],
+    "cuotas_catalogo": [
+     1.5,
+     1.75,
+     1.67,
+     1.57
+    ],
+    "producto_cupon": 6.88,
+    "p_stress": 0.1271,
+    "p_patas": [
+     0.646,
+     0.5604,
+     0.569,
+     0.6131
+    ],
+    "solidez_patas": [
+     0.6,
+     0,
+     0.6,
+     1
+    ],
+    "solidez": 0.55,
+    "pago_boost": 7.75,
+    "ev_sin_boost": -0.107,
+    "ev_con_boost": 0.081,
+    "p_equilibrio_boost": 0.129,
+    "nota": "Cumple las condiciones (precio real 6,40). Apuesta al derbi caliente: la pata de tarjetas Más 7,5 no cumple el 7 de 10 (3 y 4) y es la más floja; se juega solo si crees que el partido se calienta."
    }
   ]
  }

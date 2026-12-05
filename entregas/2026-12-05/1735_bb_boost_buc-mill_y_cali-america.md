@@ -21,8 +21,17 @@ Guion: partido trabado de cuadrangular; Mill líder se defiende y comete faltas,
 - Córners 1T Menos 4,5: 8/10 y 6/8 ✓ (América sin 1T en 2 partidos); directos 2/6. Más segura: Menos 5,5 @1,32.
 - Goles Menos 2,5: 6/10 y 6/10, directos 5/6, colchón +0,55. Más segura: Menos 3,5 @1,17.
 - p ≈ 15 % (modelo da 25 % a las tres patas sin tarjetas de América, que no calcula, × ≈ 0,6 estimado por mí); X de 10 conjunto Cali 4 · América 2 de 8. Equilibrio con boost ≈ 13,6 %. Sugerido 0,5 u.
-**Alternativa «clásico caliente» — 6,40:** Goles Menos 2,5 + Tarjetas Más 7,5 + Córners Más 8,5 + América o empate; p modelo 14 %, ninguna pata cumple (tarjetas 3/10 y 4/10; la cuota de tarjetas Más cayó de 2,05 a 1,75, el mercado va al Más). Se juega si crees que Cali empuja y el derbi se calienta.
+**Alternativa «clásico caliente» — 6,40:** Goles Menos 2,5 + Tarjetas Más 7,5 + Córners Más 8,5 + América o empate; p modelo 14 %, ninguna pata cumple (tarjetas 3/10 y 4/10). Se juega si crees que Cali empuja y el derbi se calienta.
 Riesgos del partido: roja o penal (Ulloa: 11 penales en 47 partidos) rompen tarjetas y goles; Cali necesita ganar, así que el 2T puede abrirse.
 
 ## Límites
 Probabilidades del modelo ≈ precio de mercado (sin ventaja demostrada); el +25 % es la ventaja estructural. 3–4 patas = lotería: stake mínimo. Una sola lectura de precios (17:31) y onces probables: si cambia un titular o el precio baja de 5,00, no sirve. Árbitros de Sofascore (ValueStats no cubre Colombia), muestras de 24 y 47 partidos. Series de tarjetas solo con amarillas (rojas +≈ 0,6 puntos por partido, estimado). 1T/2T calculados con Sofascore, sin validar.
+
+## Cifras completas (añadidas 17:55, tras corregir la ficha del dashboard)
+| Combo | Precio real | Producto cuotas | p modelo | Estrés | EV sin boost | EV con boost | Equilibrio | Pago con boost |
+|---|---|---|---|---|---|---|---|---|
+| Buc–Mill principal | 5,70 | 5,70 | 16,2 % | 14,4 % | −8 % | +11 % | 14,6 % | ×6,88 |
+| Buc–Mill alternativa | 6,10 | 9,93 | 15,7 % | 14,0 % | −4 % | +16 % | 13,6 % | ×7,38 |
+| Cali–Am principal | 6,10 | 6,69 | 15,2 %* | 13,9 %* | −7 % | +12 % | 13,6 % | ×7,38 |
+| Cali–Am alternativa | 6,40 | 6,88 | 14,0 % | 12,7 % | −11 % | +8 % | 12,9 % | ×7,75 |
+\* El modelo no calcula las tarjetas de América: p y estrés = las otras 3 patas × ≈ 0,6 (estimación mía). EV con boost = p × (1 + 1,25 × (precio − 1)) − 1, suponiendo que el +25 % se suma a la ganancia neta (confirmar en el cupón). El EV positivo viene del boost, no de una ventaja del análisis. «Solidez» por pata = lectura de «cumple 7 de 10» (1 cumple, 0,6 casi, 0 no).
