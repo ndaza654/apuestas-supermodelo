@@ -9,6 +9,31 @@
   "animo": "zona de descenso (últimos 3 puestos)"
  },
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 14:45 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 14:45 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Souifi A. (ValueStats): 3.75 tarjetas por partido (3.70 amarillas + 0.05 rojas) en sus últimos 20 partidos; 9 penales en 20 partidos; historial de 72 partidos registrados.",
+ "guion": {
+  "resumen": "Ligue 1, jornada 13 · RC Lens: 9.º en «Ligue 1 26/27» (17 pts, 12 PJ, GF 23 GC 18) | Le Havre: 18.º en «Ligue 1 26/27» (2 pts, 12 PJ, GF 11 GC 28) · Modelo: local 73% · empate 17% · visitante 10%; goles esperados ≈ 3.8 · Árbitro: Souifi A. (ValueStats): 3.75 tarjetas por partido (3.70 amarillas + 0.05 rojas) en sus últimos 20 partidos; 9 penales en 20 partidos; historial de 72 partidos registrados.",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 12.0,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.5
+   },
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 4.5,
+    "cuota": 1.57
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

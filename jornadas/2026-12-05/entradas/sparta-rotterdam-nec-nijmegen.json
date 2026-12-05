@@ -1229,7 +1229,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 12:45 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2551,19 +2553,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Jannick van der Laan",
+"nombre": "van der Laan J.",
 "pais": "Netherlands",
-"tarjetas_por_partido": 3.37,
-"partidos": 129,
-"nota": "Sofascore: 129 partidos, 435 amarillas, 12 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.37,
-"rojas_pp_historial": 0.093,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 120,
+"muestra_n": 20,
+"amarillas_pp": 2.6,
+"rojas_pp": 0.2,
+"tarjetas_pp_muestra": 2.8,
+"puntos_pp_muestra": 3.0,
+"amarillas_pp_historial": 3.4,
+"rojas_pp_historial": 0.08,
+"penales_muestra": 6,
+"fuente": "ValueStats /en/referee/11637-jannick-van-der-laan",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 2.8,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 25.0,
+"4.5": 20.0,
+"5.5": 15.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Het Kasteel",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:37:05.483Z · 403 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:53:40.781Z · 403 mercados"
 }

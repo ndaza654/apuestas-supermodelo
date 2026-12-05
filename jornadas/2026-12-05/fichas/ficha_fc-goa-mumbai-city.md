@@ -1,5 +1,5 @@
 # Ficha — FC Goa - Mumbai City
-India Superliga · 2026-12-05 06:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:35:10.056Z · 76 mercados
+India Superliga · 2026-12-05 06:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:49:23.893Z · 76 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.

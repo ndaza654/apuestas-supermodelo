@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-04 | 23:00 | Sábado 5-dic versión final: árbitros (31 de 45), previas Flashscore (14), relectura de cuotas (sin movimientos relevantes), guion de los 45 y enfoque actualizado | los 45 del 5-dic | entregas/2026-12-04/2300_sabado_5dic_completo.md · jornadas/2026-12-05/informe.html |
 | 2026-12-04 | 21:35 | Selección del sábado 5-dic: 45 partidos en 3 franjas (15/20/10), enfoque de mercados, mejores líneas por partido y estado de lo leído (sin jugadores) | los 45 del 5-dic | entregas/2026-12-04/2135_seleccion_sabado_5dic.md · jornadas/2026-12-05/informe.html |
 | 2026-12-04 | 20:45 | Balance del 4-dic con boletos (neto −$26.575 en 8 boletos; equipo, partido, jugador, BB Boost Roma/Espanyol 0 de 2 por una pata, cuota27 3 de 4, guion) | los 14 del 4-dic | entregas/2026-12-04/2045_balance_4dic.md · jornadas/2026-12-04/balance/balance.html |
 | 2026-12-04 | 11:45 | BB Boost Bologna–Roma y Alavés–Espanyol (precio real mc-leg 11:38; ninguna línea de Roma cumple 7 de 10) | Bologna–Roma, Alavés–Espanyol | entregas/2026-12-04/1145_bb_boost_roma_espanyol.md |

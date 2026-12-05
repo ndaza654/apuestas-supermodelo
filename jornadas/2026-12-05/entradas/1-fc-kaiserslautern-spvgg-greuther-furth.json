@@ -819,7 +819,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 07:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2133,19 +2135,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Florian Lechner",
+"nombre": "Lechner F.",
 "pais": "Germany",
-"tarjetas_por_partido": 4.2,
-"partidos": 172,
-"nota": "Sofascore: 172 partidos, 723 amarillas, 15 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.2,
-"rojas_pp_historial": 0.087,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 57,
+"muestra_n": 20,
+"amarillas_pp": 4.5,
+"rojas_pp": 0.2,
+"tarjetas_pp_muestra": 4.7,
+"puntos_pp_muestra": 4.9,
+"amarillas_pp_historial": 4.35,
+"rojas_pp_historial": 0.11,
+"penales_muestra": 9,
+"fuente": "ValueStats /en/referee/12226-florian-lechner",
+"leido": "2026-12-04 ~21:50 Bogotá",
+"tarjetas_por_partido": 4.7,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 80.0,
+"4.5": 50.0,
+"5.5": 30.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Fritz-Walter-Stadion",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:35:15.556Z · 156 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:50:31.485Z · 156 mercados"
 }

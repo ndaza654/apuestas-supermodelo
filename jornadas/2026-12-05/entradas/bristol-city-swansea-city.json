@@ -1201,7 +1201,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 07:30 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2531,19 +2533,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Stephen Martin",
+"nombre": "Martin S.",
 "pais": "England",
-"tarjetas_por_partido": 2.95,
-"partidos": 386,
-"nota": "Sofascore: 386 partidos, 1140 amarillas, 21 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 2.95,
-"rojas_pp_historial": 0.054,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 104,
+"muestra_n": 20,
+"amarillas_pp": 4.8,
+"rojas_pp": 0.15,
+"tarjetas_pp_muestra": 4.95,
+"puntos_pp_muestra": 5.1,
+"amarillas_pp_historial": 4.59,
+"rojas_pp_historial": 0.03,
+"penales_muestra": 4,
+"fuente": "ValueStats /en/referee/76425-stephen-martin",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 4.95,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 75.0,
+"4.5": 50.0,
+"5.5": 40.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Ashton Gate",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:35:36.295Z · 414 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:49:54.305Z · 414 mercados"
 }

@@ -1,5 +1,5 @@
 # Ficha — Racing Santander - Deportivo de A Coruña
-España LaLiga · 2026-12-05 08:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:35:42.615Z · 652 mercados
+España LaLiga · 2026-12-05 08:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:52:59.026Z · 652 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -14,7 +14,7 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Córners | total | Más 9.0 | 1.52 | +2.9 | 7 de 10 | 8 de 10 |
 | Córners | total | Más 9.5 | 1.52 | +2.4 | 7 de 10 | 8 de 10 |
 | Córners | visitante | Más 3.5 | 1.31 | +2.6 | 7 de 10 | 7 de 10 |
-| Goles | local | Menos 2.5 | 1.26 | +0.9 | 8 de 10 | 7 de 10 |
+| Goles | local | Menos 2.5 | 1.27 | +0.9 | 8 de 10 | 7 de 10 |
 | Goles | total | Menos 4.5 | 1.26 | +1.2 | 8 de 10 | 7 de 10 |
 | Goles | visitante | Menos 2.5 | 1.21 | +0.8 | 7 de 10 | 8 de 10 |
 | Goles | visitante | Más 0.5 | 1.22 | +1.2 | 9 de 10 | 8 de 10 |
@@ -240,26 +240,26 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 1.6, visitante 1.7,
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.04 · col +2.8 · L 10 de 10 · V 9 de 10 · D 4 de 4 ✓ | @11.75 · col -2.8 · L 0 de 10 · V 1 de 10 · D 0 de 4 |
-| 1.5 | @1.18 · col +1.8 · L 10 de 10 · V 8 de 10 · D 3 de 4 ✓ | @4.9 · col -1.8 · L 0 de 10 · V 2 de 10 · D 1 de 4 |
+| 0.5 | @1.03 · col +2.8 · L 10 de 10 · V 9 de 10 · D 4 de 4 ✓ | @12.0 · col -2.8 · L 0 de 10 · V 1 de 10 · D 0 de 4 |
+| 1.5 | @1.18 · col +1.8 · L 10 de 10 · V 8 de 10 · D 3 de 4 ✓ | @5.0 · col -1.8 · L 0 de 10 · V 2 de 10 · D 1 de 4 |
 | 2.25 | @1.4 · col +1.1 · L 8 de 10 · V 6 de 10 · D 3 de 4 | @3.05 · col -1.1 · L 0 de 10 · V 2 de 10 · D 1 de 4 |
-| 2.5 | @1.55 · col +0.8 · L 8 de 10 · V 6 de 10 · D 3 de 4 | @2.47 · col -0.8 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
-| 2.75 | @1.67 · col +0.6 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @2.25 · col -0.6 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
-| 3.0 | @1.87 · col +0.3 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @1.98 · col -0.3 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
+| 2.5 | @1.55 · col +0.8 · L 8 de 10 · V 6 de 10 · D 3 de 4 | @2.5 · col -0.8 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
+| 2.75 | @1.67 · col +0.6 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @2.27 · col -0.6 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
+| 3.0 | @1.85 · col +0.3 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @2.0 · col -0.3 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
 | 3.25 | @2.1 · col +0.1 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @1.78 · col -0.1 · L 2 de 10 · V 4 de 10 · D 1 de 4 |
-| 3.5 | @2.32 · col -0.2 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @1.62 · col +0.2 · L 5 de 10 · V 6 de 10 · D 4 de 4 |
+| 3.5 | @2.3 · col -0.2 · L 5 de 10 · V 4 de 10 · D 0 de 4 | @1.62 · col +0.2 · L 5 de 10 · V 6 de 10 · D 4 de 4 |
 | 3.75 | @2.7 · col -0.5 · L 2 de 10 · V 3 de 10 · D 0 de 4 | @1.5 · col +0.5 · L 5 de 10 · V 6 de 10 · D 4 de 4 |
-| 4.5 | @3.9 · col -1.2 · L 2 de 10 · V 3 de 10 · D 0 de 4 | @1.26 · col +1.2 · L 8 de 10 · V 7 de 10 · D 4 de 4 ✓ |
-| 5.5 | @6.9 · col -2.2 · L 0 de 10 · V 1 de 10 · D 0 de 4 | @1.1 · col +2.2 · L 10 de 10 · V 9 de 10 · D 4 de 4 ✓ |
+| 4.5 | @3.85 · col -1.2 · L 2 de 10 · V 3 de 10 · D 0 de 4 | @1.26 · col +1.2 · L 8 de 10 · V 7 de 10 · D 4 de 4 ✓ |
+| 5.5 | @6.8 · col -2.2 · L 0 de 10 · V 1 de 10 · D 0 de 4 | @1.11 · col +2.2 · L 10 de 10 · V 9 de 10 · D 4 de 4 ✓ |
 | 6.5 | @11.5 · col -3.2 · L 0 de 10 · V 0 de 10 · D 0 de 4 | @1.04 · col +3.2 · L 10 de 10 · V 10 de 10 · D 4 de 4 ✓ |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.19 · col +1.1 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ | @4.35 · col -1.1 · L 3 de 10 · V 2 de 10 · D 0 de 4 |
-| 1.5 | @1.87 · col +0.1 · L 6 de 10 · V 4 de 10 · D 3 de 4 | @1.87 · col -0.1 · L 4 de 10 · V 6 de 10 · D 1 de 4 |
-| 2.5 | @3.6 · col -0.9 · L 2 de 10 · V 3 de 10 · D 0 de 4 | @1.26 · col +0.9 · L 8 de 10 · V 7 de 10 · D 4 de 4 ✓ |
+| 0.5 | @1.19 · col +1.1 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ | @4.4 · col -1.1 · L 3 de 10 · V 2 de 10 · D 0 de 4 |
+| 1.5 | @1.85 · col +0.1 · L 6 de 10 · V 4 de 10 · D 3 de 4 | @1.88 · col -0.1 · L 4 de 10 · V 6 de 10 · D 1 de 4 |
+| 2.5 | @3.55 · col -0.9 · L 2 de 10 · V 3 de 10 · D 0 de 4 | @1.27 · col +0.9 · L 8 de 10 · V 7 de 10 · D 4 de 4 ✓ |
 | 3.5 | @7.1 · col -1.9 · L 0 de 10 · V 1 de 10 · D 0 de 4 | @1.08 · col +1.9 · L 10 de 10 · V 9 de 10 · D 4 de 4 ✓ |
 
 **visitante**
@@ -267,8 +267,8 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 1.6, visitante 1.7,
 | Línea | Más | Menos |
 |---|---|---|
 | 0.5 | @1.22 · col +1.2 · L 9 de 10 · V 8 de 10 · D 3 de 4 ✓ | @4.0 · col -1.2 · L 1 de 10 · V 2 de 10 · D 1 de 4 |
-| 1.5 | @2.02 · col +0.2 · L 6 de 10 · V 4 de 10 · D 0 de 4 | @1.75 · col -0.2 · L 4 de 10 · V 6 de 10 · D 4 de 4 |
-| 2.5 | @4.1 · col -0.8 · L 3 de 10 · V 2 de 10 · D 0 de 4 | @1.21 · col +0.8 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ |
+| 1.5 | @2.0 · col +0.2 · L 6 de 10 · V 4 de 10 · D 0 de 4 | @1.75 · col -0.2 · L 4 de 10 · V 6 de 10 · D 4 de 4 |
+| 2.5 | @4.05 · col -0.8 · L 3 de 10 · V 2 de 10 · D 0 de 4 | @1.21 · col +0.8 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ |
 | 3.5 | @8.0 · col -1.8 · L 1 de 10 · V 0 de 10 · D 0 de 4 | @1.06 · col +1.8 · L 9 de 10 · V 10 de 10 · D 4 de 4 ✓ |
 
 ### Tarjetas (solo amarillas)
@@ -318,8 +318,8 @@ Muestra: local 10, visitante 10, directos 4.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.47 | 6 de 10 | 7 de 10 | 3 de 4 |  |
-| no | 2.57 | 4 de 10 | 3 de 10 | 1 de 4 |  |
+| si | 1.45 | 6 de 10 | 7 de 10 | 3 de 4 |  |
+| no | 2.62 | 4 de 10 | 3 de 10 | 1 de 4 |  |
 
 **Resultado del partido**
 
@@ -327,7 +327,7 @@ Muestra: local 10, visitante 10, directos 4.
 |---|---|---|---|---|---|
 | 1 | 2.4 | 5 de 10 | 4 de 10 | 4 de 4 |  |
 | X | 3.7 | 1 de 10 | 3 de 10 | 0 de 4 |  |
-| 2 | 2.75 | 4 de 10 | 3 de 10 | 0 de 4 |  |
+| 2 | 2.77 | 4 de 10 | 3 de 10 | 0 de 4 |  |
 | 1X | 1.47 | 6 de 10 | 7 de 10 | 4 de 4 |  |
 | X2 | 1.6 | 5 de 10 | 6 de 10 | 0 de 4 |  |
 | 12 | 1.27 | 9 de 10 | 7 de 10 | 4 de 4 | ✓ |
@@ -355,7 +355,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Ricardo De Burgos Bengoetxea; derbi: False; importancia: normal; clima: None
+- Árbitro: De Burgos R.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

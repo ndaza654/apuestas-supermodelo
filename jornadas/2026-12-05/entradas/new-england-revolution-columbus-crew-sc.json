@@ -1200,7 +1200,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 19:30 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2542,19 +2544,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Joseph Dickerson",
+"nombre": "Dickerson J.",
 "pais": "USA",
-"tarjetas_por_partido": 4.42,
-"partidos": 186,
-"nota": "Sofascore: 186 partidos, 823 amarillas, 29 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.42,
-"rojas_pp_historial": 0.156,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 113,
+"muestra_n": 20,
+"amarillas_pp": 4.45,
+"rojas_pp": 0.25,
+"tarjetas_pp_muestra": 4.7,
+"puntos_pp_muestra": 4.95,
+"amarillas_pp_historial": 4.55,
+"rojas_pp_historial": 0.17,
+"penales_muestra": 7,
+"fuente": "ValueStats /en/referee/28017-joe-dickerson",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 4.7,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 80.0,
+"4.5": 60.0,
+"5.5": 30.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Gillette Stadium",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:37:47.116Z · 413 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:55:39.694Z · 413 mercados"
 }

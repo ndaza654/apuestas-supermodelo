@@ -17,7 +17,7 @@
 "ambito": "total",
 "linea": 2.5,
 "mas": 1.42,
-"menos": 2.92
+"menos": 2.9
 },
 {
 "mercado": "goles",
@@ -58,15 +58,8 @@
 "mercado": "goles",
 "ambito": "total",
 "linea": 4.0,
-"mas": 2.67,
+"mas": 2.7,
 "menos": 1.5
-},
-{
-"mercado": "goles",
-"ambito": "total",
-"linea": 4.25,
-"mas": 2.95,
-"menos": 1.42
 },
 {
 "mercado": "goles",
@@ -79,7 +72,7 @@
 "mercado": "goles",
 "ambito": "total",
 "linea": 5.5,
-"mas": 5.4,
+"mas": 5.5,
 "menos": 1.15
 },
 {
@@ -548,14 +541,14 @@
 "mercado": "corners",
 "ambito": "1T",
 "linea": 5.0,
-"mas": 2.25,
+"mas": 2.27,
 "menos": 2.2
 },
 {
 "mercado": "corners",
 "ambito": "1T",
 "linea": 5.5,
-"mas": 2.25,
+"mas": 2.27,
 "menos": 1.6
 },
 {
@@ -639,7 +632,7 @@
 "mercado": "goles",
 "ambito": "local",
 "linea": 2.5,
-"mas": 2.65,
+"mas": 2.62,
 "menos": 1.45
 },
 {
@@ -660,21 +653,21 @@
 "mercado": "goles",
 "ambito": "visitante",
 "linea": 0.5,
-"mas": 1.24,
+"mas": 1.25,
 "menos": 3.75
 },
 {
 "mercado": "goles",
 "ambito": "visitante",
 "linea": 1.5,
-"mas": 2.07,
-"menos": 1.7
+"mas": 2.1,
+"menos": 1.67
 },
 {
 "mercado": "goles",
 "ambito": "visitante",
 "linea": 2.5,
-"mas": 4.3,
+"mas": 4.35,
 "menos": 1.19
 },
 {
@@ -702,7 +695,7 @@
 "mercado": "goles",
 "ambito": "2T",
 "linea": 2.5,
-"mas": 2.7,
+"mas": 2.72,
 "menos": 1.45
 },
 {
@@ -1244,18 +1237,18 @@
 "opciones": {
 "1": 1.91,
 "X": 4.1,
-"2": 3.5,
+"2": 3.55,
 "1X": 1.32,
-"X2": 1.91,
+"X2": 1.93,
 "12": 1.23
 }
 },
 {
 "mercado": "resultado_1t",
 "opciones": {
-"1": 2.4,
-"X": 2.47,
-"2": 3.7
+"1": 2.37,
+"X": 2.5,
+"2": 3.75
 }
 },
 {
@@ -1263,7 +1256,7 @@
 "opciones": {
 "1": 2.15,
 "X": 2.95,
-"2": 3.35
+"2": 3.4
 }
 },
 {
@@ -1321,7 +1314,7 @@
 "1/1": 2.92,
 "1/X": 13.5,
 "1/2": 29.0,
-"X/1": 5.3,
+"X/1": 5.2,
 "X/X": 7.0,
 "X/2": 8.5,
 "2/1": 19.5,
@@ -1344,7 +1337,7 @@
 "opciones": {
 "local": 6.0,
 "empate": 5.5,
-"visitante": 1.36
+"visitante": 1.37
 }
 },
 {
@@ -1353,7 +1346,7 @@
 "opciones": {
 "local": 3.15,
 "empate": 4.15,
-"visitante": 1.91
+"visitante": 1.93
 }
 },
 {
@@ -1378,7 +1371,7 @@
 "mercado": "handicap",
 "h": -1.25,
 "opciones": {
-"local": 2.87,
+"local": 2.85,
 "visitante": 1.45
 }
 },
@@ -1394,7 +1387,7 @@
 "mercado": "handicap",
 "h": -0.75,
 "opciones": {
-"local": 2.15,
+"local": 2.12,
 "visitante": 1.75
 }
 },
@@ -1427,7 +1420,7 @@
 "h": 0.25,
 "opciones": {
 "local": 1.4,
-"visitante": 3.05
+"visitante": 3.1
 }
 }
 ],
@@ -1467,7 +1460,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 12:30 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2805,19 +2800,31 @@
 }
 ],
 "arbitro": {
-"nombre": "José Luis Munuera Montero",
+"nombre": "Munuera J.",
 "pais": "Spain",
-"tarjetas_por_partido": 4.59,
-"partidos": 316,
-"nota": "Sofascore: 316 partidos, 1450 amarillas, 54 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.59,
-"rojas_pp_historial": 0.171,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 120,
+"muestra_n": 20,
+"amarillas_pp": 3.25,
+"rojas_pp": 0.2,
+"tarjetas_pp_muestra": 3.45,
+"puntos_pp_muestra": 3.65,
+"amarillas_pp_historial": 4.55,
+"rojas_pp_historial": 0.12,
+"penales_muestra": 10,
+"fuente": "ValueStats /en/referee/17340-jose-luis-munuera-montero",
+"leido": "2026-12-04 ~21:52 Bogotá",
+"tarjetas_por_partido": 3.45,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 50.0,
+"4.5": 25.0,
+"5.5": 15.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Estadio de la Ceramica",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:37:00.425Z · 614 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:55:05.465Z · 614 mercados"
 }

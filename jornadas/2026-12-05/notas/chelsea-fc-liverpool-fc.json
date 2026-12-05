@@ -6,6 +6,26 @@
  "derbi": false,
  "nada_en_juego": false,
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 07:30 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 07:30 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Hooper S. (ValueStats): 3.65 tarjetas por partido (3.50 amarillas + 0.15 rojas) en sus últimos 20 partidos; 4 penales en 20 partidos; historial de 122 partidos registrados.",
+ "guion": {
+  "resumen": "Premier League, jornada 14 · Chelsea: 9.º en «Premier League 26/27» (19 pts, 13 PJ, GF 24 GC 24) | Liverpool FC: 3.º en «Premier League 26/27» (25 pts, 13 PJ, GF 21 GC 12) · Modelo: local 28% · empate 24% · visitante 48%; goles esperados ≈ 3.2 · Árbitro: Hooper S. (ValueStats): 3.65 tarjetas por partido (3.50 amarillas + 0.15 rojas) en sus últimos 20 partidos; 4 penales en 20 partidos; historial de 122 partidos registrados. · Lectura: Betano ve favorito a Liverpool (2: 2,05 contra 1: 3,35), los datos esperan ≈ 11,1 córners contra la línea de 10; previa de Flashscore: ambos marcan en el 2T.",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "no_pierde",
+    "equipo": "visitante",
+    "cuota": 1.35
+   },
+   {
+    "tipo": "corners_mas",
+    "linea": 9.5,
+    "cuota": 1.65
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

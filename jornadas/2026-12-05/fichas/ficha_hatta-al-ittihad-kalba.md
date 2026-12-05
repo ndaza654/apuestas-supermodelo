@@ -1,5 +1,5 @@
 # Ficha — Hatta - Al Ittihad Kalba
-Emiratos Árabes Unidos Pro League · 2026-12-05 07:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:35:40.417Z · 76 mercados
+Emiratos Árabes Unidos Pro League · 2026-12-05 07:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:50:39.653Z · 76 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -9,9 +9,9 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Mercado | Ámbito | Línea | Cuota | Colchón | Local | Visitante |
 |---|---|---|---|---|---|---|
 | Córners | total | Menos 10.5 | 1.5 | +1.6 | 7 de 10 | 7 de 10 |
-| Goles | local | Más 0.5 | 1.33 | +0.9 | 8 de 10 | 10 de 10 |
+| Goles | local | Más 0.5 | 1.35 | +0.9 | 8 de 10 | 10 de 10 |
 | Goles | total | Más 1.5 | 1.21 | +1.6 | 7 de 10 | 10 de 10 |
-| Goles | visitante | Menos 2.5 | 1.29 | +0.9 | 8 de 10 | 8 de 10 |
+| Goles | visitante | Menos 2.5 | 1.3 | +0.9 | 8 de 10 | 8 de 10 |
 
 ## Córners
 
@@ -59,7 +59,7 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 1.45, visitante 1.6
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.04 · col +2.5 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ | @8.25 · col -2.5 · L 0 de 10 · V 0 de 10 · D 0 de 2 |
+| 0.5 | @1.04 · col +2.5 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ | @8.5 · col -2.5 · L 0 de 10 · V 0 de 10 · D 0 de 2 |
 | 1.5 | @1.21 · col +1.6 · L 7 de 10 · V 10 de 10 · D 2 de 2 ✓ | @3.95 · col -1.6 · L 3 de 10 · V 0 de 10 · D 0 de 2 |
 | 2.5 | @1.65 · col +0.6 · L 6 de 10 · V 7 de 10 · D 2 de 2 | @2.12 · col -0.6 · L 4 de 10 · V 3 de 10 · D 0 de 2 |
 | 2.75 | @1.8 · col +0.3 · L 3 de 10 · V 5 de 10 · D 1 de 2 | @1.95 · col -0.3 · L 4 de 10 · V 3 de 10 · D 0 de 2 |
@@ -73,18 +73,18 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 1.45, visitante 1.6
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.33 · col +0.9 · L 8 de 10 · V 10 de 10 · D 2 de 2 ✓ | @3.1 · col -0.9 · L 2 de 10 · V 0 de 10 · D 0 de 2 |
-| 1.5 | @2.5 · col -0.1 · L 2 de 10 · V 6 de 10 · D 0 de 2 | @1.5 · col +0.1 · L 8 de 10 · V 4 de 10 · D 2 de 2 |
-| 2.5 | @5.5 · col -1.1 · L 0 de 10 · V 2 de 10 · D 0 de 2 | @1.12 · col +1.1 · L 10 de 10 · V 8 de 10 · D 2 de 2 ✓ |
+| 0.5 | @1.35 · col +0.9 · L 8 de 10 · V 10 de 10 · D 2 de 2 ✓ | @3.05 · col -0.9 · L 2 de 10 · V 0 de 10 · D 0 de 2 |
+| 1.5 | @2.57 · col -0.1 · L 2 de 10 · V 6 de 10 · D 0 de 2 | @1.47 · col +0.1 · L 8 de 10 · V 4 de 10 · D 2 de 2 |
+| 2.5 | @5.7 · col -1.1 · L 0 de 10 · V 2 de 10 · D 0 de 2 | @1.12 · col +1.1 · L 10 de 10 · V 8 de 10 · D 2 de 2 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.17 · col +1.1 · L 8 de 10 · V 7 de 10 · D 2 de 2 ✓ | @4.6 · col -1.1 · L 2 de 10 · V 3 de 10 · D 0 de 2 |
-| 1.5 | @1.8 · col +0.1 · L 7 de 10 · V 5 de 10 · D 2 de 2 | @1.95 · col -0.1 · L 3 de 10 · V 5 de 10 · D 0 de 2 |
-| 2.5 | @3.4 · col -0.9 · L 2 de 10 · V 2 de 10 · D 1 de 2 | @1.29 · col +0.9 · L 8 de 10 · V 8 de 10 · D 1 de 2 ✓ |
-| 3.5 | @6.8 · col -1.9 · L 1 de 10 · V 0 de 10 · D 0 de 2 | @1.08 · col +1.9 · L 9 de 10 · V 10 de 10 · D 2 de 2 ✓ |
+| 0.5 | @1.17 · col +1.1 · L 8 de 10 · V 7 de 10 · D 2 de 2 ✓ | @4.7 · col -1.1 · L 2 de 10 · V 3 de 10 · D 0 de 2 |
+| 1.5 | @1.78 · col +0.1 · L 7 de 10 · V 5 de 10 · D 2 de 2 | @1.98 · col -0.1 · L 3 de 10 · V 5 de 10 · D 0 de 2 |
+| 2.5 | @3.35 · col -0.9 · L 2 de 10 · V 2 de 10 · D 1 de 2 | @1.3 · col +0.9 · L 8 de 10 · V 8 de 10 · D 1 de 2 ✓ |
+| 3.5 | @6.6 · col -1.9 · L 1 de 10 · V 0 de 10 · D 0 de 2 | @1.09 · col +1.9 · L 9 de 10 · V 10 de 10 · D 2 de 2 ✓ |
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
@@ -99,18 +99,18 @@ Muestra: local 10, visitante 10, directos 2.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.55 | 6 de 10 | 7 de 10 | 2 de 2 |  |
-| no | 2.3 | 4 de 10 | 3 de 10 | 0 de 2 |  |
+| si | 1.57 | 6 de 10 | 7 de 10 | 2 de 2 |  |
+| no | 2.27 | 4 de 10 | 3 de 10 | 0 de 2 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 3.45 | 2 de 10 | 3 de 10 | 0 de 2 |  |
-| X | 3.5 | 1 de 10 | 4 de 10 | 0 de 2 |  |
-| 2 | 1.98 | 7 de 10 | 3 de 10 | 2 de 2 |  |
-| 1X | 1.82 | 3 de 10 | 7 de 10 | 0 de 2 |  |
-| X2 | 1.31 | 8 de 10 | 7 de 10 | 2 de 2 | ✓ |
+| 1 | 3.55 | 2 de 10 | 3 de 10 | 0 de 2 |  |
+| X | 3.55 | 1 de 10 | 4 de 10 | 0 de 2 |  |
+| 2 | 1.93 | 7 de 10 | 3 de 10 | 2 de 2 |  |
+| 1X | 1.85 | 3 de 10 | 7 de 10 | 0 de 2 |  |
+| X2 | 1.3 | 8 de 10 | 7 de 10 | 2 de 2 | ✓ |
 | 12 | 1.27 | 9 de 10 | 6 de 10 | 2 de 2 |  |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)

@@ -1346,22 +1346,22 @@
 "mercado": "saques_banda",
 "ambito": "total",
 "linea": 37.5,
-"mas": 1.8,
-"menos": 1.95
+"mas": 1.83,
+"menos": 1.91
 },
 {
 "mercado": "saques_banda",
 "ambito": "local",
 "linea": 18.5,
-"mas": 1.98,
-"menos": 1.78
+"mas": 1.91,
+"menos": 1.83
 },
 {
 "mercado": "saques_banda",
 "ambito": "visitante",
 "linea": 19.5,
-"mas": 1.88,
-"menos": 1.85
+"mas": 1.98,
+"menos": 1.78
 },
 {
 "mercado": "saques_meta",
@@ -1374,8 +1374,8 @@
 "mercado": "saques_banda",
 "ambito": "1T",
 "linea": 19.5,
-"mas": 1.78,
-"menos": 1.98
+"mas": 1.8,
+"menos": 1.95
 },
 {
 "mercado": "fueras",
@@ -1614,7 +1614,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 10:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2760,19 +2762,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Josh Smith",
+"nombre": "Smith J.",
 "pais": "England",
-"tarjetas_por_partido": 3.87,
-"partidos": 207,
-"nota": "Sofascore: 207 partidos, 802 amarillas, 20 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.87,
-"rojas_pp_historial": 0.097,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 146,
+"muestra_n": 20,
+"amarillas_pp": 4.15,
+"rojas_pp": 0.2,
+"tarjetas_pp_muestra": 4.35,
+"puntos_pp_muestra": 4.55,
+"amarillas_pp_historial": 4.0,
+"rojas_pp_historial": 0.1,
+"penales_muestra": 6,
+"fuente": "ValueStats /en/referee/14824-joshua-smith",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 4.35,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 55.0,
+"4.5": 50.0,
+"5.5": 35.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Elland Road",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:36:18.024Z · 650 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:53:15.569Z · 650 mercados"
 }

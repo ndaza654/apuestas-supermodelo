@@ -9,6 +9,31 @@
   "animo": "zona de descenso (últimos 3 puestos)"
  },
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 12:30 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 12:30 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Dickinson D. (ValueStats): 4.10 tarjetas por partido (3.95 amarillas + 0.15 rojas) en sus últimos 20 partidos; 4 penales en 20 partidos; historial de 108 partidos registrados.",
+ "guion": {
+  "resumen": "Scottish Premiership, jornada 17 · St. Mirren: 11.º en «Premiership 26/27» (17 pts, 16 PJ, GF 18 GC 31) | Heart of Midlothian: 3.º en «Premiership 26/27» (29 pts, 15 PJ, GF 41 GC 24) · Modelo: local 19% · empate 23% · visitante 58%; goles esperados ≈ 4.0 · Árbitro: Dickinson D. (ValueStats): 4.10 tarjetas por partido (3.95 amarillas + 0.15 rojas) en sus últimos 20 partidos; 4 penales en 20 partidos; historial de 108 partidos registrados.",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 12.0,
+    "cuota": 1.45
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.5
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.52
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

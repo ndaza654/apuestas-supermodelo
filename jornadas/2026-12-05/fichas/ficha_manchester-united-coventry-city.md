@@ -1,5 +1,5 @@
 # Ficha — Manchester United - Coventry City
-Inglaterra Premier League · 2026-12-05 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:36:16.356Z · 657 mercados
+Inglaterra Premier League · 2026-12-05 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:52:25.003Z · 657 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -371,17 +371,17 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 2.85, visitante 1.4
 
 | Línea | Más | Menos |
 |---|---|---|
-| 1.5 | @1.6 · col +1.4 · L 9 de 10 · V 6 de 10 · D 1 de 1 | @2.27 · col -1.4 · L 1 de 10 · V 4 de 10 · D 0 de 1 |
+| 1.5 | @1.6 · col +1.4 · L 9 de 10 · V 6 de 10 · D 1 de 1 | @2.25 · col -1.4 · L 1 de 10 · V 4 de 10 · D 0 de 1 |
 | 2.5 | @2.72 · col +0.3 · L 7 de 10 · V 2 de 10 · D 0 de 1 | @1.42 · col -0.3 · L 3 de 10 · V 8 de 10 · D 1 de 1 |
-| 3.5 | @5.1 · col -0.7 · L 4 de 10 · V 1 de 10 · D 0 de 1 | @1.14 · col +0.7 · L 6 de 10 · V 9 de 10 · D 1 de 1 |
+| 3.5 | @5.2 · col -0.7 · L 4 de 10 · V 1 de 10 · D 0 de 1 | @1.14 · col +0.7 · L 6 de 10 · V 9 de 10 · D 1 de 1 |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
 | 1.5 | @1.6 · col -0.1 · L 4 de 10 · V 3 de 10 · D 1 de 1 | @2.25 · col +0.1 · L 6 de 10 · V 7 de 10 · D 0 de 1 |
-| 2.5 | @2.77 · col -1.1 · L 2 de 10 · V 2 de 10 · D 1 de 1 | @1.42 · col +1.1 · L 8 de 10 · V 8 de 10 · D 0 de 1 ✓ |
-| 3.5 | @5.3 · col -2.1 · L 0 de 10 · V 0 de 10 · D 0 de 1 | @1.14 · col +2.1 · L 10 de 10 · V 10 de 10 · D 1 de 1 ✓ |
+| 2.5 | @2.75 · col -1.1 · L 2 de 10 · V 2 de 10 · D 1 de 1 | @1.42 · col +1.1 · L 8 de 10 · V 8 de 10 · D 0 de 1 ✓ |
+| 3.5 | @5.2 · col -2.1 · L 0 de 10 · V 0 de 10 · D 0 de 1 | @1.14 · col +2.1 · L 10 de 10 · V 10 de 10 · D 1 de 1 ✓ |
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -429,7 +429,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Andy Madley; derbi: False; importancia: normal; clima: None
+- Árbitro: Madley A.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

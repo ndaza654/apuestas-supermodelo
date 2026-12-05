@@ -872,7 +872,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 16:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2202,19 +2204,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Rodrigo Carvajal Molina",
+"nombre": "Carvajal R.",
 "pais": "Chile",
-"tarjetas_por_partido": 4.95,
-"partidos": 76,
-"nota": "Sofascore: 76 partidos, 376 amarillas, 17 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.95,
-"rojas_pp_historial": 0.224,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 65,
+"muestra_n": 20,
+"amarillas_pp": 5.75,
+"rojas_pp": 0.4,
+"tarjetas_pp_muestra": 6.15,
+"puntos_pp_muestra": 6.55,
+"amarillas_pp_historial": 5.37,
+"rojas_pp_historial": 0.25,
+"penales_muestra": 7,
+"fuente": "ValueStats /en/referee/22540-rodrigo-carvajal",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 6.15,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 85.0,
+"4.5": 70.0,
+"5.5": 50.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Estadio Huachipato",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:37:34.654Z · 195 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:56:10.447Z · 195 mercados"
 }

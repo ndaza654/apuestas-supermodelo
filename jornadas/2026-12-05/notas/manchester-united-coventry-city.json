@@ -9,6 +9,26 @@
   "animo": "zona de descenso (últimos 3 puestos)"
  },
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 10:00 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 10:00 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Madley A. (ValueStats): 3.85 tarjetas por partido (3.70 amarillas + 0.15 rojas) en sus últimos 20 partidos; 5 penales en 20 partidos; historial de 126 partidos registrados.",
+ "guion": {
+  "resumen": "Premier League, jornada 14 · Manchester United: 19.º en «Premier League 26/27» (8 pts, 13 PJ, GF 15 GC 29) | Coventry City: 14.º en «Premier League 26/27» (15 pts, 13 PJ, GF 15 GC 24) · Modelo: local 63% · empate 21% · visitante 16%; goles esperados ≈ 3.6 · Árbitro: Madley A. (ValueStats): 3.85 tarjetas por partido (3.70 amarillas + 0.15 rojas) en sus últimos 20 partidos; 5 penales en 20 partidos; historial de 126 partidos registrados.",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 11.0,
+    "cuota": 1.52
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

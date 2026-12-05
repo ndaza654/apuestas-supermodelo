@@ -1,5 +1,5 @@
 # Ficha — Leeds United - Ipswich Town
-Inglaterra Premier League · 2026-12-05 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:36:18.024Z · 650 mercados
+Inglaterra Premier League · 2026-12-05 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:53:15.569Z · 650 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -168,19 +168,19 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 17.35, visitante 18
 
 | Línea | Más | Menos |
 |---|---|---|
-| 37.5 | @1.8 · col -1.5 · L 6 de 10 · V 2 de 10 · D 2 de 2 | @1.95 · col +1.5 · L 4 de 10 · V 8 de 10 · D 0 de 2 |
+| 37.5 | @1.83 · col -1.5 · L 6 de 10 · V 2 de 10 · D 2 de 2 | @1.91 · col +1.5 · L 4 de 10 · V 8 de 10 · D 0 de 2 |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 18.5 | @1.98 · col -1.1 · L 7 de 10 · V 1 de 10 · D 1 de 2 | @1.78 · col +1.1 · L 3 de 10 · V 9 de 10 · D 1 de 2 |
+| 18.5 | @1.91 · col -1.1 · L 7 de 10 · V 1 de 10 · D 1 de 2 | @1.83 · col +1.1 · L 3 de 10 · V 9 de 10 · D 1 de 2 |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 19.5 | @1.88 · col -0.8 · L 5 de 10 · V 3 de 10 · D 2 de 2 | @1.85 · col +0.8 · L 5 de 10 · V 7 de 10 · D 0 de 2 |
+| 19.5 | @1.98 · col -0.8 · L 5 de 10 · V 3 de 10 · D 2 de 2 | @1.78 · col +0.8 · L 5 de 10 · V 7 de 10 · D 0 de 2 |
 
 ### Saques de meta
 Muestra: local 10, visitante 10, directos 2. Esperado: local 5.95, visitante 8.1, **total 14.05** (local 5.3 a favor / 7.8 en contra; visitante 8.4 / 6.6).
@@ -423,7 +423,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Josh Smith; derbi: False; importancia: normal; clima: None
+- Árbitro: Smith J.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

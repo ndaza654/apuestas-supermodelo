@@ -1446,7 +1446,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 09:30 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2776,19 +2778,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Tobias Reichel",
+"nombre": "Reichel T.",
 "pais": "Germany",
-"tarjetas_por_partido": 3.73,
-"partidos": 245,
-"nota": "Sofascore: 245 partidos, 915 amarillas, 16 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.73,
-"rojas_pp_historial": 0.065,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 78,
+"muestra_n": 20,
+"amarillas_pp": 3.7,
+"rojas_pp": 0.1,
+"tarjetas_pp_muestra": 3.8,
+"puntos_pp_muestra": 3.9,
+"amarillas_pp_historial": 4.1,
+"rojas_pp_historial": 0.1,
+"penales_muestra": 3,
+"fuente": "ValueStats /en/referee/12075-tobias-reichel",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 3.8,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 55.0,
+"4.5": 30.0,
+"5.5": 20.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "WWK ARENA",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:36:04.145Z · 551 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:53:08.353Z · 551 mercados"
 }

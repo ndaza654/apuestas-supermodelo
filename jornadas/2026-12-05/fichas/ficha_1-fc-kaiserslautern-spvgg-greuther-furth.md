@@ -1,5 +1,5 @@
 # Ficha — 1. FC Kaiserslautern - SpVgg Greuther Furth
-Alemania 2. Bundesliga · 2026-12-05 07:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:35:15.556Z · 156 mercados
+Alemania 2. Bundesliga · 2026-12-05 07:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:50:31.485Z · 156 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -184,7 +184,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Florian Lechner; derbi: False; importancia: normal; clima: None
+- Árbitro: Lechner F.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

@@ -6,6 +6,26 @@
  "derbi": false,
  "nada_en_juego": false,
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 12:30 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 12:30 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Kavanagh C. (ValueStats): 5.35 tarjetas por partido (5.05 amarillas + 0.30 rojas) en sus últimos 20 partidos; 3 penales en 20 partidos; historial de 157 partidos registrados.",
+ "guion": {
+  "resumen": "Premier League, jornada 14 · Nottingham Forest: 15.º en «Premier League 26/27» (13 pts, 13 PJ, GF 13 GC 18) | Brighton & Hove Albion: 4.º en «Premier League 26/27» (23 pts, 13 PJ, GF 26 GC 10) · Modelo: local 32% · empate 28% · visitante 40%; goles esperados ≈ 2.1 · Árbitro: Kavanagh C. (ValueStats): 5.35 tarjetas por partido (5.05 amarillas + 0.30 rojas) en sus últimos 20 partidos; 3 penales en 20 partidos; historial de 157 partidos registrados.",
+  "domina": "parejo",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.38
+   },
+   {
+    "tipo": "corners_menos",
+    "linea": 11.0,
+    "cuota": 1.52
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

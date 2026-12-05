@@ -1,5 +1,5 @@
 # Ficha — Tokushima Vortis - Jubilo Iwata
-Japón J2 League · 2026-12-05 00:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:34:41.118Z · 85 mercados
+Japón J2 League · 2026-12-05 00:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:50:21.351Z · 85 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.

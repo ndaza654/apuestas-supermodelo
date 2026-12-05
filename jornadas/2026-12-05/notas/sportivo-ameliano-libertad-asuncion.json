@@ -6,6 +6,25 @@
  "derbi": false,
  "nada_en_juego": false,
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 16:00 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 16:00 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Benitez J. (ValueStats): 3.95 tarjetas por partido (3.75 amarillas + 0.20 rojas) en sus últimos 20 partidos; 12 penales en 20 partidos; historial de 158 partidos registrados.",
+ "guion": {
+  "resumen": "Primera División, jornada 22 · Sportivo Ameliano: 9.º en «Division de Honor, Clausura 2026» (22 pts, 21 PJ, GF 21 GC 32) | Libertad: 2.º en «Division de Honor, Clausura 2026» (39 pts, 21 PJ, GF 33 GC 22) · Modelo: local 28% · empate 26% · visitante 45%; goles esperados ≈ 2.6 · Árbitro: Benitez J. (ValueStats): 3.95 tarjetas por partido (3.75 amarillas + 0.20 rojas) en sus últimos 20 partidos; 12 penales en 20 partidos; historial de 158 partidos registrados.",
+  "domina": "visitante",
+  "predicciones": [
+   {
+    "tipo": "corners_mas",
+    "linea": 7.0,
+    "cuota": 1.42
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.44
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

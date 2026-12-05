@@ -4,8 +4,8 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 
 | # | Partido | Situación | Estado | Córners (datos · cumplen) | Partido (datos · cumplen) | Jugadores (datos · cumplen) | Motivo |
 |---|---|---|---|---|---|---|---|
-| 1 | Cruz Azul - Deportivo Toluca FC | 72 | apto | apto (100 · 6) | apto (80 · 8) | no lo ofrece | jugadores: Betano no lo ofrece |
-| 2 | New England Revolution - Columbus Crew SC | 70 | apto | apto (100 · 0) | apto (80 · 13) | no lo ofrece | jugadores: Betano no lo ofrece |
+| 1 | New England Revolution - Columbus Crew SC | 70 | apto | apto (100 · 0) | apto (80 · 13) | no lo ofrece | jugadores: Betano no lo ofrece |
+| 2 | Cruz Azul - Deportivo Toluca FC | 72 | apto | apto (100 · 6) | apto (80 · 7) | no lo ofrece | jugadores: Betano no lo ofrece |
 | 3 | Jeju United - Bucheon FC 1995 | 59 | apto | apto (100 · 5) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 4 | FC Anyang - Gwangju FC | 59 | apto | apto (100 · 5) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 5 | Atlético Bucaramanga - Millonarios FC | 67 | apto | apto (100 · 3) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
@@ -19,10 +19,10 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 13 | Lille OSC - Auxerre AJ | sin leer | reserva | reserva (100 · 5) | reserva (90 · 24) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
 | 14 | Paris FC - Le Mans UC 72 | sin leer | reserva | reserva (100 · 12) | reserva (89 · 17) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
 | 15 | Villarreal CF - Real Sociedad | sin leer | reserva | reserva (100 · 4) | reserva (89 · 24) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
-| 16 | Chelsea FC - Liverpool FC | sin leer | reserva | reserva (100 · 4) | reserva (100 · 20) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
-| 17 | Middlesbrough FC - Derby County | sin leer | reserva | reserva (100 · 8) | reserva (80 · 16) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
-| 18 | Nottingham Forest - Brighton & Hove Albion | sin leer | reserva | reserva (100 · 6) | reserva (99 · 18) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
-| 19 | Brentford FC - Manchester City | sin leer | reserva | reserva (100 · 6) | reserva (95 · 17) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
+| 16 | Brentford FC - Manchester City | sin leer | reserva | reserva (100 · 7) | reserva (95 · 17) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
+| 17 | Chelsea FC - Liverpool FC | sin leer | reserva | reserva (100 · 4) | reserva (100 · 20) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
+| 18 | Middlesbrough FC - Derby County | sin leer | reserva | reserva (100 · 8) | reserva (80 · 16) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
+| 19 | Nottingham Forest - Brighton & Hove Albion | sin leer | reserva | reserva (100 · 6) | reserva (99 · 18) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
 | 20 | Aberdeen FC - Dundee United FC | sin leer | reserva | reserva (100 · 7) | reserva (80 · 16) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
 | 21 | 1. FC Slovacko - FK Jablonec | sin leer | reserva | reserva (100 · 6) | reserva (84 · 16) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
 | 22 | FC Augsburg - 1. FC Köln | sin leer | reserva | reserva (100 · 8) | reserva (90 · 14) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
@@ -37,9 +37,9 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 31 | Bristol City - Swansea City | sin leer | reserva | reserva (100 · 0) | reserva (80 · 10) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
 | 32 | Urawa Red Diamonds - Nagoya Grampus | sin leer | reserva | reserva (100 · 5) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 33 | Deportes Limache - Deportes Concepcion | sin leer | reserva | reserva (100 · 3) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 34 | Wellington Phoenix - Adelaide United | sin leer | reserva | reserva (100 · 7) | reserva (80 · 2) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
-| 35 | 1. FC Kaiserslautern - SpVgg Greuther Furth | sin leer | reserva | reserva (100 · 5) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 36 | Palestino - Everton de Vina Del Mar | sin leer | reserva | reserva (100 · 4) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 34 | Palestino - Everton de Vina Del Mar | sin leer | reserva | reserva (100 · 4) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 35 | Wellington Phoenix - Adelaide United | sin leer | reserva | reserva (100 · 7) | reserva (80 · 2) | no lo ofrece | situación sin leer; jugadores: Betano no lo ofrece |
+| 36 | 1. FC Kaiserslautern - SpVgg Greuther Furth | sin leer | reserva | reserva (100 · 5) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 37 | V-Varen Nagasaki - Shimizu S-Pulse | sin leer | reserva | reserva (100 · 5) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 38 | Huachipato - Ñublense | sin leer | reserva | reserva (100 · 4) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 39 | Sportivo Ameliano - Libertad Asuncion | sin leer | reserva | reserva (100 · 3) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
@@ -50,19 +50,19 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 44 | Hatta - Al Ittihad Kalba | sin leer | reserva | reserva (92 · 1) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 45 | Chonburi FC - Rasisalai United | sin leer | reserva | reserva (86 · 0) | no lo ofrece | no lo ofrece | situación sin leer; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 
-## Cruz Azul - Deportivo Toluca FC (México Liga MX)
-Datos 95 · Situación 72 · por mercado: {'Córners': 6, 'Remates': 2, 'Tiros al arco': 3, 'Goles': 3}
-
-**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 6 (+5)
-
-**Situación:** +15 importancia alta; +10 favorito claro (63%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
-
 ## New England Revolution - Columbus Crew SC (EE. UU. MLS)
 Datos 100 · Situación 70 · por mercado: {'Remates': 4, 'Tiros al arco': 4, 'Goles': 4, 'Tarjetas': 1}
 
 **Datos:** Córners: 35 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
 **Situación:** +15 importancia alta; +5 partido parejo (según cuotas)
+
+## Cruz Azul - Deportivo Toluca FC (México Liga MX)
+Datos 95 · Situación 72 · por mercado: {'Córners': 6, 'Remates': 2, 'Tiros al arco': 3, 'Goles': 2}
+
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 6 (+5)
+
+**Situación:** +15 importancia alta; +10 favorito claro (62%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
 
 ## Jeju United - Bucheon FC 1995 (Corea del Sur K League 1)
 Datos 100 · Situación 59 · por mercado: {'Córners': 5, 'Goles': 3}
@@ -116,14 +116,14 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 13, 'Fueras de jue
 ## FC Barcelona - RC Celta de Vigo (España LaLiga)
 Datos 100 · Situación sin leer · por mercado: {'Córners': 8, 'Faltas': 1, 'Fueras de juego': 4, 'Remates': 14, 'Tiros al arco': 4, 'Goles': 2, 'Tarjetas': 3}
 
-**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 100% → 90 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 100% → 90 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 6 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +10 favorito claro (80%, según cuotas)
 
 ## Celtic FC - St Johnstone FC (Escocia Premiership)
-Datos 95 · Situación sin leer · por mercado: {'Córners': 6, 'Remates': 10, 'Tiros al arco': 8, 'Goles': 6, 'Tarjetas': 3}
+Datos 100 · Situación sin leer · por mercado: {'Córners': 6, 'Remates': 10, 'Tiros al arco': 8, 'Goles': 6, 'Tarjetas': 3}
 
-**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 5 (+5)
+**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 5 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +10 favorito claro (78%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
 
@@ -146,7 +146,7 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 12, 'Faltas': 1, '
 
 **Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +10 favorito claro (65%, según cuotas)
+**Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +10 favorito claro (64%, según cuotas)
 
 ## Villarreal CF - Real Sociedad (España LaLiga)
 Datos 100 · Situación sin leer · por mercado: {'Córners': 4, 'Fueras de juego': 3, 'Remates': 11, 'Tiros al arco': 3, 'Goles': 3, 'Tarjetas': 4}
@@ -155,10 +155,17 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 4, 'Fueras de jueg
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
 
+## Brentford FC - Manchester City (Inglaterra Premier League)
+Datos 100 · Situación sin leer · por mercado: {'Córners': 7, 'Fueras de juego': 3, 'Remates': 5, 'Tiros al arco': 5, 'Goles': 3, 'Tarjetas': 1}
+
+**Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 5/6 familias ofrecidas, muestra al 100% → 95 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+
+**Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
+
 ## Chelsea FC - Liverpool FC (Inglaterra Premier League)
 Datos 100 · Situación sin leer · por mercado: {'Córners': 4, 'Faltas': 1, 'Fueras de juego': 4, 'Saques de meta': 7, 'Tiros al arco': 4, 'Goles': 2, 'Tarjetas': 2}
 
-**Datos:** Córners: 40 líneas, muestra de 10 al 100% → 100 | Partido: 6/6 familias ofrecidas, muestra al 100% → 100 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+**Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 6/6 familias ofrecidas, muestra al 100% → 100 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
 
@@ -176,17 +183,10 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 6, 'Faltas': 1, 'F
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +5 partido parejo (según cuotas)
 
-## Brentford FC - Manchester City (Inglaterra Premier League)
-Datos 100 · Situación sin leer · por mercado: {'Córners': 6, 'Fueras de juego': 3, 'Remates': 5, 'Tiros al arco': 5, 'Goles': 3, 'Tarjetas': 1}
-
-**Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 5/6 familias ofrecidas, muestra al 100% → 95 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
-
-**Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
-
 ## Aberdeen FC - Dundee United FC (Escocia Premiership)
-Datos 95 · Situación sin leer · por mercado: {'Córners': 7, 'Remates': 8, 'Tiros al arco': 5, 'Goles': 2, 'Tarjetas': 1}
+Datos 100 · Situación sin leer · por mercado: {'Córners': 7, 'Remates': 8, 'Tiros al arco': 5, 'Goles': 2, 'Tarjetas': 1}
 
-**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 6 (+5)
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +5 partido parejo (según cuotas); -3 1 duda(s) abierta(s) en la ficha
 
@@ -233,9 +233,9 @@ Datos 100 · Situación sin leer · por mercado: {'Remates': 7, 'Tiros al arco':
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
 
 ## St Mirren FC - Heart of Midlothian FC (Escocia Premiership)
-Datos 95 · Situación sin leer · por mercado: {'Córners': 5, 'Remates': 10, 'Tiros al arco': 3, 'Goles': 1, 'Tarjetas': 1}
+Datos 100 · Situación sin leer · por mercado: {'Córners': 5, 'Remates': 10, 'Tiros al arco': 3, 'Goles': 1, 'Tarjetas': 1}
 
-**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 5 (+5)
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 2/6 familias ofrecidas, muestra al 100% → 80 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 5 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; -3 1 duda(s) abierta(s) en la ficha
 
@@ -281,6 +281,13 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 3, 'Goles': 5, 'Ta
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
 
+## Palestino - Everton de Vina Del Mar (Chile Liga de Primera)
+Datos 100 · Situación sin leer · por mercado: {'Córners': 4, 'Goles': 4, 'Tarjetas': 1}
+
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+
+**Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +5 partido parejo (según cuotas)
+
 ## Wellington Phoenix - Adelaide United (Australia A-League)
 Datos 100 · Situación sin leer · por mercado: {'Córners': 7, 'Goles': 2}
 
@@ -294,13 +301,6 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 5, 'Goles': 3}
 **Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
-
-## Palestino - Everton de Vina Del Mar (Chile Liga de Primera)
-Datos 100 · Situación sin leer · por mercado: {'Córners': 4, 'Goles': 3, 'Tarjetas': 1}
-
-**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
-
-**Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; +5 partido parejo (según cuotas)
 
 ## V-Varen Nagasaki - Shimizu S-Pulse (Japón J1 League)
 Datos 100 · Situación sin leer · por mercado: {'Córners': 5, 'Goles': 3}
@@ -326,7 +326,7 @@ Datos 100 · Situación sin leer · por mercado: {'Córners': 3, 'Goles': 4}
 ## Deportes La Serena - Audax Italiano (Chile Liga de Primera)
 Datos 100 · Situación sin leer · por mercado: {'Córners': 4, 'Goles': 1, 'Tarjetas': 1}
 
-**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 6 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa
 
@@ -345,9 +345,9 @@ Datos 91 · Situación sin leer · por mercado: {'Córners': 1, 'Goles': 5}
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; -9 4 duda(s) abierta(s) en la ficha
 
 ## Konyaspor - Gaziantep FK (Turquía Super Lig)
-Datos 85 · Situación sin leer · por mercado: {'Córners': 2, 'Goles': 3}
+Datos 90 · Situación sin leer · por mercado: {'Córners': 2, 'Goles': 3}
 
-**Datos:** Córners: 35 líneas, muestra de 10 al 85% → 90 | Partido: 2/6 familias ofrecidas, muestra al 85% → 70 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 6 (+5)
+**Datos:** Córners: 35 líneas, muestra de 10 al 85% → 90 | Partido: 2/6 familias ofrecidas, muestra al 85% → 70 | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
 **Situación:** sin señales de situación en la ficha (todo por defecto): hay que leer tabla, motivación, rotación y previa; -9 4 duda(s) abierta(s) en la ficha
 

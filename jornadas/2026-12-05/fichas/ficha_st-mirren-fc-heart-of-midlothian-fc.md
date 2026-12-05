@@ -1,5 +1,5 @@
 # Ficha — St Mirren FC - Heart of Midlothian FC
-Escocia Premiership · 2026-12-05 12:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:37:04.862Z · 383 mercados
+Escocia Premiership · 2026-12-05 12:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:52:37.239Z · 383 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -48,8 +48,8 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 4.15, visitante 5.1
 | 8.5 | @1.36 · col +0.8 · L 5 de 10 · V 7 de 10 · D 3 de 5 | @3.0 · col -0.8 · L 5 de 10 · V 3 de 10 · D 2 de 5 |
 | 9.0 | @1.6 · col +0.3 · L 2 de 10 · V 4 de 10 · D 2 de 5 | @3.0 · col -0.3 · L 5 de 10 · V 3 de 10 · D 2 de 5 |
 | 9.5 | @1.6 · col -0.2 · L 2 de 10 · V 4 de 10 · D 2 de 5 | @2.25 · col +0.2 · L 8 de 10 · V 6 de 10 · D 3 de 5 |
-| 10.0 | @2.0 · col -0.7 · L 2 de 10 · V 4 de 10 · D 2 de 5 | @2.25 · col +0.7 · L 8 de 10 · V 6 de 10 · D 3 de 5 |
-| 10.5 | @2.0 · col -1.2 · L 2 de 10 · V 4 de 10 · D 2 de 5 | @1.75 · col +1.2 · L 8 de 10 · V 6 de 10 · D 3 de 5 |
+| 10.0 | @2.02 · col -0.7 · L 2 de 10 · V 4 de 10 · D 2 de 5 | @2.25 · col +0.7 · L 8 de 10 · V 6 de 10 · D 3 de 5 |
+| 10.5 | @2.02 · col -1.2 · L 2 de 10 · V 4 de 10 · D 2 de 5 | @1.75 · col +1.2 · L 8 de 10 · V 6 de 10 · D 3 de 5 |
 | 11.0 | @2.62 · col -1.7 · L 0 de 10 · V 2 de 10 · D 1 de 5 | @1.75 · col +1.7 · L 8 de 10 · V 6 de 10 · D 3 de 5 |
 | 11.5 | @2.62 · col -2.2 · L 0 de 10 · V 2 de 10 · D 1 de 5 | @1.45 · col +2.2 · L 10 de 10 · V 8 de 10 · D 4 de 5 ✓ |
 | 12.0 | @3.55 · col -2.7 · L 0 de 10 · V 2 de 10 · D 1 de 5 | @1.45 · col +2.7 · L 10 de 10 · V 8 de 10 · D 4 de 5 ✓ |
@@ -68,7 +68,7 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 4.15, visitante 5.1
 |---|---|---|
 | 1.5 | @1.08 · col +2.6 · L 10 de 10 · V 9 de 10 · D 5 de 5 ✓ | — |
 | 2.5 | @1.26 · col +1.6 · L 7 de 10 · V 9 de 10 · D 4 de 5 ✓ | — |
-| 3.5 | @1.65 · col +0.7 · L 4 de 10 · V 9 de 10 · D 4 de 5 | — |
+| 3.5 | @1.62 · col +0.7 · L 4 de 10 · V 9 de 10 · D 4 de 5 | — |
 | 4.5 | @2.35 · col -0.3 · L 3 de 10 · V 5 de 10 · D 4 de 5 | — |
 | 5.5 | @3.65 · col -1.4 · L 2 de 10 · V 3 de 10 · D 3 de 5 | — |
 | 6.5 | @5.7 · col -2.4 · L 1 de 10 · V 1 de 10 · D 1 de 5 | — |
@@ -82,7 +82,7 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 4.15, visitante 5.1
 | 4.5 | @1.29 · col +0.7 · L 7 de 10 · V 5 de 10 · D 3 de 5 | — |
 | 5.5 | @1.6 · col -0.3 · L 5 de 10 · V 3 de 10 · D 2 de 5 | — |
 | 6.5 | @2.1 · col -1.4 · L 1 de 10 · V 3 de 10 · D 1 de 5 | — |
-| 7.5 | @2.92 · col -2.4 · L 0 de 10 · V 3 de 10 · D 0 de 5 | — |
+| 7.5 | @2.95 · col -2.4 · L 0 de 10 · V 3 de 10 · D 0 de 5 | — |
 | 8.5 | @4.3 · col -3.4 · L 0 de 10 · V 2 de 10 · D 0 de 5 | — |
 | 9.5 | @6.3 · col -4.3 · L 0 de 10 · V 0 de 10 · D 0 de 5 | — |
 
@@ -195,22 +195,22 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.45, visitante 2.5
 | 1.5 | @1.17 · col +2.5 · L 9 de 10 · V 10 de 10 · D 5 de 6 ✓ | @5.2 · col -2.5 · L 1 de 10 · V 0 de 10 · D 1 de 6 |
 | 2.5 | @1.5 · col +1.4 · L 7 de 10 · V 8 de 10 · D 3 de 6 ✓ | @2.6 · col -1.4 · L 3 de 10 · V 2 de 10 · D 3 de 6 |
 | 2.75 | @1.62 · col +1.2 · L 5 de 10 · V 7 de 10 · D 3 de 6 | @2.35 · col -1.2 · L 3 de 10 · V 2 de 10 · D 3 de 6 |
-| 3.0 | @1.8 · col +0.9 · L 5 de 10 · V 7 de 10 · D 3 de 6 | @2.07 · col -0.9 · L 3 de 10 · V 2 de 10 · D 3 de 6 |
+| 3.0 | @1.78 · col +0.9 · L 5 de 10 · V 7 de 10 · D 3 de 6 | @2.07 · col -0.9 · L 3 de 10 · V 2 de 10 · D 3 de 6 |
 | 3.25 | @2.02 · col +0.7 · L 5 de 10 · V 7 de 10 · D 3 de 6 | @1.83 · col -0.7 · L 3 de 10 · V 2 de 10 · D 3 de 6 |
-| 3.5 | @2.25 · col +0.5 · L 5 de 10 · V 7 de 10 · D 3 de 6 | @1.65 · col -0.5 · L 5 de 10 · V 3 de 10 · D 3 de 6 |
+| 3.5 | @2.22 · col +0.5 · L 5 de 10 · V 7 de 10 · D 3 de 6 | @1.67 · col -0.5 · L 5 de 10 · V 3 de 10 · D 3 de 6 |
 | 3.75 | @2.6 · col +0.2 · L 4 de 10 · V 4 de 10 · D 1 de 6 | @1.53 · col -0.2 · L 5 de 10 · V 3 de 10 · D 3 de 6 |
-| 4.0 | @3.2 · col -0.1 · L 4 de 10 · V 4 de 10 · D 1 de 6 | @1.38 · col +0.1 · L 5 de 10 · V 3 de 10 · D 3 de 6 |
+| 4.0 | @3.15 · col -0.1 · L 4 de 10 · V 4 de 10 · D 1 de 6 | @1.38 · col +0.1 · L 5 de 10 · V 3 de 10 · D 3 de 6 |
 | 4.5 | @3.7 · col -0.6 · L 4 de 10 · V 4 de 10 · D 1 de 6 | @1.28 · col +0.6 · L 6 de 10 · V 6 de 10 · D 5 de 6 |
-| 5.5 | @6.5 · col -1.6 · L 0 de 10 · V 2 de 10 · D 0 de 6 | @1.11 · col +1.6 · L 10 de 10 · V 8 de 10 · D 6 de 6 ✓ |
+| 5.5 | @6.5 · col -1.6 · L 0 de 10 · V 2 de 10 · D 0 de 6 | @1.12 · col +1.6 · L 10 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 | 6.5 | @11.0 · col -2.5 · L 0 de 10 · V 2 de 10 · D 0 de 6 | @1.04 · col +2.5 · L 10 de 10 · V 8 de 10 · D 6 de 6 ✓ |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.36 · col +0.9 · L 6 de 10 · V 8 de 10 · D 4 de 6 | @2.95 · col -0.9 · L 4 de 10 · V 2 de 10 · D 2 de 6 |
-| 1.5 | @2.57 · col -0.1 · L 2 de 10 · V 6 de 10 · D 1 de 6 | @1.47 · col +0.1 · L 8 de 10 · V 4 de 10 · D 5 de 6 |
-| 2.5 | @5.7 · col -1.1 · L 1 de 10 · V 3 de 10 · D 0 de 6 | @1.12 · col +1.1 · L 9 de 10 · V 7 de 10 · D 6 de 6 ✓ |
+| 0.5 | @1.36 · col +0.9 · L 6 de 10 · V 8 de 10 · D 4 de 6 | @3.0 · col -0.9 · L 4 de 10 · V 2 de 10 · D 2 de 6 |
+| 1.5 | @2.6 · col -0.1 · L 2 de 10 · V 6 de 10 · D 1 de 6 | @1.45 · col +0.1 · L 8 de 10 · V 4 de 10 · D 5 de 6 |
+| 2.5 | @5.8 · col -1.1 · L 1 de 10 · V 3 de 10 · D 0 de 6 | @1.11 · col +1.1 · L 9 de 10 · V 7 de 10 · D 6 de 6 ✓ |
 
 **visitante**
 
@@ -218,8 +218,8 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.45, visitante 2.5
 |---|---|---|
 | 0.5 | @1.11 · col +2.0 · L 10 de 10 · V 9 de 10 · D 5 de 6 ✓ | @5.9 · col -2.0 · L 0 de 10 · V 1 de 10 · D 1 de 6 |
 | 1.5 | @1.53 · col +1.0 · L 6 de 10 · V 7 de 10 · D 4 de 6 | @2.4 · col -1.0 · L 4 de 10 · V 3 de 10 · D 2 de 6 |
-| 2.5 | @2.6 · col +0.0 · L 5 de 10 · V 3 de 10 · D 2 de 6 | @1.45 · col +0.0 · L 5 de 10 · V 7 de 10 · D 4 de 6 |
-| 3.5 | @4.9 · col -1.0 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.15 · col +1.0 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 2.5 | @2.57 · col +0.0 · L 5 de 10 · V 3 de 10 · D 2 de 6 | @1.47 · col +0.0 · L 5 de 10 · V 7 de 10 · D 4 de 6 |
+| 3.5 | @4.9 · col -1.0 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.16 · col +1.0 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
 | 4.5 | @8.75 · col -2.0 · L 1 de 10 · V 1 de 10 · D 1 de 6 | @1.05 · col +2.0 · L 9 de 10 · V 9 de 10 · D 5 de 6 ✓ |
 
 ### Tarjetas (solo amarillas)
@@ -255,15 +255,15 @@ Muestra: local 10, visitante 10, directos 6.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.53 | 6 de 10 | 7 de 10 | 3 de 6 |  |
-| no | 2.4 | 4 de 10 | 3 de 10 | 3 de 6 |  |
+| si | 1.52 | 6 de 10 | 7 de 10 | 3 de 6 |  |
+| no | 2.42 | 4 de 10 | 3 de 10 | 3 de 6 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 4.4 | 2 de 10 | 5 de 10 | 1 de 6 |  |
-| X | 4.25 | 1 de 10 | 1 de 10 | 2 de 6 |  |
+| 1 | 4.45 | 2 de 10 | 5 de 10 | 1 de 6 |  |
+| X | 4.2 | 1 de 10 | 1 de 10 | 2 de 6 |  |
 | 2 | 1.7 | 7 de 10 | 4 de 10 | 3 de 6 |  |
 | 1X | 2.2 | 3 de 10 | 6 de 10 | 3 de 6 |  |
 | X2 | 1.23 | 8 de 10 | 5 de 10 | 5 de 6 |  |
@@ -292,7 +292,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: normal; clima: None
+- Árbitro: Dickinson D.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

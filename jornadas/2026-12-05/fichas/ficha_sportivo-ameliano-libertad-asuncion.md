@@ -1,5 +1,5 @@
 # Ficha — Sportivo Ameliano - Libertad Asuncion
-Paraguay Primera División · 2026-12-05 16:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:37:37.741Z · 131 mercados
+Paraguay Primera División · 2026-12-05 16:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:56:23.774Z · 131 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -156,7 +156,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Juan Gabriel Benitez; derbi: False; importancia: normal; clima: None
+- Árbitro: Benitez J.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

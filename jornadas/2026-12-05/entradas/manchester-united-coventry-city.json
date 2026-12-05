@@ -962,7 +962,7 @@
 "ambito": "local",
 "linea": 1.5,
 "mas": 1.6,
-"menos": 2.27
+"menos": 2.25
 },
 {
 "mercado": "tarjetas",
@@ -975,7 +975,7 @@
 "mercado": "tarjetas",
 "ambito": "local",
 "linea": 3.5,
-"mas": 5.1,
+"mas": 5.2,
 "menos": 1.14
 },
 {
@@ -989,14 +989,14 @@
 "mercado": "tarjetas",
 "ambito": "visitante",
 "linea": 2.5,
-"mas": 2.77,
+"mas": 2.75,
 "menos": 1.42
 },
 {
 "mercado": "tarjetas",
 "ambito": "visitante",
 "linea": 3.5,
-"mas": 5.3,
+"mas": 5.2,
 "menos": 1.14
 },
 {
@@ -1457,7 +1457,7 @@
 "opciones": {
 "local": 2.4,
 "empate": 3.65,
-"visitante": 2.45
+"visitante": 2.42
 }
 },
 {
@@ -1636,7 +1636,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 10:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2733,19 +2735,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Andy Madley",
+"nombre": "Madley A.",
 "pais": "England",
-"tarjetas_por_partido": 3.14,
-"partidos": 472,
-"nota": "Sofascore: 472 partidos, 1481 amarillas, 36 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.14,
-"rojas_pp_historial": 0.076,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 126,
+"muestra_n": 20,
+"amarillas_pp": 3.7,
+"rojas_pp": 0.15,
+"tarjetas_pp_muestra": 3.85,
+"puntos_pp_muestra": 4.0,
+"amarillas_pp_historial": 3.75,
+"rojas_pp_historial": 0.08,
+"penales_muestra": 5,
+"fuente": "ValueStats /en/referee/74959-andy-madley",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 3.85,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 50.0,
+"4.5": 35.0,
+"5.5": 30.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Old Trafford",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:36:16.356Z · 657 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:52:25.003Z · 657 mercados"
 }

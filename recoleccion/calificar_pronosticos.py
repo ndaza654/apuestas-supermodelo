@@ -45,6 +45,10 @@ def evaluar(p, r):
     if m == 'resultado':
         ok = {'1': h > a, 'X': h == a, '2': a > h, '1X': h >= a, 'X2': a >= h, '12': h != a}.get(str(lado))
         return ok, f'{h}-{a}'
+    if m == 'handicap' and p.get('linea') is not None:
+        d = (h - a) if (p.get('ambito') or 'local') == 'local' else (a - h)
+        v = d + p['linea']
+        return (None, f'{h}-{a} (empata el hándicap: devolución)') if v == 0 else (v > 0, f'{h}-{a}')
     if m == 'goles' and p.get('linea') is not None:
         t = {'local': h, 'visitante': a, 'total': h + a}.get(p.get('ambito') or 'total')
         return (t > p['linea']) if lado == 'Más' else (t < p['linea']), f'{t} goles ({h}-{a})'

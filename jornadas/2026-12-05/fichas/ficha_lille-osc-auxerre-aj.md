@@ -1,5 +1,5 @@
 # Ficha — Lille OSC - Auxerre AJ
-Francia Ligue 1 · 2026-12-05 11:15 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:36:51.762Z · 612 mercados
+Francia Ligue 1 · 2026-12-05 11:15 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:54:28.819Z · 612 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -59,8 +59,8 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 4.9, visitante 4.35
 | 9.5 | @1.85 · col -0.2 · L 2 de 10 · V 6 de 10 · D 3 de 6 | @1.9 · col +0.2 · L 8 de 10 · V 4 de 10 · D 3 de 6 |
 | 10.0 | @2.4 · col -0.8 · L 2 de 10 · V 6 de 10 · D 3 de 6 | @1.9 · col +0.8 · L 8 de 10 · V 4 de 10 · D 3 de 6 |
 | 10.5 | @2.4 · col -1.2 · L 2 de 10 · V 6 de 10 · D 3 de 6 | @1.53 · col +1.2 · L 8 de 10 · V 4 de 10 · D 3 de 6 |
-| 11.0 | @3.2 · col -1.8 · L 2 de 10 · V 3 de 10 · D 3 de 6 | @1.53 · col +1.8 · L 8 de 10 · V 4 de 10 · D 3 de 6 |
-| 11.5 | @3.2 · col -2.2 · L 2 de 10 · V 3 de 10 · D 3 de 6 | @1.32 · col +2.2 · L 8 de 10 · V 7 de 10 · D 3 de 6 ✓ |
+| 11.0 | @3.25 · col -1.8 · L 2 de 10 · V 3 de 10 · D 3 de 6 | @1.53 · col +1.8 · L 8 de 10 · V 4 de 10 · D 3 de 6 |
+| 11.5 | @3.25 · col -2.2 · L 2 de 10 · V 3 de 10 · D 3 de 6 | @1.32 · col +2.2 · L 8 de 10 · V 7 de 10 · D 3 de 6 ✓ |
 | 12.0 | @4.45 · col -2.8 · L 1 de 10 · V 3 de 10 · D 2 de 6 | @1.32 · col +2.8 · L 8 de 10 · V 7 de 10 · D 3 de 6 ✓ |
 | 12.5 | @4.45 · col -3.2 · L 1 de 10 · V 3 de 10 · D 2 de 6 | @1.18 · col +3.2 · L 9 de 10 · V 7 de 10 · D 4 de 6 ✓ |
 | 13.0 | @6.1 · col -3.8 · L 1 de 10 · V 3 de 10 · D 1 de 6 | @1.18 · col +3.8 · L 9 de 10 · V 7 de 10 · D 4 de 6 ✓ |
@@ -245,14 +245,14 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.45, visitante 1.2
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.06 · col +2.2 · L 9 de 10 · V 10 de 10 · D 5 de 6 ✓ | @9.75 · col -2.2 · L 1 de 10 · V 0 de 10 · D 1 de 6 |
+| 0.5 | @1.05 · col +2.2 · L 9 de 10 · V 10 de 10 · D 5 de 6 ✓ | @9.75 · col -2.2 · L 1 de 10 · V 0 de 10 · D 1 de 6 |
 | 1.5 | @1.28 · col +1.2 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ | @3.75 · col -1.2 · L 3 de 10 · V 2 de 10 · D 1 de 6 |
 | 2.0 | @1.42 · col +0.7 · L 5 de 10 · V 5 de 10 · D 3 de 6 | @3.0 · col -0.7 · L 3 de 10 · V 2 de 10 · D 1 de 6 |
 | 2.25 | @1.62 · col +0.5 · L 5 de 10 · V 5 de 10 · D 3 de 6 | @2.35 · col -0.5 · L 3 de 10 · V 2 de 10 · D 1 de 6 |
 | 2.5 | @1.82 · col +0.2 · L 5 de 10 · V 5 de 10 · D 3 de 6 | @2.0 · col -0.2 · L 5 de 10 · V 5 de 10 · D 3 de 6 |
 | 2.75 | @2.07 · col -0.1 · L 1 de 10 · V 4 de 10 · D 3 de 6 | @1.8 · col +0.1 · L 5 de 10 · V 5 de 10 · D 3 de 6 |
 | 3.0 | @2.42 · col -0.3 · L 1 de 10 · V 4 de 10 · D 3 de 6 | @1.6 · col +0.3 · L 5 de 10 · V 5 de 10 · D 3 de 6 |
-| 3.25 | @2.77 · col -0.6 · L 1 de 10 · V 4 de 10 · D 3 de 6 | @1.47 · col +0.6 · L 5 de 10 · V 5 de 10 · D 3 de 6 |
+| 3.25 | @2.75 · col -0.6 · L 1 de 10 · V 4 de 10 · D 3 de 6 | @1.47 · col +0.6 · L 5 de 10 · V 5 de 10 · D 3 de 6 |
 | 3.5 | @3.0 · col -0.8 · L 1 de 10 · V 4 de 10 · D 3 de 6 | @1.39 · col +0.8 · L 9 de 10 · V 6 de 10 · D 3 de 6 |
 | 4.5 | @5.5 · col -1.8 · L 1 de 10 · V 2 de 10 · D 2 de 6 | @1.15 · col +1.8 · L 9 de 10 · V 8 de 10 · D 4 de 6 ✓ |
 | 5.5 | @9.75 · col -2.8 · L 1 de 10 · V 1 de 10 · D 1 de 6 | @1.05 · col +2.8 · L 9 de 10 · V 9 de 10 · D 5 de 6 ✓ |
@@ -262,7 +262,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.45, visitante 1.2
 | Línea | Más | Menos |
 |---|---|---|
 | 0.5 | @1.12 · col +0.9 · L 7 de 10 · V 9 de 10 · D 4 de 6 ✓ | @5.6 · col -0.9 · L 3 de 10 · V 1 de 10 · D 2 de 6 |
-| 1.5 | @1.57 · col -0.1 · L 3 de 10 · V 4 de 10 · D 3 de 6 | @2.3 · col +0.1 · L 7 de 10 · V 6 de 10 · D 3 de 6 |
+| 1.5 | @1.57 · col -0.1 · L 3 de 10 · V 4 de 10 · D 3 de 6 | @2.32 · col +0.1 · L 7 de 10 · V 6 de 10 · D 3 de 6 |
 | 2.5 | @2.67 · col -1.1 · L 0 de 10 · V 3 de 10 · D 3 de 6 | @1.44 · col +1.1 · L 10 de 10 · V 7 de 10 · D 3 de 6 ✓ |
 | 3.5 | @5.0 · col -2.0 · L 0 de 10 · V 2 de 10 · D 2 de 6 | @1.15 · col +2.0 · L 10 de 10 · V 8 de 10 · D 4 de 6 ✓ |
 | 4.5 | @9.0 · col -3.0 · L 0 de 10 · V 1 de 10 · D 0 de 6 | @1.04 · col +3.0 · L 10 de 10 · V 9 de 10 · D 6 de 6 ✓ |
@@ -327,7 +327,7 @@ Muestra: local 10, visitante 10, directos 6.
 | X | 4.6 | 3 de 10 | 2 de 10 | 2 de 6 |  |
 | 2 | 7.3 | 4 de 10 | 3 de 10 | 1 de 6 |  |
 | 1X | 1.12 | 6 de 10 | 7 de 10 | 5 de 6 |  |
-| X2 | 2.87 | 7 de 10 | 5 de 10 | 3 de 6 |  |
+| X2 | 2.9 | 7 de 10 | 5 de 10 | 3 de 6 |  |
 | 12 | 1.19 | 7 de 10 | 8 de 10 | 4 de 6 | ✓ |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)
@@ -353,7 +353,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Jérôme Brisard; derbi: False; importancia: normal; clima: None
+- Árbitro: Brisard J.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

@@ -1404,7 +1404,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 09:30 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2542,19 +2544,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Robert Schröder",
+"nombre": "Schroder R.",
 "pais": "Germany",
-"tarjetas_por_partido": 4.17,
-"partidos": 261,
-"nota": "Sofascore: 261 partidos, 1088 amarillas, 22 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.17,
-"rojas_pp_historial": 0.084,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 85,
+"muestra_n": 20,
+"amarillas_pp": 4.0,
+"rojas_pp": 0.1,
+"tarjetas_pp_muestra": 4.1,
+"puntos_pp_muestra": 4.2,
+"amarillas_pp_historial": 4.26,
+"rojas_pp_historial": 0.09,
+"penales_muestra": 8,
+"fuente": "ValueStats /en/referee/11693-robert-schroder",
+"leido": "2026-12-04 ~21:50 Bogotá",
+"tarjetas_por_partido": 4.1,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 55.0,
+"4.5": 30.0,
+"5.5": 20.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "An der alten Försterei",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:36:12.214Z · 615 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:51:13.647Z · 615 mercados"
 }

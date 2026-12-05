@@ -525,7 +525,9 @@
 ],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 16:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1843,19 +1845,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Juan Gabriel Benitez",
+"nombre": "Benitez J.",
 "pais": "Paraguay",
-"tarjetas_por_partido": 4.62,
-"partidos": 298,
-"nota": "Sofascore: 298 partidos, 1378 amarillas, 59 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.62,
-"rojas_pp_historial": 0.198,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 158,
+"muestra_n": 20,
+"amarillas_pp": 3.75,
+"rojas_pp": 0.2,
+"tarjetas_pp_muestra": 3.95,
+"puntos_pp_muestra": 4.15,
+"amarillas_pp_historial": 4.96,
+"rojas_pp_historial": 0.26,
+"penales_muestra": 12,
+"fuente": "ValueStats /en/referee/35196-carlos-benitez",
+"leido": "2026-12-04 ~21:52 Bogotá",
+"tarjetas_por_partido": 3.95,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 55.0,
+"4.5": 40.0,
+"5.5": 25.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Estadio Jose Tomas Silva",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:37:37.741Z · 131 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:56:23.774Z · 131 mercados"
 }

@@ -1216,7 +1216,9 @@
 ],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 10:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2538,16 +2540,31 @@
 }
 ],
 "arbitro": {
-"nombre": "",
+"nombre": "Robertson D.",
 "pais": null,
-"tarjetas_por_partido": null,
-"partidos": null,
-"nota": "Nombre anunciado por Sofascore; las estadísticas del árbitro (ValueStats) no están recolectadas."
+"partidos": 132,
+"muestra_n": 20,
+"amarillas_pp": 4.65,
+"rojas_pp": 0.35,
+"tarjetas_pp_muestra": 5.0,
+"puntos_pp_muestra": 5.35,
+"amarillas_pp_historial": 3.78,
+"rojas_pp_historial": 0.09,
+"penales_muestra": 7,
+"fuente": "ValueStats /en/referee/15818-don-robertson",
+"leido": "2026-12-04 ~21:50 Bogotá",
+"tarjetas_por_partido": 5.0,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 65.0,
+"4.5": 45.0,
+"5.5": 45.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:36:22.190Z · 362 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:53:28.045Z · 362 mercados"
 }

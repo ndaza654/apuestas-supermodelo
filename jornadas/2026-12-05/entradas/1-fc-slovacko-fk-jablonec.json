@@ -1292,7 +1292,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 09:00 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2598,19 +2600,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Lukas Nehasil",
+"nombre": "Nehasil L.",
 "pais": "Czechia",
-"tarjetas_por_partido": 3.24,
-"partidos": 91,
-"nota": "Sofascore: 91 partidos, 295 amarillas, 12 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.24,
-"rojas_pp_historial": 0.132,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 67,
+"muestra_n": 20,
+"amarillas_pp": 3.15,
+"rojas_pp": 0.15,
+"tarjetas_pp_muestra": 3.3,
+"puntos_pp_muestra": 3.45,
+"amarillas_pp_historial": 3.39,
+"rojas_pp_historial": 0.16,
+"penales_muestra": 6,
+"fuente": "ValueStats /en/referee/73711-lukas-nehasil",
+"leido": "2026-12-04 ~21:50 Bogotá",
+"tarjetas_por_partido": 3.3,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 35.0,
+"4.5": 20.0,
+"5.5": 20.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Mestsky Fotbalovy Stadion",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:35:57.544Z · 437 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:51:03.003Z · 437 mercados"
 }

@@ -1440,7 +1440,9 @@
 "dudas": [],
 "fuentes": [
 "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 14:45 Bogotá",
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -2774,19 +2776,31 @@
 }
 ],
 "arbitro": {
-"nombre": "Azzedine Souifi",
+"nombre": "Souifi A.",
 "pais": "France",
-"tarjetas_por_partido": 3.9,
-"partidos": 68,
-"nota": "Sofascore: 68 partidos, 265 amarillas, 6 rojas y 0 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.9,
-"rojas_pp_historial": 0.088,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 72,
+"muestra_n": 20,
+"amarillas_pp": 3.7,
+"rojas_pp": 0.05,
+"tarjetas_pp_muestra": 3.75,
+"puntos_pp_muestra": 3.8,
+"amarillas_pp_historial": 3.88,
+"rojas_pp_historial": 0.1,
+"penales_muestra": 9,
+"fuente": "ValueStats /en/referee/33027-azzedine-souifi",
+"leido": "2026-12-04 ~21:51 Bogotá",
+"tarjetas_por_partido": 3.75,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 55.0,
+"4.5": 35.0,
+"5.5": 15.0
+}
 },
 "faltan": [
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },
 "estadio": "Stade Bollaert-Delelis",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T01:37:19.794Z · 561 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-05T02:52:05.102Z · 561 mercados"
 }

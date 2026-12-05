@@ -9,6 +9,25 @@
   "animo": "zona de descenso (últimos 3 puestos)"
  },
  "fuentes": [
-  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 11:15 Bogotá"
- ]
+  "Sofascore standings/total + event, leído 04-dic 21:10 Bogotá; arranque 05-Dec 11:15 Bogotá",
+  "Flashscore df_sui (árbitro anunciado) + ValueStats, leído 04-dic ~21:51 Bogotá"
+ ],
+ "arbitro": "Brisard J. (ValueStats): 4.15 tarjetas por partido (4.05 amarillas + 0.10 rojas) en sus últimos 20 partidos; 3 penales en 20 partidos; historial de 123 partidos registrados.",
+ "guion": {
+  "resumen": "Ligue 1, jornada 13 · LOSC Lille: 5.º en «Ligue 1 26/27» (21 pts, 12 PJ, GF 15 GC 10) | AJ Auxerre: 16.º en «Ligue 1 26/27» (11 pts, 12 PJ, GF 14 GC 27) · Modelo: local 70% · empate 20% · visitante 11%; goles esperados ≈ 2.7 · Árbitro: Brisard J. (ValueStats): 4.15 tarjetas por partido (4.05 amarillas + 0.10 rojas) en sus últimos 20 partidos; 3 penales en 20 partidos; historial de 123 partidos registrados. · Lectura: Lille favorito (1: 1,44); previa de Flashscore: Lille gana y más de 2,5 goles.",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "gana",
+    "equipo": "local",
+    "cuota": 1.44
+   },
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 4.5,
+    "cuota": 1.62
+   }
+  ],
+  "escrito": "04-dic 22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
 }

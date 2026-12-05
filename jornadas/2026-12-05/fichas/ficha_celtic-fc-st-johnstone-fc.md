@@ -1,5 +1,5 @@
 # Ficha — Celtic FC - St Johnstone FC
-Escocia Premiership · 2026-12-05 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T01:36:26.796Z · 365 mercados
+Escocia Premiership · 2026-12-05 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-05T02:51:28.503Z · 365 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -307,7 +307,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: normal; clima: None
+- Árbitro: McLean S.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
