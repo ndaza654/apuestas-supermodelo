@@ -1,9 +1,19 @@
-# Balance parcial de la mañana del 5-dic (franja 00:00–08:00, 15 partidos)
-**Fecha y hora:** sáb 5-dic-2026, ≈ 10:50 (Bogotá). **Resultados:** Sofascore (`/event`, `/statistics`, `/incidents`, navegador integrado, ≈ 10:35); sin contraste con Flashscore todavía. **Cuotas:** las del registro (lecturas del 4-dic 20:34–22:30). **Límites:** sin boletos de Betano (el navegador integrado no tiene la sesión del usuario), sin jugadores (selección «solo partido»), Anyang y Jeju sin estadísticas de equipo en Sofascore, n efectivo pequeño (15 partidos). Interactivo: `jornadas/2026-12-05/balance/balance.html`.
+# Balance parcial de la mañana del 5-dic (franja 00:00–08:00, 15 partidos) · con boletos
+**Fecha y hora:** sáb 5-dic-2026, ≈ 11:00 (Bogotá). **Resultados:** Sofascore (`/event`, `/statistics`, `/incidents`, `/lineups` solo Chelsea–Liverpool), ≈ 10:35–10:50; sin contraste con Flashscore todavía. **Boletos:** Betano → Mis apuestas, 10:45, con la sesión del usuario. **Cuotas de las líneas:** lecturas del 4-dic 20:34–22:30. **Límites:** Anyang y Jeju sin estadísticas de equipo en Sofascore, n efectivo pequeño (15 partidos), sin jugadores en el pipeline. Interactivo: `jornadas/2026-12-05/balance/balance.html`.
 ## Balance de la mañana del 5-dic (franja 00:00–08:00, 15 partidos; cierre ≈ 10:45 Bogotá)
 
 
-**Parcial:** los 15 partidos terminaron y están calificados en equipo, partido, sugerencias, combinada asiática, guion y previa de Flashscore. **Faltan tus boletos de Betano:** el navegador integrado no tiene tu sesión (Mis apuestas salió vacío), así que no hay plata ni calificación de lo que apostaste. En cuanto inicies sesión en ese panel (o mandes captura) se completa. Esta selección fue «solo partido»: no hay líneas de jugador.
+**Parcial:** los 15 partidos de la mañana terminaron y están calificados en equipo, partido, sugerencias, combinada asiática, guion, previa y **tus boletos de Betano** (leídos a las ≈ 10:45 con tu sesión: Resueltas 15, Abiertas 3). Falta lo que aún se juega (ver «Pendientes»). Esta selección fue «solo partido»: no hay líneas de jugador en las sugerencias, aunque tus boletos sí traían patas de jugador (se califican con Sofascore).
+
+
+
+## Cómo nos fue en plata
+
+
+- **3 boletos resueltos hoy, los 3 perdidos.** Apostado $33.425, cobrado $0, **neto −$33.425**. Acumulado desde el 4-nov: **263 boletos, neto +$292.610, ROI +6,4 %** (antes +$326.035, +7,2 %).
+- **Los dos Bet Builder de Chelsea–Liverpool (9,50 y 4,60, $25.000)** cayeron con **las 6 patas fallidas**: apostaban a un Liverpool que reaccionaba (Van Dijk remata, Wirtz o Ngumoha anota o asiste, córners de Liverpool Más 5,5, remates de Liverpool Más 15,5, Martínez 4+ atajadas, Jacquet con falta) y Chelsea ganó 3-0: Liverpool 9 remates, 3 córners, 2 tiros al arco y 0 goles; Martínez solo 2 atajadas. No hubo «una pata por una unidad»: el guion entero se invirtió. Es el mismo guion que mi lectura en vivo de las 08:10 esperaba (reacción de Liverpool en el 2T).
+- **La combinada de 5 (≈ 11,78, $8.425)** cayó por 3 de 7 patas en 3 grupos distintos: Kaiserslautern goles Menos 3,5 (5 goles), Derby córners Más 2,5 (0; Derby no tuvo ni un córner) y Chelsea–Liverpool saques de meta totales Menos 17,5 (20). Se dieron Urawa córners Más 7,5 (14), Western Sydney goles Menos 2,5 (1), Middlesbrough remates Menos 25,5 (16) y Chelsea–Liverpool goles Más 2,5 (3).
+- **Abiertos (3, $40.000):** combinada de 3 a 4,12 ($12.500; Ipswich córners Más 2,5, Celtic goles Más 2,5 y el BB Man United–Coventry a 1,95: Coventry marca + tiros al arco de United Menos 7,5; a los 43' Leeds 1-0, Celtic 0-0 y United 0-0), sencilla Monza–Como córners de Como Más 4,5 a 3,20 ($12.500; Monza 2-0 al 81') y la combinada de 4 BB a 13,63 ($15.000: Lille, Villarreal, St Mirren y Forest–Brighton). Siguen pendientes; no se dan por ganados ni perdidos.
 
 
 
@@ -51,6 +61,6 @@
 ## Límites
 
 
-- Sin boletos ni plata (sin sesión de Betano). Sin jugadores por diseño. 40 + 40 líneas de Anyang y Jeju y 4 de Tokushima sin resultado.
-- Tarjetas en puntos de Betano calculadas desde los incidentes de Sofascore (amarilla 1, roja 2); marcadores y estadísticas de una sola fuente (Sofascore, sin contraste con Flashscore todavía). Las 2.489 líneas pertenecen a 15 partidos: las cifras por mercado y por «cumple» tienen n efectivo pequeño.
+- Sin jugadores en las líneas del pipeline por diseño (los boletos sí se calificaron con Sofascore). Betano no muestra fecha ni número de boleto: 261–263 se asignan por el orden de la lista; la cuota de la combinada de 5 es el producto de lo que muestra Betano (no hay total en pantalla). 40 + 40 líneas de Anyang y Jeju y 4 de Tokushima sin resultado.
+- Tarjetas en puntos de Betano calculadas desde los incidentes de Sofascore (amarilla 1, roja 2); marcadores y estadísticas de una sola fuente (Sofascore, sin contraste con Flashscore todavía). Las 2.489 líneas y las patas de los 3 boletos pertenecen a 15 partidos: las cifras por mercado y por «cumple» tienen n efectivo pequeño.
 - Los criterios (regularidad, contexto, guion) siguen sin resultados verificados: se mide, no se asume.
