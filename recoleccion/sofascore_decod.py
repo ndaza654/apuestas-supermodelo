@@ -124,7 +124,7 @@ def main(jor, export):
         sin_st = sum(1 for l in ('local', 'visitante') for e in d['forma'][l] if not e['stats'])
         c = ctr.get(clave)
         filas.append(f"| {clave} | {nl}/{nv} | {len(d['h2h'])} | {len([1 for j in jug.values() if len(j['p']) >= 5])}/{len(jug)} | "
-                     f"{'oficial' if d.get('alineacion', {}).get('confirmada') else ('probable' if d.get('alineacion') else 'sin publicar')} · árbitro {d['arbitro'] or 'sin anunciar'} | "
+                     f"{'oficial' if (d.get('alineacion') or {}).get('confirmada') else ('probable' if d.get('alineacion') else 'sin publicar')} · árbitro {d['arbitro'] or 'sin anunciar'} | "
                      + (f"contraste {c['iguales']}/{c['celdas']} iguales, {c['dif_mayor']} con diferencia > 1" if c else 'sin Flashscore para contrastar')
                      + (f"; {sin_st} partidos sin estadísticas" if sin_st else '') + ' |')
     json.dump(ctr, open(os.path.join(jor, 'sofascore', 'contraste.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
