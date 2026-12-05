@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 11:35 | Simulación histórica 10k por línea del filtro (1,80–2,00 · 7 de 10 · colchón ≥10 %) + 10k por BB Boost: filtro +$435.200 (ROI +11,9 %, IC +0,4 a +22,3 %), BB con boost +$316.250 | 12-nov a 5-dic | entregas/2026-12-05/1135_simulacion_10k_filtro_y_bb.md · recoleccion/simular_filtro_plano.py |
 | 2026-12-05 | 10:50 | Balance parcial de la mañana del 5-dic: 15 partidos, 2.489 líneas de equipo calificadas, sugerencias, combinada asiática, guion; con tus boletos (3 perdidos, neto −$33.425; 3 abiertos) | los 15 de 00:00–08:00 | entregas/2026-12-05/1050_balance_parcial_manana_5dic.md · jornadas/2026-12-05/balance/balance.html |
 | 2026-12-05 | 10:20 | Lectura del cupón del usuario: combinada de 4 BB (13,63), p ≈ 5–7 % | Lille–Auxerre, Villarreal–Sociedad, St Mirren–Hearts, Forest–Brighton | entregas/2026-12-05/1020_lectura_cupon_usuario_4_BB.md |
 | 2026-12-05 | 10:00 | Mini BB de un partido ≈3,0 (franja 08–16): 12 combos con precio real mc-leg, patas explicadas y «X de 10 conjunto»; Aberdeen, Sparta y AZ no se arman | Barcelona–Celta, Leeds–Ipswich, Man United–Coventry, Lens–Le Havre, Lille–Auxerre, Brentford–City, Villarreal–Sociedad, St Mirren–Hearts, Celtic–St Johnstone, Forest–Brighton, Paris FC–Le Mans, Fortuna–Zwolle | entregas/2026-12-05/1000_mini_bb_cuota3_franja_08-16.md |
