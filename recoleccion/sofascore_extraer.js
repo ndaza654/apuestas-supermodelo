@@ -138,7 +138,7 @@
         const { e, esLocal } = await entrada(pe, team.id);
         out.forma[lado].push(e);
         if (!Object.keys(e.stats).length) avisos.push(`${lado}: sin estadísticas ${e.fecha} vs ${e.rival}`);
-        const js = await jugadoresPartido(pe, esLocal);
+        const js = W.__sinJugadores ? [] : await jugadoresPartido(pe, esLocal);      // __sinJugadores = true: solo partido (sin historial por jugador; lo pidió el usuario el 4-dic)
         for (const j of js) { const R = out.jugadores[lado]; (R[j.nombre] = R[j.nombre] || { lado: lado === 'local' ? 'L' : 'V', pos: j.pos, pid: j.pid, p: [] }).p.push(j.fila); }
       }
     }
