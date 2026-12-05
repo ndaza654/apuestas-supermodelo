@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 17:35 | BB Boost de las 19:00: Buc–Mill 5,70 (córners Menos 9,5 + goles Menos 2,5 + tarjetas Mill Más 3,5) y Cali–América 6,10 (América o empate + tarj. América Menos 4,5 + córners 1T Menos 4,5 + goles Menos 2,5), con alternativas; onces probables | 2 partidos | entregas/2026-12-05/1735_bb_boost_buc-mill_y_cali-america.md |
 | 2026-12-05 | 14:05 | Alineaciones 14:01 y estado de los mini BB cuota27 de la tarde (Barça–Celta, Brentford–City, Fortuna–Zwolle vivos; Lens vivo; Paris FC no jugar) | 5 partidos | entregas/2026-12-05/1405_alineaciones_mini_bb_tarde.md |
 | 2026-12-05 | 12:15 | Backtest en plata (10.000 por apuesta): filtro goles 2,5 ≈ −$130.000 en 407 apuestas; prueba del armado BB Boost con precios supuestos (47 combos que cumplen la regla, inconcluso) | histórico | entregas/2026-12-05/1215_backtest_en_plata_y_prueba_bb.md |
 | 2026-12-05 | 11:40 | Backtest del filtro con cuotas reales de goles 2,5 en 37.186 partidos (6 ligas, 2000–2026): filtro completo acierto 51,6 % vs precio 53,2 %, ROI plano −3,2 % (IC −12,5 a +6,1); córners/remates/BB sin cuota histórica | histórico | entregas/2026-12-05/1140_backtest_filtro_con_cuotas_reales.md |
