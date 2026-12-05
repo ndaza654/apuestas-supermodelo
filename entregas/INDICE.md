@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 10:20 | Lectura del cupón del usuario: combinada de 4 BB (13,63), p ≈ 5–7 % | Lille–Auxerre, Villarreal–Sociedad, St Mirren–Hearts, Forest–Brighton | entregas/2026-12-05/1020_lectura_cupon_usuario_4_BB.md |
 | 2026-12-05 | 10:00 | Mini BB de un partido ≈3,0 (franja 08–16): 12 combos con precio real mc-leg, patas explicadas y «X de 10 conjunto»; Aberdeen, Sparta y AZ no se arman | Barcelona–Celta, Leeds–Ipswich, Man United–Coventry, Lens–Le Havre, Lille–Auxerre, Brentford–City, Villarreal–Sociedad, St Mirren–Hearts, Celtic–St Johnstone, Forest–Brighton, Paris FC–Le Mans, Fortuna–Zwolle | entregas/2026-12-05/1000_mini_bb_cuota3_franja_08-16.md |
 | 2026-12-05 | 08:10 | Lectura en vivo hacia el 2T (sin cuotas en vivo) | Chelsea FC – Liverpool FC | entregas/2026-12-05/0810_lectura_vivo_chelsea-liverpool_2T.md |
 | 2026-12-04 | 23:55 | Combinada ligas asiáticas 5-dic (Gwangju marca, Chonburi goles Más 2,5, Wellington córners Más 8,0; cuota ≈ 2,84) | Anyang–Gwangju, Chonburi–Rasisalai, Wellington–Adelaide | entregas/2026-12-04/2355_combi_ligas_asiaticas_5dic.md |
