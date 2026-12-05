@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 10:00 | Mini BB de un partido ≈3,0 (franja 08–16): 12 combos con precio real mc-leg, patas explicadas y «X de 10 conjunto»; Aberdeen, Sparta y AZ no se arman | Barcelona–Celta, Leeds–Ipswich, Man United–Coventry, Lens–Le Havre, Lille–Auxerre, Brentford–City, Villarreal–Sociedad, St Mirren–Hearts, Celtic–St Johnstone, Forest–Brighton, Paris FC–Le Mans, Fortuna–Zwolle | entregas/2026-12-05/1000_mini_bb_cuota3_franja_08-16.md |
 | 2026-12-05 | 08:10 | Lectura en vivo hacia el 2T (sin cuotas en vivo) | Chelsea FC – Liverpool FC | entregas/2026-12-05/0810_lectura_vivo_chelsea-liverpool_2T.md |
 | 2026-12-04 | 23:55 | Combinada ligas asiáticas 5-dic (Gwangju marca, Chonburi goles Más 2,5, Wellington córners Más 8,0; cuota ≈ 2,84) | Anyang–Gwangju, Chonburi–Rasisalai, Wellington–Adelaide | entregas/2026-12-04/2355_combi_ligas_asiaticas_5dic.md |
 | 2026-12-04 | 23:00 | Sábado 5-dic versión final: árbitros (31 de 45), previas Flashscore (14), relectura de cuotas (sin movimientos relevantes), guion de los 45 y enfoque actualizado | los 45 del 5-dic | entregas/2026-12-04/2300_sabado_5dic_completo.md · jornadas/2026-12-05/informe.html |
