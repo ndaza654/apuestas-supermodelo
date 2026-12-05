@@ -1,5 +1,5 @@
-# Balance parcial de la mañana del 5-dic (franja 00:00–08:00, 15 partidos) · con boletos
-**Fecha y hora:** sáb 5-dic-2026, ≈ 11:00 (Bogotá). **Resultados:** Sofascore (`/event`, `/statistics`, `/incidents`, `/lineups` solo Chelsea–Liverpool), ≈ 10:35–10:50; sin contraste con Flashscore todavía. **Boletos:** Betano → Mis apuestas, 10:45, con la sesión del usuario. **Cuotas de las líneas:** lecturas del 4-dic 20:34–22:30. **Límites:** Anyang y Jeju sin estadísticas de equipo en Sofascore, n efectivo pequeño (15 partidos), sin jugadores en el pipeline. Interactivo: `jornadas/2026-12-05/balance/balance.html`.
+# Balance parcial del 5-dic: mañana (15 partidos) + Racing–Deportivo y Slovacko–Jablonec · con boletos
+**Fecha y hora:** sáb 5-dic-2026, ≈ 11:05 (Bogotá). **Resultados:** Sofascore (`/event`, `/statistics`, `/incidents`; `/lineups` solo Chelsea–Liverpool), 10:35–10:58; sin contraste con Flashscore todavía. **Boletos:** Betano → Mis apuestas, 10:45, con la sesión del usuario. **Cuotas de las líneas:** lecturas del 4-dic 20:34–22:30. **Límites:** Anyang y Jeju sin estadísticas de equipo en Sofascore, n efectivo pequeño, sin jugadores en el pipeline. Interactivo: `jornadas/2026-12-05/balance/balance.html`.
 ## Balance de la mañana del 5-dic (franja 00:00–08:00, 15 partidos; cierre ≈ 10:45 Bogotá)
 
 
@@ -45,6 +45,16 @@
 - **Guion:** acumulado calificado 20 de 35 (57 %) en los partidos terminados del día; por cuota, las ≥ 1,40 («vale revisar») van 127 de 210 (60 %, cuota media 1,65: lo que decía el precio) y las «sin mercado directo» 89 de 107 (83 %). Otra vez acierta lo que paga poco.
 - **Previa de Flashscore Chelsea–Liverpool** («ambos marcan en el 2T»): **falló** (Chelsea 3-0; Liverpool 0). Pronósticos revisados del día: 14, 0 cumplidos hasta ahora (solo una previa de esta franja se pudo calificar; el resto son partidos que no han terminado).
 - **Chelsea–Liverpool, la lectura en vivo:** esperaba una reacción de Liverpool en el 2T y no llegó; Chelsea ganó 3-0 con 23 remates contra 9 y 10 tiros al arco contra 2. Las líneas «seguras» del partido (goles, tarjetas, remates) estaban pegadas a la línea y el partido las rompió en direcciones opuestas: 2 de 7 con «cumple».
+
+
+
+## Actualización 11:00: se sumaron Racing–Deportivo y Slovacko–Jablonec
+
+
+- **Racing Santander 1-2 Deportivo de La Coruña** y **Slovacko 1-2 Jablonec** ya terminaron y están calificados (son los únicos de la franja 08–16 que acabaron; Union–Hamburgo, Leverkusen, Augsburg, Leeds, Celtic y Aberdeen siguen en juego y Man United–Coventry tiene el inicio retrasado).
+- **Racing–Deportivo:** 54 de 91 (59 %) en la banda 1,35–2,00; con «cumple» **5 de 5** (córners Más 9 y 9,5 con 18, remates Más 27,5 con 34, tiros al arco Más 8,5 con 11, tarjetas del visitante Menos 3,5 con 2). La previa de Flashscore («ambos equipos marcan») **se dio**.
+- **Slovacko–Jablonec:** 51 de 82 (62 %); con «cumple» **7 de 9**: cayeron faltas totales Menos 29,5 @1,93 (33) y tiros al arco del visitante Menos 5,5 @1,45 (6); se dieron córners Menos 10,5 (7), remates Más 23,5/24,5/25,5 (29) y tiros al arco Más 7,5 (14).
+- **Acumulado de los 17 partidos terminados (1,35–2,00):** 519 de 898 (57,8 %) contra 61,5 % del precio (ROI plano −5,9 %); con «cumple» **59 de 76 (77,6 %)** contra 66,4 % (ROI +17,9 %) y sin «cumple» 55,6 % (−8,4 %). Sencillas enviadas de estos dos partidos: 25 «protección» (23 de 24 resueltas; una anulada, 1 falló), 3 «1,50–1,99» (3 de 3). Misma dirección de siempre; la muestra sigue siendo pequeña y correlacionada. Tus boletos no incluyen ninguno de estos dos partidos.
 
 
 
