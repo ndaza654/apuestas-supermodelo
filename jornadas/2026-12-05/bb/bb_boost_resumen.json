@@ -750,11 +750,64 @@
   "partido": "Atlético Bucaramanga - Millonarios FC",
   "hora": "2026-12-06T00:00:00.000Z",
   "formato": "bb_boost",
-  "leido_hora": "5-dic 17:31 Bogotá: catálogo Bet Builder 17:05 y precio real mc-leg 17:31 (navegador integrado, Betano); onces PROBABLES Sofascore 17:08 (oficiales ≈18:00 sin leer: el usuario pidió enviarlo así)",
-  "onces": "probables (Sofascore 17:08)",
-  "veredicto": "BB Boost 5,70 REAL (≥5,00; patas ≥1,50). Principal: córners Menos 9,5 + goles Menos 2,5 + tarjetas de Millonarios Más 3,5. Regularidad: solo córners cumple (7 y 7); goles 4 y 7; tarjetas Mill 5 y 7.",
+  "leido_hora": "5-dic 18:20 Bogotá: precio real mc-leg y catálogo releídos (navegador integrado, Betano); onces Sofascore 18:16 = los mismos PROBABLES de las 17:08 (confirmed:false); Flashscore sin alineaciones publicadas",
+  "onces": "probables (Sofascore 18:16, sin cambios; oficiales no publicados en Sofascore ni Flashscore)",
+  "veredicto": "BB Boost 5,40 REAL (≥5,00; patas ≥1,50). Principal 18:20: Millonarios o empate + córners Menos 9,5 + tarjetas de Millonarios Más 3,5. La alternativa (5,70) es el combo de las 17:35 con goles Menos 2,5. La alternativa de 4 patas de las 17:35 ya no existe: Betano movió la línea de tarjetas de Buc de 2,5 a 3,5.",
   "nota": "Cuadrangular B fecha 5: Millonarios 1.º 8 pts (3 vallas en 4), Buc 2.º 5 pts necesita ganar. Árbitro Márquez Ortega 6,7 amarillas y 0,5 expulsiones por partido. En contra: directos de córners 3 de 5 con 10+ y Buc subiendo a 10,3 en sus últimos 3.",
   "combos": [
+   {
+    "patas": [
+     "Millonarios FC o empate",
+     "Córners (partido) Menos 9.5",
+     "Millonarios FC tarjetas 3.5 Más"
+    ],
+    "conjunto": "sin calcular (resultado no entra en el conjunto de la ficha)",
+    "x_de_10": "Mill no pierde 9/10 (Buc no gana 6/10: casi); córners ≤9: 7/10 y 7/10; Mill tarjetas ≥4: 5/10 y 7/10",
+    "tipo": "principal",
+    "tag": "principal 18:20 (cambio: sale «goles Menos 2,5», entra «Millonarios o empate»; el usuario teme el partido a muerte)",
+    "monto_sugerido_u": 0.5,
+    "modo": "criterio_libre (pedido 5-dic 16:58; revisado 18:20 por duda del usuario sobre goles Menos 2,5)",
+    "formato": "bb_boost",
+    "boost_pct": 25,
+    "ids": [
+     10940562047,
+     10960596104,
+     10951881439
+    ],
+    "nota": "Quita la pata de goles (la más floja del 7 de 10: Buc 4/10; Buc anota en 19 partidos seguidos de local y encaja en todos los del cuadrangular). Entra «Millonarios o empate»: Mill lleva 1 derrota en 10 y le sirve el empate; Buc es invicto en casa pero solo ganó 5 de 12. Sigue expuesta a córners Menos 9,5 si el partido se abre. Precio 5,40: margen de solo 0,40 sobre 5,00; si baja de 5,00 no sirve. Familia «equipo o empate»: 0 de 5 en BB, pero ese historial era del equipo débil, no del líder.",
+    "cuotas_catalogo": [
+     1.6,
+     1.6,
+     2.07
+    ],
+    "cuotas_cupon": [
+     1.6,
+     1.6,
+     2.07
+    ],
+    "producto_cupon": 5.3,
+    "precio_producto": 5.3,
+    "precio_bb": 5.4,
+    "p_modelo": 0.173,
+    "p_prudente": 0.173,
+    "p_stress": 0.154,
+    "p_patas": [
+     0.61,
+     0.61,
+     0.46
+    ],
+    "solidez_patas": [
+     0.6,
+     1,
+     0
+    ],
+    "solidez": 0.53,
+    "pago_boost": 6.5,
+    "ev_sin_boost": -0.066,
+    "ev_con_boost": 0.124,
+    "p_equilibrio_boost": 0.1538,
+    "cumple": true
+   },
    {
     "patas": [
      "Córners (partido) Menos 9.5",
@@ -768,13 +821,13 @@
     ],
     "precio_bb": 5.7,
     "precio_producto": 5.7,
-    "p_modelo": 0.1621,
+    "p_modelo": 0.162,
     "p_prudente": 0.162,
     "conjunto": "Buc 2 de 10 · Mill 5 de 10 juntos",
     "x_de_10": "córners ≤9: 7/10 y 7/10; goles ≤2: 4/10 y 7/10; Mill tarjetas ≥4: 5/10 y 7/10",
     "cumple": true,
-    "tipo": "principal",
-    "tag": "principal",
+    "tipo": "alternativa",
+    "tag": "alternativa (era la principal de las 17:35; conserva goles Menos 2,5)",
     "monto_sugerido_u": 0.5,
     "modo": "criterio_libre (pedido 5-dic 16:58: mejor BB Boost de cada partido con agentes)",
     "formato": "bb_boost",
@@ -785,16 +838,16 @@
      10951881439
     ],
     "cuotas_catalogo": [
-     1.55,
+     1.6,
      1.72,
-     2.2
+     2.07
     ],
     "producto_cupon": 5.7,
-    "p_stress": 0.1444,
+    "p_stress": 0.144,
     "p_patas": [
-     0.6097,
-     0.5562,
-     0.4576
+     0.61,
+     0.56,
+     0.46
     ],
     "solidez_patas": [
      1,
@@ -803,69 +856,10 @@
     ],
     "solidez": 0.33,
     "pago_boost": 6.88,
-    "ev_sin_boost": -0.076,
+    "ev_sin_boost": -0.077,
     "ev_con_boost": 0.114,
     "p_equilibrio_boost": 0.1455,
-    "nota": "Cumple las condiciones del boost (precio real 5,70 ≥ 5,00; patas ≥ 1,50) con margen de solo 0,70: si la cuota de tarjetas o córners baja, puede caer de 5,00. Del 7 de 10 solo cumple la pata de córners; goles (4 y 7) y tarjetas de Mill (5 y 7) no, pero el contexto las respalda."
-   },
-   {
-    "patas": [
-     "Córners (partido) Menos 9.5",
-     "Córners 2.º tiempo Menos 4.5",
-     "Atlético Bucaramanga tarjetas 2.5 Más",
-     "Millonarios FC tarjetas 3.5 Más"
-    ],
-    "cuotas_cupon": [
-     1.6,
-     1.91,
-     1.57,
-     2.07
-    ],
-    "precio_bb": 6.1,
-    "precio_producto": 9.93,
-    "p_modelo": 0.1571,
-    "p_prudente": 0.156,
-    "conjunto": "Buc 3 de 10 · Mill 4 de 10 juntos",
-    "x_de_10": "córners ≤9 7/10 y 7/10; 2T ≤4: 7/10 y 8/10; Buc tarj ≥3: 7/10 y 6/10; Mill ≥4: 5/10 y 7/10",
-    "cumple": true,
-    "tipo": "alternativa",
-    "tag": "alternativa (más patas que cumplen: córners total y 2T + tarjetas de los dos equipos; 4 patas)",
-    "monto_sugerido_u": 0.5,
-    "modo": "criterio_libre (pedido 5-dic 16:58: mejor BB Boost de cada partido con agentes)",
-    "formato": "bb_boost",
-    "boost_pct": 25,
-    "ids": [
-     10960596104,
-     10960596110,
-     10951881437,
-     10951881439
-    ],
-    "cuotas_catalogo": [
-     1.55,
-     1.85,
-     1.57,
-     2.2
-    ],
-    "producto_cupon": 9.93,
-    "p_stress": 0.14,
-    "p_patas": [
-     0.6097,
-     0.4885,
-     0.6576,
-     0.4576
-    ],
-    "solidez_patas": [
-     1,
-     1,
-     0.6,
-     0
-    ],
-    "solidez": 0.65,
-    "pago_boost": 7.38,
-    "ev_sin_boost": -0.042,
-    "ev_con_boost": 0.159,
-    "p_equilibrio_boost": 0.1356,
-    "nota": "Cumple las condiciones (precio real 6,10). Betano paga 6,10 aunque el producto de las cuotas es 9,93: las patas de córners y de tarjetas están muy correlacionadas y el precio se descuenta. La cuota de la pata de tarjetas de Buc (1,57) es la del catálogo de las 17:05; no se releyó a las 17:31. Del 7 de 10 cumplen córners total y 2T; Buc tarjetas casi (7 y 6); Mill no (5 y 7)."
+    "nota": "Es la principal enviada a las 17:35. Precio real 5,70 a las 18:20 (igual). Conserva goles Menos 2,5, la pata que el usuario teme: Buc 4/10 y la previa de Flashscore apunta a partido movido."
    }
   ]
  },
@@ -873,8 +867,8 @@
   "partido": "Deportivo Cali - América de Cali",
   "hora": "2026-12-06T00:00:00.000Z",
   "formato": "bb_boost",
-  "leido_hora": "5-dic 17:31 Bogotá: catálogo Bet Builder 17:05 y precio real mc-leg 17:31 (navegador integrado, Betano); onces PROBABLES Sofascore 17:08 (oficiales ≈18:00 sin leer: el usuario pidió enviarlo así)",
-  "onces": "probables (Sofascore 17:08)",
+  "leido_hora": "5-dic 18:20 Bogotá: precio real mc-leg y catálogo releídos (navegador integrado, Betano); onces Sofascore 18:16 = los mismos PROBABLES de las 17:08 (confirmed:false); Flashscore sin alineaciones publicadas",
+  "onces": "probables (Sofascore 18:16, sin cambios; oficiales no publicados)",
   "veredicto": "BB Boost 6,10 REAL (4 patas). Principal «clásico trabado»: América o empate + tarjetas de América Menos 4,5 + córners 1T Menos 4,5 + goles Menos 2,5. Tres patas cumplen 7 de 10 y goles Menos 2,5 casi (6 y 6; directos 5 de 6).",
   "nota": "Clásico vallecaucano (derbi; nota corregida). Cali 4.º del grupo con 2 pts necesita ganar; América 3.º con 5 pts y 4 bajas. Árbitro Ulloa Angulo 6,3 amarillas y 0,5 expulsiones por partido, 11 penales en 47. Riesgo: roja o penal rompen tarjetas y goles; América de visita promedia 5,2 amarillas.",
   "combos": [
@@ -886,13 +880,13 @@
      "Goles (partido) Menos 2.5"
     ],
     "cuotas_cupon": [
-     1.57,
+     1.6,
      1.67,
      1.7,
      1.5
     ],
     "precio_bb": 6.1,
-    "precio_producto": 6.69,
+    "precio_producto": 6.81,
     "p_modelo": 0.152,
     "p_prudente": 0.152,
     "conjunto": "Cali 4 de 10 · América 2 de 8 juntos",
@@ -911,17 +905,17 @@
      10944276800
     ],
     "cuotas_catalogo": [
-     1.57,
+     1.6,
      1.67,
      1.7,
      1.5
     ],
-    "producto_cupon": 6.69,
+    "producto_cupon": 6.81,
     "p_stress": 0.139,
     "p_patas": [
-     0.6131,
+     0.613,
      0.6,
-     0.5751,
+     0.575,
      0.646
     ],
     "solidez_patas": [
@@ -935,7 +929,7 @@
     "ev_sin_boost": -0.073,
     "ev_con_boost": 0.121,
     "p_equilibrio_boost": 0.1356,
-    "nota": "Cumple las condiciones (precio real 6,10; pata de goles justo en 1,50). El modelo NO calcula las tarjetas de América: la p es la de las otras 3 patas (25 %) por ≈ 0,6 para esa pata (estimación mía, sin validar), igual el estrés y la p de esa pata. Del 7 de 10 cumplen América o empate y las tarjetas de América; córners 1T y goles Menos 2,5 casi (6 de 8 / 6 y 6)."
+    "nota": "Cumple las condiciones (precio real 6,10; pata de goles justo en 1,50; América o empate subió a 1,60). El modelo NO calcula las tarjetas de América: la p es la de las otras 3 patas (25 %) por ≈ 0,6 para esa pata (estimación mía, sin validar), igual el estrés y la p de esa pata. Del 7 de 10 cumplen América o empate y las tarjetas de América; córners 1T y goles Menos 2,5 casi (6 de 8 / 6 y 6)."
    },
    {
     "patas": [
@@ -948,10 +942,10 @@
      1.5,
      1.75,
      1.67,
-     1.57
+     1.6
     ],
-    "precio_bb": 6.4,
-    "precio_producto": 6.88,
+    "precio_bb": 6.5,
+    "precio_producto": 7.01,
     "p_modelo": 0.1395,
     "p_prudente": 0.14,
     "conjunto": "Cali 2 de 10 · América 1 de 10 juntos",
@@ -973,15 +967,15 @@
      1.5,
      1.75,
      1.67,
-     1.57
+     1.6
     ],
-    "producto_cupon": 6.88,
+    "producto_cupon": 7.01,
     "p_stress": 0.1271,
     "p_patas": [
      0.646,
-     0.5604,
+     0.56,
      0.569,
-     0.6131
+     0.613
     ],
     "solidez_patas": [
      0.6,
@@ -990,11 +984,11 @@
      1
     ],
     "solidez": 0.55,
-    "pago_boost": 7.75,
-    "ev_sin_boost": -0.107,
-    "ev_con_boost": 0.081,
-    "p_equilibrio_boost": 0.129,
-    "nota": "Cumple las condiciones (precio real 6,40). Apuesta al derbi caliente: la pata de tarjetas Más 7,5 no cumple el 7 de 10 (3 y 4) y es la más floja; se juega solo si crees que el partido se calienta."
+    "pago_boost": 7.88,
+    "ev_sin_boost": -0.093,
+    "ev_con_boost": 0.099,
+    "p_equilibrio_boost": 0.127,
+    "nota": "Cumple las condiciones (precio real 6,50 a las 18:20). Apuesta al derbi caliente: la pata de tarjetas Más 7,5 no cumple el 7 de 10 (3 y 4) y es la más floja; se juega solo si crees que el partido se calienta."
    }
   ]
  }
