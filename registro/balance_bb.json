@@ -14,6 +14,18 @@
    "slug": "america-de-cali-millonarios-fc",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "falló"
+  },
+  {
+   "j": "2026-12-05",
+   "slug": "atletico-bucaramanga-millonarios-fc",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": "pendiente"
+  },
+  {
+   "j": "2026-12-05",
+   "slug": "deportivo-cali-america-de-cali",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": "pendiente"
   }
  ],
  "agregados": {
@@ -425,7 +437,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 185,
+   "combos": 189,
    "ganados": 36
   }
  },
@@ -4081,6 +4093,125 @@
      "tag": "alternativa (3 patas, apoyada en la previa; 0 patas con cumple)",
      "res": "falló",
      "precio": 5.5
+    }
+   ]
+  },
+  {
+   "j": "2026-12-05",
+   "slug": "atletico-bucaramanga-millonarios-fc",
+   "tag": "principal 18:20 (cambio: sale «goles Menos 2,5», entra «Millonarios o empate»; el usuario teme el partido a muerte)",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.4,
+   "res": "pendiente",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "Millonarios FC o empate",
+     "fam": "Resultado / doble op.",
+     "lado": "Otro",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.6
+    },
+    {
+     "t": "Córners (partido) Menos 9.5",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.6
+    },
+    {
+     "t": "Millonarios FC tarjetas 3.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 2.07
+    }
+   ],
+   "n": 3,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.173,
+   "p_mod": 0.173,
+   "eq": 0.1538,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 5,40 REAL (≥5,00; patas ≥1,50). Principal 18:20: Millonarios o empate +",
+   "alt": [
+    {
+     "tag": "alternativa (era la principal de las 17:35; conserva goles Menos 2,5)",
+     "res": "pendiente",
+     "precio": 5.7
+    }
+   ]
+  },
+  {
+   "j": "2026-12-05",
+   "slug": "deportivo-cali-america-de-cali",
+   "tag": "principal (p ≈ 15 %: el modelo da 25 % a las tres patas sin tarjetas de América × ≈ 0,6 de esa pata, estimado)",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 6.1,
+   "res": "pendiente",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "América de Cali o empate",
+     "fam": "Resultado / doble op.",
+     "lado": "Otro",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.6
+    },
+    {
+     "t": "América de Cali tarjetas 4.5 Menos",
+     "fam": "Tarjetas",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.67
+    },
+    {
+     "t": "Córners 1.er tiempo Menos 4.5",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "por tiempo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.7
+    },
+    {
+     "t": "Goles (partido) Menos 2.5",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.5
+    }
+   ],
+   "n": 4,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.152,
+   "p_mod": 0.152,
+   "eq": 0.1356,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 6,10 REAL (4 patas). Principal «clásico trabado»: América o empate + ta",
+   "alt": [
+    {
+     "tag": "alternativa «clásico caliente, Cali empuja» (ninguna pata cumple; contexto de derbi, directos 7,7 tarjetas y Cali necesita ganar)",
+     "res": "pendiente",
+     "precio": 6.5
     }
    ]
   }

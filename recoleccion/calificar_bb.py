@@ -31,6 +31,7 @@ def partido_de(texto, equipos):
 def evaluar(pata, partido, R, kw, prefijo=False):
     """→ (ok|None, 'valor real')"""
     t = n(re.sub(r'@[\d,\.]+', '', pata)).strip()
+    t = re.sub(r'^(.*?)\s+([\d.]+)\s+(mas|menos)\s*$', r'\1 \3 \2', t)   # «Equipo córners 7.5 Menos» (formato de los mini BB del 5-dic) → «… menos 7.5»
     if prefijo:
         i = min([t.find(nom) for nom, _ in MERC if nom in t] or [0])
         t = t[i:]
