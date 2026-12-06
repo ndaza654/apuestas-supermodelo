@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-06 | 01:20 | Balance final del 5-dic: 45 de 45 partidos, boletos de la noche (+3 perdidos), BB Boost, mini BB, filtro v1, guion, empates | los 45 del 5-dic | `2026-12-06/0120_balance_5dic_final.md` (HTML: `jornadas/2026-12-05/balance/balance.html`) |
 | 2026-12-06 | 00:50 | Análisis del cupón del usuario: 3 BB de 2 patas, combinada 4,81 | Genoa–Torino, UTA Arad–Voluntari, Erzurum–Kocaelispor | entregas/2026-12-06/0050_analisis_cupon_3bb.md |
 | 2026-12-05 | 23:58 | Mini BB cuota ≈ 3 franja 00:00–08:00 del 6-dic, formato compacto (plantilla fija) | Genoa–Torino, UTA–Voluntari, Erzurum–Kocaelispor, Sydney–Melbourne V | `2026-12-06/2358_mini_bb_2026-12-06.md` |
 | 2026-12-05 | 23:30 | Selección por franjas (A/B/C) y recolección del domingo 6-dic: Betano, Sofascore, árbitros 37/45, previas 16/45, tabla y guion | 45 partidos | `2026-12-06/2330_seleccion_y_recoleccion_6dic.md` |

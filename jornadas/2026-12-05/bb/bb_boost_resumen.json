@@ -1144,19 +1144,19 @@
     "ev_con_boost": 0.124,
     "p_equilibrio_boost": 0.1538,
     "cumple": true,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "1-0"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "2 puntos de tarjetas (visitante)"
      ]
     ],
     "jugada": false
@@ -1213,19 +1213,19 @@
     "ev_con_boost": 0.114,
     "p_equilibrio_boost": 0.1455,
     "nota": "Es la principal enviada a las 17:35. Precio real 5,70 a las 18:20 (igual). Conserva goles Menos 2,5, la pata que el usuario teme: Buc 4/10 y la previa de Flashscore apunta a partido movido.",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "2 puntos de tarjetas (visitante)"
      ]
     ],
     "jugada": false
@@ -1299,23 +1299,23 @@
     "ev_con_boost": 0.121,
     "p_equilibrio_boost": 0.1356,
     "nota": "Cumple las condiciones (precio real 6,10; pata de goles justo en 1,50; América o empate subió a 1,60). El modelo NO calcula las tarjetas de América: la p es la de las otras 3 patas (25 %) por ≈ 0,6 para esa pata (estimación mía, sin validar), igual el estrés y la p de esa pata. Del 7 de 10 cumplen América o empate y las tarjetas de América; córners 1T y goles Menos 2,5 casi (6 de 8 / 6 y 6).",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "2-2"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "1 puntos de tarjetas (local)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "4 goles"
      ]
     ],
     "jugada": false
@@ -1378,23 +1378,23 @@
     "ev_con_boost": 0.099,
     "p_equilibrio_boost": 0.127,
     "nota": "Cumple las condiciones (precio real 6,50 a las 18:20). Apuesta al derbi caliente: la pata de tarjetas Más 7,5 no cumple el 7 de 10 (3 y 4) y es la más floja; se juega solo si crees que el partido se calienta.",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "4 goles"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "6 puntos de tarjetas"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "2-2"
      ]
     ],
     "jugada": false
@@ -1415,7 +1415,7 @@
     "boost_pct": 25,
     "monto_sugerido_u": 0.5,
     "modo": "pedido_usuario (5-dic 21:34: cuota ≥3,80 sin boost, contexto con onces oficiales)",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "patas": [
      "Tiros al arco Deportivo Toluca FC Menos 4.5",
@@ -1463,14 +1463,28 @@
     "p_prudente": 0.241,
     "ev_sin_boost": -0.048,
     "ev_con_boost": 0.13,
-    "cumple": false
+    "cumple": false,
+    "patas_real": [
+     [
+      false,
+      "6 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "11 remates (visitante)"
+     ],
+     [
+      true,
+      "2 goles (local)"
+     ]
+    ]
    },
    {
     "formato": "bb_boost",
     "boost_pct": 25,
     "monto_sugerido_u": 0.5,
     "modo": "pedido_usuario (5-dic 21:09, partido concreto: se entrega el mejor combo)",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "patas": [
      "Ambos marcan: Sí",
@@ -1525,14 +1539,32 @@
     "ev_sin_boost": -0.05,
     "ev_con_boost": 0.146,
     "cumple": true,
-    "tag": "RETIRADO 21:50: su ambos marcan y sus tiros de Toluca vienen de un 7–9 de 10 jugado con Paulinho, Castro, Helinho y Vega, que hoy no juegan"
+    "tag": "RETIRADO 21:50: su ambos marcan y sus tiros de Toluca vienen de un 7–9 de 10 jugado con Paulinho, Castro, Helinho y Vega, que hoy no juegan",
+    "patas_real": [
+     [
+      false,
+      "2-0"
+     ],
+     [
+      true,
+      "6 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "13 remates (local)"
+     ],
+     [
+      false,
+      "3 córners"
+     ]
+    ]
    },
    {
     "formato": "bb_boost",
     "boost_pct": 25,
     "monto_sugerido_u": 0.5,
     "modo": "pedido_usuario (5-dic 21:09, partido concreto: se entrega el mejor combo)",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "patas": [
      "Ambos marcan: Sí",
@@ -1587,14 +1619,32 @@
     "ev_sin_boost": -0.051,
     "ev_con_boost": 0.142,
     "cumple": true,
-    "tag": "RETIRADO 21:50: su ambos marcan y sus tiros de Toluca vienen de un 7–9 de 10 jugado con Paulinho, Castro, Helinho y Vega, que hoy no juegan"
+    "tag": "RETIRADO 21:50: su ambos marcan y sus tiros de Toluca vienen de un 7–9 de 10 jugado con Paulinho, Castro, Helinho y Vega, que hoy no juegan",
+    "patas_real": [
+     [
+      false,
+      "2-0"
+     ],
+     [
+      true,
+      "6 tiros al arco (visitante)"
+     ],
+     [
+      false,
+      "11 remates (visitante)"
+     ],
+     [
+      true,
+      "13 remates (local)"
+     ]
+    ]
    },
    {
     "formato": "bb_boost",
     "boost_pct": 25,
     "monto_sugerido_u": 0.5,
     "modo": "pedido_usuario (5-dic 21:34: cuota ≥3,80 sin boost, contexto con onces oficiales)",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "patas": [
      "Goles Cruz Azul Más 1.5",
@@ -1648,7 +1698,25 @@
     "p_prudente": 0.204,
     "ev_sin_boost": -0.092,
     "ev_con_boost": 0.083,
-    "cumple": false
+    "cumple": false,
+    "patas_real": [
+     [
+      true,
+      "2 goles (local)"
+     ],
+     [
+      true,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "3 córners"
+     ],
+     [
+      true,
+      "2-0"
+     ]
+    ]
    }
   ]
  }
