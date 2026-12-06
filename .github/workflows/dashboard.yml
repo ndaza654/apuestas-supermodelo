@@ -30,6 +30,8 @@ jobs:
           mkdir -p _sitio
           python3 dashboard/construir_v2.py _sitio/index.html
           touch _sitio/.nojekyll
+      - name: Probar que cada combo BB Boost trae su ficha completa (si falla, no se publica)
+        run: python3 recoleccion/bb_ficha.py validar jornadas/2026-12-05 && python3 pruebas/test_dashboard.py
       - name: Probar que TODAS las páginas se muestran (si falla, no se publica)
         run: |
           pip install playwright

@@ -42,3 +42,13 @@ ok(all(len(h) == 10 for h in d['HL']), 'picks 9–12 con su tipo')
 cortos = datos.construir(['2026-11-13'])
 ok(cortos['HIST'] is None and all(b[1][:10] == '2026-11-13' for b in cortos['B']), 'los datos cortos no cargan el histórico completo')
 print(OK, 'pruebas del histórico del dashboard superadas')
+
+
+# --- BB Boost: ficha completa en todos los combos desde el 5-dic (regla del usuario 5-dic-2026 19:07) ---
+import glob
+import bb_ficha
+for jor in sorted(glob.glob(os.path.join(RAIZ, 'jornadas', '20*'))):
+    if os.path.basename(jor) >= bb_ficha.DESDE:
+        mal = bb_ficha.validar_jornada(jor)
+        ok(not mal, 'BB Boost con ficha incompleta en ' + os.path.basename(jor) + ': ' + '; '.join(f'{k}: {v}' for k, v in mal.items()))
+print('Fichas BB Boost completas')
