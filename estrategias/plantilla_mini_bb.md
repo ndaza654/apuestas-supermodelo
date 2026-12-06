@@ -1,22 +1,18 @@
 # Plantilla fija de entrega: mini BB de un partido (formato `cuota27`, cuota ≈ 3, sin boost)
 
-Pedido del usuario el 5-dic-2026 23:45: «mucho más explicado el porqué de cada pata con lo que la apoya, siempre de la misma manera». Se genera con
-`python3 recoleccion/mini_bb_informe.py jornadas/AAAA-MM-DD [HHMM]` desde `bb/bb_boost_resumen.json` (+ `bb/cand3_*.json`, `contexto/`, `notas/`, `previas_flashscore/`, `arbitros/`) y queda en `entregas/AAAA-MM-DD/HHMM_mini_bb_...md`.
+**Formato COMPACTO** (pedido del usuario el 5-dic-2026 23:56, con el ejemplo del 5-dic: «bien explicada = sin tantas palabras, solo lo necesario para que sea entendible, ver qué pata es mejor que otra y qué tan buena es la combi en general»). Se entrega **en el chat** y se guarda igual en `entregas/`. Generador: `python3 recoleccion/mini_bb_informe.py jornadas/AAAA-MM-DD HHMM [--chat] --fecha ... [--pedido ...] [--no-arma ...]`, que lee `bb/bb_boost_resumen.json` + `bb/cand3_*.json`.
 
-## Orden fijo
-1. **Cabecera:** fecha y hora de la entrega, pedido del usuario, hora del catálogo y del precio real (`mc-leg`), estado de los onces, límites, formato y monto sugerido.
-2. **Enfoque de mercados** (regla del repo): qué familias pesan en este lote y por qué, y qué hizo el precio real frente al producto de cuotas.
-3. **Resumen:** tabla con partido (hora Bogotá), precio real, conjunto («X de 10 juntos»), p del modelo y equilibrio (1/precio).
-4. **Por partido**, siempre con estos bloques:
-   - *Situación:* tabla, qué se juega, previa de Flashscore, bajas y dudas, árbitro, onces, guion.
-   - *Pata 1, 2, 3:* **qué es** (línea y cuota) · **dato** (X de 10 del equipo y de lo que concede el rival, directos, esperado y colchón, p del modelo) · **qué la apoya** (hechos leídos: tabla, forma, contexto a favor) · **qué la contradice** (contexto en contra, lo que dice el modelo).
-   - *Cómo se combinan:* precio real frente al producto de cuotas, conjunto, p del modelo frente al equilibrio.
-   - *Qué lo rompe* y *alternativa* (con su precio real si se leyó).
-5. **No se arma:** partidos descartados y por qué (precio < 2,5, conjunto bajo, sin tercera familia, pocos mercados).
-6. **Cómo se califica:** `formato: cuota27` en `bb_boost_resumen.json`; `calificar_bb.py` pata por pata; `balance_bb3.py` lo mide aparte.
-
-## Reglas
-- Solo hechos leídos; lo que no se leyó se dice («sin onces», «sin árbitro anunciado»). El «X de 10 conjunto» y la p del modelo **no** son una probabilidad real ni una ventaja demostrada.
-- Cada pata: cuota de catálogo 1,30–1,55 (preferida 1,35–1,50), familias distintas, las tres con «cumple» (≥ 7 de 10 en ambos equipos).
-- Lectura de las dos series de una pata de equipo: «propia» = lo que el equipo de la línea hizo; «concede» = lo que su rival le dejó hacer al otro. En línea total: serie del partido de cada equipo.
-- El texto explicativo (`lectura` por pata, `rompe`, `alternativa`) lo escribe quien arma el combo en `bb_boost_resumen.json` (campos `explicacion`, `rompe`, `alternativa`); las cifras salen solas de los datos.
+## Por partido (siempre igual)
+```
+**Local – Visitante (hora Bogotá) · precio real · conjunto a/10 y b/10 · combo: buena | media | floja [, precio bajo]**
+- Pata 1: mercado lado línea @cuota (X/10 y Y/10, directos d/n, esperado, colchón). Una frase: qué la apoya y qué la contradice.
+- Pata 2 / Pata 3: igual.
+- Por probabilidad del modelo: la más sólida es la pata N y la más débil la pata M.
+- Contexto: tabla, previa, bajas, árbitro, onces (solo lo leído).
+- Combo: p del modelo contra lo que exige el precio (1/precio); producto de cuotas. Lo rompe: …
+- Alternativa: … (con su precio real).
+```
+- «X/10 y Y/10»: primero el equipo de la línea (o el local si la línea es total) y luego lo que concede el rival (o el visitante).
+- «Combo: buena» = conjunto ≥ 6 en ambos y p modelo ≥ 1/precio; «media» = conjunto ≥ 5 o p ≥ 1/precio; «floja» = el resto; «precio bajo» si p < 80 % de 1/precio.
+- Cabecera de la entrega: hora de catálogo y de precio real, formato, cómo leer las series, límites (sin onces, una sola lectura, tarjetas solo amarillas, cuota por pata del cupón no leída). Al final: «No se arma» en una línea.
+- Solo hechos leídos; el «conjunto» y la p del modelo no son una probabilidad real ni una ventaja demostrada. Una frase por pata en el combo (`breve` [3], `contexto_breve`, `rompe_breve`, `alternativa`); las cifras salen solas.
