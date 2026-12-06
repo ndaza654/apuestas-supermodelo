@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 21:25 | BB Boost principal + alternativa | Cruz Azul – Toluca | `2026-12-05/2125_bb_boost_cruz-azul_toluca.md` |
 | 2026-12-05 | 18:59 | Balance del 5-dic con boletos leídos a las 18:56: día +$140.149, acumulado +$466.184 | 40 partidos | entregas/2026-12-05/1859_balance_5dic_con_boletos_tarde.md |
 | 2026-12-05 | 18:47 | Balance con la tarde (40 de 45 partidos) y 3 boletos calificados | 40 partidos | entregas/2026-12-05/1847_balance_5dic_tarde.md |
 | 2026-12-05 | 18:35 | Onces oficiales (capturas del usuario) y efecto en BB 19:00: sin cambios en Buc–Mill; Cali–América con 5 cambios en América | 2 partidos | entregas/2026-12-05/1835_onces_oficiales_bb_19h.md |
