@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-06 | 09:10 | Ranking de los 12 mini BB 8–16 h (mejor a menos mejor) | 12 partidos | 2026-12-06/0910_ranking_mini_bb_8a16.md |
 | 2026-12-06 | 08:50 | BB Boost Tottenham–Arsenal: precio real 5,00 (justo en el mínimo), 3 patas con cumple, alternativa 6,00 | Tottenham–Arsenal | 2026-12-06/0850_bb_boost_tottenham_arsenal.md |
 | 2026-12-06 | 02:20 | Mini BB cuota 3 (franja 08:00–16:00): 12 combos de un partido con precio real, conjunto y lectura por pata | Osasuna–Elche, Ajax–Utrecht, Everton–Fulham, Newcastle–Sunderland, Schalke–Dortmund, Panathinaikos–Aris, Elversberg–Stuttgart, Tottenham–Arsenal, Juventus–Udinese, Gremio–Palmeiras, Marsella–Niza, Atlético–Betis | `2026-12-06/0220_mini_bb_2026-12-06.md` |
 | 2026-12-06 | 01:20 | Balance final del 5-dic: 45 de 45 partidos, boletos de la noche (+3 perdidos), BB Boost, mini BB, filtro v1, guion, empates | los 45 del 5-dic | `2026-12-06/0120_balance_5dic_final.md` (HTML: `jornadas/2026-12-05/balance/balance.html`) |
