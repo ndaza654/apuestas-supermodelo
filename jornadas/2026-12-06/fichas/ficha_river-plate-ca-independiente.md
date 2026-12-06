@@ -295,7 +295,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Hernan Mastrangelo; derbi: False; importancia: normal; clima: None
+- Árbitro: Hernan Mastrangelo; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 23:30 | Selección por franjas (A/B/C) y recolección del domingo 6-dic: Betano, Sofascore, árbitros 37/45, previas 16/45, tabla y guion | 45 partidos | `2026-12-06/2330_seleccion_y_recoleccion_6dic.md` |
 | 2026-12-05 | 21:50 | Corrección BB con onces y bajas: mini BB sin boost 3,95 / 4,45 | Cruz Azul – Toluca | `2026-12-05/2150_bb_cruz-azul_toluca_correccion_bajas.md` |
 | 2026-12-05 | 21:25 | BB Boost principal + alternativa | Cruz Azul – Toluca | `2026-12-05/2125_bb_boost_cruz-azul_toluca.md` |
 | 2026-12-05 | 18:59 | Balance del 5-dic con boletos leídos a las 18:56: día +$140.149, acumulado +$466.184 | 40 partidos | entregas/2026-12-05/1859_balance_5dic_con_boletos_tarde.md |
