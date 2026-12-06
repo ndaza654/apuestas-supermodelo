@@ -20,6 +20,12 @@
    "slug": "cruz-azul-deportivo-toluca-fc",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "falló"
+  },
+  {
+   "j": "2026-12-06",
+   "slug": "tottenham-hotspur-arsenal-fc__bbboost",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": "pendiente"
   }
  ],
  "agregados": {
@@ -439,7 +445,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 193,
+   "combos": 195,
    "ganados": 36
   }
  },
@@ -4279,6 +4285,61 @@
      "tag": "SIN BOOST (4,45). Alternativa de contexto con más regularidad en tarjetas y córners",
      "res": "falló",
      "precio": 4.45
+    }
+   ]
+  },
+  {
+   "j": "2026-12-06",
+   "slug": "tottenham-hotspur-arsenal-fc__bbboost",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.0,
+   "res": "pendiente",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "local remates 11.5 Más",
+     "fam": "Remates",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.75
+    },
+    {
+     "t": "local fueras 1.5 Más",
+     "fam": "Otro",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.72
+    },
+    {
+     "t": "total saques_meta 16.5 Menos",
+     "fam": "Otro",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.55
+    }
+   ],
+   "n": 3,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.167,
+   "p_mod": 0.167,
+   "eq": 0.1667,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 5,00 REAL (justo en el mínimo; patas ≥1,50). Principal: remates Tottenh",
+   "alt": [
+    {
+     "tag": "alternativa con margen de precio",
+     "res": "pendiente",
+     "precio": 6.0
     }
    ]
   }
