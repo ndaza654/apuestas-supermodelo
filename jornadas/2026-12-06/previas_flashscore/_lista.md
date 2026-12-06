@@ -1,0 +1,1 @@
+6-dic 15:38: Barcelona SC–Macará (Flashscore mid QgVDkrJq) NO tiene previa (sin insignia Preview); solo cuotas 1X2 ≈1,90/3,35/4,10, árbitro Aragon A., forma Barcelona P E G E P y Macará P G E G G. Sin alineaciones publicadas.

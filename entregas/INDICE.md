@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-06 | 15:40 | Contexto y previas Flashscore de 3 patas de la combinada de 5 | O'Higgins–Coquimbo, U. de Chile–La Calera, Barcelona SC–Macará | entregas/2026-12-06/1540_contexto_previas_3_patas_combinada5.md |
 | 2026-12-06 | 15:30 | Lectura combinada de 5 patas @8,59 (River BB, Cobresal BB, Coquimbo, U. de Chile, Barcelona SC) | River–Independiente, Cobresal–Colo Colo, O'Higgins–Coquimbo, U. de Chile–La Calera, Barcelona SC–Macará | entregas/2026-12-06/1530_lectura_combinada5_8_59.md |
 | 2026-12-06 | 15:20 | Mini BB cuota ≈3 del turno 16:00–24:00 (5 partidos armados, 5 sin armar) | Cobresal–Colo Colo, River–Independiente, Vancouver–San José, Rosario–Boca, Chivas–Monterrey | 2026-12-06/1520_mini_bb_2026-12-06.md |
 | 2026-12-06 | 14:30 | Tus boletos del 6-dic leídos en Betano: +$125.000 neto cerrado, 1 BB Boost ganado, 3 combinadas perdidas, 2 abiertos | Tottenham–Arsenal y 12 partidos más | 2026-12-06/1430_boletos_6dic_leidos.md |
