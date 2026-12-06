@@ -3,7 +3,7 @@
 y todo debe pasar por el chat (gzip + base64, verificado con hash). Lo escribe `sfExportarCompacto()` de sofascore_extraer.js (dos cadenas: B = filas
 binarias, J = metadatos) y este script lo convierte en el JSON que lee `sofascore_decod.py` (misma forma que `sfExportar()`).
 
-    python3 recoleccion/sofascore_compacto.py <B.b64> <J.b64> <salida.json>
+    python3 recoleccion/sofascore_compacto.py <B.b64> <J.b64> <salida.json> [AAAA-MM-DD]   (fecha de la jornada; por defecto la constante FECHA)
     python3 recoleccion/sofascore_decod.py jornadas/AAAA-MM-DD <salida.json>
 
 Formato de cada fila (31 bytes; 255 = sin dato): g_local, g_visit, y luego [local, visitante] de c, sh, sot, f, off, ti, gk, y (puntos de tarjeta),
@@ -67,6 +67,8 @@ def decodificar(B, J):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) > 4:
+        FECHA = sys.argv[4]
     B = open(sys.argv[1]).read().strip()
     J = open(sys.argv[2]).read().strip()
     Q = decodificar(B, J)
