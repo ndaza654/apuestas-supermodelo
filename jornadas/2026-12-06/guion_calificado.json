@@ -42,8 +42,18 @@
   "athletic-bilbao-real-madrid": {
    "resumen": "LaLiga, Ronda 15 · Real Madrid 2.º de 20 (arriba) · «LaLiga 26/27»: Athletic Bilbao 10.º (19 pts, 13 PJ, GF 19 GC 15) · Real Madrid 2.º (36 pts, 15 PJ, GF 38 GC 13) · Modelo: local 15% · empate 21% · visitante 64%; goles esperados ≈ 3.5",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "local",
+    "remates": "18-9",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "falló"
+   }
   },
   "atletico-madrid-real-betis-balompie": {
    "resumen": "LaLiga, Ronda 15 · «LaLiga 26/27»: Atlético Madrid 3.º (34 pts, 15 PJ, GF 30 GC 14) · Real Betis Balompié 4.º (27 pts, 14 PJ, GF 21 GC 17) · Modelo: local 62% · empate 22% · visitante 17%; goles esperados ≈ 2.3",
@@ -163,8 +173,18 @@
   "charlotte-fc-fc-cincinnati": {
    "resumen": "MLS, Playoffs, Eastern conference semifinals · «MLS 2026, Eastern Conference»: Charlotte FC 5.º (54 pts, 34 PJ, GF 66 GC 51) · FC Cincinnati 9.º (46 pts, 34 PJ, GF 67 GC 75) · Modelo: local 43% · empate 25% · visitante 32%; goles esperados ≈ 3.2",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "9-11",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
   },
   "cobresal-colo-colo": {
    "resumen": "Liga de Primera, Ronda 30 · Cobresal 14.º de 16 (zona baja); Colo Colo 1.º de 16 (arriba) · «Primera Division 2026»: Cobresal 14.º (30 pts, 29 PJ, GF 42 GC 54) · Colo Colo 1.º (65 pts, 29 PJ, GF 64 GC 32) · Modelo: local 43% · empate 25% · visitante 32%; goles esperados ≈ 3.6",
@@ -412,8 +432,18 @@
   "juventus-fc-udinese-calcio": {
    "resumen": "Serie A, Ronda 14 · «Serie A 26/27»: Juventus FC 8.º (21 pts, 13 PJ, GF 19 GC 15) · Udinese Calcio 17.º (9 pts, 13 PJ, GF 14 GC 26) · Modelo: local 69% · empate 21% · visitante 10%; goles esperados ≈ 3.1",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "16-4",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
   },
   "machida-zelvia-fagiano-okayama": {
    "resumen": "J1 League, Ronda 18 · «J1 League 26/27»: Machida Zelvia 3.º (33 pts, 16 PJ, GF 34 GC 11) · Fagiano Okayama 9.º (24 pts, 17 PJ, GF 20 GC 23) · Modelo: local 59% · empate 24% · visitante 16%; goles esperados ≈ 2.2",
@@ -510,26 +540,36 @@
      "tipo": "goles_menos",
      "linea": 3.75,
      "cuota": 1.39,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "2"
     },
     {
      "tipo": "tarjetas_menos_que",
      "linea": 6.5,
      "cuota": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3"
     },
     {
      "tipo": "corners_menos",
      "linea": 10.0,
      "cuota": 1.6,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "12"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "22-5",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "falló"
+   }
   },
   "river-plate-ca-independiente": {
    "resumen": "Primera LPF, Clausura Playoffs, Semifinals · «Anual 2026»: River Plate 7.º (55 pts, 32 PJ, GF 43 GC 26) · CA Independiente 13.º (47 pts, 32 PJ, GF 39 GC 36) · Modelo: local 66% · empate 22% · visitante 12%; goles esperados ≈ 2.1",
@@ -632,8 +672,18 @@
   "stade-rennais-fc-stade-brestois-29": {
    "resumen": "Ligue 1, Ronda 13 · «Ligue 1 26/27»: Stade Rennais FC 12.º (17 pts, 12 PJ, GF 24 GC 25) · Stade Brestois 29 6.º (21 pts, 12 PJ, GF 20 GC 12) · Modelo: local 48% · empate 25% · visitante 27%; goles esperados ≈ 3.1",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "18-11",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 7,
+    "resultado": "cumplió"
+   }
   },
   "sv-darmstadt-98-eintracht-braunschweig": {
    "resumen": "2. Bundesliga, Ronda 14 · SV Darmstadt 98 17.º de 18 (zona baja) · «2. Bundesliga 26/27»: SV Darmstadt 98 17.º (12 pts, 13 PJ, GF 12 GC 24) · Eintracht Braunschweig 11.º (15 pts, 13 PJ, GF 19 GC 20) · Modelo: local 38% · empate 27% · visitante 35%; goles esperados ≈ 2.6",
@@ -653,18 +703,23 @@
      "tipo": "corners_mas",
      "linea": 9.0,
      "cuota": 1.45,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "13"
     },
     {
      "tipo": "goles_menos",
      "linea": 4.5,
      "cuota": 1.4,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "visitante",
+    "real": "local",
+    "remates": "24-21",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "sydney-fc-melbourne-victory": {
@@ -696,7 +751,12 @@
   "tottenham-hotspur-arsenal-fc": {
    "resumen": "Premier League, Ronda 14 · Arsenal FC 1.º de 20 (arriba) · «Premier League 26/27»: Tottenham Hotspur 10.º (19 pts, 13 PJ, GF 15 GC 12) · Arsenal FC 1.º (30 pts, 13 PJ, GF 20 GC 10) · Modelo: local 23% · empate 26% · visitante 50%; goles esperados ≈ 2.5",
    "predicciones": [],
-   "domina": null,
+   "domina": {
+    "pedido": "visitante",
+    "real": "local",
+    "remates": "13-10",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "universidad-de-chile-union-la-calera": {
@@ -785,8 +845,8 @@
   }
  },
  "resumen": {
-  "cumplió": 30,
-  "falló": 26,
-  "sin resultado": 23
+  "cumplió": 39,
+  "falló": 34,
+  "sin resultado": 18
  }
 }

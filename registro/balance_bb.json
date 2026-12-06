@@ -23,19 +23,19 @@
   },
   {
    "j": "2026-12-06",
-   "slug": "tottenham-hotspur-arsenal-fc__bbboost",
+   "slug": "gremio-rs-palmeiras-sp__bbboost",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "pendiente"
   }
  ],
  "agregados": {
   "todos": {
-   "partidos": 57,
-   "ganados": 13,
-   "acierto": 0.228,
-   "con_precio": 53,
-   "retorno_por_unidad": 1.517,
-   "roi": 0.517
+   "partidos": 58,
+   "ganados": 14,
+   "acierto": 0.241,
+   "con_precio": 54,
+   "retorno_por_unidad": 1.6,
+   "roi": 0.6
   },
   "por_dia": {
    "2026-11-19": {
@@ -197,16 +197,24 @@
     "con_precio": 2,
     "retorno_por_unidad": 0.0,
     "roi": -1.0
+   },
+   "2026-12-06": {
+    "partidos": 1,
+    "ganados": 1,
+    "acierto": 1.0,
+    "con_precio": 1,
+    "retorno_por_unidad": 6.0,
+    "roi": 5.0
    }
   },
   "por_patas": {
    "3": {
-    "partidos": 36,
-    "ganados": 9,
-    "acierto": 0.25,
-    "con_precio": 33,
-    "retorno_por_unidad": 1.629,
-    "roi": 0.629
+    "partidos": 37,
+    "ganados": 10,
+    "acierto": 0.27,
+    "con_precio": 34,
+    "retorno_por_unidad": 1.757,
+    "roi": 0.757
    },
    "4": {
     "partidos": 21,
@@ -219,12 +227,12 @@
   },
   "por_precio": {
    "5,0–5,4": {
-    "partidos": 19,
-    "ganados": 6,
-    "acierto": 0.316,
-    "con_precio": 19,
-    "retorno_por_unidad": 1.947,
-    "roi": 0.947
+    "partidos": 20,
+    "ganados": 7,
+    "acierto": 0.35,
+    "con_precio": 20,
+    "retorno_por_unidad": 2.15,
+    "roi": 1.15
    },
    "5,5–5,9": {
     "partidos": 21,
@@ -249,15 +257,15 @@
     "n": 41,
     "acierto": 0.39
    },
+   "Remates": {
+    "ok": 20,
+    "n": 29,
+    "acierto": 0.69
+   },
    "Goles": {
     "ok": 17,
     "n": 29,
     "acierto": 0.586
-   },
-   "Remates": {
-    "ok": 19,
-    "n": 28,
-    "acierto": 0.679
    },
    "Tiros al arco": {
     "ok": 15,
@@ -284,15 +292,15 @@
     "n": 18,
     "acierto": 0.167
    },
+   "Remates · Más": {
+    "ok": 12,
+    "n": 16,
+    "acierto": 0.75
+   },
    "Tiros al arco · Más": {
     "ok": 9,
     "n": 16,
     "acierto": 0.562
-   },
-   "Remates · Más": {
-    "ok": 11,
-    "n": 15,
-    "acierto": 0.733
    },
    "Goles · Más": {
     "ok": 11,
@@ -364,20 +372,20 @@
     "n": 6,
     "acierto": 0.667
    },
+   "Otro": {
+    "ok": 2,
+    "n": 3,
+    "acierto": 0.667
+   },
    "Goles · Otro": {
     "ok": 1,
     "n": 3,
     "acierto": 0.333
    },
    "Otro · Más": {
-    "ok": 0,
-    "n": 1,
-    "acierto": 0.0
-   },
-   "Otro": {
-    "ok": 0,
-    "n": 1,
-    "acierto": 0.0
+    "ok": 1,
+    "n": 2,
+    "acierto": 0.5
    },
    "Faltas · Más": {
     "ok": 1,
@@ -393,11 +401,16 @@
     "ok": 0,
     "n": 1,
     "acierto": 0.0
+   },
+   "Otro · Menos": {
+    "ok": 1,
+    "n": 1,
+    "acierto": 1.0
    }
   },
   "patas_total": {
-   "ok": 111,
-   "n": 189
+   "ok": 114,
+   "n": 192
   },
   "perdidos": {
    "n": 44,
@@ -414,19 +427,19 @@
    }
   },
   "calibracion": {
-   "n": 52,
+   "n": 53,
    "p_prudente_media": 0.157,
-   "ganados": 10,
-   "acierto": 0.192,
+   "ganados": 11,
+   "acierto": 0.208,
    "p_equilibrio_media": 0.147
   },
   "recomendados": {
-   "partidos": 47,
-   "ganados": 11,
-   "acierto": 0.234,
-   "con_precio": 46,
-   "retorno_por_unidad": 1.582,
-   "roi": 0.582
+   "partidos": 48,
+   "ganados": 12,
+   "acierto": 0.25,
+   "con_precio": 47,
+   "retorno_por_unidad": 1.676,
+   "roi": 0.676
   },
   "no_recomendados": {
    "partidos": 10,
@@ -445,8 +458,8 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 195,
-   "ganados": 36
+   "combos": 198,
+   "ganados": 38
   }
  },
  "partidos": [
@@ -4295,7 +4308,7 @@
    "como": "tipo principal",
    "n_combos": 2,
    "precio": 5.0,
-   "res": "pendiente",
+   "res": "cumplió",
    "jugada": false,
    "patas": [
     {
@@ -4303,8 +4316,8 @@
      "fam": "Remates",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "13 remates (local)",
      "cuota": 1.75
     },
     {
@@ -4312,8 +4325,8 @@
      "fam": "Otro",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "2 fueras de juego (local)",
      "cuota": 1.72
     },
     {
@@ -4321,13 +4334,13 @@
      "fam": "Otro",
      "lado": "Menos",
      "amb": "total",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "12 saques de meta",
      "cuota": 1.55
     }
    ],
    "n": 3,
-   "ok": 0,
+   "ok": 3,
    "fal": 0,
    "p_prud": 0.167,
    "p_mod": 0.167,
@@ -4338,8 +4351,68 @@
    "alt": [
     {
      "tag": "alternativa con margen de precio",
-     "res": "pendiente",
+     "res": "cumplió",
      "precio": 6.0
+    }
+   ]
+  },
+  {
+   "j": "2026-12-06",
+   "slug": "gremio-rs-palmeiras-sp__bbboost",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 3,
+   "precio": 5.1,
+   "res": "pendiente",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "local faltas 14.5 Menos",
+     "fam": "Faltas",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.8
+    },
+    {
+     "t": "visitante fueras 1.5 Menos",
+     "fam": "Otro",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.57
+    },
+    {
+     "t": "visitante goles 1.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.78
+    }
+   ],
+   "n": 3,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.154,
+   "p_mod": 0.154,
+   "eq": 0.1634,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 5,10 REAL (patas ≥1,50). Principal: faltas Gremio Menos 14,5 + fueras d",
+   "alt": [
+    {
+     "tag": "alternativa con más precio",
+     "res": "pendiente",
+     "precio": 5.5
+    },
+    {
+     "tag": "alternativa 4 patas",
+     "res": "pendiente",
+     "precio": 5.0
     }
    ]
   }
