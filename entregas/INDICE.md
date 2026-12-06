@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-05 | 18:59 | Balance del 5-dic con boletos leídos a las 18:56: día +$140.149, acumulado +$466.184 | 40 partidos | entregas/2026-12-05/1859_balance_5dic_con_boletos_tarde.md |
 | 2026-12-05 | 18:47 | Balance con la tarde (40 de 45 partidos) y 3 boletos calificados | 40 partidos | entregas/2026-12-05/1847_balance_5dic_tarde.md |
 | 2026-12-05 | 18:35 | Onces oficiales (capturas del usuario) y efecto en BB 19:00: sin cambios en Buc–Mill; Cali–América con 5 cambios en América | 2 partidos | entregas/2026-12-05/1835_onces_oficiales_bb_19h.md |
 | 2026-12-05 | 18:30 | BB Boost 19:00 revisión final: Buc–Mill principal 5,40 (Millonarios o empate + córners Menos 9,5 + tarj. Mill Más 3,5), alternativa 5,70; Cali–América 6,10 / 6,50; onces siguen probables | 2 partidos | entregas/2026-12-05/1830_bb_boost_revision_final.md |

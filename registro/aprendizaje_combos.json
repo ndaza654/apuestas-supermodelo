@@ -1,13 +1,13 @@
 {
  "generado": "recoleccion/aprender_combos.py",
- "n_combinadas": 703,
- "se_dieron": 234,
- "perdidas": 469,
- "perdidas_por_una_pata": 253,
+ "n_combinadas": 705,
+ "se_dieron": 235,
+ "perdidas": 470,
+ "perdidas_por_una_pata": 254,
  "patas": {
-  "n": 2269,
-  "hit": 0.651,
-  "con_dato_previo": 1549
+  "n": 2277,
+  "hit": 0.652,
+  "con_dato_previo": 1554
  },
  "pata_mas_floja": {
   "combinadas_perdidas_por_una_pata_con_dato": 131,
@@ -24,16 +24,16 @@
    "hit": 0.716
   },
   "< 5 %": {
-   "n": 160,
-   "hit": 0.694
+   "n": 161,
+   "hit": 0.696
   },
   "sin dato": {
-   "n": 720,
+   "n": 723,
    "hit": 0.632
   },
   "≥ 20 %": {
-   "n": 1055,
-   "hit": 0.695
+   "n": 1059,
+   "hit": 0.696
   }
  },
  "por_cumple": {
@@ -48,12 +48,12 @@
  },
  "por_mercado_lado": {
   "corners Más": {
-   "n": 257,
-   "hit": 0.712
+   "n": 258,
+   "hit": 0.713
   },
   "goles Más": {
-   "n": 198,
-   "hit": 0.758
+   "n": 199,
+   "hit": 0.759
   },
   "goles Menos": {
    "n": 163,
@@ -68,16 +68,16 @@
    "hit": 0.689
   },
   "corners Menos": {
-   "n": 131,
-   "hit": 0.435
+   "n": 132,
+   "hit": 0.439
   },
   "remates Menos": {
    "n": 127,
    "hit": 0.622
   },
   "remates Más": {
-   "n": 118,
-   "hit": 0.619
+   "n": 120,
+   "hit": 0.625
   },
   "al_arco Menos": {
    "n": 84,
@@ -125,18 +125,18 @@
    "si_independientes": 0.545
   },
   "3": {
-   "combinadas": 270,
+   "combinadas": 271,
    "se_dieron": 78,
-   "hit": 0.289,
+   "hit": 0.288,
    "hit_pata": 0.627,
    "si_independientes": 0.247
   },
   "4+": {
-   "combinadas": 202,
-   "se_dieron": 26,
-   "hit": 0.129,
-   "hit_pata": 0.63,
-   "si_independientes": 0.108
+   "combinadas": 203,
+   "se_dieron": 27,
+   "hit": 0.133,
+   "hit_pata": 0.632,
+   "si_independientes": 0.11
   }
  },
  "por_fuente": {
@@ -159,10 +159,10 @@
    "hit_pata": 0.728
   },
   "tu boleto": {
-   "combinadas": 185,
-   "se_dieron": 34,
+   "combinadas": 187,
+   "se_dieron": 35,
    "patas_prom": 4.2,
-   "hit_pata": 0.644
+   "hit_pata": 0.647
   }
  },
  "por_cuota_pata": {
@@ -186,7 +186,7 @@
  "causas": {
   "sin_cumplir": 190,
   "atipico": 322,
-  "sin_datos": 253,
+  "sin_datos": 254,
   "ambos": 7,
   "mediana": 11
  },
@@ -23766,6 +23766,49 @@
      "tipo": "atipico"
     }
    ]
+  },
+  {
+   "id": "boleto 267",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-05",
+   "tipo": "Combinada de 3 (≈4,6): Joan García atajadas 2+ @1,67 + Kelleher atajadas 3+ @1,50 + BB Napoli–Lecce @1,57 (Gaspar entradas 2+, Neres 1+ tiro al arco, Noa Lang tiros al arco)",
+   "nombre": "Barça–Celta (4-1) · Brentford–Man City (1-1) · Napoli–Lecce (0-1)",
+   "cuota": 4.19,
+   "n_patas": 3,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Joan García atajadas 2+",
+     "ok": true,
+     "real": "4",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Caoimhin Kelleher atajadas 3+",
+     "ok": true,
+     "real": "6",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Lecce BB (Gaspar entradas 2+, Neres 1+, Noa Lang tiros al arco)",
+     "ok": false,
+     "real": "Lecce 1-0; selección que cayó no marcada",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Napoli–Lecce BB (Gaspar entradas 2+, Neres 1+, Noa Lang tiros al arco)",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
   }
  ],
  "reglas": [
@@ -23773,10 +23816,10 @@
    "id": "pata_mediana",
    "texto": "En una combinada, evitar la pata con colchón < 10 % de la línea (la «pata en la mediana»): es la que más se cae.",
    "umbral_colchon_rel": 0.1,
-   "n_baja": 248,
-   "hit_baja": 0.702,
-   "n_alta": 1301,
-   "hit_alta": 0.652,
+   "n_baja": 249,
+   "hit_baja": 0.703,
+   "n_alta": 1305,
+   "hit_alta": 0.653,
    "estado": "en observación"
   },
   {
@@ -23798,16 +23841,16 @@
   {
    "id": "patas_max",
    "texto": "Máximo 2 patas por combinada (3 solo como lotería de stake mínimo); 4 o más patas casi nunca se dan.",
-   "n_4mas": 202,
-   "hit_4mas": 0.129,
+   "n_4mas": 203,
+   "hit_4mas": 0.133,
    "hit_2": 0.563,
-   "hit_3": 0.289,
+   "hit_3": 0.288,
    "estado": "activa"
   }
  ],
  "lecciones": [
-  "703 combinadas calificadas (las que te envié y las que jugaste): 234 se dieron (33 %). 253 de 469 perdidas (53 %) cayeron por una sola pata.",
-  "Tamaño: 2 patas se dieron 130 de 231, 3 patas 78 de 270, 4 o más 26 de 202. Cada pata extra pesa más de lo que parece.",
+  "705 combinadas calificadas (las que te envié y las que jugaste): 235 se dieron (33 %). 254 de 470 perdidas (54 %) cayeron por una sola pata.",
+  "Tamaño: 2 patas se dieron 130 de 231, 3 patas 78 de 271, 4 o más 27 de 203. Cada pata extra pesa más de lo que parece.",
   "La pata de menor colchón cayó 52 veces de 131 (por azar se esperarían ≈ 50.0): el colchón no predice cuál pata se cae.",
   "Patas que cumplían el 7 de 10 se dieron 71 % (n 925) frente a 52 % de las que no (n 411): esta sí separa.",
   "De las patas caídas con dato previo, 322 de 530 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 190 no cumplían el 7 de 10 y 11 estaban en la mediana."
