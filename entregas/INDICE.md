@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-06 | 13:15 | BB Boost Gremio–Palmeiras (final Copa do Brasil): precio real 5,10, 3 patas con cumple, onces confirmados | Gremio–Palmeiras | 2026-12-06/1315_bb_boost_gremio_palmeiras.md |
 | 2026-12-06 | 12:15 | Balance parcial del 6-dic (22 partidos): mini BB 2 de 8, líneas de equipo, sin boletos de Betano | 22 partidos | 2026-12-06/1215_balance_parcial_6dic.md |
 | 2026-12-06 | 09:10 | Ranking de los 12 mini BB 8–16 h (mejor a menos mejor) | 12 partidos | 2026-12-06/0910_ranking_mini_bb_8a16.md |
 | 2026-12-06 | 08:50 | BB Boost Tottenham–Arsenal: precio real 5,00 (justo en el mínimo), 3 patas con cumple, alternativa 6,00 | Tottenham–Arsenal | 2026-12-06/0850_bb_boost_tottenham_arsenal.md |

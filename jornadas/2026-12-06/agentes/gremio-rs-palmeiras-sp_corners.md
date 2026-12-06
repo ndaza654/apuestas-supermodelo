@@ -94,3 +94,49 @@ Nota: la ficha lista pares X,0 / X,5 con la misma cuota; no se verificó cómo l
 
 ## Límites de datos
 - Sin centros ni toques en el área (punto 2 sin dato; la posesión y el xG sí están en la ficha, aunque `corners.md` aún los marca como pendientes); sin onces ni bajas; sin clima; directos con n pequeño; esperado de la ficha inflado en bandas altas; criterios de tipsters sin verificar; el modelo no le gana al precio en córners (Brier 0,1683 contra 0,1678). Cumple 7 de 10 es el mínimo de la regla del usuario, no una garantía.
+
+---
+## Actualización 13:15 Bogotá: onces confirmados + catálogo 13:09 (solicitud BB Boost; solo lectura)
+Catálogo `bb/catalogo_gremio_pal_1309.json` (leído 13:09 Bogotá). Datos de regularidad: ficha (Sofascore 10 + 6 directos).
+
+### Lectura de córners (11 puntos, con onces)
+| # | Dato leído | Signo |
+|---|---|---|
+| 1 Pelota | Posesión media 36,3 % Gremio / 51,7 % Palmeiras; xG 1,4 / 2,1; remates 12,3 / 17,5; modelo Palmeiras 62 %, cuota 2 @1,60 | + Palmeiras (más córners del visitante) |
+| 2 Estilo | Sin dato de centros/toques en el área. Alineación: Palmeiras 3-4-2-1 con carrileros Giay y Arthur Gabriel (llegada por banda por esquema, no medida); Gremio 4-1-4-1 con Wallace y Amuzu abiertos y Carlos Vinícius solo arriba | sin dato (leve + Palmeiras por esquema) |
+| 3 Rival concede | Gremio concede 6,6 córners (alto); Palmeiras concede 4,7 | + Palmeiras, − Gremio |
+| 4 Marcador | Final, esperado 2,4 goles; gol temprano del Palmeiras bajaría el ritmo del total | − para total alto |
+| 5 Desigual | Esperado total 11,15 pero la ficha se infla en 10–12 (real ≈ 9,9 según combinadas.md) | − Más alto |
+| 6 Once | Palmeiras sin Felipe Anderson ni Vitor Roque (banca): menos desborde individual, pero titulares López/Arias/Sosa y 2 carrileros; Gremio sin Nardoni, banca Braithwaite/Pavón/Enamorado/Tetê (ataque de recambio si va perdiendo) | = |
+| 7 Qué se juegan | Final, importancia alta, ninguno rota | + (empuja el que pierda) |
+| 8 Clima | no se recolecta | sin dato |
+| 9 Liga | Copa do Brasil, últimos 10 en cualquier competición | = |
+| 10 Regularidad | tabla abajo; ninguna línea ofrecida con cuota ≥ 1,50 cumple 7 de 10 en ambos | no cumple |
+| 11 Cuota | ver tabla | informativo |
+
+### Líneas de córners en Betano (13:09) con ficha
+L = Gremio propios (línea local) o lo que concede Gremio (línea visitante); V = lo contrario; total: cada equipo con sus partidos.
+| Línea | Cuota | Esperado | Colchón | L / V / D | Cumple |
+|---|---|---|---|---|---|
+| Total Más 9,5 | 1,60 | 11,15 | +1,6 | 7 / 6 / 4 de 6 | no (V 6) |
+| Total Menos 9,5 | 2,25 | 11,15 | -1,6 | 3 / 4 / 2 de 6 | no |
+| Total Más 10,5 | 2,02 | 11,15 | +0,7 | 7 / 6 / 3 de 6 | no |
+| Total Menos 10,5 | 1,75 | 11,15 | -0,7 | 3 / 4 / 3 de 6 | no |
+| Total Menos 11,5 | 1,45 | 11,15 | +0,3 | 6 / 6 / 4 de 6 | no (6 de 10) |
+| Gremio Más 3,5 | 1,62 | 4,85 | +1,4 | 7 / 5 / 2 de 6 | no (V 5) |
+| Gremio Más 4,5 | 2,32 | 4,85 | +0,3 | 5 / 5 / 2 de 6 | no |
+| Palmeiras Más 5,5 | 1,60 | 6,3 | +0,8 | 6 / 5 / 4 de 6 | no |
+| Palmeiras Más 6,5 | 2,12 | 6,3 | -0,2 | 6 / 5 / 4 de 6 | no |
+| 1T total Más/Menos 4,5 | 1,70 / 2,07 | sin dato | sin dato | sin dato | sin estadística por tiempo |
+| 1T total Más/Menos 5,5 | 2,40 / 1,53 | sin dato | sin dato | sin dato | idem |
+| 2T total Más/Menos 4,5 | 1,52 / 2,42 | sin dato | sin dato | sin dato | idem |
+| 2T total Más/Menos 5,5 | 2,05 / 1,72 | sin dato | sin dato | sin dato | idem |
+| 1T Gremio Más/Menos 1,5 | 1,67 / 2,12 | sin dato | sin dato | sin dato | idem |
+| 1T Palmeiras Más 2,5 / 3,5 | 1,60 / 2,42 (Menos 2,25 / 1,52) | sin dato | sin dato | sin dato | idem |
+| 1T equipo con más córners: Palmeiras | 1,50 | sin dato | sin dato | sin dato | idem |
+| Hándicap córners Gremio +2,5 / Palmeiras -2,5 | 1,70 / 2,00 | dif. esperada Palmeiras +1,45 | sin dato por diferencia | sin dato | no medido en la ficha |
+Ofrecida y cumple pero < 1,50: Gremio Más 2,5 @1,25 (L7 V7; no estaba en el catálogo de 13:09).
+
+### Predicción comprobable (guion)
+- `{"tipo":"mas_corners","equipo":"visitante"}` (Palmeiras más córners que Gremio).
+- `{"tipo":"corners_mas","linea":9.5}` (flojo: 6 de 10 del visitante, esperado inflado).

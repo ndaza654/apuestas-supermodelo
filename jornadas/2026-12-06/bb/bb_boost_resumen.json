@@ -1352,5 +1352,183 @@
     "jugada": false
    }
   ]
+ },
+ "gremio-rs-palmeiras-sp__bbboost": {
+  "hora": 1796583600000,
+  "formato": "bb_boost",
+  "partido": "Gremio RS - Palmeiras SP",
+  "cortos": [
+   "Gremio",
+   "Palmeiras"
+  ],
+  "hora_bogota": "14:00",
+  "leido_hora": "6-dic 13:09 (Bogotá): catálogo Betano; 13:11–13:12 precio real mc-leg (dos lecturas); onces confirmados de Sofascore 13:09",
+  "onces": "confirmados (Sofascore 13:09)",
+  "nota": "Final de la Copa do Brasil (14:00 Bogotá; no consta si es ida o vuelta). Palmeiras favorito (modelo 62 %, cuota 1,67). Árbitro Arleu de Araujo (5,25 amarillas y 0,15 rojas por partido, 7 penales en 20). ONCES CONFIRMADOS (Sofascore 13:09): Gremio 4-1-4-1 con Carlos Vinícius solo arriba (Braithwaite, Pavón y Enamorado en banca; baja Nardoni); Palmeiras 3-4-2-1 con López, Arias y Sosa (Felipe Anderson, Vitor Roque y Andreas Pereira en banca; bajas Jefté y Paulinho). Guion: Palmeiras con la pelota, Gremio (36 % de posesión) en bloque bajo y un solo punta; sin los dos atacantes de profundidad de Palmeiras, menos fueras de juego y menos desborde individual. Córners y tarjetas: ninguna línea ≥1,50 cumple el 7 de 10 en ambos.",
+  "veredicto": "BB Boost 5,10 REAL (patas ≥1,50). Principal: faltas Gremio Menos 14,5 + fueras de juego Palmeiras Menos 1,5 + goles Palmeiras Menos 1,5 (las 3 patas «cumplen»).",
+  "combos": [
+   {
+    "patas": [
+     "local faltas 14.5 Menos",
+     "visitante fueras 1.5 Menos",
+     "visitante goles 1.5 Menos"
+    ],
+    "ids": [
+     "10960836255",
+     "10954551067",
+     "10792717593"
+    ],
+    "cuotas_catalogo": [
+     1.8,
+     1.57,
+     1.78
+    ],
+    "cuotas_cupon": [
+     1.8,
+     1.57,
+     1.78
+    ],
+    "precio_bb": 5.1,
+    "solidez_patas": [
+     1,
+     1,
+     1
+    ],
+    "solidez": 1.0,
+    "conjunto": "Gremio RS 4 de 9 · Palmeiras SP 4 de 9 juntos",
+    "x_de_10": "faltas Gremio Menos 14,5: 7/10 y 7/10 (directos 3/6); fueras Palmeiras Menos 1,5: 8/9 y 7/9 (directos 4/5); goles Palmeiras Menos 1,5: 7/10 y 8/10 (directos 3/6)",
+    "tipo": "principal",
+    "tag": "principal",
+    "boost_pct": 25,
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido 6-dic 13:08: BB Boost Gremio–Palmeiras (criterio libre, onces confirmados)",
+    "nota": "Las 3 patas cumplen el 7 de 10 en ambos equipos y el conjunto es el mejor de los combos que pagan ≥5,00 (4/9 y 4/9). Riesgos: faltas Gremio Menos contradice su bloque bajo (el que defiende comete más faltas); goles Palmeiras Menos 1,5 es casi moneda (p ≈ 50 %; el xG de Palmeiras es 2,1); fueras Palmeiras Menos tiene el colchón más fino (+0,4). El precio osciló entre 5,00 y 5,10.",
+    "p_modelo": 0.154,
+    "p_stress": 0.138,
+    "p_patas": [
+     0.48,
+     0.61,
+     0.54
+    ],
+    "producto_cupon": 5.03,
+    "precio_producto": 5.03,
+    "pago_boost": 6.12,
+    "p_equilibrio_boost": 0.1634,
+    "p_prudente": 0.154,
+    "ev_sin_boost": -0.215,
+    "ev_con_boost": -0.058,
+    "cumple": true
+   },
+   {
+    "patas": [
+     "local al_arco 2.5 Más",
+     "local faltas 14.5 Menos",
+     "visitante goles 1.5 Menos"
+    ],
+    "ids": [
+     "10954533469",
+     "10960836255",
+     "10792717593"
+    ],
+    "cuotas_catalogo": [
+     1.67,
+     1.8,
+     1.78
+    ],
+    "cuotas_cupon": [
+     1.67,
+     1.8,
+     1.78
+    ],
+    "precio_bb": 5.5,
+    "solidez_patas": [
+     1,
+     1,
+     1
+    ],
+    "solidez": 1.0,
+    "conjunto": "Gremio RS 1 de 10 · Palmeiras SP 2 de 10 juntos",
+    "x_de_10": "tiros al arco Gremio Más 2,5: 7/10 y 7/10 (directos 5/6); faltas Gremio Menos 14,5: 7/10 y 7/10; goles Palmeiras Menos 1,5: 7/10 y 8/10",
+    "tipo": "alternativa",
+    "tag": "alternativa con más precio",
+    "boost_pct": 25,
+    "monto_sugerido_u": 0.25,
+    "modo": "pedido 6-dic 13:08: BB Boost Gremio–Palmeiras (criterio libre, onces confirmados)",
+    "nota": "Paga 5,50 y las 3 patas cumplen, pero el conjunto es bajo (1/10 y 2/10): Gremio con un solo delantero y 36 % de posesión no encaja con tiros al arco Más 2,5.",
+    "p_modelo": 0.138,
+    "p_stress": 0.124,
+    "p_patas": [
+     0.56,
+     0.48,
+     0.54
+    ],
+    "producto_cupon": 5.35,
+    "precio_producto": 5.35,
+    "pago_boost": 6.62,
+    "p_equilibrio_boost": 0.1511,
+    "p_prudente": 0.138,
+    "ev_sin_boost": -0.241,
+    "ev_con_boost": -0.086,
+    "cumple": true
+   },
+   {
+    "patas": [
+     "total goles 2.5 Menos",
+     "visitante goles 1.5 Menos",
+     "visitante fueras 1.5 Menos",
+     "visitante saques_meta 7.5 Menos"
+    ],
+    "ids": [
+     "10792717559",
+     "10792717593",
+     "10954551067",
+     "10954551055"
+    ],
+    "cuotas_catalogo": [
+     1.62,
+     1.78,
+     1.57,
+     1.67
+    ],
+    "cuotas_cupon": [
+     1.62,
+     1.78,
+     1.57,
+     1.67
+    ],
+    "precio_bb": 5.0,
+    "solidez_patas": [
+     0.6,
+     1,
+     1,
+     0.6
+    ],
+    "solidez": 0.8,
+    "conjunto": "Gremio RS 5 de 9 · Palmeiras SP 3 de 9 juntos",
+    "x_de_10": "goles Menos 2,5: 7/10 y 6/10; goles Palmeiras Menos 1,5: 7/10 y 8/10; fueras Palmeiras Menos 1,5: 8/9 y 7/9; saques de meta Palmeiras Menos 7,5: 8/10 y 5/10 (directos 6/6)",
+    "tipo": "alternativa",
+    "tag": "alternativa 4 patas",
+    "boost_pct": 25,
+    "monto_sugerido_u": 0.25,
+    "modo": "pedido 6-dic 13:08: BB Boost Gremio–Palmeiras (criterio libre, onces confirmados)",
+    "nota": "Cuatro patas, todas en guion cerrado; dos no cumplen el 7 de 10 (goles Menos 2,5 por el visitante y saques de meta por el visitante) y los dos goles Menos se solapan. Precio 5,00 justo.",
+    "p_modelo": 0.178,
+    "p_stress": 0.161,
+    "p_patas": [
+     0.62,
+     0.54,
+     0.61,
+     0.57
+    ],
+    "producto_cupon": 7.56,
+    "precio_producto": 7.56,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.1667,
+    "p_prudente": 0.178,
+    "ev_sin_boost": -0.11,
+    "ev_con_boost": 0.068,
+    "cumple": true
+   }
+  ]
  }
 }
