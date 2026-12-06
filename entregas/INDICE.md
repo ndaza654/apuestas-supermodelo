@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-06 | 15:20 | Mini BB cuota ≈3 del turno 16:00–24:00 (5 partidos armados, 5 sin armar) | Cobresal–Colo Colo, River–Independiente, Vancouver–San José, Rosario–Boca, Chivas–Monterrey | 2026-12-06/1520_mini_bb_2026-12-06.md |
 | 2026-12-06 | 14:30 | Tus boletos del 6-dic leídos en Betano: +$125.000 neto cerrado, 1 BB Boost ganado, 3 combinadas perdidas, 2 abiertos | Tottenham–Arsenal y 12 partidos más | 2026-12-06/1430_boletos_6dic_leidos.md |
 | 2026-12-06 | 14:15 | Balance parcial (29 de 45 partidos): BB Boost Tottenham–Arsenal ✓, mini BB 2 de 13, líneas de equipo y filtro | 29 partidos del 6-dic | 2026-12-06/1415_balance_parcial_6dic_2.md |
 | 2026-12-06 | 13:50 | Análisis de tu combinada de 3 BB @5,54: probabilidad 13,5 % vs 18,0 %, patas y contexto | Atlético–Betis, Marsella–Niza, Milan–Parma | 2026-12-06/1345_analisis_combinada_3bb_usuario.md |

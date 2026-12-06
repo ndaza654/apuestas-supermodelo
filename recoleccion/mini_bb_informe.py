@@ -9,6 +9,9 @@ import sys, os, json, argparse
 NOM = {'goles': 'Goles', 'al_arco': 'Tiros al arco', 'remates': 'Remates', 'corners': 'Córners', 'tarjetas': 'Tarjetas', 'fueras': 'Fueras de juego', 'saques_meta': 'Saques de meta', 'faltas': 'Faltas'}
 
 
+SOLO = None   # lista de claves a incluir (se fija con --solo)
+
+
 def c(x):
     return f'{x:g}'.replace('.', ',')
 
@@ -39,7 +42,8 @@ def pata_linea(p, loc, vis):
     a, b = p['x_local'], p['x_visit']
     ser = f"{a[0]}/{a[1]} y {b[0]}/{b[1]}" if amb != 'visitante' else f"{b[0]}/{b[1]} y {a[0]}/{a[1]}"
     d = f", directos {p['directos'][0]}/{p['directos'][1]}" if p['directos'][1] else ''
-    return f"{base} @{pr(p['precio'])} ({ser}{d}, esperado {str(p['esperado']).replace('.', ',')}, colchón {str(p['colchon']).replace('.', ',')})"
+    ec = f", esperado {str(p['esperado']).replace('.', ',')}, colchón {str(p['colchon']).replace('.', ',')}" if p.get('esperado') not in (None, 'None', '') else ''
+    return f"{base} @{pr(p['precio'])} ({ser}{d}{ec})"
 
 
 def calidad(cb):
@@ -50,6 +54,10 @@ def calidad(cb):
     import re
     ns = [int(x) for x in re.findall(r'(\d+) de \d+', cb['conjunto'])]
     mn = min(ns) if ns else 0
+    pm = cb.get('p_modelo')   # None = el modelo no calcula alguna pata (se declara en el combo: `sin_modelo`)
+    if pm is None:
+        q = 'media' if mn >= 5 else 'floja'
+        return q + ', sin p del modelo'
     if mn >= 6 and cb['p_modelo'] >= eq:
         q = 'buena'
     elif mn >= 5 or cb['p_modelo'] >= eq:
@@ -64,7 +72,7 @@ def calidad(cb):
 
 
 def cuerpo(dia, R):
-    ks = [k for k in R if k != 'leido']; o = []
+    ks = [k for k in R if k != 'leido' and (not SOLO or k in SOLO)]; o = []
     for k in ks:
         v = R[k]; cb = v['combos'][0]; loc, vis = v.get('cortos') or v['partido'].split(' - ', 1)
         pool = {p['id']: p for p in (js(f'{dia}/bb/cand3_{k}.json') or {}).get('pool', [])}
@@ -74,12 +82,14 @@ def cuerpo(dia, R):
         for i, p in enumerate(ps):
             if p:
                 o.append(f"- {pata_linea(p, loc, vis)}. {(cb.get('breve') or [''] * 3)[i]}")
-        okp = [(float(p['p_modelo']), i) for i, p in enumerate(ps) if p]
-        if okp:
+        pp_ = cb.get('p_patas')
+        okp = [(float(pp_[i]), i) for i in range(len(ps))] if pp_ and len(pp_) == len(ps) else [(float(p['p_modelo']), i) for i, p in enumerate(ps) if p and p.get('p_modelo') not in (None, '')]
+        if okp and len(okp) == len(ps):
             sol, deb = max(okp)[1] + 1, min(okp)[1] + 1
             o.append(f"- Por probabilidad del modelo: la más sólida es la pata {sol} ({round(max(okp)[0]*100)} %) y la más débil la pata {deb} ({round(min(okp)[0]*100)} %).")
         o.append(f"- Contexto: {cb.get('contexto_breve', '')}")
-        o.append(f"- Combo: p del modelo {round(cb['p_modelo']*100)} % contra {round(100/cb['precio_bb'])} % que exige el precio (producto de cuotas {pr(cb['precio_producto'])}). Lo rompe: {cb.get('rompe_breve', '')}")
+        ptxt = f"p del modelo {round(cb['p_modelo']*100)} %" if cb.get('p_modelo') is not None else f"p del modelo: no calculada ({cb.get('sin_modelo', 'sin modelo')})"
+        o.append(f"- Combo: {ptxt} contra {round(100/cb['precio_bb'])} % que exige el precio (producto de cuotas {pr(cb['precio_producto'])}). Lo rompe: {cb.get('rompe_breve', '')}")
         if cb.get('alternativa'):
             o.append(f"- Alternativa: {cb['alternativa']}")
         o.append('')
@@ -88,8 +98,10 @@ def cuerpo(dia, R):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('jornada'); ap.add_argument('hhmm')
-    ap.add_argument('--fecha', default=''); ap.add_argument('--pedido', default=''); ap.add_argument('--no-arma', default=''); ap.add_argument('--chat', action='store_true')
+    ap.add_argument('--fecha', default=''); ap.add_argument('--pedido', default=''); ap.add_argument('--no-arma', default=''); ap.add_argument('--chat', action='store_true'); ap.add_argument('--solo', default='')
     a = ap.parse_args(); dia = a.jornada.rstrip('/'); jd = os.path.basename(dia)
+    global SOLO
+    SOLO = [x for x in a.solo.split(',') if x] or None
     R = js(f'{dia}/bb/bb_boost_resumen.json') or {}
     cu = cuerpo(dia, R)
     if a.chat:
