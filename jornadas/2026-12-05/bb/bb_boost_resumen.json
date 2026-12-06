@@ -1407,9 +1407,64 @@
   "formato": "bb_boost",
   "leido_hora": "5-dic 21:10 Bogotá catálogo; 21:22 precio real mc-leg (navegador integrado, Betano); onces OFICIALES Sofascore 21:20 (confirmed:true); árbitro no anunciado",
   "onces": "oficiales (Sofascore 21:20): Cruz Azul 5-3-2 Gudiño; Mozo, Ditta, Piovi, Paradela, Rotondi; Lira, Montaño, C. Rodríguez; Ibáñez, G. Fernández · Toluca 4-2-3-1 H. González; Barbosa, B. Méndez, E. López, Gallardo; F. Romero, Guzmán; Angulo, J. Díaz, Viñas",
-  "veredicto": "BB Boost: SÍ cumple. Principal 5,90 REAL (≥5,00; cada pata ≥1,50): ambos marcan + tiros al arco de Toluca Más 3,5 + remates de Cruz Azul Menos 22,5 + córners Más 9,5. Alternativa 5,30 sin córners.",
+  "veredicto": "Retirados el BB Boost 5,90/5,30 (ambos marcan y tiros de Toluca dependían de atacantes que no juegan). Principal sin boost 3,95: TA Toluca Menos 4,5 + remates Toluca Menos 11,5 + goles Cruz Más 1,5. Alternativa 4,45: goles Cruz Más 1,5 + tarjetas Más 4,5 + córners Más 9,5 + Cruz gana.",
   "nota": "Semifinal de vuelta (Toluca ganó la ida 2-1). Los agentes de córners, partido, goles, tarjetas y jugadores: ninguna línea de córners ni de tarjetas ≥1,50 cumple 7 de 10; ninguna de jugador vale (Montaño anota-o-asiste 1,52: 1 de 4 recientes). Por eso las patas con respaldo son ambos marcan, tiros al arco de Toluca y remates.",
   "combos": [
+   {
+    "formato": "bb_boost",
+    "boost_pct": 25,
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido_usuario (5-dic 21:34: cuota ≥3,80 sin boost, contexto con onces oficiales)",
+    "resultado": "pendiente",
+    "jugada": false,
+    "patas": [
+     "Tiros al arco Deportivo Toluca FC Menos 4.5",
+     "Remates Deportivo Toluca FC Menos 11.5",
+     "Goles Cruz Azul Más 1.5"
+    ],
+    "ids": [
+     "10957497849",
+     "10957497873",
+     "10953836647"
+    ],
+    "cuotas_catalogo": [
+     1.57,
+     1.85,
+     1.52
+    ],
+    "precio_bb": 3.95,
+    "p_modelo": 0.249,
+    "p_stress": 0.225,
+    "p_patas": [
+     0.61,
+     0.52,
+     0.61
+    ],
+    "solidez_patas": [
+     0,
+     0,
+     0
+    ],
+    "solidez": 0.0,
+    "tipo": "principal",
+    "tag": "SIN BOOST (precio 3,95 < 5,00). Mini BB por contexto de bajas: Toluca sin sus 4 atacantes",
+    "conjunto": "Cruz Azul 2 de 10 · Toluca 1 de 10 (el histórico de Toluca se jugó con los 4 atacantes que hoy no están)",
+    "x_de_10": "Toluca tiros al arco ≤4: 1/10 (Cruz concede ≤4: 4/10); Toluca remates ≤11: 2/10 y 3/10; goles Cruz ≥2: 8/10 (Toluca concede ≥2: 5/10). NINGUNA cumple 7 de 10",
+    "nota": "Se arma por la tesis de contexto: en los últimos 4 partidos Paulinho, Castro, Helinho y Vega hicieron 52 de los 63 remates y 21 de los 23 tiros al arco de Toluca (n = 4, indicio), y hoy no están en el once oficial; Cruz Azul (local, obligado, 64 % favorito) marca ≥2 en 8 de 10. El modelo y el histórico NO saben de las bajas: por eso el 1/10 de Toluca Menos pesa menos aquí. p ≈ 25 % contra 25,3 % que pide el precio (EV ≈ −5 %). Riesgos: Cruz Azul se queda sin gol o hace 1-0; Viñas/Angulo/Díaz suben su volumen; gol temprano de Cruz y Toluca se abre. Sin boost: el EV con boost de la ficha no aplica.",
+    "cuotas_cupon": [
+     1.57,
+     1.85,
+     1.52
+    ],
+    "producto_cupon": 4.41,
+    "precio_producto": 4.41,
+    "pago_boost": 4.69,
+    "p_equilibrio_boost": 0.2132,
+    "p_prudente": 0.241,
+    "ev_sin_boost": -0.048,
+    "ev_con_boost": 0.13,
+    "cumple": false
+   },
    {
     "formato": "bb_boost",
     "boost_pct": 25,
@@ -1451,7 +1506,7 @@
      0
     ],
     "solidez": 0.75,
-    "tipo": "principal",
+    "tipo": "retirado",
     "conjunto": "Cruz Azul 4 de 10 · Toluca 5 de 10 juntos (gol de ambos + tiros al arco Toluca ≥4 + remates Cruz ≤22 + córners ≥10)",
     "x_de_10": "Ambos marcan 7/7 (directos 5 de 6); tiros al arco Toluca ≥4: 9/9 (directos 5 de 6); remates Cruz ≤22: 9/10 y 10/10; córners ≥10: 6/7 (NO cumple)",
     "sin_modelo": "La línea «Remates Cruz Azul Menos 22.5» no la calcula el modelo: su p (0,80) es estimada de los datos (9 de 10 de Cruz ≤22 remates y Toluca concede ≤22 en 10 de 10; la ida fue 20), el resto (ambos marcan, tiros al arco de Toluca, córners/remates de Toluca) sí la calcula el modelo.",
@@ -1469,7 +1524,8 @@
     "p_prudente": 0.161,
     "ev_sin_boost": -0.05,
     "ev_con_boost": 0.146,
-    "cumple": true
+    "cumple": true,
+    "tag": "RETIRADO 21:50: su ambos marcan y sus tiros de Toluca vienen de un 7–9 de 10 jugado con Paulinho, Castro, Helinho y Vega, que hoy no juegan"
    },
    {
     "formato": "bb_boost",
@@ -1512,7 +1568,7 @@
      1
     ],
     "solidez": 1.0,
-    "tipo": "alternativa",
+    "tipo": "retirado",
     "conjunto": "Cruz Azul 5 de 10 · Toluca 7 de 10 juntos (gol de ambos + tiros al arco Toluca ≥4 + remates Toluca ≥12 + remates Cruz ≤22)",
     "x_de_10": "Ambos marcan 7/7; tiros al arco Toluca ≥4 9/9; remates Toluca ≥12: 7/8 (justo); remates Cruz ≤22: 9/10 y 10/10",
     "sin_modelo": "La línea «Remates Cruz Azul Menos 22.5» no la calcula el modelo: su p (0,80) es estimada de los datos (9 de 10 de Cruz ≤22 remates y Toluca concede ≤22 en 10 de 10; la ida fue 20), el resto (ambos marcan, tiros al arco de Toluca, córners/remates de Toluca) sí la calcula el modelo.",
@@ -1530,7 +1586,69 @@
     "p_prudente": 0.179,
     "ev_sin_boost": -0.051,
     "ev_con_boost": 0.142,
-    "cumple": true
+    "cumple": true,
+    "tag": "RETIRADO 21:50: su ambos marcan y sus tiros de Toluca vienen de un 7–9 de 10 jugado con Paulinho, Castro, Helinho y Vega, que hoy no juegan"
+   },
+   {
+    "formato": "bb_boost",
+    "boost_pct": 25,
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido_usuario (5-dic 21:34: cuota ≥3,80 sin boost, contexto con onces oficiales)",
+    "resultado": "pendiente",
+    "jugada": false,
+    "patas": [
+     "Goles Cruz Azul Más 1.5",
+     "Tarjetas Totales Más 4.5",
+     "Córners Más 9.5",
+     "Gana Cruz Azul"
+    ],
+    "ids": [
+     "10953836647",
+     "10957497603",
+     "10955720531",
+     "10938614539"
+    ],
+    "cuotas_catalogo": [
+     1.52,
+     1.47,
+     1.52,
+     1.57
+    ],
+    "precio_bb": 4.45,
+    "p_modelo": 0.204,
+    "p_stress": 0.187,
+    "p_patas": [
+     0.61,
+     0.69,
+     0.62,
+     0.61
+    ],
+    "solidez_patas": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "solidez": 0.0,
+    "tipo": "alternativa",
+    "tag": "SIN BOOST (4,45). Alternativa de contexto con más regularidad en tarjetas y córners",
+    "conjunto": "sin calcular con «Cruz gana»; las otras 3 patas juntas: Cruz Azul 4 de 10 · Toluca 2 de 8",
+    "x_de_10": "Goles Cruz Más 1,5: Cruz 8/10, Toluca concede 5/10; tarjetas Más 4,5: 7/10 y 6/8; córners Más 9,5: 6/10 y 7/10; Cruz gana: 6/10 y 2/10. NINGUNA cumple 7 de 10 en los dos equipos",
+    "nota": "Se arma por CONTEXTO (Cruz obligado tras el 1-2, favorito 64 %, Toluca sin sus 4 atacantes, 5-3-2 con carrileros), no por regularidad: ninguna pata cumple 7 de 10 en ambos equipos. El modelo no sabe de las bajas ni del global. p ≈ 20 % contra 22,5 % que pide el precio (EV sin boost ≈ −9 %). Cae con 1-0 o con un empate. Pago sin boost; el pago_boost/EV con boost de la ficha NO aplican (no califica al boost).",
+    "cuotas_cupon": [
+     1.52,
+     1.47,
+     1.52,
+     1.57
+    ],
+    "producto_cupon": 5.33,
+    "precio_producto": 5.33,
+    "pago_boost": 5.31,
+    "p_equilibrio_boost": 0.1883,
+    "p_prudente": 0.204,
+    "ev_sin_boost": -0.092,
+    "ev_con_boost": 0.083,
+    "cumple": false
    }
   ]
  }

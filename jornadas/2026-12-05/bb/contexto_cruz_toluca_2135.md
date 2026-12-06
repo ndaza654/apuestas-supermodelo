@@ -7,3 +7,11 @@ Leído 5-dic ≈ 21:30 Bogotá (Sofascore). Árbitro: Sofascore no lo publica a�
 Toluca 4-2-3-1: H. González; Barbosa, Pereira, Briseño, B. García; Arce, V. Guzmán; Viñas, Angulo, P. Pérez; J. Díaz. Baja: Iván López. Duda: Everardo López. (No aparecen Paulinho ni Castro, goleadores de la ida: confirmar.)
 **Qué esperar:** local obligado a atacar con ventaja territorial pero contra un rival que ya ganó la ida; Toluca rudo (24 faltas en la ida). Liguilla = partidos cerrados y con tarjetas, pero con el global en juego el local empuja si va perdiendo.
 **Catálogo Betano fresco (264 mercados; 22:00 inicio):** `jornadas/2026-12-05/bb/catalogo_cruz_2110.json`, leído 21:10 Bogotá. Mercados BB útiles: goles, córners (total y por equipo, 1T), tarjetas (total, 1T, ambos reciben), tiros al arco/remates (total y por equipo), resultado, doble oportunidad, ambos anotan, goles por equipo/1T/2T, hándicap, medio tiempo/final; jugador: Ibáñez tiros al arco/remates, anota en cualquier momento, anota o asiste.
+
+## ACTUALIZACIÓN 21:36 — ONCES OFICIALES (Sofascore 21:20, confirmed:true) y corrección del guion
+- Cruz Azul 5-3-2: Gudiño; Mozo, Ditta, Piovi, Paradela, Rotondi; Lira, Montaño, C. Rodríguez; Ibáñez, G. Fernández. (Banca: Palavecino, Orozco, Calero, Romero…)
+- Toluca 4-2-3-1: H. González; Barbosa, B. Méndez, E. López, Gallardo; F. Romero, Guzmán; Angulo, J. Díaz, Viñas. **Sin Paulinho, N. Castro, Helinho ni Vega** (los 4 titulares de ataque de los últimos 3 partidos: no están ni en la banca). Toluca va sin sus delanteros/atacantes titulares.
+- Cruz Azul va PERDIENDO la eliminatoria (1-2): necesita ganar; es local, favorito (modelo 65 %).
+- Consecuencia que pide el usuario: (1) los tiros/remates de Toluca NO deben darse por buenos con el 7 de 10 histórico (se jugó con esos delanteros): más bien bajan; (2) Cruz Azul, obligado y con ventaja de nivel, remata/centra MÁS: sus remates, tiros al arco y córners suben; «Remates Cruz Menos» va en contra del contexto.
+- Lo que hay que buscar: combo SIN boost de este partido con cuota total real ≥ 3,80 (mini BB de 3–4 patas, patas desde ~1,30), buena regularidad conjunta, buen contexto y buena probabilidad. Avisa si algún 7 de 10 de Toluca depende de los delanteros que no juegan.
+- El usuario perdió Buc–Mill; quiere el mejor análisis posible, no una combinación al azar.
