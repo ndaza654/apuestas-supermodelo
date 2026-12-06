@@ -1,0 +1,7 @@
+# Lectura del cupón del usuario: Medellín–Nacional BB Boost (ambos marcan Sí + córners Más 8,5 + tarjetas totales Menos 6,5) @5,40
+6-dic-2026 17:33 (Bogotá). Captura del cupón (17:29): precio real 5,40, BB Boost +25 % activado, stake $0 (sin apostar). Onces de Sofascore 17:31: siguen sin confirmar y sin cambios. Límites: serie de tarjetas solo de amarillas; el modelo parte del mercado y no prueba ventaja.
+
+Patas: ambos Sí @1,72 (Medellín 5/10, Nacional 8/10, directos 4/6); córners totales Más 8,5 @1,57 (8/10 y 6/10, directos 4/6, esperado 9,4, colchón +0,9); tarjetas totales Menos 6,5 @2,07 (7/10 y 4/10, directos 4/6, esperado 6,95, colchón −0,45; Roldán ≈ 6,0 puntos por partido).
+Modelo: p 11,6 % (p_stress 10,1 %; por pata 52 % / 60 % / 38 %) contra 18,5 % que exige el precio; EV con boost −24,6 %, equilibrio con boost 15,4 %. Con la p de tarjetas de un Poisson simple (≈ 47 %) el combo queda en ≈ 14–15 %. Se dieron juntas (ambos + córners + tarjetas Menos 6,5) en 2 de 10 y 1 de 10 de los últimos partidos de cada equipo.
+Contra mi combo M8 (ambos Sí + córners Más 8,5 + Medellín tarjetas Más 3,5 @5,00): p 17,6 %, EV con boost +5,6 %, conjunto 2/10 y 4/10.
+La pata de tarjetas Menos choca con el guion de partido abierto (ambos marcan + 9 córners) y con el clásico decisivo; ayuda que Medellín (7/10) y 4 de 6 directos se quedaron en Menos 6,5, y que el precio queda con margen sobre 5,00.
