@@ -137,7 +137,7 @@ def main(jor, resf, mapaf=None):
         B = json.load(open(p, encoding='utf-8'))
         for slug, v in B.items():
             if isinstance(v, dict) and 'combos' in v:
-                part = M.get(slug)
+                part = M.get(slug) or M.get(slug.split('__')[0])   # «<slug>__bbboost»: segundo registro del mismo partido (mini BB + BB Boost)
                 for c in v['combos']:
                     if not part or part not in R:
                         # partido sin resultado todavía: NO buscar el partido por palabras sueltas de la pata

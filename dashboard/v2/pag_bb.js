@@ -1,6 +1,6 @@
 /* ===== BB Boost de Betano: combinaciones con precio REAL del Bet Builder ===== */
 const bbSg=v=>v==null?'–':(v>=0?'+':'−')+Math.abs(v*100).toFixed(0)+' %';
-const bbName=(slug,j)=>{const p=P.find(x=>x.slug===slug&&x.jor===j);return p?p.n:slug};
+const bbName=(slug,j)=>{const s0=String(slug).split('__')[0];const p=P.find(x=>x.slug===s0&&x.jor===j);return p?p.n+(s0!==slug?' (BB Boost)':''):slug};
 const bbRes=c=>c.resultado==='cumplió'?`<span class="tag ok">SE DIO ✓${c.jugada?' · jugada':' · no jugada'}</span>`:c.resultado==='falló'?`<span class="tag bad">FALLÓ ✗${c.jugada?' · jugada':' · no jugada'}</span>`:c.resultado==='pendiente'?`<span class="tag warn">pendiente</span>`:'';
 const bbLeg=(c,i)=>{const r=(c.patas_real||[])[i];return r?`<span class="tag ${r[0]===true?'ok':r[0]===false?'bad':'warn'}" style="margin-right:6px">${r[0]===true?'✓':r[0]===false?'✗':'?'}</span>`:''};
 const bbReal=(c,i)=>{const r=(c.patas_real||[])[i];return r?` · real: ${esc(r[1])}`:''};

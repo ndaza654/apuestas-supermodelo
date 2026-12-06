@@ -141,7 +141,7 @@ def main(arg):
             for c in m['combos']:
                 if '--modelo' in arg and cat and c.get('ids'):
                     try:
-                        modelo(jor, k, cat, c)
+                        modelo(jor, k.split('__')[0], cat, c)   # «<slug>__bbboost» = segundo registro del mismo partido
                     except Exception as ex:
                         print(f'  modelo no pudo con {k}: {ex}')
                 derivar(c)
