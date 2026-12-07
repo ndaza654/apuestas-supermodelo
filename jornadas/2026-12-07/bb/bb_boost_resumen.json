@@ -5,13 +5,67 @@
   "formato": "bb_boost",
   "leido_hora": "NO leído en Betano el 7-dic (computador desconectado): cuotas de las líneas del 6-dic ~21:35–22:00; precio del combo ESTIMADO",
   "onces": "probables Sofascore 7-dic 02:46 UTC; sin oficiales",
-  "veredicto": "Principal 4 patas, todas con «cumple»: corners Menos 11,0 + Málaga marca + fueras Sevilla Más 1,5 + Málaga tiros al arco Más 2,5 (precio estimado ≈5,8; comprobar ≥5,00).",
+  "veredicto": "Principal 3 patas (mejor conjunto 6/10 y 5/10): corners Sevilla Menos 6,5 + Málaga marca + Málaga tiros al arco Más 3,5 (precio estimado ≈5,4; comprobar ≥5,00). Alternativa 4 patas todas «cumple».",
   "nota": "LaLiga ronda 15, Sevilla 5.º (22 pts, un partido menos) contra Málaga último (5 pts, 0 victorias, 18 sin ganar). Árbitro Hernández Maeso: 4,38 amarillas en LaLiga. Bajas Sevilla: González y Carmona; Málaga: Dotor, Lobete y Garrido.",
   "cortos": [
    "Sevilla",
    "Málaga"
   ],
   "combos": [
+   {
+    "patas": [
+     "local corners 6.5 Menos",
+     "visitante goles 0.5 Más",
+     "visitante al_arco 3.5 Más"
+    ],
+    "ids": [
+     "sin catálogo (computador desconectado)",
+     "sin catálogo (computador desconectado)",
+     "sin catálogo (computador desconectado)"
+    ],
+    "cuotas_catalogo": [
+     1.62,
+     1.75,
+     2.42
+    ],
+    "cuotas_cupon": [
+     1.62,
+     1.75,
+     2.42
+    ],
+    "precio_bb": 5.41,
+    "precio_estimado": true,
+    "precio_nota": "ESTIMADO (no leído en Betano): producto de las cuotas del 6-dic ~22:00 × ajuste por dependencia medido en 19 combos reales (error típico ±4 %). Comprobar en el cupón que el total sea ≥ 5,00 y cada pata ≥ 1,50.",
+    "p_modelo": 0.165,
+    "p_stress": 0.143,
+    "p_patas": [
+     0.58,
+     0.55,
+     0.38
+    ],
+    "solidez_patas": [
+     1.0,
+     1.0,
+     0.6
+    ],
+    "x_de_10": "corners Sevilla Menos 6,5: 7/10 y 8/10 ✓; Málaga marca Más 0,5: 7/10 y 8/10 ✓; Málaga tiros al arco Más 3,5: 6/10 y 7/10 (6+)",
+    "conjunto": "Sevilla 6 de 10 · Málaga 5 de 10 juntos",
+    "tipo": "principal",
+    "tag": "principal",
+    "boost_pct": 25,
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido 7-dic 13:26: BB Boost (sin computador: precio estimado)",
+    "nota": "Mejor «X de 10 conjunto» de las combinaciones del partido (6/10 y 5/10) con precio ≥5,00. 2 patas ✓ y la de tiros al arco en 6 de 10 (no cumple). Riesgo de precio: gol y tiros al arco de Málaga se parecen y Betano descuenta (dependencia alta): si el cupón da menos de 5,00 usar la alternativa de 4 patas.",
+    "solidez": 0.87,
+    "producto_cupon": 6.86,
+    "precio_producto": 6.86,
+    "pago_boost": 6.51,
+    "p_equilibrio_boost": 0.1536,
+    "p_prudente": 0.165,
+    "ev_sin_boost": -0.107,
+    "ev_con_boost": 0.074,
+    "cumple": true
+   },
    {
     "patas": [
      "total corners 11.0 Menos",
@@ -55,13 +109,13 @@
      1.0
     ],
     "x_de_10": "corners totales Menos 11,0: 8/10 y 7/10 ✓; Málaga marca Más 0,5: 7/10 y 8/10 ✓; fueras Sevilla Más 1,5: 7/9 y 7/10 ✓; Málaga tiros al arco Más 2,5: 7/9 y 9/10 ✓",
-    "conjunto": "calcular con bb_conjunto.py cuando haya computador",
-    "tipo": "principal",
-    "tag": "principal",
+    "conjunto": "Sevilla 5 de 9 · Málaga 4 de 10 juntos",
+    "tipo": "alternativa",
+    "tag": "alternativa",
     "boost_pct": 25,
     "monto_sugerido_u": 0.5,
     "modo": "pedido 7-dic 13:26: BB Boost (sin computador: precio estimado)",
-    "nota": "Las 4 patas cumplen el 7 de 10 en ambos equipos (revisión de agentes corners/partido/goles 7-dic). Guion: Sevilla domina en casa, Málaga (18 sin ganar) marca y remata de contra, pocas esquinas. Riesgos: corners Menos 11,0 está justo en 1,50 (si baja en el cupón, no cumple); gol y tiros al arco de Málaga se parecen (Betano descuenta); 'Málaga marca' en liga y de visitante es 2 de 4; si Sevilla se adelanta pronto cambia el ritmo.",
+    "nota": "4 patas, todas con «cumple» 7 de 10, pero conjunto más bajo (5/9 y 4/10). Usar si el principal marca menos de 5,00. Las 4 patas cumplen el 7 de 10 en ambos equipos (revisión de agentes corners/partido/goles 7-dic). Guion: Sevilla domina en casa, Málaga (18 sin ganar) marca y remata de contra, pocas esquinas. Riesgos: corners Menos 11,0 está justo en 1,50 (si baja en el cupón, no cumple); gol y tiros al arco de Málaga se parecen (Betano descuenta); 'Málaga marca' en liga y de visitante es 2 de 4; si Sevilla se adelanta pronto cambia el ritmo.",
     "solidez": 1.0,
     "producto_cupon": 6.59,
     "precio_producto": 6.59,
@@ -70,60 +124,6 @@
     "p_prudente": 0.157,
     "ev_sin_boost": -0.089,
     "ev_con_boost": 0.099,
-    "cumple": true
-   },
-   {
-    "patas": [
-     "total corners 10.0 Menos",
-     "visitante goles 0.5 Más",
-     "local fueras 1.5 Más"
-    ],
-    "ids": [
-     "sin catálogo (computador desconectado)",
-     "sin catálogo (computador desconectado)",
-     "sin catálogo (computador desconectado)"
-    ],
-    "cuotas_catalogo": [
-     1.82,
-     1.75,
-     1.57
-    ],
-    "cuotas_cupon": [
-     1.82,
-     1.75,
-     1.57
-    ],
-    "precio_bb": 5.38,
-    "precio_estimado": true,
-    "precio_nota": "ESTIMADO (no leído en Betano): producto de las cuotas del 6-dic ~22:00 × ajuste por dependencia medido en 19 combos reales (error típico ±4 %). Comprobar en el cupón que el total sea ≥ 5,00 y cada pata ≥ 1,50.",
-    "p_modelo": 0.173,
-    "p_stress": 0.157,
-    "p_patas": [
-     0.57,
-     0.55,
-     0.59
-    ],
-    "solidez_patas": [
-     0.6,
-     1.0,
-     1.0
-    ],
-    "x_de_10": "corners Menos 10,0: 8/10 y 6/10; Málaga marca: 7/10 y 8/10 ✓; fueras Sevilla Más 1,5: 7/9 y 7/10 ✓",
-    "conjunto": "Sevilla 5 de 9 · Málaga 4 de 10 juntos",
-    "tipo": "alternativa",
-    "tag": "alternativa",
-    "boost_pct": 25,
-    "monto_sugerido_u": 0.25,
-    "modo": "pedido 7-dic 13:26: BB Boost (sin computador: precio estimado)",
-    "nota": "Alternativa de 3 patas. OJO: Menos 10,0 paga igual que Menos 9,5; si salen exactamente 10 córners probablemente pierde (no leí las reglas): sin ese crédito la p baja de 17 % a ≈15 % y el EV con boost queda en ≈0.",
-    "solidez": 0.87,
-    "producto_cupon": 5.0,
-    "precio_producto": 5.0,
-    "pago_boost": 6.47,
-    "p_equilibrio_boost": 0.1546,
-    "p_prudente": 0.173,
-    "ev_sin_boost": -0.069,
-    "ev_con_boost": 0.119,
     "cumple": true
    }
   ]
@@ -134,7 +134,7 @@
   "formato": "bb_boost",
   "leido_hora": "NO leído en Betano el 7-dic (computador desconectado): cuotas de las líneas del 6-dic ~21:35–22:00; precio del combo ESTIMADO",
   "onces": "probables Sofascore 7-dic 02:46 UTC (De Gea en duda según Flashscore); sin oficiales",
-  "veredicto": "Flojo: 4 patas (goles Más 2,5 + corners Menos 11,0 + remates Menos 30,5 + tarjetas Cagliari Más 1,5), precio estimado ≈7,3, p modelo 13 % (el EV +15 % sale del modelo, que repite el precio: confianza baja). Stake mínimo o no jugar.",
+  "veredicto": "Flojo: 4 patas (goles Más 2,5 + corners Menos 11,0 + remates Menos 30,5 + tarjetas Cagliari Más 1,5), precio estimado ≈7,3, p ≈11 %, EV ≈ 0. Stake mínimo o no jugar.",
   "nota": "Serie A ronda 14, Fiorentina 16.ª (9 pts, GF 17 GC 29) sin ganar en 9 de local (6 empates, 3 derrotas) contra Cagliari (4 derrotas seguidas fuera, le sirve el empate). Árbitro Bonacina: 3,1 amarillas por partido en Serie A. Bajas Fiorentina: Croci, Pongračić, Viery; Cagliari: Felici, Kofler, Mina.",
   "cortos": [
    "Fiorentina",
@@ -184,13 +184,13 @@
      0.6
     ],
     "x_de_10": "goles Más 2,5: 8/10 y 4/10; corners Menos 11,0: 8/10 y 7/10 ✓; remates totales Menos 30,5: 6/10 y 7/10 (directos 6/6); tarjetas Cagliari Más 1,5: 6/10 y 6/8",
-    "conjunto": "calcular con bb_conjunto.py cuando haya computador",
+    "conjunto": "Fiorentina 3 de 10 · Cagliari 2 de 8 juntos (muy bajo)",
     "tipo": "principal",
     "tag": "principal",
     "boost_pct": 25,
     "monto_sugerido_u": 0.25,
     "modo": "pedido 7-dic 13:26: BB Boost (sin computador: precio estimado)",
-    "nota": "COMBO FLOJO: necesita 4 patas para llegar a 5,00 y solo una cumple el 7 de 10 (corners 11,0). Se quitó corners Menos 10,0 (el agente de córners lo contradice: Fiorentina necesita ganar, Cagliari concede 23 centros, las 3 últimas de Fiorentina promedian 11,3 córners). Goles Más 2,5 lo sostiene el contexto (previa, Fiorentina encaja 2,2, Cagliari 4 derrotas fuera); remates Menos 30,5 apoyan (directos 6/6); tarjetas Cagliari neutral (árbitro: 3,1 amarillas por partido en Serie A, no 4,12). EV con boost +15 % según el modelo (poca confianza: una sola pata cumple el 7 de 10).",
+    "nota": "COMBO FLOJO: necesita 4 patas para llegar a 5,00 y solo una cumple el 7 de 10 (corners 11,0). Se quitó corners Menos 10,0 (el agente de córners lo contradice: Fiorentina necesita ganar, Cagliari concede 23 centros, las 3 últimas de Fiorentina promedian 11,3 córners). Goles Más 2,5 lo sostiene el contexto (previa, Fiorentina encaja 2,2, Cagliari 4 derrotas fuera); remates Menos 30,5 apoyan (directos 6/6); tarjetas Cagliari neutral (árbitro: 3,1 amarillas por partido en Serie A, no 4,12). EV con boost ≈ 0.",
     "solidez": 0.55,
     "producto_cupon": 6.66,
     "precio_producto": 6.66,

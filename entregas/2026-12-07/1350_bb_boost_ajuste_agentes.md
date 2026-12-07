@@ -10,3 +10,6 @@ Alternativa de 3 patas: corners Menos 10,0 (1,82) en lugar de Menos 11,0 y sin t
 
 ## Fiorentina–Cagliari (14:45)
 Flojo. Se quitó corners Menos 10,0 (contradicho por el contexto). 4 patas: goles Más 2,5 (1,72) + corners Menos 11,0 (1,57) + remates totales Menos 30,5 (1,57) + tarjetas Cagliari Más 1,5 (1,57). Estimado ≈ 7,3; p 13 %; solo corners Menos 11,0 cumple el 7 de 10. Stake mínimo o no jugar.
+
+## Actualización 13:58: «X de 10 conjunto»
+Sevilla principal pasa a: corners Sevilla Menos 6,5 (1,62) + Málaga marca (1,75) + Málaga tiros al arco Más 3,5 (2,42): conjunto Sevilla 6/10 · Málaga 5/10, p 16,5 %, precio estimado ≈ 5,4. La de 4 patas (conjunto 5/9 y 4/10) queda como alternativa. Fiorentina: conjunto 3/10 y 2/8; las combinaciones con mejor conjunto contradicen el contexto (goles Menos 3,25, faltas Menos).
