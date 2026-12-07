@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-07 | 13:45 | BB Boost Sevilla–Málaga y Fiorentina–Cagliari (precio estimado, sin Betano) | Sevilla–Málaga, Fiorentina–Cagliari | entregas/2026-12-07/1345_bb_boost_sevilla_fiorentina.md |
 | 2026-12-06 | 23:50 | Balance completo del 6-dic (45 de 45): líneas, BB Boost, mini BB, filtro v1, boletos leídos, guion y pronósticos | todos los del 6-dic | entregas/2026-12-06/2350_balance_completo_6dic.md |
 | 2026-12-06 | 23:55 | Selección final del lunes 7-dic: 10 partidos (5 a fondo + 5 que también sirven); sin la regla de «líneas que pasan el filtro» | Sevilla–Málaga, Panaitolikos–Atromitos, Venezia–Sassuolo, Viborg–Sønderjyske, Dinamo București–Oțelul, Fiorentina–Cagliari, Hibernian–Rangers, PSV II, Esenler, OFK Beograd | entregas/2026-12-06/2355_seleccion_recoleccion_7dic.md |
 | 2026-12-06 | 19:25 | BB Boost Boca y Chivas | Rosario Central–Boca; Chivas–Monterrey | entregas/2026-12-06/1925_bb_boost_boca_chivas.md |
