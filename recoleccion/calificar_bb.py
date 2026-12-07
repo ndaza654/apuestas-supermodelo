@@ -49,7 +49,7 @@ def evaluar(pata, partido, R, kw, prefijo=False):
     if partido in R and 'g' in R[partido]:
         gh, ga = R[partido]['g']
         L0, V0 = kw[partido]
-        mm = re.match(r'ambos (?:equipos )?marcan:?\s*(si|no)\s*$', t)
+        mm = re.match(r'(?:total\s+)?ambos(?:\s+equipos)?(?:\s+marcan)?:?\s*(si|no)\s*$', t)
         if mm:
             amb = gh > 0 and ga > 0
             return (amb if mm.group(1) == 'si' else not amb), f'{gh}-{ga}'

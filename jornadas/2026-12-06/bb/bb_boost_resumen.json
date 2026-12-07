@@ -355,19 +355,19 @@
      0.66
     ],
     "p_prudente": 0.298,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "11 goles"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "9 tiros al arco (visitante)"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "15 remates (local)"
      ]
     ],
     "jugada": false
@@ -880,19 +880,19 @@
      0.68
     ],
     "p_prudente": 0.307,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "24 remates"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "4 fueras de juego"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "6 saques de meta (local)"
      ]
     ],
     "jugada": false
@@ -963,7 +963,7 @@
      ],
      [
       false,
-      "14 tiros al arco"
+      "15 tiros al arco"
      ],
      [
       true,
@@ -1105,19 +1105,19 @@
      0.7
     ],
     "p_prudente": 0.365,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "11 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles (local)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "31 remates"
      ]
     ],
     "jugada": false
@@ -1418,19 +1418,19 @@
     "ev_sin_boost": -0.215,
     "ev_con_boost": -0.058,
     "cumple": true,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "7 faltas (local)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "3 fueras de juego (visitante)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "2 goles (visitante)"
      ]
     ],
     "jugada": false
@@ -1486,19 +1486,19 @@
     "ev_sin_boost": -0.241,
     "ev_con_boost": -0.086,
     "cumple": true,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "2 tiros al arco (local)"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "7 faltas (local)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "2 goles (visitante)"
      ]
     ],
     "jugada": false
@@ -1560,23 +1560,23 @@
     "ev_sin_boost": -0.11,
     "ev_con_boost": 0.068,
     "cumple": true,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      false,
+      "3 goles"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "2 goles (visitante)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "3 fueras de juego (visitante)"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "9 saques de meta (visitante)"
      ]
     ],
     "jugada": false
@@ -1639,7 +1639,23 @@
      "Árbitro Flores Seguel: 7 puntos por partido y más de 3,5 tarjetas en 80 % de sus partidos; se esperan 5,4 contra 4,5. En contra: se esperan pocas faltas (17,6).",
      "Cobresal hizo 2 o menos en 7 de 10 y Colo Colo concede 2 o menos en 9 de 10; esperado 1,4. En contra: Colo Colo viene subiendo (4,7 goles en sus últimos 3)."
     ],
-    "rompe": "Que Colo Colo marque 3 pronto (cae goles Menos) o un partido de pocas faltas y sin tarjetas."
+    "rompe": "Que Colo Colo marque 3 pronto (cae goles Menos) o un partido de pocas faltas y sin tarjetas.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2 córners (visitante)"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas"
+     ],
+     [
+      true,
+      "1 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ],
   "hora_bogota": "16:00",
@@ -1704,7 +1720,23 @@
      "Se esperan 10,2 córners e Independiente viene subiendo (14,3 en sus últimos 3). En contra: en los 6 directos solo 2 pasaron de 8,5 (promedio 8,5).",
      "Se esperan 27,0 remates contra 31,5 y los directos dieron 20,7; colchón 4,5, el más amplio del combo."
     ],
-    "rompe": "Un gol temprano que abra el partido (4 o más goles) o un partido trabado con menos de 9 córners."
+    "rompe": "Un gol temprano que abra el partido (4 o más goles) o un partido trabado con menos de 9 córners.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "7 goles"
+     ],
+     [
+      false,
+      "6 córners"
+     ],
+     [
+      true,
+      "20 remates"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1739,7 +1771,23 @@
      0.61,
      0.62
     ],
-    "p_prudente": 0.286
+    "p_prudente": 0.286,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "7 goles"
+     ],
+     [
+      false,
+      "4 córners (local)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ],
   "hora_bogota": "17:00",
@@ -1804,7 +1852,23 @@
      "Se esperan 9,7 tiros al arco totales contra 11,5. Cuidado: San José anotó en casi todos sus partidos (ambos marcan 9 de 10 de San José).",
      "San José remató 8 o más en 8 de 10 y Vancouver concede 8 o más en 10 de 10; es la pata «Más» del combo y compensa los dos «Menos»."
     ],
-    "rompe": "Un partido abierto con 13 o más córners, o más de 11 tiros al arco totales; los dos «Menos» caen juntos si Vancouver ataca por bandas."
+    "rompe": "Un partido abierto con 13 o más córners, o más de 11 tiros al arco totales; los dos «Menos» caen juntos si Vancouver ataca por bandas.",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "8 córners"
+     ],
+     [
+      true,
+      "11 tiros al arco"
+     ],
+     [
+      true,
+      "9 remates (visitante)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1839,7 +1903,23 @@
      0.72,
      0.64
     ],
-    "p_prudente": 0.339
+    "p_prudente": 0.339,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "8 córners"
+     ],
+     [
+      true,
+      "7 tiros al arco (local)"
+     ],
+     [
+      true,
+      "9 remates (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ],
   "hora_bogota": "18:30",
@@ -1904,7 +1984,23 @@
      "Boca hizo 5 o menos tiros al arco en 7 de 10 y Rosario concede 5 o menos en 7 de 10; esperado 4,65, colchón 0,85: justa.",
      "Se esperan 27,0 remates contra 23,5; colchón 3,45. En contra: en los 6 directos hubo 24,2 de promedio."
     ],
-    "rompe": "Un partido caliente con 8 o más puntos de tarjeta o 6 o más tiros al arco de Boca."
+    "rompe": "Un partido caliente con 8 o más puntos de tarjeta o 6 o más tiros al arco de Boca.",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "6 puntos de tarjetas"
+     ],
+     [
+      true,
+      "3 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "26 remates"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1939,7 +2035,23 @@
      0.69,
      0.73
     ],
-    "p_prudente": 0.261
+    "p_prudente": 0.261,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "6 puntos de tarjetas"
+     ],
+     [
+      true,
+      "6 tiros al arco"
+     ],
+     [
+      true,
+      "26 remates"
+     ]
+    ],
+    "jugada": false
    }
   ],
   "hora_bogota": "20:00",
@@ -1997,7 +2109,23 @@
      "Se esperan 5,8 tarjetas contra la línea 4,5 de Betano; Chivas viene subiendo (7,3 en sus últimos 3) y es semifinal. La serie cuenta solo amarillas.",
      "Se esperan 9,6 tiros al arco totales contra 7,5 y los directos dieron 10,7 de promedio; colchón 2,1."
     ],
-    "rompe": "Un partido trabado de pocas ocasiones (menos de 8 tiros al arco) o poca tarjeta si el árbitro deja jugar; las tres son «Más» y caen juntas."
+    "rompe": "Un partido trabado de pocas ocasiones (menos de 8 tiros al arco) o poca tarjeta si el árbitro deja jugar; las tres son «Más» y caen juntas.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2 córners (visitante)"
+     ],
+     [
+      true,
+      "9 puntos de tarjetas"
+     ],
+     [
+      false,
+      "5 tiros al arco"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -2032,7 +2160,23 @@
      0.66,
      0.68
     ],
-    "p_prudente": 0.261
+    "p_prudente": 0.261,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      false,
+      "5 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ],
   "hora_bogota": "21:07",
@@ -2105,7 +2249,23 @@
     "p_prudente": 0.16,
     "ev_sin_boost": -0.168,
     "ev_con_boost": 0.0,
-    "cumple": true
+    "cumple": true,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "0 goles (local)"
+     ],
+     [
+      true,
+      "0 puntos de tarjetas (visitante)"
+     ],
+     [
+      true,
+      "9 córners"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2173,7 +2333,23 @@
     "p_prudente": 0.176,
     "ev_sin_boost": -0.12,
     "ev_con_boost": 0.056,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2-0"
+     ],
+     [
+      true,
+      "13 córners"
+     ],
+     [
+      true,
+      "7 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2248,7 +2424,27 @@
     "p_prudente": 0.121,
     "ev_sin_boost": -0.214,
     "ev_con_boost": -0.047,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      true,
+      "6 puntos de tarjetas"
+     ],
+     [
+      false,
+      "8 córners"
+     ],
+     [
+      true,
+      "26 remates"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -2305,7 +2501,23 @@
     "p_prudente": 0.133,
     "ev_sin_boost": -0.268,
     "ev_con_boost": -0.12,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2-0"
+     ],
+     [
+      true,
+      "6 puntos de tarjetas"
+     ],
+     [
+      false,
+      "8 córners"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2373,7 +2585,23 @@
     "p_prudente": 0.137,
     "ev_sin_boost": -0.055,
     "ev_con_boost": 0.148,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "5 tiros al arco"
+     ],
+     [
+      false,
+      "2 córners (visitante)"
+     ],
+     [
+      true,
+      "2 goles"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -2430,7 +2658,23 @@
     "p_prudente": 0.154,
     "ev_sin_boost": -0.107,
     "ev_con_boost": 0.078,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "9 córners"
+     ],
+     [
+      true,
+      "5 tiros al arco"
+     ],
+     [
+      true,
+      "2 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

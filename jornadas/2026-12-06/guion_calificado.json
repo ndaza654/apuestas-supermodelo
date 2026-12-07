@@ -8,12 +8,22 @@
      "tipo": "goles_mas",
      "linea": 2.25,
      "cuota": 1.42,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "1"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "19-4",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "afc-ajax-fc-utrecht": {
    "resumen": "VriendenLoterij Eredivisie, Ronda 15 · «Eredivisie 26/27»: AFC Ajax 3.º (29 pts, 14 PJ, GF 36 GC 16) · FC Utrecht 14.º (15 pts, 14 PJ, GF 27 GC 40) · Modelo: local 76% · empate 15% · visitante 9%; goles esperados ≈ 4.2",
@@ -62,19 +72,29 @@
      "tipo": "corners_menos",
      "linea": 12.0,
      "cuota": 1.36,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "11"
     },
     {
      "tipo": "goles_menos",
      "linea": 3.75,
      "cuota": 1.52,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "11"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "15-13",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 11,
+    "resultado": "falló"
+   }
   },
   "barcelona-sc-csd-macara": {
    "resumen": "Serie A, Championship Round, Ronda 9 · «Serie A 2026»: Barcelona SC 6.º (44 pts, 30 PJ, GF 32 GC 25) · CSD Macara 3.º (51 pts, 30 PJ, GF 41 GC 33) | «Serie A 2026, Championship Round»: Barcelona SC 6.º (53 pts, 38 PJ, GF 42 GC 36) · CSD Macara 2.º (70 pts, 38 PJ, GF 53 GC 39) · Modelo: local 48% · empate 28% · visitante 23%; goles esperados ≈ 2.4",
@@ -83,12 +103,22 @@
      "tipo": "corners_mas",
      "linea": 8.0,
      "cuota": 1.45,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "8"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "17-14",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "falló"
+   }
   },
   "bohemios-1905-fc-zlin": {
    "resumen": "Czech First League, Ronda 17 · FC Zlin 16.º de 16 (zona baja) · «1. Liga 26/27»: Bohemios 1905 9.º (23 pts, 16 PJ, GF 18 GC 18) · FC Zlin 16.º (3 pts, 16 PJ, GF 11 GC 31) · Modelo: local 57% · empate 25% · visitante 17%; goles esperados ≈ 2.5",
@@ -120,7 +150,7 @@
    "domina": {
     "pedido": "local",
     "real": "local",
-    "remates": "22-13",
+    "remates": "22-12",
     "resultado": "cumplió"
    },
    "ritmo": {
@@ -163,11 +193,16 @@
      "tipo": "tarjetas_menos_que",
      "linea": 7.5,
      "cuota": 1.45,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "8-18",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "charlotte-fc-fc-cincinnati": {
@@ -193,17 +228,32 @@
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
      "cuota": 1.38,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "25-7",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "daejeon-citizen-ulsan-hyundai-horang-i": {
    "resumen": "K League 1, Championship Round, Ronda 38 · «K-League 1 2026, Championship Round»: Daejeon Citizen 1.º (7 pts, 4 PJ, GF 6 GC 5) · Ulsan Hyundai Horang-I 4.º (6 pts, 4 PJ, GF 6 GC 6) · Modelo: local 44% · empate 26% · visitante 30%; goles esperados ≈ 3.2",
    "predicciones": [],
-   "domina": null,
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "13-23",
+    "resultado": "falló"
+   },
    "ritmo": {
     "pedido": "abierto",
     "real": "abierto",
@@ -273,7 +323,12 @@
   "fc-dallas-st-louis-city-sc": {
    "resumen": "MLS, Playoffs, Western conference semifinals · FC Dallas 2.º de 15 (arriba) · «MLS 2026, Western Conference»: FC Dallas 2.º (58 pts, 34 PJ, GF 62 GC 51) · St. Louis City SC 3.º (54 pts, 34 PJ, GF 59 GC 48) · Modelo: local 50% · empate 26% · visitante 25%; goles esperados ≈ 2.8",
    "predicciones": [],
-   "domina": null,
+   "domina": {
+    "pedido": "local",
+    "real": "parejo",
+    "remates": "11-11",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "fc-schalke-04-borussia-dortmund": {
@@ -344,11 +399,16 @@
      "tipo": "corners_mas",
      "linea": 7.0,
      "cuota": 1.57,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "6"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "12-9",
+    "resultado": "falló"
+   },
    "ritmo": {
     "pedido": "abierto",
     "real": "cerrado",
@@ -385,7 +445,12 @@
   "getafe-cf-valencia-cf": {
    "resumen": "LaLiga, Ronda 15 · «LaLiga 26/27»: Getafe CF 17.º (13 pts, 14 PJ, GF 8 GC 21) · Valencia CF 16.º (13 pts, 14 PJ, GF 10 GC 21) · Modelo: local 36% · empate 32% · visitante 32%; goles esperados ≈ 2.8",
    "predicciones": [],
-   "domina": null,
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "19-5",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "gremio-rs-palmeiras-sp": {
@@ -395,12 +460,22 @@
      "tipo": "goles_mas",
      "linea": 1.5,
      "cuota": 1.42,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "9-15",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "falló"
+   }
   },
   "guadalajara-chivas-cf-monterrey": {
    "resumen": "Liga MX, Apertura Playoffs, Semifinals · Guadalajara Chivas 1.º de 18 (arriba) · «Liga MX 26/27, Apertura»: Guadalajara Chivas 1.º (33 pts, 17 PJ, GF 27 GC 15) · CF Monterrey 6.º (27 pts, 17 PJ, GF 29 GC 25) · Modelo: local 51% · empate 27% · visitante 23%; goles esperados ≈ 2.4",
@@ -409,24 +484,39 @@
      "tipo": "goles_menos",
      "linea": 3.5,
      "cuota": 1.37,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "2"
     },
     {
      "tipo": "corners_menos",
      "linea": 12.0,
      "cuota": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "9"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "16-6",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "cumplió"
+   }
   },
   "independiente-medellin-atletico-nacional": {
    "resumen": "Liga DIMAYOR, Finalizacion, Group A, Ronda 5 · «Group A»: Independiente Medellín 2.º (6 pts, 4 PJ, GF 4 GC 5) · Atletico Nacional 1.º (6 pts, 4 PJ, GF 5 GC 3) · Modelo: local 27% · empate 29% · visitante 44%; goles esperados ≈ 2.6",
    "predicciones": [],
-   "domina": null,
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "13-23",
+    "resultado": "cumplió"
+   },
    "ritmo": null
   },
   "juventus-fc-udinese-calcio": {
@@ -495,8 +585,18 @@
   "ohiggins-coquimbo-unido": {
    "resumen": "Liga de Primera, Ronda 30 · «Primera Division 2026»: O'Higgins 13.º (32 pts, 29 PJ, GF 34 GC 45) · Coquimbo Unido 5.º (44 pts, 29 PJ, GF 44 GC 38) · Modelo: local 59% · empate 24% · visitante 17%; goles esperados ≈ 3.4",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "21-4",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 3,
+    "resultado": "cumplió"
+   }
   },
   "olympique-marseille-ogc-niza": {
    "resumen": "Ligue 1, Ronda 13 · «Ligue 1 26/27»: Olympique Marseille 5.º (21 pts, 12 PJ, GF 26 GC 17) · OGC Niza 8.º (20 pts, 12 PJ, GF 21 GC 16) · Modelo: local 49% · empate 24% · visitante 27%; goles esperados ≈ 3.2",
@@ -505,19 +605,29 @@
      "tipo": "corners_menos",
      "linea": 11.0,
      "cuota": 1.52,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "11"
     },
     {
      "tipo": "goles_menos",
      "linea": 3.75,
      "cuota": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "1"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "19-12",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "once-caldas-independiente-santa-fe": {
    "resumen": "Liga DIMAYOR, Finalizacion, Group A, Ronda 5 · «Group A»: Once Caldas 4.º (4 pts, 4 PJ, GF 2 GC 5) · Independiente Santa Fe 3.º (5 pts, 4 PJ, GF 5 GC 3) · Modelo: local 48% · empate 28% · visitante 24%; goles esperados ≈ 2.1",
@@ -526,12 +636,22 @@
      "tipo": "goles_menos",
      "linea": 2.75,
      "cuota": 1.5,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "1"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "19-17",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "cumplió"
+   }
   },
   "panathinaikos-aris-thessaloniki": {
    "resumen": "Stoiximan Super League, Ronda 13 · Panathinaikos 1.º de 14 (arriba) · «Super League 26/27»: Panathinaikos 1.º (33 pts, 12 PJ, GF 28 GC 5) · Aris Thessaloniki 5.º (22 pts, 12 PJ, GF 17 GC 19) · Modelo: local 73% · empate 18% · visitante 9%; goles esperados ≈ 2.9",
@@ -578,12 +698,22 @@
      "tipo": "tarjetas_menos_que",
      "linea": 7.5,
      "cuota": 1.47,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "3"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "parejo",
+    "remates": "10-10",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 7,
+    "resultado": "falló"
+   }
   },
   "sanfrecce-hiroshima-vissel-kobe": {
    "resumen": "J1 League, Ronda 18 · «J1 League 26/27»: Sanfrecce Hiroshima 4.º (32 pts, 17 PJ, GF 37 GC 17) · Vissel Kobe 5.º (30 pts, 16 PJ, GF 27 GC 17) · Modelo: local 49% · empate 26% · visitante 25%; goles esperados ≈ 3.1",
@@ -766,19 +896,29 @@
      "tipo": "corners_menos",
      "linea": 12.0,
      "cuota": 1.53,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "10"
     },
     {
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
      "cuota": 1.55,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "17-9",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "cumplió"
+   }
   },
   "uta-arad-fc-voluntari": {
    "resumen": "Superliga, Ronda 18 · FC Voluntari 15.º de 16 (zona baja) · «Superliga 26/27»: UTA Arad 12.º (18 pts, 17 PJ, GF 18 GC 27) · FC Voluntari 15.º (10 pts, 17 PJ, GF 18 GC 36) · Modelo: local 56% · empate 25% · visitante 19%; goles esperados ≈ 2.6",
@@ -806,19 +946,29 @@
      "tipo": "tarjetas_menos_que",
      "linea": 5.5,
      "cuota": 1.39,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "6"
     },
     {
      "tipo": "corners_menos",
      "linea": 12.0,
      "cuota": 1.53,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "8"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "15-9",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 6,
+    "resultado": "cumplió"
+   }
   },
   "vfl-wolfsburg-1-fc-magdeburg": {
    "resumen": "2. Bundesliga, Ronda 14 · 1. FC Magdeburg 2.º de 18 (arriba) · «2. Bundesliga 26/27»: VfL Wolfsburg 5.º (23 pts, 13 PJ, GF 30 GC 17) · 1. FC Magdeburg 2.º (26 pts, 13 PJ, GF 29 GC 16) · Modelo: local 54% · empate 23% · visitante 23%; goles esperados ≈ 3.6",
@@ -845,8 +995,8 @@
   }
  },
  "resumen": {
-  "cumplió": 39,
-  "falló": 34,
-  "sin resultado": 18
+  "cumplió": 66,
+  "falló": 55,
+  "sin resultado": 0
  }
 }
