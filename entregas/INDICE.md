@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-06 | 19:25 | BB Boost Boca y Chivas | Rosario Central–Boca; Chivas–Monterrey | entregas/2026-12-06/1925_bb_boost_boca_chivas.md |
 | 2026-12-06 | 17:33 | Lectura del cupón del usuario: BB Boost Medellín–Nacional ambos + córners Más 8,5 + tarjetas Menos 6,5 @5,40 | Independiente Medellín–Atlético Nacional | entregas/2026-12-06/1733_lectura_cupon_bb_medellin_ambos_corners_tarjetasmenos.md |
 | 2026-12-06 | 17:25 | BB Boost: Medellín–Nacional contra Once Caldas–Santa Fe (escoger uno) | Independiente Medellín–Atlético Nacional, Once Caldas–Santa Fe | entregas/2026-12-06/1725_bb_boost_medellin-nacional_vs_once-santafe.md |
 | 2026-12-06 | 15:40 | Contexto y previas Flashscore de 3 patas de la combinada de 5 | O'Higgins–Coquimbo, U. de Chile–La Calera, Barcelona SC–Macará | entregas/2026-12-06/1540_contexto_previas_3_patas_combinada5.md |
