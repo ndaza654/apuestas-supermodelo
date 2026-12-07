@@ -30,7 +30,7 @@ function prFila(x){const r=x.raw,a=x.tipo==='previa'?r:null;
   <div class="xs mut">${x.cuota?'Cuota '+f2(x.cuota)+(x.casa?' · '+esc(x.casa):''):'Sin cuota en la fuente.'}${x.real?' · real: '+esc(x.real):''}${a&&r.autor?' · autor '+esc(r.autor):''}${x.noticia?' · '+esc(x.noticia.autor)+', '+esc(x.noticia.medio):''}</div>
   ${ins}
   ${arg.length?`<details style="margin-top:8px"><summary class="sm b">Argumentos de la fuente</summary><ul class="sm" style="margin:6px 0 0 18px">${arg.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:''}
-  ${a&&(r.bajas||[]).length?`<div class="xs mut" style="margin-top:6px">Bajas y dudas: ${r.bajas.map(esc).join(' · ')}</div>`:''}
+  ${a&&[].concat(r.bajas||[]).length?`<div class="xs mut" style="margin-top:6px">Bajas y dudas: ${[].concat(r.bajas).map(esc).join(' · ')}</div>`:''}
   ${a&&r.nota?`<div class="xs mut" style="margin-top:6px">${esc(r.nota)}</div>`:''}
   <div class="xs mut" style="margin-top:6px">${(()=>{const u=a?r.fuente:(x.noticia&&x.noticia.fuente);return /^https?:/.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">Fuente</a>`:'Fuente: '+esc(u||'sin enlace')})()}${a?' · leído '+esc(r.leido||''):''}</div></div>`}
 function prNoticia(n){const L=n.pronosticos||[],c=prCuenta(L.map(p=>({estado:p.resultado})));

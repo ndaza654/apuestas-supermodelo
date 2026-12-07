@@ -17,6 +17,8 @@ def normalizar_previa(x, fdir):
     """Las previas viejas (formato del 29-nov: `seleccion`, `mercado`, sin `partido`) se llevan al formato que lee la página
     (partido, liga, hora_bogota, tipo_previa, apuesta{mercado, lado, texto}). Idempotente: si ya trae `partido`, no toca nada.
     Nunca inventa: lo que no esté en el archivo ni en el Betano de esa jornada queda vacío (la página lo muestra como «–»)."""
+    if isinstance(x, dict) and isinstance(x.get('bajas'), str):
+        x = dict(x); x['bajas'] = [x['bajas']] if x['bajas'].strip() else []   # bajas escritas como texto → lista
     if not isinstance(x, dict) or x.get('partido'):
         return x
     import datetime
