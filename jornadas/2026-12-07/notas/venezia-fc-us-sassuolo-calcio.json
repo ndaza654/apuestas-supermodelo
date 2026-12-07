@@ -1,0 +1,42 @@
+{
+ "se_juega": "Serie A, ronda 14 · duelo directo por la permanencia: Venezia último (7 pts) contra Sassuolo 17.º (9 pts)",
+ "tabla": "«Serie A»: Lazio 1.º (36) · Fiorentina 16.º (9) · Sassuolo 17.º (9 pts, 13 PJ, GF 16 GC 31) · Udinese 18.º (9) · Parma 19.º (8) · Venezia 20.º (7 pts, 13 PJ, GF 8 GC 25)",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "0-0 con Bolonia; cuatro de sus 7 puntos con Nicola en las últimas tres jornadas; todos sus puntos son de local (previa Flashscore); sin goles en 2 partidos"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "9 partidos sin ganar; peor defensa de la liga (31 GC); técnico nuevo D'Aversa; baja el portero Turati y Adžić"
+ },
+ "arbitro": "Doveri D. (ValueStats): 3,38 amarillas y 0,12 rojas por partido.",
+ "fuentes": [
+  "Sofascore event + standings/total, leído 06-dic ~23:40 Bogotá (partido 07-dic) · previa Flashscore 06-dic ~22:20"
+ ],
+ "guion": {
+  "resumen": "Serie A, ronda 14 · duelo directo por la permanencia: Venezia último (7 pts) contra Sassuolo 17.º (9 pts) · «Serie A»: Lazio 1.º (36) · Fiorentina 16.º (9) · Sassuolo 17.º (9 pts, 13 PJ, GF 16 GC 31) · Udinese 18.º (9) · Parma 19.º (8) · Venezia 20.º (7 pts, 13 PJ, GF 8 GC 25) · Modelo: local 43% · empate 28% · visitante 29%; goles esperados ≈ 3.0 · Árbitro: Doveri D. (ValueStats): 3,38 amarillas y 0,12 rojas por partido.",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.38
+   },
+   {
+    "tipo": "corners_menos",
+    "linea": 11.0,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "22:45 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

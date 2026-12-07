@@ -1,0 +1,41 @@
+{
+ "se_juega": "Super League 1, ronda 13 · duelo directo en la zona baja: Panetolikos 10.º (12 pts) contra Atromitos 12.º de 14 (7 pts, un partido menos)",
+ "tabla": "«Stoiximan Super League»: Panathinaikos 1.º (36 pts) · Panetolikos 10.º (12 pts, 12 PJ, GF 9 GC 23) · Atromitos 12.º (7 pts, 11 PJ, GF 10 GC 17) · Volos 14.º (1 pt)",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "4 victorias y 8 derrotas; solo 9 goles a favor; once probable con 2 ausentes (Bassi, Thymianis)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "1 victoria en 11; 6 derrotas; GF 10 GC 17; ausente Stavropoulos"
+ },
+ "arbitro": "Zampalas S. (ValueStats): 6,0 amarillas por partido en las muestras leídas.",
+ "fuentes": [
+  "Sofascore event + standings/total, leído 06-dic ~23:40 Bogotá (partido 07-dic)"
+ ],
+ "guion": {
+  "resumen": "Super League 1, ronda 13 · duelo directo en la zona baja: Panetolikos 10.º (12 pts) contra Atromitos 12.º de 14 (7 pts, un partido menos) · «Stoiximan Super League»: Panathinaikos 1.º (36 pts) · Panetolikos 10.º (12 pts, 12 PJ, GF 9 GC 23) · Atromitos 12.º (7 pts, 11 PJ, GF 10 GC 17) · Volos 14.º (1 pt) · Modelo: local 28% · empate 29% · visitante 43%; goles esperados ≈ 2.8 · Árbitro: Zampalas S. (ValueStats): 6,0 amarillas por partido en las muestras leídas.",
+  "domina": "parejo",
+  "predicciones": [
+   {
+    "tipo": "goles_mas",
+    "linea": 1.5,
+    "cuota": 1.4
+   },
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 6.5,
+    "cuota": 1.57
+   }
+  ],
+  "escrito": "22:45 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}
