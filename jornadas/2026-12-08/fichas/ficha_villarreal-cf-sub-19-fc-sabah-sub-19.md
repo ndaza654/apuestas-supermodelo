@@ -15,9 +15,6 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Goles | local | Menos 3.5 | 4.35 | +0.9 | 8 de 10 | 8 de 10 |
 | Goles | total | Menos 7.5 | 1.28 | +3.4 | 10 de 10 | 9 de 10 |
 | Goles | total | Menos 6.5 | 1.55 | +2.4 | 8 de 10 | 8 de 10 |
-| Goles | total | Menos 6.25 | 1.65 | +2.1 | 8 de 10 | 8 de 10 |
-| Goles | total | Menos 6.0 | 1.75 | +1.9 | 8 de 10 | 8 de 10 |
-| Goles | total | Menos 5.75 | 1.9 | +1.6 | 8 de 10 | 8 de 10 |
 | Goles | total | Menos 5.5 | 2.02 | +1.4 | 8 de 10 | 8 de 10 |
 
 ## Córners
@@ -29,11 +26,8 @@ Muestra: local 7, visitante 1, directos 0. Esperado: local 9.79, visitante 3.07,
 
 | Línea | Más | Menos |
 |---|---|---|
-| 10.0 | @1.57 · col +2.9 · L 2 de 7 · V 1 de 1 | @3.0 · col -2.9 · L 5 de 7 · V 0 de 1 |
 | 10.5 | @1.57 · col +2.4 · L 2 de 7 · V 1 de 1 | @2.25 · col -2.4 · L 5 de 7 · V 0 de 1 |
-| 11.0 | @1.91 · col +1.9 · L 1 de 7 · V 1 de 1 | @2.25 · col -1.9 · L 5 de 7 · V 0 de 1 |
 | 11.5 | @1.91 · col +1.4 · L 1 de 7 · V 1 de 1 | @1.8 · col -1.4 · L 6 de 7 · V 0 de 1 |
-| 12.0 | @2.42 · col +0.9 · L 1 de 7 · V 1 de 1 | @1.8 · col -0.9 · L 6 de 7 · V 0 de 1 |
 | 12.5 | @2.42 · col +0.4 · L 1 de 7 · V 1 de 1 | @1.5 · col -0.4 · L 6 de 7 · V 0 de 1 |
 
 **local**
@@ -80,11 +74,7 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 2.55, visitante 1.5
 |---|---|---|
 | 3.5 | @1.15 · col +0.6 · L 4 de 10 · V 7 de 10 | @4.8 · col -0.6 · L 6 de 10 · V 3 de 10 |
 | 4.5 | @1.35 · col -0.4 · L 3 de 10 · V 5 de 10 | @2.95 · col +0.4 · L 7 de 10 · V 5 de 10 |
-| 5.25 | @1.6 · col -1.1 · L 2 de 10 · V 2 de 10 | @2.27 · col +1.1 · L 7 de 10 · V 5 de 10 |
 | 5.5 | @1.7 · col -1.4 · L 2 de 10 · V 2 de 10 | @2.02 · col +1.4 · L 8 de 10 · V 8 de 10 ✓ |
-| 5.75 | @1.83 · col -1.6 · L 2 de 10 · V 2 de 10 | @1.9 · col +1.6 · L 8 de 10 · V 8 de 10 ✓ |
-| 6.0 | @2.0 · col -1.9 · L 2 de 10 · V 2 de 10 | @1.75 · col +1.9 · L 8 de 10 · V 8 de 10 ✓ |
-| 6.25 | @2.15 · col -2.1 · L 2 de 10 · V 2 de 10 | @1.65 · col +2.1 · L 8 de 10 · V 8 de 10 ✓ |
 | 6.5 | @2.32 · col -2.4 · L 2 de 10 · V 2 de 10 | @1.55 · col +2.4 · L 8 de 10 · V 8 de 10 ✓ |
 | 7.5 | @3.35 · col -3.4 · L 0 de 10 · V 1 de 10 | @1.28 · col +3.4 · L 10 de 10 · V 9 de 10 ✓ |
 | 8.5 | @4.9 · col -4.4 · L 0 de 10 · V 0 de 10 | @1.14 · col +4.4 · L 10 de 10 · V 10 de 10 ✓ |

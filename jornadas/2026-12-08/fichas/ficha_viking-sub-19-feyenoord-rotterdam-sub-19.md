@@ -19,11 +19,8 @@ Muestra: local 4, visitante 2, directos 0. Esperado: local 3.5, visitante 7.38, 
 
 | Línea | Más | Menos |
 |---|---|---|
-| 9.0 | @1.65 · col +1.9 · L 3 de 4 · V 1 de 2 | @2.82 · col -1.9 · L 1 de 4 · V 1 de 2 |
 | 9.5 | @1.65 · col +1.4 · L 3 de 4 · V 1 de 2 | @2.12 · col -1.4 · L 1 de 4 · V 1 de 2 |
-| 10.0 | @2.07 · col +0.9 · L 2 de 4 · V 1 de 2 | @2.12 · col -0.9 · L 1 de 4 · V 1 de 2 |
 | 10.5 | @2.07 · col +0.4 · L 2 de 4 · V 1 de 2 | @1.67 · col -0.4 · L 2 de 4 · V 1 de 2 |
-| 11.0 | @2.72 · col -0.1 · L 1 de 4 · V 1 de 2 | @1.67 · col +0.1 · L 2 de 4 · V 1 de 2 |
 | 11.5 | @2.72 · col -0.6 · L 1 de 4 · V 1 de 2 | @1.4 · col +0.6 · L 3 de 4 · V 1 de 2 |
 
 **local**
@@ -70,11 +67,7 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 1.45, visitante 2.5
 |---|---|---|
 | 1.5 | @1.1 · col +2.5 · L 8 de 10 · V 9 de 10 ✓ | @5.9 · col -2.5 · L 2 de 10 · V 1 de 10 |
 | 2.5 | @1.32 · col +1.5 · L 5 de 10 · V 9 de 10 | @3.1 · col -1.5 · L 5 de 10 · V 1 de 10 |
-| 3.25 | @1.65 · col +0.8 · L 4 de 10 · V 8 de 10 | @2.15 · col -0.8 · L 5 de 10 · V 1 de 10 |
 | 3.5 | @1.8 · col +0.5 · L 4 de 10 · V 8 de 10 | @1.91 · col -0.5 · L 6 de 10 · V 2 de 10 |
-| 3.75 | @2.0 · col +0.2 · L 3 de 10 · V 5 de 10 | @1.75 · col -0.2 · L 6 de 10 · V 2 de 10 |
-| 4.0 | @2.27 · col +0.0 · L 3 de 10 · V 5 de 10 | @1.6 · col +0.0 · L 6 de 10 · V 2 de 10 |
-| 4.25 | @2.5 · col -0.2 · L 3 de 10 · V 5 de 10 | @1.5 · col +0.2 · L 6 de 10 · V 2 de 10 |
 | 4.5 | @2.67 · col -0.5 · L 3 de 10 · V 5 de 10 | @1.42 · col +0.5 · L 7 de 10 · V 5 de 10 |
 | 5.5 | @4.3 · col -1.5 · L 0 de 10 · V 3 de 10 | @1.18 · col +1.5 · L 10 de 10 · V 7 de 10 ✓ |
 | 6.5 | @6.8 · col -2.5 · L 0 de 10 · V 3 de 10 | @1.07 · col +2.5 · L 10 de 10 · V 7 de 10 ✓ |

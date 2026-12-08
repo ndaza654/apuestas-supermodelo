@@ -8,7 +8,9 @@ El catálogo lo guarda `recoleccion/bb_catalogo_extraer.js` en `jornadas/AAAA-MM
 Solo se traducen los mercados que el modelo sabe calcular (goles, córners, tarjetas, al arco, remates, fueras, saques, faltas, resultado,
 doble oportunidad, ambos marcan, ambos con tarjetas, 1T/2T). Los de jugador no se traducen aquí.
 """
-import re, json, unicodedata
+import re, json, unicodedata, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lineas_jugables as LJ
 
 
 def _n(t):
@@ -109,7 +111,13 @@ def traducir(cat, local, visitante):
             for s in m['s']:
                 t = _n(s[1])
                 add(dict(mercado='mas_que', stat=stat, lado='local' if t == nl else ('visitante' if t == nv else 'empate')), s, n)
-    return out
+    # regla de líneas jugables (8-dic-2026): sin x,25 / x,75 y sin enteras que se repiten con una media vecina
+    grupos = {}
+    for r in out:
+        if 'linea' in r['sel']:
+            grupos.setdefault((r['sel']['mercado'], r['sel'].get('ambito')), []).append(r['sel']['linea'])
+    med = {k: LJ._clave_vecinas(v) for k, v in grupos.items()}
+    return [r for r in out if 'linea' not in r['sel'] or LJ.jugable_en(r['sel']['linea'], med[(r['sel']['mercado'], r['sel'].get('ambito'))])]
 
 
 def indice_modelo(A):

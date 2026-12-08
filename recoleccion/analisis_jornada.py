@@ -30,6 +30,7 @@ No apuesta, no lee la red, no inventa: lo que falta se declara.
 """
 import csv, datetime, glob, itertools, json, math, os, sys
 import lineas_io as LI
+import lineas_jugables as LJ
 from collections import defaultdict
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -399,7 +400,7 @@ def main(argv):
         return 1
     base = argv[0].rstrip('/')
     jor = os.path.basename(base)
-    L = list(csv.DictReader(LI.abrir(), delimiter=';'))
+    L = LJ.filtrar_filas(list(csv.DictReader(LI.abrir(), delimiter=';')))   # regla de líneas jugables (8-dic-2026)
     J = [r for r in L if r['jornada'] == jor]
     if not J:
         print(f'registro/lineas.csv no tiene filas de {jor}: corre antes recoleccion/correr_jornada.py {base}')

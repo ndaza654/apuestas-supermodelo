@@ -11,7 +11,6 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Córners | local | Menos 7.5 | 1.2 | +2.6 | 8 de 10 | 10 de 10 |
 | Córners | local | Menos 6.5 | 1.4 | +1.6 | 8 de 10 | 8 de 10 |
 | Córners | total | Menos 12.5 | 1.21 | +2.8 | 10 de 10 | 9 de 10 |
-| Córners | total | Menos 13.0 | 1.21 | +3.2 | 10 de 10 | 9 de 10 |
 | Fueras de juego | local | Menos 3.5 | 1.32 | +1.7 | 10 de 10 | 10 de 10 |
 | Fueras de juego | total | Menos 7.5 | 1.25 | +3.2 | 10 de 10 | 9 de 10 |
 | Fueras de juego | total | Menos 6.5 | 1.47 | +2.2 | 10 de 10 | 8 de 10 |
@@ -43,29 +42,17 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 4.85, visitante 4.9
 
 | Línea | Más | Menos |
 |---|---|---|
-| 5.0 | @1.06 · col +4.8 · L 8 de 10 · V 10 de 10 ✓ | @11.0 · col -4.8 · L 0 de 10 · V 0 de 10 |
 | 5.5 | @1.06 · col +4.2 · L 8 de 10 · V 10 de 10 ✓ | @8.0 · col -4.2 · L 2 de 10 · V 0 de 10 |
-| 6.0 | @1.12 · col +3.8 · L 6 de 10 · V 10 de 10 | @8.0 · col -3.8 · L 2 de 10 · V 0 de 10 |
 | 6.5 | @1.12 · col +3.2 · L 6 de 10 · V 10 de 10 | @5.6 · col -3.2 · L 4 de 10 · V 0 de 10 |
-| 7.0 | @1.24 · col +2.8 · L 6 de 10 · V 10 de 10 | @5.6 · col -2.8 · L 4 de 10 · V 0 de 10 |
 | 7.5 | @1.24 · col +2.2 · L 6 de 10 · V 10 de 10 | @3.75 · col -2.2 · L 4 de 10 · V 0 de 10 |
-| 8.0 | @1.44 · col +1.8 · L 6 de 10 · V 9 de 10 | @3.75 · col -1.8 · L 4 de 10 · V 0 de 10 |
 | 8.5 | @1.44 · col +1.2 · L 6 de 10 · V 9 de 10 | @2.65 · col -1.2 · L 4 de 10 · V 1 de 10 |
-| 9.0 | @1.75 · col +0.8 · L 6 de 10 · V 8 de 10 | @2.65 · col -0.8 · L 4 de 10 · V 1 de 10 |
 | 9.5 | @1.75 · col +0.2 · L 6 de 10 · V 8 de 10 | @2.0 · col -0.2 · L 4 de 10 · V 2 de 10 |
-| 10.0 | @2.25 · col -0.2 · L 4 de 10 · V 4 de 10 | @2.0 · col +0.2 · L 4 de 10 · V 2 de 10 |
 | 10.5 | @2.25 · col -0.8 · L 4 de 10 · V 4 de 10 | @1.6 · col +0.8 · L 6 de 10 · V 6 de 10 |
-| 11.0 | @3.0 · col -1.2 · L 4 de 10 · V 2 de 10 | @1.6 · col +1.2 · L 6 de 10 · V 6 de 10 |
 | 11.5 | @3.0 · col -1.8 · L 4 de 10 · V 2 de 10 | @1.36 · col +1.8 · L 6 de 10 · V 8 de 10 |
-| 12.0 | @4.15 · col -2.2 · L 0 de 10 · V 1 de 10 | @1.36 · col +2.2 · L 6 de 10 · V 8 de 10 |
 | 12.5 | @4.15 · col -2.8 · L 0 de 10 · V 1 de 10 | @1.21 · col +2.8 · L 10 de 10 · V 9 de 10 ✓ |
-| 13.0 | @5.7 · col -3.2 · L 0 de 10 · V 1 de 10 | @1.21 · col +3.2 · L 10 de 10 · V 9 de 10 ✓ |
 | 13.5 | @5.7 · col -3.8 · L 0 de 10 · V 1 de 10 | @1.12 · col +3.8 · L 10 de 10 · V 9 de 10 ✓ |
-| 14.0 | @7.5 · col -4.2 · L 0 de 10 · V 0 de 10 | @1.12 · col +4.2 · L 10 de 10 · V 9 de 10 ✓ |
 | 14.5 | @7.5 · col -4.8 · L 0 de 10 · V 0 de 10 | @1.07 · col +4.8 · L 10 de 10 · V 10 de 10 ✓ |
-| 15.0 | @9.75 · col -5.2 · L 0 de 10 · V 0 de 10 | @1.07 · col +5.2 · L 10 de 10 · V 10 de 10 ✓ |
 | 15.5 | @9.75 · col -5.8 · L 0 de 10 · V 0 de 10 | @1.03 · col +5.8 · L 10 de 10 · V 10 de 10 ✓ |
-| 16.0 | @11.5 · col -6.2 · L 0 de 10 · V 0 de 10 | @1.03 · col +6.2 · L 10 de 10 · V 10 de 10 ✓ |
 
 **local**
 
@@ -300,12 +287,7 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 2.4, visitante 1.45
 |---|---|---|
 | 1.5 | @1.1 · col +2.4 · L 10 de 10 · V 9 de 10 ✓ | @7.2 · col -2.4 · L 0 de 10 · V 1 de 10 |
 | 2.5 | @1.32 · col +1.4 · L 10 de 10 · V 6 de 10 | @3.45 · col -1.4 · L 0 de 10 · V 4 de 10 |
-| 3.0 | @1.45 · col +0.8 · L 6 de 10 · V 5 de 10 | @2.87 · col -0.8 · L 0 de 10 · V 4 de 10 |
-| 3.25 | @1.62 · col +0.6 · L 6 de 10 · V 5 de 10 | @2.37 · col -0.6 · L 0 de 10 · V 4 de 10 |
 | 3.5 | @1.78 · col +0.3 · L 6 de 10 · V 5 de 10 | @2.05 · col -0.3 · L 4 de 10 · V 5 de 10 |
-| 3.75 | @1.95 · col +0.1 · L 6 de 10 · V 1 de 10 | @1.88 · col -0.1 · L 4 de 10 · V 5 de 10 |
-| 4.0 | @2.22 · col -0.1 · L 6 de 10 · V 1 de 10 | @1.7 · col +0.1 · L 4 de 10 · V 5 de 10 |
-| 4.25 | @2.47 · col -0.4 · L 6 de 10 · V 1 de 10 | @1.57 · col +0.4 · L 4 de 10 · V 5 de 10 |
 | 4.5 | @2.67 · col -0.7 · L 6 de 10 · V 1 de 10 | @1.47 · col +0.7 · L 4 de 10 · V 9 de 10 |
 | 5.5 | @4.4 · col -1.6 · L 3 de 10 · V 0 de 10 | @1.22 · col +1.6 · L 7 de 10 · V 10 de 10 ✓ |
 | 6.5 | @7.5 · col -2.6 · L 1 de 10 · V 0 de 10 | @1.09 · col +2.6 · L 9 de 10 · V 10 de 10 ✓ |

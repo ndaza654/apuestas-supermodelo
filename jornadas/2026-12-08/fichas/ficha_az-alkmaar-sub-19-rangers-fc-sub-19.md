@@ -22,11 +22,8 @@ Muestra: local 2, visitante 1, directos 0. Esperado: local 5.5, visitante 5.75, 
 | Línea | Más | Menos |
 |---|---|---|
 | 8.5 | @1.47 · col +2.8 · L 1 de 2 · V 1 de 1 | @2.5 · col -2.8 · L 1 de 2 · V 0 de 1 |
-| 9.0 | @1.8 · col +2.2 · L 1 de 2 · V 1 de 1 | @2.5 · col -2.2 · L 1 de 2 · V 0 de 1 |
 | 9.5 | @1.8 · col +1.8 · L 1 de 2 · V 1 de 1 | @1.9 · col -1.8 · L 1 de 2 · V 0 de 1 |
-| 10.0 | @2.32 · col +1.2 · L 1 de 2 · V 1 de 1 | @1.9 · col -1.2 · L 1 de 2 · V 0 de 1 |
 | 10.5 | @2.32 · col +0.8 · L 1 de 2 · V 1 de 1 | @1.55 · col -0.8 · L 1 de 2 · V 0 de 1 |
-| 11.0 | @3.1 · col +0.2 · L 0 de 2 · V 1 de 1 | @1.55 · col -0.2 · L 1 de 2 · V 0 de 1 |
 
 ## Estadísticas del partido
 
@@ -60,11 +57,7 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 2.1, visitante 1.75
 |---|---|---|
 | 1.5 | @1.11 · col +2.4 · L 9 de 10 · V 10 de 10 · D 1 de 1 ✓ | @5.5 · col -2.4 · L 1 de 10 · V 0 de 10 · D 0 de 1 |
 | 2.5 | @1.37 · col +1.4 · L 8 de 10 · V 8 de 10 · D 1 de 1 ✓ | @2.87 · col -1.4 · L 2 de 10 · V 2 de 10 · D 0 de 1 |
-| 3.0 | @1.55 · col +0.8 · L 4 de 10 · V 7 de 10 · D 1 de 1 | @2.37 · col -0.8 · L 2 de 10 · V 2 de 10 · D 0 de 1 |
-| 3.25 | @1.72 · col +0.6 · L 4 de 10 · V 7 de 10 · D 1 de 1 | @2.05 · col -0.6 · L 2 de 10 · V 2 de 10 · D 0 de 1 |
 | 3.5 | @1.9 · col +0.3 · L 4 de 10 · V 7 de 10 · D 1 de 1 | @1.8 · col -0.3 · L 6 de 10 · V 3 de 10 · D 0 de 1 |
-| 3.75 | @2.12 · col +0.1 · L 1 de 10 · V 6 de 10 · D 0 de 1 | @1.67 · col -0.1 · L 6 de 10 · V 3 de 10 · D 0 de 1 |
-| 4.0 | @2.47 · col -0.1 · L 1 de 10 · V 6 de 10 · D 0 de 1 | @1.5 · col +0.1 · L 6 de 10 · V 3 de 10 · D 0 de 1 |
 | 4.5 | @2.92 · col -0.7 · L 1 de 10 · V 6 de 10 · D 0 de 1 | @1.36 · col +0.7 · L 9 de 10 · V 4 de 10 · D 1 de 1 |
 | 5.5 | @4.75 · col -1.6 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.15 · col +1.6 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
 | 6.5 | @7.4 · col -2.6 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.06 · col +2.6 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |

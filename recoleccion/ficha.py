@@ -16,6 +16,8 @@ Reglas fijas del usuario (12-nov-2026; muestra ampliada el 13-nov-2026):
 Uso:  python3 recoleccion/ficha.py <entrada.json> [carpeta_salida]
 """
 import glob, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lineas_jugables as LJ
 
 N = 10           # partidos por equipo (los últimos oficiales, cualquier sede)
 N_H2H = 6        # directos: 6 como máximo (si hay menos, los que haya)
@@ -132,6 +134,7 @@ def ficha_estadistica(e, mercado):
     sl, sv = serie(forma.get('local'), clave), serie(forma.get('visitante'), clave)
     sh = serie_h2h(F.get('h2h'), clave)
     lineas = [l for l in (e.get('betano') or {}).get('lineas', []) if l.get('mercado') == mercado]
+    lineas = LJ.filtrar_betano(lineas)   # solo medias (x,5) y enteras sin media vecina; nunca x,25 / x,75 (regla del usuario, 8-dic-2026)
     res = {'mercado': mercado, 'titulo': titulo, 'n_local': len(sl), 'n_visitante': len(sv), 'n_directos': len(sh)}
     if mercado in NOTAS:
         res['nota'] = NOTAS[mercado]

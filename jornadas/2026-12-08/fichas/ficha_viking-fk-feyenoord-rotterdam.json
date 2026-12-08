@@ -116,31 +116,9 @@
   "lineas": [
    {
     "ambito": "1T",
-    "linea": 1.0,
-    "mas": {
-     "cuota": 1.04
-    },
-    "menos": {
-     "cuota": 15.0
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
     "linea": 1.5,
     "mas": {
      "cuota": 1.04
-    },
-    "menos": {
-     "cuota": 9.25
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 2.0,
-    "mas": {
-     "cuota": 1.15
     },
     "menos": {
      "cuota": 9.25
@@ -160,31 +138,9 @@
    },
    {
     "ambito": "1T",
-    "linea": 3.0,
-    "mas": {
-     "cuota": 1.4
-    },
-    "menos": {
-     "cuota": 4.9
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
     "linea": 3.5,
     "mas": {
      "cuota": 1.4
-    },
-    "menos": {
-     "cuota": 2.82
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 4.0,
-    "mas": {
-     "cuota": 1.87
     },
     "menos": {
      "cuota": 2.82
@@ -204,31 +160,9 @@
    },
    {
     "ambito": "1T",
-    "linea": 5.0,
-    "mas": {
-     "cuota": 2.75
-    },
-    "menos": {
-     "cuota": 1.87
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
     "linea": 5.5,
     "mas": {
      "cuota": 2.75
-    },
-    "menos": {
-     "cuota": 1.42
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 6.0,
-    "mas": {
-     "cuota": 4.35
     },
     "menos": {
      "cuota": 1.42
@@ -248,17 +182,6 @@
    },
    {
     "ambito": "1T",
-    "linea": 7.0,
-    "mas": {
-     "cuota": 6.8
-    },
-    "menos": {
-     "cuota": 1.19
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
     "linea": 7.5,
     "mas": {
      "cuota": 6.8
@@ -270,31 +193,9 @@
    },
    {
     "ambito": "1T",
-    "linea": 8.0,
-    "mas": {
-     "cuota": 9.5
-    },
-    "menos": {
-     "cuota": 1.08
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
     "linea": 8.5,
     "mas": {
      "cuota": 9.5
-    },
-    "menos": {
-     "cuota": 1.04
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 9.0,
-    "mas": {
-     "cuota": 12.0
     },
     "menos": {
      "cuota": 1.04
@@ -708,47 +609,6 @@
    },
    {
     "ambito": "total",
-    "linea": 5.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 1.06,
-     "colchon": 5.5,
-     "reg_local": {
-      "x": 10,
-      "n": 10,
-      "txt": "10 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    },
-    "menos": {
-     "cuota": 10.75,
-     "colchon": -5.5,
-     "reg_local": {
-      "x": 0,
-      "n": 10,
-      "txt": "0 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 0,
-      "n": 10,
-      "txt": "0 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 5.5,
     "esperado": 10.5,
     "mas": {
@@ -772,47 +632,6 @@
     "menos": {
      "cuota": 7.8,
      "colchon": -5.0,
-     "reg_local": {
-      "x": 0,
-      "n": 10,
-      "txt": "0 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 6.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 1.13,
-     "colchon": 4.5,
-     "reg_local": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    },
-    "menos": {
-     "cuota": 7.8,
-     "colchon": -4.5,
      "reg_local": {
       "x": 0,
       "n": 10,
@@ -872,47 +691,6 @@
    },
    {
     "ambito": "total",
-    "linea": 7.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 1.27,
-     "colchon": 3.5,
-     "reg_local": {
-      "x": 8,
-      "n": 10,
-      "txt": "8 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 8,
-      "n": 10,
-      "txt": "8 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    },
-    "menos": {
-     "cuota": 5.3,
-     "colchon": -3.5,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 7.5,
     "esperado": 10.5,
     "mas": {
@@ -936,47 +714,6 @@
     "menos": {
      "cuota": 3.55,
      "colchon": -3.0,
-     "reg_local": {
-      "x": 2,
-      "n": 10,
-      "txt": "2 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 2,
-      "n": 10,
-      "txt": "2 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 8.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 1.5,
-     "colchon": 2.5,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    },
-    "menos": {
-     "cuota": 3.55,
-     "colchon": -2.5,
      "reg_local": {
       "x": 2,
       "n": 10,
@@ -1036,47 +773,6 @@
    },
    {
     "ambito": "total",
-    "linea": 9.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 1.82,
-     "colchon": 1.5,
-     "reg_local": {
-      "x": 6,
-      "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 5,
-      "n": 10,
-      "txt": "5 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 2.5,
-     "colchon": -1.5,
-     "reg_local": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 9.5,
     "esperado": 10.5,
     "mas": {
@@ -1100,47 +796,6 @@
     "menos": {
      "cuota": 1.93,
      "colchon": -1.0,
-     "reg_local": {
-      "x": 4,
-      "n": 10,
-      "txt": "4 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 5,
-      "n": 10,
-      "txt": "5 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 10.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 2.35,
-     "colchon": 0.5,
-     "reg_local": {
-      "x": 4,
-      "n": 10,
-      "txt": "4 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 4,
-      "n": 10,
-      "txt": "4 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.93,
-     "colchon": -0.5,
      "reg_local": {
       "x": 4,
       "n": 10,
@@ -1200,47 +855,6 @@
    },
    {
     "ambito": "total",
-    "linea": 11.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 3.2,
-     "colchon": -0.5,
-     "reg_local": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.55,
-     "colchon": 0.5,
-     "reg_local": {
-      "x": 6,
-      "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 6,
-      "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 11.5,
     "esperado": 10.5,
     "mas": {
@@ -1264,47 +878,6 @@
     "menos": {
      "cuota": 1.32,
      "colchon": 1.0,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 12.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 4.45,
-     "colchon": -1.5,
-     "reg_local": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.32,
-     "colchon": 1.5,
      "reg_local": {
       "x": 7,
       "n": 10,
@@ -1364,47 +937,6 @@
    },
    {
     "ambito": "total",
-    "linea": 13.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 6.0,
-     "colchon": -2.5,
-     "reg_local": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.18,
-     "colchon": 2.5,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 13.5,
     "esperado": 10.5,
     "mas": {
@@ -1428,47 +960,6 @@
     "menos": {
      "cuota": 1.11,
      "colchon": 3.0,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 14.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 7.9,
-     "colchon": -3.5,
-     "reg_local": {
-      "x": 2,
-      "n": 10,
-      "txt": "2 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 0,
-      "n": 10,
-      "txt": "0 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.11,
-     "colchon": 3.5,
      "reg_local": {
       "x": 7,
       "n": 10,
@@ -1528,47 +1019,6 @@
    },
    {
     "ambito": "total",
-    "linea": 15.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 10.25,
-     "colchon": -4.5,
-     "reg_local": {
-      "x": 2,
-      "n": 10,
-      "txt": "2 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 0,
-      "n": 10,
-      "txt": "0 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.06,
-     "colchon": 4.5,
-     "reg_local": {
-      "x": 8,
-      "n": 10,
-      "txt": "8 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 10,
-      "n": 10,
-      "txt": "10 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 15.5,
     "esperado": 10.5,
     "mas": {
@@ -1592,47 +1042,6 @@
     "menos": {
      "cuota": 1.03,
      "colchon": 5.0,
-     "reg_local": {
-      "x": 8,
-      "n": 10,
-      "txt": "8 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 10,
-      "n": 10,
-      "txt": "10 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": true
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 16.0,
-    "esperado": 10.5,
-    "mas": {
-     "cuota": 12.0,
-     "colchon": -5.5,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 0,
-      "n": 10,
-      "txt": "0 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.03,
-     "colchon": 5.5,
      "reg_local": {
       "x": 8,
       "n": 10,
@@ -6312,56 +5721,12 @@
    },
    {
     "ambito": "1T",
-    "linea": 1.0,
-    "mas": {
-     "cuota": 1.39
-    },
-    "menos": {
-     "cuota": 3.0
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 1.25,
-    "mas": {
-     "cuota": 1.7
-    },
-    "menos": {
-     "cuota": 2.18
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
     "linea": 1.5,
     "mas": {
      "cuota": 1.95
     },
     "menos": {
      "cuota": 1.82
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 1.75,
-    "mas": {
-     "cuota": 2.35
-    },
-    "menos": {
-     "cuota": 1.6
-    },
-    "nota": "sin estadística por tiempo en la muestra"
-   },
-   {
-    "ambito": "1T",
-    "linea": 2.0,
-    "mas": {
-     "cuota": 3.05
-    },
-    "menos": {
-     "cuota": 1.38
     },
     "nota": "sin estadística por tiempo en la muestra"
    },
@@ -6709,88 +6074,6 @@
    },
    {
     "ambito": "total",
-    "linea": 3.0,
-    "esperado": 4.25,
-    "mas": {
-     "cuota": 1.52,
-     "colchon": 1.25,
-     "reg_local": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 2.65,
-     "colchon": -1.25,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 6,
-      "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 3.25,
-    "esperado": 4.25,
-    "mas": {
-     "cuota": 1.7,
-     "colchon": 1.0,
-     "reg_local": {
-      "x": 9,
-      "n": 10,
-      "txt": "9 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 2.22,
-     "colchon": -1.0,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 6,
-      "n": 10,
-      "txt": "6 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
     "linea": 3.5,
     "esperado": 4.25,
     "mas": {
@@ -6814,129 +6097,6 @@
     "menos": {
      "cuota": 1.95,
      "colchon": -0.75,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 3.75,
-    "esperado": 4.25,
-    "mas": {
-     "cuota": 2.07,
-     "colchon": 0.5,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.8,
-     "colchon": -0.5,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 4.0,
-    "esperado": 4.25,
-    "mas": {
-     "cuota": 2.4,
-     "colchon": 0.25,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.6,
-     "colchon": -0.25,
-     "reg_local": {
-      "x": 1,
-      "n": 10,
-      "txt": "1 de 10",
-      "cumple": false
-     },
-     "reg_visitante": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "directos": null,
-     "cumple": false
-    }
-   },
-   {
-    "ambito": "total",
-    "linea": 4.25,
-    "esperado": 4.25,
-    "mas": {
-     "cuota": 2.65,
-     "colchon": 0.0,
-     "reg_local": {
-      "x": 7,
-      "n": 10,
-      "txt": "7 de 10",
-      "cumple": true
-     },
-     "reg_visitante": {
-      "x": 3,
-      "n": 10,
-      "txt": "3 de 10",
-      "cumple": false
-     },
-     "directos": null,
-     "cumple": false
-    },
-    "menos": {
-     "cuota": 1.5,
-     "colchon": 0.0,
      "reg_local": {
       "x": 1,
       "n": 10,

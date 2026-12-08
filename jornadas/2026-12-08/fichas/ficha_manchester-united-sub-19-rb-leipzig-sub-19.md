@@ -49,9 +49,6 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 2.1, visitante 2.05
 | 1.5 | @1.08 · col +2.6 · L 7 de 10 · V 10 de 10 ✓ | @6.6 · col -2.6 · L 3 de 10 · V 0 de 10 |
 | 2.5 | @1.26 · col +1.6 · L 6 de 10 · V 10 de 10 | @3.5 · col -1.6 · L 4 de 10 · V 0 de 10 |
 | 3.5 | @1.65 · col +0.7 · L 3 de 10 · V 9 de 10 | @2.12 · col -0.7 · L 7 de 10 · V 1 de 10 |
-| 3.75 | @1.78 · col +0.4 · L 1 de 10 · V 9 de 10 | @1.95 · col -0.4 · L 7 de 10 · V 1 de 10 |
-| 4.0 | @1.98 · col +0.1 · L 1 de 10 · V 9 de 10 | @1.78 · col -0.1 · L 7 de 10 · V 1 de 10 |
-| 4.25 | @2.2 · col -0.1 · L 1 de 10 · V 9 de 10 | @1.62 · col +0.1 · L 7 de 10 · V 1 de 10 |
 | 4.5 | @2.37 · col -0.3 · L 1 de 10 · V 9 de 10 | @1.52 · col +0.3 · L 9 de 10 · V 1 de 10 |
 | 5.5 | @3.7 · col -1.4 · L 0 de 10 · V 6 de 10 | @1.24 · col +1.4 · L 10 de 10 · V 4 de 10 |
 | 6.5 | @5.8 · col -2.4 · L 0 de 10 · V 3 de 10 | @1.1 · col +2.4 · L 10 de 10 · V 7 de 10 ✓ |

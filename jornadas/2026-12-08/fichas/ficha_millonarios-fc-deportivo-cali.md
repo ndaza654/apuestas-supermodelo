@@ -9,7 +9,6 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Mercado | Ámbito | Línea | Cuota | Colchón | Local | Visitante |
 |---|---|---|---|---|---|---|
 | Córners | total | Menos 10.5 | 1.35 | +2.1 | 7 de 10 | 7 de 10 |
-| Córners | total | Menos 11.0 | 1.35 | +2.6 | 7 de 10 | 7 de 10 |
 | Goles | local | Menos 2.5 | 1.33 | +1.2 | 8 de 10 | 9 de 10 |
 | Goles | total | Menos 3.5 | 1.3 | +1.3 | 8 de 10 | 7 de 10 |
 
@@ -23,15 +22,10 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 4.35, visitante 4.0
 | Línea | Más | Menos |
 |---|---|---|
 | 6.5 | @1.22 · col +1.9 · L 6 de 10 · V 9 de 10 · D 5 de 6 | @4.0 · col -1.9 · L 4 de 10 · V 1 de 10 · D 1 de 6 |
-| 7.0 | @1.42 · col +1.4 · L 5 de 10 · V 8 de 10 · D 4 de 6 | @4.0 · col -1.4 · L 4 de 10 · V 1 de 10 · D 1 de 6 |
 | 7.5 | @1.42 · col +0.8 · L 5 de 10 · V 8 de 10 · D 4 de 6 | @2.75 · col -0.8 · L 5 de 10 · V 2 de 10 · D 2 de 6 |
-| 8.0 | @1.75 · col +0.3 · L 4 de 10 · V 7 de 10 · D 4 de 6 | @2.75 · col -0.3 · L 5 de 10 · V 2 de 10 · D 2 de 6 |
 | 8.5 | @1.75 · col -0.1 · L 4 de 10 · V 7 de 10 · D 4 de 6 | @2.02 · col +0.1 · L 6 de 10 · V 3 de 10 · D 2 de 6 |
-| 9.0 | @2.25 · col -0.7 · L 4 de 10 · V 3 de 10 · D 4 de 6 | @2.02 · col +0.7 · L 6 de 10 · V 3 de 10 · D 2 de 6 |
 | 9.5 | @2.25 · col -1.1 · L 4 de 10 · V 3 de 10 · D 4 de 6 | @1.6 · col +1.1 · L 6 de 10 · V 7 de 10 · D 2 de 6 |
-| 10.0 | @3.05 · col -1.6 · L 3 de 10 · V 3 de 10 · D 2 de 6 | @1.6 · col +1.6 · L 6 de 10 · V 7 de 10 · D 2 de 6 |
 | 10.5 | @3.05 · col -2.1 · L 3 de 10 · V 3 de 10 · D 2 de 6 | @1.35 · col +2.1 · L 7 de 10 · V 7 de 10 · D 4 de 6 ✓ |
-| 11.0 | @4.25 · col -2.6 · L 1 de 10 · V 2 de 10 · D 1 de 6 | @1.35 · col +2.6 · L 7 de 10 · V 7 de 10 · D 4 de 6 ✓ |
 
 **local**
 
@@ -77,11 +71,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.25, visitante 0.9
 |---|---|---|
 | 0.5 | @1.07 · col +1.7 · L 7 de 10 · V 8 de 10 · D 4 de 6 ✓ | @7.5 · col -1.7 · L 3 de 10 · V 2 de 10 · D 2 de 6 |
 | 1.5 | @1.33 · col +0.7 · L 5 de 10 · V 8 de 10 · D 3 de 6 | @3.15 · col -0.7 · L 5 de 10 · V 2 de 10 · D 3 de 6 |
-| 2.0 | @1.52 · col +0.2 · L 3 de 10 · V 5 de 10 · D 2 de 6 | @2.5 · col -0.2 · L 5 de 10 · V 2 de 10 · D 3 de 6 |
-| 2.25 | @1.75 · col -0.1 · L 3 de 10 · V 5 de 10 · D 2 de 6 | @2.05 · col +0.1 · L 5 de 10 · V 2 de 10 · D 3 de 6 |
 | 2.5 | @1.98 · col -0.3 · L 3 de 10 · V 5 de 10 · D 2 de 6 | @1.78 · col +0.3 · L 7 de 10 · V 5 de 10 · D 4 de 6 |
-| 2.75 | @2.27 · col -0.6 · L 2 de 10 · V 3 de 10 · D 2 de 6 | @1.62 · col +0.6 · L 7 de 10 · V 5 de 10 · D 4 de 6 |
-| 3.0 | @2.8 · col -0.8 · L 2 de 10 · V 3 de 10 · D 2 de 6 | @1.42 · col +0.8 · L 7 de 10 · V 5 de 10 · D 4 de 6 |
 | 3.5 | @3.35 · col -1.3 · L 2 de 10 · V 3 de 10 · D 2 de 6 | @1.3 · col +1.3 · L 8 de 10 · V 7 de 10 · D 4 de 6 ✓ |
 | 4.5 | @6.0 · col -2.3 · L 2 de 10 · V 1 de 10 · D 1 de 6 | @1.11 · col +2.3 · L 8 de 10 · V 9 de 10 · D 5 de 6 ✓ |
 | 5.5 | @9.75 · col -3.3 · L 0 de 10 · V 0 de 10 · D 1 de 6 | @1.03 · col +3.3 · L 10 de 10 · V 10 de 10 · D 5 de 6 ✓ |

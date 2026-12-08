@@ -157,6 +157,14 @@ La combinada que el usuario pide como «BB Boost»: **Bet Builder del mismo part
 - Si un dato falta (alineación, estadística, árbitro), decirlo en la ficha; no rellenar con supuestos.
 - No tocar nada del GitHub del usuario fuera de este repositorio.
 
+## Líneas jugables: solo medias (regla del usuario, 8-dic-2026 10:59; vale para CUALQUIER chat, cuenta o sesión)
+El usuario no juega líneas de cuarto (x,25 / x,75: 5,75 · 2,75) y las confundían en balances y en el filtro v1 (Villarreal Sub-19: «Menos 5,5» y «Menos 5,75» eran casi la misma apuesta y contaban dos veces). Regla única en `recoleccion/lineas_jugables.py`:
+- **Medias (x,5):** siempre. **Cuartos (x,25 / x,75):** nunca salen (fichas, `lineas.csv`, análisis, sugerencias, combos, BB, dashboard, balances).
+- **Enteras (8, 9, 2):** solo si Betano NO ofrece una media pegada (x−0,5 o x+0,5) en el mismo partido, mercado y ámbito; si la ofrece, se omite («se repite»). Una entera sola puede quedar nula (devolución): decirlo al sugerirla.
+- No toca jugadores (1+, 2+, 3+ son escalones «al menos N»), ni ambos marcan / resultado.
+- Se aplica en `ficha.py` (fuente de `lineas.csv`), `bb_catalogo.py`, y al LEER el histórico en `dashboard/datos.py` y `analisis_jornada.py` (`LJ.filtrar_filas`: el histórico no se reescribe, las 30.304 filas viejas de cuarto/entera repetida solo dejan de contarse). Todo script nuevo que lea `lineas.csv` entero para medir debe pasar por `LJ.filtrar_filas`.
+- Efecto medido el 8-dic: 403.882 → 373.578 filas (−7,5 %); en el filtro v1 histórico 345 → 327 líneas (7 de cuarto y 11 enteras repetidas).
+
 ## Backtest histórico (desde el 16-nov-2026, vale para CUALQUIER chat, cuenta o sesión)
 La regla «X de 10» + colchón se midió en 50.408 partidos de las 5 grandes ligas y Brasil (2000–2026, football-data.co.uk), solo % de acierto, sin mirar el futuro. Todo vive en `pruebas/backtest/` y se ve en el dashboard, página **«Backtest histórico»** (menú Explorar): hallazgos, **Hoy** (líneas de la última jornada con su tasa histórica), Explorar (filtros por mercado, ámbito, línea, lado, K de N, colchón, cuota del favorito, liga, temporada, equipo), **Mi línea** (calculadora), ranking y partidos.
 - Resultado que manda: el filtro sube el acierto en todos los mercados (poco en goles y córners, mucho en remates, tiros al arco, faltas y tarjetas); a igual colchón, cumplir o no el 7 de 10 cambia 0–4 puntos (el colchón pesa tanto como el conteo); en goles 2.5 la cuota ya descuenta lo que ve el filtro; el fútbol cambió (usar temporadas recientes). Son clubes y cuotas europeas: para selecciones es referencia, no medida. No dice nada de la ganancia.
