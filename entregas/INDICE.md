@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 17:15 | Mini BB cuota ≈3 de las dos finales (Univ combo bueno 3,25; Cartagena combo flojo 2,65), una lectura, sin modelo | Real Cartagena–Envigado; Universitario–Alianza Lima | entregas/2026-12-08/1715_mini_bb_finales.md |
 | 2026-12-08 | 15:55 | Lectura en vivo al descanso: ideas para el 2.º tiempo (15:00) | 7 partidos de Champions | entregas/2026-12-08/1555_descanso_15h_ideas_2T.md |
 | 2026-12-08 | 15:00 | Lectura cupón propio Combinada de 5 @14,88 | Napoli–Brugge, Roma–Sporting, Man Utd–Leipzig, Bayern–Slavia, AEK–Galatasaray | entregas/2026-12-08/1500_lectura_cupon_propio_combinada5.md |
 | 2026-12-08 | 14:53 | Lectura del cupón propio Barcelona–City: fueras Menos 6,5 + córners Más 9,5 + Barcelona gana @5,60 (p 15,2 %, equilibrio 14,8 %) | FC Barcelona–Manchester City | entregas/2026-12-08/1453_lectura_cupon_propio_barcelona_city.md |

@@ -731,3 +731,6 @@ Pedido del usuario: no más cuartos (x,25/x,75) ni enteras que se repiten con un
 
 ## 2026-12-08 12:00 · Mini BB Viking–Feyenoord y Villarreal–Sabah
 Cuota27 con onces oficiales (Sofascore 11:50) y precio real mc-leg 11:47. Villarreal–Sabah 2,67 (conjunto 8/10 y 8/10, p modelo 34,4 %); Viking–Feyenoord 2,42 (conjunto 5/10 y 5/10, p 34,8 %). Regla nueva: las alineaciones cuentan como parte del guion. Detalle: entregas/2026-12-08/1200_mini_bb_viking_villarreal.md
+
+## 2026-12-08 17:15 · Mini BB de las dos finales (Cartagena–Envigado, Universitario–Alianza)
+Cuota27 sin modelo ni ficha (solo Sofascore + Betano, una lectura 17:10–17:20, precio real mc-leg 17:15, once probable). Universitario–Alianza: 2T Más 0,5 + córners Más 7,5 + tarjetas Menos 7,5 = 3,25 real, conjunto 8 y 7 de 10 (las 3 cumplen; p prudente ≈45 % vs 30,8 % del precio, criterio propio). Cartagena–Envigado: 1T Menos 1,5 + córners Más 8,5 + 2T Más 0,5 = 2,65 real, conjunto 4 y 3 (floja; p ≈34 % vs 37,7 %). Para calificar en el balance: ambos se registran en `bb_boost_resumen.json` (`sin_modelo`). Detalle: `entregas/2026-12-08/1715_mini_bb_finales.md`.

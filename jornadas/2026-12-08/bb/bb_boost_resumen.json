@@ -431,5 +431,235 @@
     "solidez": 0.76
    }
   ]
+ },
+ "real-cartagena-envigado-fc": {
+  "partido": "Real Cartagena - Envigado FC",
+  "hora": null,
+  "formato": "cuota27",
+  "leido_hora": "2026-12-08 17:10–17:20 (Bogotá): catálogo y Sofascore; precio real mc-leg 17:15; sin once publicado, sin árbitro, sin directos",
+  "veredicto": "Mini BB ≈2,65 SIN boost; combo FLOJO: conjunto 4 y 3 de 10, ninguna alternativa llega a 5 en ambos; el precio exige 37,7 %.",
+  "nota": "Final Primera B, vuelta: Envigado ganó la ida 1-0; Cartagena debe ganar (1 gol → penales, 2 → campeón). Betano solo ofrece goles, córners, resultado y ambos marcan.",
+  "onces": "no publicados a las 17:15",
+  "combos": [
+   {
+    "patas": [
+     "goles 1T Menos 1.5",
+     "córners total Más 8.5",
+     "goles 2T Más 0.5"
+    ],
+    "cuotas_catalogo": [
+     1.37,
+     1.47,
+     1.33
+    ],
+    "cuotas_cupon": null,
+    "producto_cupon": 2.68,
+    "precio_producto": 2.68,
+    "precio_bb": 2.65,
+    "conjunto": "Real Cartagena 4 de 10 · Envigado 3 de 10 juntos",
+    "x_de_10": "1T Menos 1.5: 7/10 y 6/10; córners Más 8.5: 8/10 y 8/10; 2T Más 0.5: 9/10 y 6/10",
+    "cumple": false,
+    "boost_pct": null,
+    "tipo": "principal",
+    "tag": "principal",
+    "formato": "cuota27",
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido 8-dic 17:04: mini BB cuota ≈3 de las dos finales",
+    "ids": [
+     "10963353907",
+     "10981043458",
+     "10963336189"
+    ],
+    "explicacion": [
+     "1T Menos 1.5: 1T cerrado (Cartagena iba 0-0 al descanso en 7 de 10). En contra: Cartagena necesita goles y puede abrir pronto.",
+     "Córners Más 8.5: única pata que cumple (8 y 8 de 10, esperado 10,6): Cartagena empuja y Envigado se encierra. En contra: partido trabado sin centros.",
+     "2T Más 0.5: Cartagena 9/10, Envigado 6/10; con el global 0-1 el 2T se abre. En contra: 0-0 hasta el final si Envigado se cierra."
+    ],
+    "rompe": "Partido trabado y 0-0 (rompe 2T y córners) o gol temprano que abra el 1T (rompe 1T Menos 1.5).",
+    "alternativa": "Mayor conjunto: goles Menos 2.5 + 2T Más 0.5 + Cartagena Más 0.5 (precio real 3,05; conjunto 4 y 4), pero con una pata a 1,18 y Menos 2.5 choca con que Cartagena necesita 2 goles.",
+    "sin_modelo": "Final sin ficha ni entrada del pipeline (solo Sofascore+Betano leídos a mano, una lectura): el modelo no corre; p prudente es criterio propio desde el conjunto, sin validar.",
+    "p_modelo": null,
+    "p_stress": null,
+    "p_patas": null,
+    "p_prudente": 0.34,
+    "solidez_patas": [
+     0.8,
+     0.65,
+     0.6
+    ],
+    "solidez": "criterio propio",
+    "pago_boost": null,
+    "ev_sin_boost": null,
+    "ev_con_boost": null,
+    "p_equilibrio_boost": null,
+    "nota": "Sin boost (total < 5,00)."
+   },
+   {
+    "patas": [
+     "goles total Menos 2.5",
+     "goles 2T Más 0.5",
+     "Real Cartagena goles Más 0.5"
+    ],
+    "cuotas_catalogo": [
+     1.62,
+     1.33,
+     1.18
+    ],
+    "cuotas_cupon": null,
+    "producto_cupon": 2.54,
+    "precio_producto": 2.54,
+    "precio_bb": 3.05,
+    "conjunto": "Real Cartagena 4 de 10 · Envigado 4 de 10 juntos",
+    "x_de_10": "Menos 2.5: 6/10 y 9/10; 2T Más 0.5: 9/10 y 6/10; Cartagena Más 0.5: 8/10 (Envigado concede ≥1 solo 5/10)",
+    "cumple": false,
+    "boost_pct": null,
+    "tipo": "alternativa",
+    "tag": "alternativa",
+    "formato": "cuota27",
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido 8-dic 17:04: mini BB cuota ≈3 de las dos finales",
+    "ids": [
+     "10963353950",
+     "10963336189",
+     "10963353965"
+    ],
+    "explicacion": [
+     "Mayor conjunto de las probadas, pero pata de 1,18 (bajo el rango) y choca con el guion si Cartagena golea."
+    ],
+    "rompe": "Que Cartagena marque 3 o más, o 0-0.",
+    "alternativa": "Principal.",
+    "sin_modelo": "Final sin ficha ni entrada del pipeline (solo Sofascore+Betano leídos a mano, una lectura): el modelo no corre; p prudente es criterio propio desde el conjunto, sin validar.",
+    "p_modelo": null,
+    "p_stress": null,
+    "p_patas": null,
+    "p_prudente": 0.38,
+    "solidez_patas": [
+     0.6,
+     0.65,
+     0.8
+    ],
+    "solidez": "criterio propio",
+    "pago_boost": null,
+    "ev_sin_boost": null,
+    "ev_con_boost": null,
+    "p_equilibrio_boost": null,
+    "nota": "Sin boost (total < 5,00)."
+   }
+  ]
+ },
+ "universitario-de-deportes-alianza-lima": {
+  "partido": "Universitario - Alianza Lima",
+  "hora": null,
+  "formato": "cuota27",
+  "leido_hora": "2026-12-08 17:10–17:20 (Bogotá): catálogo y Sofascore; precio real mc-leg 17:15; once PROBABLE no confirmado (Lapadula baja), sin árbitro, sin directos",
+  "veredicto": "Mini BB 3,25 SIN boost (algo sobre el rango); combo BUENO: las 3 patas cumplen y conjunto 8 y 7 de 10; el precio exige 30,8 %.",
+  "nota": "Final Liga 1 Perú, Monumental. Univ 5-3-2 sin Lapadula, Alianza 4-1-3-2. Betano ofrece goles, córners y tarjetas (no remates, tiros al arco ni faltas).",
+  "onces": "probables (Sofascore 17:11, confirmed=false)",
+  "combos": [
+   {
+    "patas": [
+     "goles 2T Más 0.5",
+     "córners total Más 7.5",
+     "tarjetas total Menos 7.5"
+    ],
+    "cuotas_catalogo": [
+     1.37,
+     1.4,
+     1.67
+    ],
+    "cuotas_cupon": null,
+    "producto_cupon": 3.2,
+    "precio_producto": 3.2,
+    "precio_bb": 3.25,
+    "conjunto": "Universitario 8 de 10 · Alianza Lima 7 de 10 juntos",
+    "x_de_10": "2T Más 0.5: 9/10 y 9/10; córners Más 7.5: 8/10 y 7/10; tarjetas Menos 7.5: 9/10 y 10/10",
+    "cumple": false,
+    "boost_pct": null,
+    "tipo": "principal",
+    "tag": "principal",
+    "formato": "cuota27",
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido 8-dic 17:04: mini BB cuota ≈3 de las dos finales",
+    "ids": [
+     "10964427910",
+     "10986060036",
+     "10984367283"
+    ],
+    "explicacion": [
+     "2T Más 0.5: 9 y 9 de 10; final cerrada al inicio que se abre en el 2T. En contra: 0-0 hasta el final.",
+     "Córners Más 7.5: 8 y 7 de 10, esperado 9,7 (colchón +2,2); Univ con carrileros. En contra: Alianza replegada concede pocos (3,3).",
+     "Tarjetas Menos 7.5 (puntos): 9 y 10 de 10, esperado 4,05. En contra: una final suele subir las tarjetas y no hay árbitro leído."
+    ],
+    "rompe": "0-0 o 1-0 muy temprano (2T y córners), o una final caliente con roja (tarjetas pasan de 7 puntos).",
+    "alternativa": "Cambiar tarjetas Menos 7.5 por tarjetas Univ Menos 3.5 @1,65 (precio real 3,25, conjunto 8 y 7).",
+    "sin_modelo": "Final sin ficha ni entrada del pipeline (solo Sofascore+Betano leídos a mano, una lectura): el modelo no corre; p prudente es criterio propio desde el conjunto, sin validar.",
+    "p_modelo": null,
+    "p_stress": null,
+    "p_patas": null,
+    "p_prudente": 0.45,
+    "solidez_patas": [
+     0.85,
+     0.7,
+     0.8
+    ],
+    "solidez": "criterio propio",
+    "pago_boost": null,
+    "ev_sin_boost": null,
+    "ev_con_boost": null,
+    "p_equilibrio_boost": null,
+    "nota": "Sin boost (total < 5,00)."
+   },
+   {
+    "patas": [
+     "goles 2T Más 0.5",
+     "córners total Más 7.5",
+     "tarjetas Universitario Menos 3.5"
+    ],
+    "cuotas_catalogo": [
+     1.37,
+     1.4,
+     1.65
+    ],
+    "cuotas_cupon": null,
+    "producto_cupon": 3.16,
+    "precio_producto": 3.16,
+    "precio_bb": 3.25,
+    "conjunto": "Universitario 8 de 10 · Alianza Lima 7 de 10 juntos",
+    "x_de_10": "2T Más 0.5: 9/10 y 9/10; córners Más 7.5: 8/10 y 7/10; tarjetas Univ Menos 3.5: 9/10 (Alianza concede 10/10)",
+    "cumple": false,
+    "boost_pct": null,
+    "tipo": "alternativa",
+    "tag": "alternativa",
+    "formato": "cuota27",
+    "monto_sugerido_u": 0.5,
+    "modo": "pedido 8-dic 17:04: mini BB cuota ≈3 de las dos finales",
+    "ids": [
+     "10964427910",
+     "10986060036",
+     "10983824490"
+    ],
+    "explicacion": [
+     "Igual que el principal con la pata de tarjetas solo de Univ (menos colchón, +1,45)."
+    ],
+    "rompe": "Igual que el principal; una roja o amarillas de Univ.",
+    "alternativa": "Principal.",
+    "sin_modelo": "Final sin ficha ni entrada del pipeline (solo Sofascore+Betano leídos a mano, una lectura): el modelo no corre; p prudente es criterio propio desde el conjunto, sin validar.",
+    "p_modelo": null,
+    "p_stress": null,
+    "p_patas": null,
+    "p_prudente": 0.43,
+    "solidez_patas": [
+     0.85,
+     0.7,
+     0.8
+    ],
+    "solidez": "criterio propio",
+    "pago_boost": null,
+    "ev_sin_boost": null,
+    "ev_con_boost": null,
+    "p_equilibrio_boost": null,
+    "nota": "Sin boost (total < 5,00)."
+   }
+  ]
  }
 }
