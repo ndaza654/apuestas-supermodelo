@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 15:55 | Lectura en vivo al descanso: ideas para el 2.º tiempo (15:00) | 7 partidos de Champions | entregas/2026-12-08/1555_descanso_15h_ideas_2T.md |
 | 2026-12-08 | 15:00 | Lectura cupón propio Combinada de 5 @14,88 | Napoli–Brugge, Roma–Sporting, Man Utd–Leipzig, Bayern–Slavia, AEK–Galatasaray | entregas/2026-12-08/1500_lectura_cupon_propio_combinada5.md |
 | 2026-12-08 | 14:53 | Lectura del cupón propio Barcelona–City: fueras Menos 6,5 + córners Más 9,5 + Barcelona gana @5,60 (p 15,2 %, equilibrio 14,8 %) | FC Barcelona–Manchester City | entregas/2026-12-08/1453_lectura_cupon_propio_barcelona_city.md |
 | 2026-12-08 | 14:32 | Lectura del cupón propio (córners Más 9,5 + tarjetas Más 2,5 + goles 3-5, real 5,10) | Aston Villa–PSG | entregas/2026-12-08/1432_lectura_cupon_propio_villa_psg.md |
