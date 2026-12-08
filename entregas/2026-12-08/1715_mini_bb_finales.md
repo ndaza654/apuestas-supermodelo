@@ -25,3 +25,9 @@ Goles 1T Menos 1,5 @1,37 + Córners total Más 8,5 @1,47 + Goles 2T Más 0,5 @1,
 - Verificar si los mercados cuentan prórroga/penales (no leído en cupón).
 
 Registrados en `jornadas/2026-12-08/bb/bb_boost_resumen.json` (cuota27, principal + alternativa por partido).
+
+## Actualización 17:40 · árbitro y faltas de Universitario–Alianza (pedido del usuario)
+- Árbitro: **Kevin Ortega** (CONAR, 7-dic; sexto clásico). Sofascore: carrera 246 partidos, 5,5 amarillas por partido; Liga 1 172 partidos, 5,58 amarillas, 0,28 rojas, 0,17 doble amarilla y 0,44 penales por partido; últimos 12: 5,1 amarillas y 22,3 faltas. En sus 14 partidos con Universitario o Alianza: 4,5 amarillas por partido; solo 1 de 13 pasó de 7 puntos (Univ 5-0 ADT: 7 amarillas + 1 roja). Univ recibió ≥4 amarillas en 3 de 8 con él; Alianza en 1 de 5.
+- Faltas (últimos 10, Sofascore): Univ comete 10,1 y recibe 11,9; Alianza comete 13,3 y recibe 10,9. Esperado Univ 10,5 + Alianza 12,6 = ≈23 faltas (Ortega promedia 22,3). Betano no ofrece mercado de faltas aquí.
+- Efecto: el colchón de tarjetas Menos 7,5 baja de +3,45 a ≈+1,5–2,5 (Ortega pita más que el promedio de estos equipos), pero sigue sin pasar de 7 en casi todos sus partidos con ellos. Tarjetas Univ Menos 3,5 pasa a ser la alternativa más riesgosa (Ortega le dio ≥4 amarillas en 3 de 8). Se mantiene el principal; p prudente 0,42 (antes 0,45). Si se quiere más seguro: bajar a 2 patas (2T Más 0,5 + córners Más 7,5) o quitar la pata de tarjetas.
+- Límites: ValueStats no abrió (fetch falló); no hay faltas por partido del árbitro con cuenta fiable.
