@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-07 | 22:50 | Selección y recolección 8-dic (Champions 9, Colombia 2, Youth League 10; parcial) | varios | entregas/2026-12-07/2250_seleccion_recoleccion_8dic.md |
 | 2026-12-07 | 20:10 | Balance del 7-dic (42 de 43) y corrección del 6-dic (+$80.875 con 12 boletos): dos estrategias, BB, jugadores | todos los del 7-dic | entregas/2026-12-07/2010_balance_7dic.md |
 | 2026-12-07 | 13:50 | BB Boost Sevilla–Málaga y Fiorentina–Cagliari: versión final tras agentes | Sevilla–Málaga, Fiorentina–Cagliari | entregas/2026-12-07/1350_bb_boost_ajuste_agentes.md |
 | 2026-12-07 | 13:45 | BB Boost Sevilla–Málaga y Fiorentina–Cagliari (precio estimado, sin Betano) | Sevilla–Málaga, Fiorentina–Cagliari | entregas/2026-12-07/1345_bb_boost_sevilla_fiorentina.md |
