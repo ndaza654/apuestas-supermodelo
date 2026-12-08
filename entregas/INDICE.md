@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-07 | 20:10 | Balance del 7-dic (42 de 43) y corrección del 6-dic (+$80.875 con 12 boletos): dos estrategias, BB, jugadores | todos los del 7-dic | entregas/2026-12-07/2010_balance_7dic.md |
 | 2026-12-07 | 13:50 | BB Boost Sevilla–Málaga y Fiorentina–Cagliari: versión final tras agentes | Sevilla–Málaga, Fiorentina–Cagliari | entregas/2026-12-07/1350_bb_boost_ajuste_agentes.md |
 | 2026-12-07 | 13:45 | BB Boost Sevilla–Málaga y Fiorentina–Cagliari (precio estimado, sin Betano) | Sevilla–Málaga, Fiorentina–Cagliari | entregas/2026-12-07/1345_bb_boost_sevilla_fiorentina.md |
 | 2026-12-06 | 23:50 | Balance completo del 6-dic (45 de 45): líneas, BB Boost, mini BB, filtro v1, boletos leídos, guion y pronósticos | todos los del 6-dic | entregas/2026-12-06/2350_balance_completo_6dic.md |
