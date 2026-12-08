@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 10:55 | Retroalimentación: filtro v1 + IA (sugerencias, BB, boletos, guion, modelo) en Champions/Europa/Conference vs ligas nacionales y Sudamérica | Todas las jornadas 12-nov→7-dic | entregas/2026-12-08/1055_retroalimentacion_copas_europeas_vs_ligas.md |
 | 2026-12-07 | 23:58 | Recolección 8-dic completa: historial de 207 jugadores (Champions), árbitros ValueStats, contexto y guiones en 21 partidos, enfoque de mercados | 9 Champions, 2 Colombia, 10 Youth League | entregas/2026-12-07/2358_recoleccion_completa_8dic.md |
 | 2026-12-07 | 22:50 | Selección y recolección 8-dic (Champions 9, Colombia 2, Youth League 10; parcial) | varios | entregas/2026-12-07/2250_seleccion_recoleccion_8dic.md |
 | 2026-12-07 | 20:10 | Balance del 7-dic (42 de 43) y corrección del 6-dic (+$80.875 con 12 boletos): dos estrategias, BB, jugadores | todos los del 7-dic | entregas/2026-12-07/2010_balance_7dic.md |
