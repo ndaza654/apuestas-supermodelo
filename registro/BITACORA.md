@@ -728,3 +728,6 @@ Cierre con los 5 partidos que faltaban (Buc–Mill 1-0, Cali–América 2-2, Cru
 
 ## 8-dic-2026 11:15 · Regla de líneas jugables (solo medias)
 Pedido del usuario: no más cuartos (x,25/x,75) ni enteras que se repiten con una media; solo x,5 (y enteras sin media vecina). Módulo `recoleccion/lineas_jugables.py` aplicado en ficha, catálogo BB, dashboard y análisis; jornada 8-dic regenerada. Histórico: −30.304 filas al leer (−7,5 %); filtro v1 345 → 327 líneas. Entrega: `entregas/2026-12-08/1115_regla_lineas_jugables.md`.
+
+## 2026-12-08 12:00 · Mini BB Viking–Feyenoord y Villarreal–Sabah
+Cuota27 con onces oficiales (Sofascore 11:50) y precio real mc-leg 11:47. Villarreal–Sabah 2,67 (conjunto 8/10 y 8/10, p modelo 34,4 %); Viking–Feyenoord 2,42 (conjunto 5/10 y 5/10, p 34,8 %). Regla nueva: las alineaciones cuentan como parte del guion. Detalle: entregas/2026-12-08/1200_mini_bb_viking_villarreal.md
