@@ -381,7 +381,16 @@ Muestra: local 10, visitante 10, directos 3.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Alysson — remates: 1+ @1.09 · col +1.8 · 7 de 10 (titular 0.90)
+- Boubacar Kamara — faltas: 1+ @1.16 · col +1.3 · 7 de 8 (titular 0.90)
+- Joao Gomes — faltas: 1+ @1.14 · col +1.5 · 7 de 9 (titular 0.90)
+- Johan Manzambi — entradas: 1+ @1.1 · col +2.1 · 7 de 9 (titular 0.90)
+- John McGinn — faltas: 1+ @1.36 · col +0.8 · 7 de 10 (titular 0.90)
+- Ferran Torres — al_arco: 1+ @1.18 · col +1.3 · 7 de 10 (titular 0.90)
+- João Neves — faltas: 1+ @1.27 · col +1.3 · 7 de 8 (titular 0.90)
+- Matvei Safonov — atajadas: 2+ @1.17 · col +1.2 · 8 de 10 (titular 0.90)
+- Senny Mayulu — anota_o_asiste: Sí @1.67 · 7 de 9 (titular 0.90)
+- Senny Mayulu — al_arco: 1+ @1.44 · col +0.5 · 7 de 9 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -389,9 +398,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Alejandro Hernandez; derbi: False; importancia: normal; clima: None
+- Árbitro: Hernandez A.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)']

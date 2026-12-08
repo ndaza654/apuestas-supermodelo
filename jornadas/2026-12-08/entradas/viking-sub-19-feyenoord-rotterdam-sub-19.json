@@ -438,7 +438,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "visitante": {
 "estilo": [],
@@ -450,7 +452,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "bajas": [],
 "dudas": [
@@ -466,7 +470,10 @@
 "Sofascore: sin historial por jugador (no recolectado en esta pasada)"
 ],
 "fuentes": [
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1437,17 +1444,28 @@ null
 },
 "h2h": [],
 "arbitro": {
-"nombre": "Joao Antonio Ferreira Goncalves",
+"nombre": "Ferreira Goncalves J.",
 "pais": "Portugal",
-"tarjetas_por_partido": 5.34,
-"partidos": 152,
-"nota": "Sofascore: 152 partidos, 812 amarillas, 26 rojas y 33 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 5.34,
-"rojas_pp_historial": 0.171,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 106,
+"muestra_n": 20,
+"amarillas_pp": 4.35,
+"rojas_pp": 0.3,
+"tarjetas_pp_muestra": 4.65,
+"puntos_pp_muestra": 4.95,
+"amarillas_pp_historial": 5.0,
+"rojas_pp_historial": 0.21,
+"penales_muestra": 7,
+"fuente": "ValueStats /en/referee/55799-joao-antonio-ferreira-goncalves",
+"leido": "2026-12-07 ~23:32 Bogotá",
+"tarjetas_por_partido": 4.65,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 80.0,
+"4.5": 45.0,
+"5.5": 35.0
+}
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

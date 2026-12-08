@@ -390,7 +390,23 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Erik Botheim — remates: 2+ @1.31 · col +1.4 · 8 de 10 (titular 0.90)
+- Erik Botheim — faltas: 1+ @1.23 · col +0.3 · 7 de 10 (titular 0.90)
+- Gianni Stensness — entradas: 1+ @1.2 · col +0.6 · 8 de 10 (titular 0.90)
+- Gianni Stensness — faltas: 1+ @1.24 · col +0.4 · 8 de 10 (titular 0.90)
+- Henrik Heggheim — faltas: 1+ @1.45 · col +1.1 · 8 de 10 (titular 0.90)
+- P.M. Christiansen — anota_o_asiste: Sí @1.7 · 7 de 10 (titular 0.90)
+- P.M. Christiansen — remates: 2+ @1.18 · col +1.9 · 9 de 10 (titular 0.90)
+- P.M. Christiansen — al_arco: 1+ @1.33 · col +1.1 · 8 de 10 (titular 0.90)
+- P.M. Christiansen — faltas: 1+ @1.12 · col +0.7 · 8 de 10 (titular 0.90)
+- Tobias Moi — entradas: 1+ @1.07 · col +0.7 · 7 de 10 (titular 0.90)
+- Tobias Moi — faltas: 1+ @1.26 · col +0.7 · 8 de 10 (titular 0.90)
+- Givairo Read — remates: 1+ @1.87 · col +0.9 · 9 de 10 (titular 0.90)
+- Givairo Read — entradas: 2+ @1.36 · col +1.2 · 9 de 10 (titular 0.90)
+- Givairo Read — faltas: 1+ @1.45 · col +0.2 · 7 de 10 (titular 0.90)
+- Luciano Valente — remates: 1+ @1.11 · col +1.1 · 8 de 10 (titular 0.90)
+- Oussama Targhalline — entradas: 1+ @1.08 · col +2.2 · 9 de 9 (titular 0.90)
+- Oussama Targhalline — entradas: 2+ @1.5 · col +1.2 · 7 de 9 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -398,9 +414,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Andrea Colombo; derbi: False; importancia: normal; clima: None
+- Árbitro: Colombo A.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Alineación probable: sin casar con Betano → Haugen K., Mármol M., Zechiël G.']
+- Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Historial: sin casar con Betano → Haugen K., Mármol M., Zechiël G.', 'Alineación probable: sin casar con Betano → Haugen K., Mármol M., Zechiël G.']

@@ -390,7 +390,17 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Anthony Gordon — al_arco: 1+ @1.31 · col +1.1 · 9 de 10 (titular 0.90)
+- Fermín López — remates: 2+ @1.2 · col +1.7 · 7 de 8 (titular 0.90)
+- Fermín López — al_arco: 1+ @1.34 · col +0.9 · 7 de 8 (titular 0.90)
+- Joan Garcia — atajadas: 2+ @1.3 · col +1.4 · 8 de 10 (titular 0.90)
+- Raphinha — al_arco: 1+ @1.11 · col +1.1 · 7 de 10 (titular 0.90)
+- Abdukodir Khusanov — entradas: 1+ @1.08 · col +1.7 · 7 de 8 (titular 0.90)
+- Elliot Anderson — faltas: 1+ @1.12 · col +0.9 · 7 de 9 (titular 0.90)
+- Enzo Fernández — remates: 1+ @1.28 · col +1.3 · 8 de 10 (titular 0.90)
+- Erling Haaland — al_arco: 1+ @1.21 · col +0.9 · 9 de 9 (titular 0.90)
+- Jérémy Doku — remates: 1+ @1.22 · col +0.9 · 7 de 10 (titular 0.90)
+- Rayan Cherki — remates: 1+ @1.1 · col — · 8 de 8 (titular 0.00)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -398,9 +408,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Clement Turpin; derbi: False; importancia: normal; clima: None
+- Árbitro: Turpin C.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Alineación probable: sin casar con Betano → Cancelo J., Nunes M.']
+- Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Historial: sin casar con Betano → Cancelo J., Christensen A., Nunes M., Kovačić M.', 'Alineación probable: sin casar con Betano → Cancelo J., Nunes M.']

@@ -396,7 +396,23 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Bruno Fernandes — remates: 2+ @1.23 · col +2.0 · 8 de 9 (titular 0.90)
+- Bruno Fernandes — remates: 3+ @1.72 · col +1.0 · 7 de 9 (titular 0.90)
+- Bruno Fernandes — entradas: 1+ @1.11 · col +0.5 · 7 de 9 (titular 0.90)
+- Bryan Mbeumo — entradas: 1+ @1.22 · col +0.5 · 7 de 10 (titular 0.90)
+- Diogo Dalot — entradas: 2+ @1.16 · col +1.1 · 9 de 10 (titular 0.90)
+- Joshua Zirkzee — faltas: 1+ @1.31 · col +2.0 · 7 de 9 (titular 0.90)
+- Antonio Nusa — anota_o_asiste: Sí @1.75 · 8 de 10 (titular 0.90)
+- Antonio Nusa — remates: 2+ @1.42 · col +1.4 · 7 de 10 (titular 0.90)
+- Antonio Nusa — al_arco: 1+ @1.5 · col +1.1 · 7 de 10 (titular 0.90)
+- Antonio Nusa — entradas: 1+ @1.32 · col +0.4 · 7 de 10 (titular 0.90)
+- Brajan Gruda — remates: 1+ @1.11 · col +1.1 · 7 de 10 (titular 0.90)
+- Brajan Gruda — faltas: 1+ @1.26 · col +1.3 · 8 de 10 (titular 0.90)
+- Ezechiel Banzuzi — faltas: 1+ @1.16 · col +1.8 · 8 de 9 (titular 0.90)
+- Neil El Aynaoui — entradas: 1+ @1.11 · col +1.2 · 9 de 10 (titular 0.90)
+- Rômulo — faltas: 1+ @1.47 · col +0.7 · 7 de 10 (titular 0.90)
+- Willi Orban — remates: 1+ @1.67 · col +0.5 · 8 de 10 (titular 0.90)
+- Willi Orban — entradas: 1+ @1.15 · col +1.2 · 9 de 10 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -404,9 +420,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Davide Massa; derbi: False; importancia: normal; clima: None
+- Árbitro: Massa D.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)']

@@ -126,9 +126,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Klim Zabroda; derbi: False; importancia: normal; clima: None
+- Árbitro: Zabroda K.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-12-05 vs De Graafschap U19', 'Sofascore: local: sin estadísticas 2026-11-28 vs NEC Nijmegen U19', 'Sofascore: local: sin estadísticas 2026-11-21 vs PEC Zwolle U19', 'Sofascore: local: sin estadísticas 2026-11-07 vs Feyenoord U19', 'Sofascore: local: sin estadísticas 2026-10-24 vs NEC Nijmegen U19', 'Sofascore: local: sin estadísticas 2026-10-10 vs Feyenoord U19', 'Sofascore: visitante: sin estadísticas 2025-08-07 vs Southampton U19', 'Sofascore: visitante: sin estadísticas 2025-08-06 vs Sparta Praha U19', 'Sofascore: visitante: sin estadísticas 2022-11-01 vs Ajax U19', 'Sofascore: visitante: sin estadísticas 2022-10-26 vs Napoli U20', 'Sofascore: visitante: sin estadísticas 2022-10-12 vs Liverpool U19', 'Sofascore: visitante: sin estadísticas 2022-10-04 vs Liverpool U19', 'Sofascore: visitante: sin estadísticas 2022-09-14 vs Napoli U20', 'Sofascore: sin historial por jugador (no recolectado en esta pasada)']

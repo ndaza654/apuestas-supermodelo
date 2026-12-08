@@ -438,7 +438,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "visitante": {
 "estilo": [],
@@ -450,7 +452,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "bajas": [],
 "dudas": [
@@ -460,7 +464,10 @@
 "Sofascore: sin historial por jugador (no recolectado en esta pasada)"
 ],
 "fuentes": [
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1431,17 +1438,28 @@ null
 },
 "h2h": [],
 "arbitro": {
-"nombre": "Ioannis Christodoulou",
+"nombre": "Christodoulou I.",
 "pais": "Cyprus",
-"tarjetas_por_partido": 5.18,
-"partidos": 85,
-"nota": "Sofascore: 85 partidos, 440 amarillas, 7 rojas y 11 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 5.18,
-"rojas_pp_historial": 0.082,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 1,
+"muestra_n": 2,
+"amarillas_pp": 6.0,
+"rojas_pp": 0.0,
+"tarjetas_pp_muestra": 6.0,
+"puntos_pp_muestra": 6.0,
+"amarillas_pp_historial": 7.0,
+"rojas_pp_historial": 0.0,
+"penales_muestra": 1,
+"fuente": "ValueStats /en/referee/75796-ioannis-christodoulou",
+"leido": "2026-12-07 ~23:32 Bogotá",
+"tarjetas_por_partido": 6.0,
+"nota": "ValueStats: muestra de 2 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 100.0,
+"4.5": 100.0,
+"5.5": 50.0
+}
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

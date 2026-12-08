@@ -1025,7 +1025,7 @@
 ],
 "ficha": {
 "derbi": false,
-"importancia": "normal",
+"importancia": "alta",
 "eliminatoria": null,
 "local": {
 "estilo": [],
@@ -1033,11 +1033,13 @@
 "marcador": "normal",
 "rotacion": false,
 "motivacion": "normal",
-"necesita_ganar": false,
+"necesita_ganar": true,
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "cuadrangular: 2 victorias, 2 empates y 1 derrota; 1-0 de Bucaramanga en la fecha 5; mejor defensa del grupo (2 GC)"
 },
 "visitante": {
 "estilo": [],
@@ -1049,7 +1051,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "0 victorias y 3 empates en el cuadrangular; 2-2 con América en la fecha 5"
 },
 "bajas": [],
 "dudas": [
@@ -1058,6 +1062,8 @@
 "Alineación probable: sin casar con Betano → Burrai J., Gallese P."
 ],
 "fuentes": [
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
 "Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
 "Sofascore (alineaciones probables y bajas)"
 ],
@@ -2308,7 +2314,6 @@ null
 "nota": "Nombre anunciado por Sofascore; las estadísticas del árbitro (ValueStats) no están recolectadas."
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

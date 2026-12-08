@@ -30,7 +30,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Favorito gana en partido trabado | 6 % |
 
 ## Lo que cambió el contexto
-- Árbitro con promedio pero sin media de la liga (ni en la ficha ni en el prior): tarjetas en neutro.
+- Árbitro sin promedio: tarjetas en neutro (confianza baja en tarjetas).
 - Cada efecto se aplica solo en la parte que se supone que Betano todavía no puso en el precio (config.FUERZA_CONTEXTO). Hechos frescos que van completos: ninguno.
 
 ## Medias esperadas (con contexto)

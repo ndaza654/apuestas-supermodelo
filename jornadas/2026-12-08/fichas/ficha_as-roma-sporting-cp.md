@@ -382,7 +382,16 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Bryan Cristante — faltas: 1+ @1.11 · col +0.9 · 7 de 9 (titular 0.90)
+- Donyell Malen — anota: Sí @1.7 · 7 de 10 (titular 0.90)
+- Donyell Malen — anota_o_asiste: Sí @1.42 · 9 de 10 (titular 0.90)
+- Nahuel Molina — remates: 1+ @1.5 · col +1.2 · 7 de 8 (titular 0.90)
+- Geny Catamo — remates: 1+ @1.19 · col +1.5 · 7 de 9 (titular 0.90)
+- Luis Suárez — remates: 2+ @1.36 · col +2.5 · 7 de 8 (titular 0.90)
+- Luis Suárez — remates: 3+ @2.07 · col +1.5 · 7 de 8 (titular 0.90)
+- Maximiliano Araújo — remates: 1+ @1.7 · col +1.4 · 7 de 8 (titular 0.90)
+- Maximiliano Araújo — faltas: 1+ @1.21 · col +1.1 · 7 de 8 (titular 0.90)
+- Sergi Altimira — entradas: 2+ @1.22 · col +1.4 · 7 de 8 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -390,9 +399,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Istvan Kovacs; derbi: False; importancia: normal; clima: None
+- Árbitro: Kovacs I.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
-- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
+- Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: visitante: sin estadísticas 2026-11-21 vs União Desportiva da Serra', 'Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Alineación probable: sin casar con Betano → Hermoso M., Kaique']
+- Dudas: ['Sofascore: visitante: sin estadísticas 2026-11-21 vs União Desportiva da Serra', 'Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Historial: sin casar con Betano → Hermoso M., Kaique', 'Alineación probable: sin casar con Betano → Hermoso M., Kaique']

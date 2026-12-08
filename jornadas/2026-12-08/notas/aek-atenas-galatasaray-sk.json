@@ -1,0 +1,44 @@
+{
+ "se_juega": "UEFA Champions League, fecha 6 de 8 (fase de liga; 1.º–8.º pasan directo, 9.º–24.º juegan repechaje, 25.º en adelante quedan fuera): AEK 31.º en zona de eliminación; Galatasaray 14.º con 9 pts, dentro del repechaje",
+ "tabla": "AEK 31.º (3 pts, GF 5 GC 12) · Galatasaray 14.º (9 pts, GF 9 GC 9)",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "1 victoria en 5; 12 goles en contra"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": true,
+  "rotacion": false,
+  "animo": "3 victorias en 5; ya está en zona de repechaje"
+ },
+ "arbitro": "Sandro Schärer (Switzerland; Sofascore): 356 partidos, 4.51 amarillas y 0.09 rojas por partido (ficha corta; sin historial de faltas ni penales)",
+ "onces": "Once probable (Sofascore, leído 7-dic noche; por confirmar con el oficial): local 4-4-2, ausentes: Aboubakary Koita, Barnabás Varga, Kervin Arriaga, Oleksandr Zubkov. Visitante 4-2-3-1, ausentes: Rafael Leão.",
+ "fuentes": [
+  "Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+  "Betano 7-dic 21:12 Bogotá"
+ ],
+ "guion": {
+  "resumen": "UEFA Champions League, fecha 6 de 8 (fase de liga; 1.º–8.º pasan directo, 9.º–24.º juegan repechaje, 25.º en adelante quedan fuera): AEK 31.º en zona de eliminación; Galatasaray 14.º con 9 pts, dentro del repechaje · AEK 31.º (3 pts, GF 5 GC 12) · Galatasaray 14.º (9 pts, GF 9 GC 9) · Modelo: local 36% · empate 25% · visitante 38%; goles esperados ≈ 3.4 · Árbitro: Sandro Schärer (Switzerland; Sofascore): 356 partidos, 4.51 amarillas y 0.09 rojas por partido (ficha corta; sin historial de faltas ni penales)",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_mas",
+    "linea": 7.0,
+    "cuota": 1.38
+   },
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 6.5,
+    "cuota": 1.38
+   }
+  ],
+  "escrito": "23:50 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -445,7 +445,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "visitante": {
 "estilo": [],
@@ -457,7 +459,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "bajas": [],
 "dudas": [
@@ -466,7 +470,10 @@
 "Sofascore: sin historial por jugador (no recolectado en esta pasada)"
 ],
 "fuentes": [
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1437,17 +1444,28 @@ null
 },
 "h2h": [],
 "arbitro": {
-"nombre": "Aleko Aptsiauri",
+"nombre": "Aptsiauri A.",
 "pais": "Georgia",
-"tarjetas_por_partido": 6.2,
-"partidos": 5,
-"nota": "Sofascore: 5 partidos, 31 amarillas, 1 rojas y 1 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 6.2,
-"rojas_pp_historial": 0.2,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 4,
+"muestra_n": 3,
+"amarillas_pp": 3.0,
+"rojas_pp": 0.0,
+"tarjetas_pp_muestra": 3.0,
+"puntos_pp_muestra": 3.0,
+"amarillas_pp_historial": 3.0,
+"rojas_pp_historial": 0.0,
+"penales_muestra": 3,
+"fuente": "ValueStats /en/referee/17596-aleko-aptsiauri",
+"leido": "2026-12-07 ~23:32 Bogotá",
+"tarjetas_por_partido": 3.0,
+"nota": "ValueStats: muestra de 3 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 33.3,
+"4.5": 33.3,
+"5.5": 33.3
+}
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

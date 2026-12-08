@@ -431,7 +431,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "visitante": {
 "estilo": [],
@@ -443,7 +445,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "bajas": [],
 "dudas": [
@@ -459,7 +463,10 @@
 "Sofascore: sin historial por jugador (no recolectado en esta pasada)"
 ],
 "fuentes": [
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1430,17 +1437,28 @@ null
 },
 "h2h": [],
 "arbitro": {
-"nombre": "Arnes Talic",
+"nombre": "Talic A.",
 "pais": "Austria",
-"tarjetas_por_partido": 4.95,
-"partidos": 153,
-"nota": "Sofascore: 153 partidos, 757 amarillas, 22 rojas y 14 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.95,
-"rojas_pp_historial": 0.144,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 46,
+"muestra_n": 20,
+"amarillas_pp": 4.25,
+"rojas_pp": 0.25,
+"tarjetas_pp_muestra": 4.5,
+"puntos_pp_muestra": 4.75,
+"amarillas_pp_historial": 5.0,
+"rojas_pp_historial": 0.11,
+"penales_muestra": 10,
+"fuente": "ValueStats /en/referee/32495-arnes-talic",
+"leido": "2026-12-07 ~23:32 Bogotá",
+"tarjetas_por_partido": 4.5,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 60.0,
+"4.5": 40.0,
+"5.5": 25.0
+}
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

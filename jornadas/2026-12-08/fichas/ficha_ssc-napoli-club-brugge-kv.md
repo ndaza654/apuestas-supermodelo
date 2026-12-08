@@ -403,7 +403,19 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Noa Lang — remates: 2+ @1.35 · col +0.7 · 7 de 10 (titular 0.90)
+- Noa Lang — al_arco: 1+ @1.44 · col +0.8 · 8 de 10 (titular 0.90)
+- Scott McTominay — remates: 3+ @1.4 · col +1.1 · 9 de 10 (titular 0.90)
+- Scott McTominay — al_arco: 1+ @1.38 · col +0.7 · 7 de 10 (titular 0.90)
+- Scott McTominay — entradas: 1+ @1.12 · col +0.9 · 9 de 10 (titular 0.90)
+- Carlos Forbs — remates: 1+ @1.16 · col +1.0 · 8 de 8 (titular 0.90)
+- Carlos Forbs — entradas: 1+ @1.23 · col +0.9 · 7 de 8 (titular 0.90)
+- Freddie Potts — entradas: 1+ @1.08 · col +1.9 · 7 de 8 (titular 0.90)
+- Hans Vanaken — entradas: 1+ @1.17 · col +0.6 · 7 de 9 (titular 0.90)
+- Joaquin Seys — entradas: 1+ @1.11 · col +1.2 · 7 de 9 (titular 0.90)
+- Jorne Spileers — faltas: 1+ @1.28 · col +0.8 · 7 de 9 (titular 0.90)
+- Nicolo Tresoldi — remates: 2+ @1.23 · col +1.9 · 8 de 9 (titular 0.90)
+- Nicolo Tresoldi — al_arco: 1+ @1.42 · col +1.4 · 9 de 9 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -411,9 +423,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Felix Zwayer; derbi: False; importancia: normal; clima: None
+- Árbitro: Zwayer F.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: visitante: sin estadísticas 2026-12-04 vs SK Beveren', 'Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Alineación probable: sin casar con Betano → Marín R.']
+- Dudas: ['Sofascore: visitante: sin estadísticas 2026-12-04 vs SK Beveren', 'Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Historial: sin casar con Betano → Marín R.', 'Alineación probable: sin casar con Betano → Marín R.']

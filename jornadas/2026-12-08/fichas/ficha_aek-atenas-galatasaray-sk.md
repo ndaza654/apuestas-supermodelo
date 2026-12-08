@@ -399,7 +399,20 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Lazaros Rota — faltas: 1+ @1.13 · col +0.9 · 7 de 9 (titular 0.90)
+- Lovro Majer — entradas: 1+ @1.08 · col +1.9 · 7 de 8 (titular 0.90)
+- Lovro Majer — faltas: 1+ @1.16 · col +1.2 · 7 de 8 (titular 0.90)
+- Milan Vitalis — remates: 1+ @1.29 · col +1.0 · 7 de 7 (titular 0.90)
+- Razvan Marin — remates: 1+ @1.28 · col +1.0 · 8 de 9 (titular 0.90)
+- Stavros Pilios — entradas: 1+ @1.1 · col +1.0 · 7 de 10 (titular 0.90)
+- Davinson Sánchez — entradas: 1+ @1.17 · col +0.8 · 9 de 9 (titular 0.90)
+- Gabriel Sara — remates: 1+ @1.2 · col +1.7 · 7 de 10 (titular 0.90)
+- Gabriel Sara — entradas: 1+ @1.1 · col +2.2 · 7 de 10 (titular 0.90)
+- Lucas Torreira — remates: 1+ @1.7 · col +0.7 · 7 de 9 (titular 0.90)
+- Lucas Torreira — entradas: 1+ @1.07 · col +1.9 · 8 de 9 (titular 0.90)
+- Lucas Torreira — entradas: 2+ @1.44 · col +0.9 · 8 de 9 (titular 0.90)
+- Uğurcan Çakır — atajadas: 2+ @1.18 · col +1.6 · 8 de 10 (titular 0.90)
+- Yunus Akgün — remates: 1+ @1.12 · col +0.6 · 7 de 10 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -407,9 +420,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Sandro Schärer; derbi: False; importancia: normal; clima: None
+- Árbitro: Schärer S.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)']

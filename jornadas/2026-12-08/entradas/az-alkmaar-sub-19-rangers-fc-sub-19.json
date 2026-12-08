@@ -396,7 +396,7 @@
 "jugadores": [],
 "ficha": {
 "derbi": false,
-"importancia": "normal",
+"importancia": "alta",
 "eliminatoria": null,
 "local": {
 "estilo": [],
@@ -404,11 +404,13 @@
 "marcador": "normal",
 "rotacion": false,
 "motivacion": "normal",
-"necesita_ganar": false,
+"necesita_ganar": true,
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "visitante": {
 "estilo": [],
@@ -416,11 +418,13 @@
 "marcador": "normal",
 "rotacion": false,
 "motivacion": "normal",
-"necesita_ganar": false,
+"necesita_ganar": true,
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "bajas": [],
 "dudas": [
@@ -441,7 +445,10 @@
 "Sofascore: sin historial por jugador (no recolectado en esta pasada)"
 ],
 "fuentes": [
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1458,17 +1465,28 @@ null
 }
 ],
 "arbitro": {
-"nombre": "Klim Zabroda",
+"nombre": "Zabroda K.",
 "pais": "Ukraine",
-"tarjetas_por_partido": 4.23,
-"partidos": 39,
-"nota": "Sofascore: 39 partidos, 165 amarillas, 4 rojas y 2 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 4.23,
-"rojas_pp_historial": 0.103,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 3,
+"muestra_n": 2,
+"amarillas_pp": 2.0,
+"rojas_pp": 0.0,
+"tarjetas_pp_muestra": 2.0,
+"puntos_pp_muestra": 2.0,
+"amarillas_pp_historial": 2.0,
+"rojas_pp_historial": 0.33,
+"penales_muestra": 0,
+"fuente": "ValueStats /en/referee/38868-klym-zabroda",
+"leido": "2026-12-07 ~23:32 Bogotá",
+"tarjetas_por_partido": 2.0,
+"nota": "ValueStats: muestra de 2 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 0.0,
+"4.5": 0.0,
+"5.5": 0.0
+}
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

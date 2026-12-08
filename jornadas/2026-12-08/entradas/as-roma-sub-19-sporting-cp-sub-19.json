@@ -431,7 +431,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "visitante": {
 "estilo": [],
@@ -443,7 +445,9 @@
 "perfil_corners": {},
 "propositivo": null,
 "dias_descanso": null,
-"viaje_largo": false
+"viaje_largo": false,
+"le_sirve_empate": false,
+"animo": "sin once publicado (Youth League)"
 },
 "bajas": [],
 "dudas": [
@@ -451,7 +455,10 @@
 "Sofascore: sin historial por jugador (no recolectado en esta pasada)"
 ],
 "fuentes": [
-"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste"
+"Sofascore standings/total y event, leído 7-dic ~23:30 Bogotá",
+"Betano 7-dic 21:12 Bogotá",
+"Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
+"ValueStats (árbitro)"
 ],
 "jugadores_hist": {},
 "forma": {
@@ -1422,17 +1429,28 @@ null
 },
 "h2h": [],
 "arbitro": {
-"nombre": "Florian Badstubner",
+"nombre": "Badstubner F.",
 "pais": "Germany",
-"tarjetas_por_partido": 3.73,
-"partidos": 319,
-"nota": "Sofascore: 319 partidos, 1191 amarillas, 28 rojas y 28 dobles amarillas en su carrera; sin faltas por partido (ValueStats con cuenta).",
-"amarillas_pp_historial": 3.73,
-"rojas_pp_historial": 0.088,
-"fuente": "Sofascore (ficha del árbitro)"
+"partidos": 108,
+"muestra_n": 20,
+"amarillas_pp": 3.2,
+"rojas_pp": 0.15,
+"tarjetas_pp_muestra": 3.35,
+"puntos_pp_muestra": 3.5,
+"amarillas_pp_historial": 3.67,
+"rojas_pp_historial": 0.09,
+"penales_muestra": 7,
+"fuente": "ValueStats /en/referee/11719-florian-badstubner",
+"leido": "2026-12-07 ~23:32 Bogotá",
+"tarjetas_por_partido": 3.35,
+"nota": "ValueStats: muestra de 20 partidos recientes (amarillas, rojas y penales de la muestra) + historial total. Faltas por partido y penales por partido: solo con cuenta de ValueStats.",
+"supera": {
+"3.5": 55.0,
+"4.5": 15.0,
+"5.5": 10.0
+}
 },
 "faltan": [
-"lectura de la situación (importancia, motivación, rotación, tabla)",
 "historial por jugador (remates, tiros al arco): sin él los mercados de jugadores no se pueden filtrar"
 ]
 },

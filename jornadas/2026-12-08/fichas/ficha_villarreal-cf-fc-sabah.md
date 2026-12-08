@@ -410,7 +410,9 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Pape Gueye — faltas: 1+ @1.33 · col +1.3 · 7 de 7 (titular 0.90)
+- Ivan Lepinjica — remates: 1+ @1.7 · col +0.5 · 7 de 10 (titular 0.90)
+- Ivan Lepinjica — faltas: 1+ @1.21 · col +0.8 · 8 de 10 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -418,9 +420,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Irfan Peljto; derbi: False; importancia: normal; clima: None
+- Árbitro: Peljto I.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
 - Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)']

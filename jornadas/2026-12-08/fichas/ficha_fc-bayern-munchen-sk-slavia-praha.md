@@ -409,7 +409,16 @@ Muestra: local 10, visitante 10, directos 0.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-_Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
+- Aleksandar Pavlović — entradas: 1+ @1.1 · col +0.7 · 7 de 8 (titular 0.90)
+- Dayot Upamecano — remates: 1+ @1.57 · col — · 7 de 7 (titular 0.00)
+- Dayot Upamecano — entradas: 2+ @1.34 · col — · 7 de 7 (titular 0.00)
+- Dayot Upamecano — faltas: 1+ @1.3 · col — · 7 de 7 (titular 0.00)
+- Jonathan Tah — entradas: 1+ @1.2 · col +1.5 · 7 de 9 (titular 0.90)
+- Josip Stanišić — entradas: 1+ @1.12 · col +0.6 · 7 de 10 (titular 0.90)
+- Lennart Karl — entradas: 1+ @1.11 · col +1.1 · 7 de 10 (titular 0.90)
+- Nathaniel Brown — remates: 1+ @1.1 · col +1.3 · 8 de 10 (titular 0.90)
+- Emmanuel Ayaosi — remates: 1+ @1.27 · col +1.9 · 9 de 9 (titular 0.90)
+- Mubarak Suleiman — remates: 1+ @1.24 · col +2.6 · 7 de 9 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -417,9 +426,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Goga Kikacheishvili; derbi: False; importancia: normal; clima: None
+- Árbitro: Kikacheishvili G.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
-- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
+- Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Alineación probable: sin casar con Betano → Min-jae K.']
+- Dudas: ['Sofascore: sin historial por jugador (no recolectado en esta pasada)', 'Historial: sin casar con Betano → Min-jae K., Urbig J.', 'Alineación probable: sin casar con Betano → Min-jae K.']
