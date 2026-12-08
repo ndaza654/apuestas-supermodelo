@@ -24,12 +24,12 @@
  ],
  "agregados": {
   "todos": {
-   "partidos": 65,
+   "partidos": 67,
    "ganados": 15,
-   "acierto": 0.231,
-   "con_precio": 61,
-   "retorno_por_unidad": 1.518,
-   "roi": 0.518
+   "acierto": 0.224,
+   "con_precio": 63,
+   "retorno_por_unidad": 1.47,
+   "roi": 0.47
   },
   "por_dia": {
    "2026-11-19": {
@@ -207,16 +207,24 @@
     "con_precio": 2,
     "retorno_por_unidad": 0.0,
     "roi": -1.0
+   },
+   "2026-12-08": {
+    "partidos": 2,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 2,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
    }
   },
   "por_patas": {
    "3": {
-    "partidos": 42,
+    "partidos": 44,
     "ganados": 11,
-    "acierto": 0.262,
-    "con_precio": 39,
-    "retorno_por_unidad": 1.692,
-    "roi": 0.692
+    "acierto": 0.25,
+    "con_precio": 41,
+    "retorno_por_unidad": 1.61,
+    "roi": 0.61
    },
    "4": {
     "partidos": 23,
@@ -229,12 +237,12 @@
   },
   "por_precio": {
    "5,0–5,4": {
-    "partidos": 24,
+    "partidos": 26,
     "ganados": 8,
-    "acierto": 0.333,
-    "con_precio": 24,
-    "retorno_por_unidad": 2.052,
-    "roi": 1.052
+    "acierto": 0.308,
+    "con_precio": 26,
+    "retorno_por_unidad": 1.894,
+    "roi": 0.894
    },
    "5,5–5,9": {
     "partidos": 21,
@@ -255,24 +263,24 @@
   },
   "patas": {
    "Córners": {
-    "ok": 19,
-    "n": 47,
-    "acierto": 0.404
+    "ok": 20,
+    "n": 48,
+    "acierto": 0.417
    },
    "Goles": {
     "ok": 22,
     "n": 35,
     "acierto": 0.629
    },
+   "Tarjetas": {
+    "ok": 24,
+    "n": 33,
+    "acierto": 0.727
+   },
    "Remates": {
     "ok": 21,
     "n": 31,
     "acierto": 0.677
-   },
-   "Tarjetas": {
-    "ok": 23,
-    "n": 31,
-    "acierto": 0.742
    },
    "Tiros al arco": {
     "ok": 16,
@@ -280,14 +288,14 @@
     "acierto": 0.571
    },
    "Córners · Más": {
-    "ok": 14,
-    "n": 26,
-    "acierto": 0.538
+    "ok": 15,
+    "n": 27,
+    "acierto": 0.556
    },
    "Tarjetas · Más": {
-    "ok": 13,
-    "n": 21,
-    "acierto": 0.619
+    "ok": 14,
+    "n": 23,
+    "acierto": 0.609
    },
    "Córners · Menos": {
     "ok": 5,
@@ -344,6 +352,11 @@
     "n": 10,
     "acierto": 0.7
    },
+   "Otro": {
+    "ok": 4,
+    "n": 8,
+    "acierto": 0.5
+   },
    "Resultado / doble op. · Otro": {
     "ok": 3,
     "n": 7,
@@ -374,10 +387,10 @@
     "n": 6,
     "acierto": 0.667
    },
-   "Otro": {
-    "ok": 2,
+   "Otro · Menos": {
+    "ok": 3,
     "n": 5,
-    "acierto": 0.4
+    "acierto": 0.6
    },
    "Otro · Más": {
     "ok": 1,
@@ -399,11 +412,6 @@
     "n": 2,
     "acierto": 0.0
    },
-   "Otro · Menos": {
-    "ok": 1,
-    "n": 2,
-    "acierto": 0.5
-   },
    "Faltas · Más": {
     "ok": 1,
     "n": 1,
@@ -411,38 +419,38 @@
    }
   },
   "patas_total": {
-   "ok": 129,
-   "n": 215
+   "ok": 133,
+   "n": 221
   },
   "perdidos": {
-   "n": 50,
-   "una_pata": 23,
+   "n": 52,
+   "una_pata": 25,
    "dos_patas": 19,
    "tres_mas": 8,
    "familia_de_la_unica_pata": {
     "Córners": 8,
     "Tiros al arco": 6,
+    "Tarjetas": 3,
     "Goles": 2,
-    "Tarjetas": 2,
     "Faltas": 2,
     "Ambos marcan": 2,
-    "Otro": 1
+    "Otro": 2
    }
   },
   "calibracion": {
-   "n": 60,
+   "n": 62,
    "p_prudente_media": 0.156,
    "ganados": 12,
-   "acierto": 0.2,
+   "acierto": 0.194,
    "p_equilibrio_media": 0.147
   },
   "recomendados": {
-   "partidos": 55,
+   "partidos": 57,
    "ganados": 13,
-   "acierto": 0.236,
-   "con_precio": 54,
-   "retorno_por_unidad": 1.574,
-   "roi": 0.574
+   "acierto": 0.228,
+   "con_precio": 56,
+   "retorno_por_unidad": 1.518,
+   "roi": 0.518
   },
   "no_recomendados": {
    "partidos": 10,
@@ -461,7 +469,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 207,
+   "combos": 211,
    "ganados": 39
   }
  },
@@ -4748,6 +4756,116 @@
    "rec": true,
    "nota": "Flojo: 4 patas (goles Más 2,5 + corners Menos 11,0 + remates Menos 30,5 + tarjet",
    "alt": []
+  },
+  {
+   "j": "2026-12-08",
+   "slug": "fc-barcelona-manchester-city",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.4,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total fueras 6.5 Menos",
+     "fam": "Otro",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "4 fueras de juego",
+     "cuota": 1.57
+    },
+    {
+     "t": "total al_arco 12.5 Menos",
+     "fam": "Otro",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "12 tiros al arco",
+     "cuota": 1.65
+    },
+    {
+     "t": "total tarjetas 3.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": false,
+     "real": "2 puntos de tarjetas",
+     "cuota": 2.05
+    }
+   ],
+   "n": 3,
+   "ok": 2,
+   "fal": 1,
+   "p_prud": 0.176,
+   "p_mod": 0.194,
+   "eq": 0.1538,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: sí cumple en precio (5,40 real, patas ≥ 1,50), pero SOLO 2 de 3 patas ",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 5.7
+    }
+   ]
+  },
+  {
+   "j": "2026-12-08",
+   "slug": "aston-villa-paris-saint-germain",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.4,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "visitante fueras 2.5 Menos",
+     "fam": "Otro",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": false,
+     "real": "6 fueras de juego (visitante)",
+     "cuota": 1.78
+    },
+    {
+     "t": "total corners 9.5 Más",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "total",
+     "ok": true,
+     "real": "11 córners",
+     "cuota": 1.93
+    },
+    {
+     "t": "total tarjetas 2.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": true,
+     "real": "4 puntos de tarjetas",
+     "cuota": 1.6
+    }
+   ],
+   "n": 3,
+   "ok": 2,
+   "fal": 1,
+   "p_prud": 0.159,
+   "p_mod": 0.159,
+   "eq": 0.1538,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: sí cumple en precio (5,50 real, patas ≥ 1,50) pero regularidad floja: ",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 6.0
+    }
+   ]
   }
  ]
 }

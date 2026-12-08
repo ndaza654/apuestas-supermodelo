@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 18:03 | Balance del 8-dic (parcial: 19 partidos; faltan 2 finales y 2 colombianos): 3 boletos −$50.500 + n288, filtro v1 5 de 19, BB Boost 0 de 2, líneas de equipo y jugador | Champions, Champions Sub-19 | entregas/2026-12-08/1803_balance_8dic.md |
 | 2026-12-08 | 17:15 | Mini BB cuota ≈3 de las dos finales (Univ combo bueno 3,25; Cartagena combo flojo 2,65), una lectura, sin modelo | Real Cartagena–Envigado; Universitario–Alianza Lima | entregas/2026-12-08/1715_mini_bb_finales.md |
 | 2026-12-08 | 15:55 | Lectura en vivo al descanso: ideas para el 2.º tiempo (15:00) | 7 partidos de Champions | entregas/2026-12-08/1555_descanso_15h_ideas_2T.md |
 | 2026-12-08 | 15:00 | Lectura cupón propio Combinada de 5 @14,88 | Napoli–Brugge, Roma–Sporting, Man Utd–Leipzig, Bayern–Slavia, AEK–Galatasaray | entregas/2026-12-08/1500_lectura_cupon_propio_combinada5.md |

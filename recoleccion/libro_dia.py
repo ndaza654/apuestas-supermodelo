@@ -82,7 +82,7 @@ def boletos(wb, nombre, titulo, nota, bol, patas, desde, despues):
         c.font = Font(bold=True)
     for b in B:
         q = P.get(str(b['n']), {})
-        ws.append([b['n'], b['fecha'], b['tipo'], b['stake'], 'sí' if b.get('gratis') else 'no', b['cuota'], b['resultado'], b['cobrado'], b['cobrado'] - b['stake'], b['partidos'], b['patas'], q.get('falla', '')])
+        ws.append([b['n'], b['fecha'], b['tipo'], b['stake'], 'sí' if b.get('gratis') else 'no', b['cuota'], b['resultado'], b['cobrado'], (b['cobrado'] - b['stake']) if b['stake'] is not None else None, b['partidos'], b['patas'], q.get('falla', '')])
     n = len(B)
     ws.append([])
     ws.append(['Total', None, None, f'=SUM(D5:D{4 + n})', None, None, None, f'=SUM(H5:H{4 + n})', f'=SUM(I5:I{4 + n})'])
@@ -106,7 +106,7 @@ if __name__ == '__main__':
     if a == 'todo':          # python3 libro_dia.py todo <dias de líneas separados por coma> <dias de sugeridas separados por coma>
         todo(wb, sys.argv[2].split(','), sys.argv[3].split(','))
     if a == 'lineas':
-        lineas(wb, sys.argv[2], 'Líneas 17-nov' if sys.argv[2] != '2026-11-17' else 'Líneas 16-nov')
+        lineas(wb, sys.argv[2], 'Líneas 7-dic' if sys.argv[2] != '2026-11-17' else 'Líneas 16-nov')
     elif a == 'sugeridas':
         sugeridas(wb, sys.argv[2], 'Sugeridas 17-nov' if sys.argv[2] != '2026-11-17' else 'Líneas 17-nov')
     elif a == 'boletos':
