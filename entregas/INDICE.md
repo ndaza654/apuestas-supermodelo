@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 13:55 | BB Boost con onces oficiales: principal y alternativa por partido | FC Barcelona–Manchester City; Aston Villa–PSG | entregas/2026-12-08/1352_bb_boost_barcelona-city_villa-psg.md |
 | 2026-12-08 | 12:00 | Mini BB (cuota27) de los partidos de las 12:45, con onces oficiales | Viking FK–Feyenoord · Villarreal–Sabah | entregas/2026-12-08/1200_mini_bb_viking_villarreal.md |
 | 2026-12-08 | 11:15 | Regla de líneas jugables: solo medias, sin cuartos (x,25/x,75) ni enteras repetidas; aplicada al registro, análisis, BB y dashboard | todas | entregas/2026-12-08/1115_regla_lineas_jugables.md |
 | 2026-12-08 | 10:55 | Retroalimentación: filtro v1 + IA (sugerencias, BB, boletos, guion, modelo) en Champions/Europa/Conference vs ligas nacionales y Sudamérica | Todas las jornadas 12-nov→7-dic | entregas/2026-12-08/1055_retroalimentacion_copas_europeas_vs_ligas.md |
