@@ -749,3 +749,6 @@ Todo calificado con Flashscore (feeds df_st/df_su, tablas de jugadores pjTop, al
 
 ## 2026-12-08 23:58 · Recolección 9-dic: Flashscore para Youth League y ACL Two
 Se corrió `flashscore_extraer.js` en los 24 partidos de Youth League y ACL Two del 9-dic (10 s por partido, 3 en paralelo), nuevo `recoleccion/flashscore_ctx_a_jornada.py` (→ `jornadas/2026-12-09/flashscore/<clave>.json`) y se volvió a correr `correr_jornada.py`: ranking «no apto» 14 → 12. Detalle en `jornadas/2026-12-09/ESTADO.md`.
+
+## 2026-12-09 10:30 · BB Boost Palmeiras–Toluca (Copa Intercontinental)
+Pedido del usuario con la captura del Bet Builder Boost (mínimo 5,00 y 1,50 por pata, +25 %). Agentes córners, partido, goles-resultado y tarjetas; catálogo 09:55, 150 combos del modelo con precio real `mc-leg`, más 70 combos armados con las patas que respaldan los agentes. Ninguna línea ≥ 1,50 cumple el 7 de 10 en ambos; las patas sólidas «Más» se parecen y Betano baja el precio (< 5,00). Principal: córners Toluca Más 4,5 + tarjetas Palmeiras Más 1,5 + remates Palmeiras Menos 16,5, precio real 5,70, p modelo 18,8 %; alternativa con tiros al arco Toluca Más 4,5 (5,40). Onces probables; releer ≈ 11:00. Archivos: `jornadas/2026-12-09/bb/`, `agentes/palmeiras-toluca_*.md`, `entregas/2026-12-09/1030_bb_boost_palmeiras_toluca.md`.
