@@ -1,0 +1,39 @@
+{
+ "se_juega": "Championship, jornada 20: Derby County 24.º (12 pts) y Bristol City 19.º (19 pts); ascenso directo 1.º–2.º, playoff 3.º–6.º, descenso 22.º–24.º",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "tabla": "Derby County 24.º (12 pts, PJ 19, GF 15 GC 36) · Bristol City 19.º (19 pts, PJ 19, GF 19 GC 32)",
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 1G 2E 2P, 4 goles a favor y 7 en contra"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 0G 1E 4P, 3 goles a favor y 13 en contra"
+ },
+ "arbitro": "Anthony Backhouse (England; ValueStats): 121 partidos, 4.28 amarillas y 0.05 rojas por partido en total; últimos 20 con detalle en arbitros/derby-county-bristol-city.json",
+ "onces": "Once probable (Sofascore, leído 8-dic ~21:20 Bogotá; por confirmar con el oficial): local 5-3-2, ausentes: Craig Forsyth (baja), David Ozoh (baja), Henrik Wendel Meister (baja), Sondre Langås (baja). Visitante 4-2-3-1, ausentes: Luke McNally (baja), Noah Eile (baja).",
+ "flags": "necesita_ganar / le_sirve_empate salen por regla de la posición en la tabla (no leídos de prensa); sin lectura de previa salvo las Champions con Preview de Flashscore",
+ "fuentes": [
+  "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",
+  "Betano 8-dic ~21:30 Bogotá"
+ ],
+ "guion": {
+  "resumen": "Championship, jornada 20: Derby County 24.º (12 pts) y Bristol City 19.º (19 pts); ascenso directo 1.º–2.º, playoff 3.º–6.º, descenso 22.º–24.º · Derby County 24.º (12 pts, PJ 19, GF 15 GC 36) · Bristol City 19.º (19 pts, PJ 19, GF 19 GC 32) · Modelo: local 38% · empate 26% · visitante 36%; goles esperados ≈ 2.7 · Árbitro: Anthony Backhouse (England; ValueStats): 121 partidos, 4.28 amarillas y 0.05 rojas por partido en total; últimos 20 con detalle en arbitros/derby-county-bristol-city.json",
+  "domina": "parejo",
+  "predicciones": [
+   {
+    "tipo": "corners_mas",
+    "linea": 8.5,
+    "cuota": 1.36
+   }
+  ],
+  "escrito": "22:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

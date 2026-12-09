@@ -1,0 +1,34 @@
+{
+ "se_juega": "UEFA Champions League, fecha 6 de 8 (fase de liga; 1.º–8.º pasan directo, 9.º–24.º juegan repechaje, 25.º en adelante quedan fuera): Borussia Dortmund 11.º (10 pts) y Inter 13.º (9 pts)",
+ "importancia": "alta",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "tabla": "Borussia Dortmund 11.º (10 pts, PJ 5, GF 8 GC 6) · Inter 13.º (9 pts, PJ 5, GF 10 GC 6)",
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 2G 1E 2P, 6 goles a favor y 8 en contra"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 3G 2E 0P, 15 goles a favor y 8 en contra"
+ },
+ "arbitro": "Michael Oliver (England; ValueStats): 200 partidos, 3.9 amarillas y 0.07 rojas por partido en total; últimos 20 con detalle en arbitros/borussia-dortmund-inter-de-milan.json",
+ "onces": "Once probable (Sofascore, leído 8-dic ~21:20 Bogotá; por confirmar con el oficial): local 3-5-2, ausentes: Emre Can (baja), Giannis Konstantelias (baja), Justin Lerma (baja), Konstantinos Karetsas (baja), Luca Reggiani (baja), Samuele Inacio (baja), Daniel Svensson (duda), Maximilian Beier (duda), Waldemar Anton (duda). Visitante 3-5-2, ausentes: Alessandro Bastoni (baja), Carlos Augusto (baja), Hakan Çalhanoğlu (baja).",
+ "flags": "necesita_ganar / le_sirve_empate salen por regla de la posición en la tabla (no leídos de prensa); sin lectura de previa salvo las Champions con Preview de Flashscore",
+ "fuentes": [
+  "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",
+  "Betano 8-dic ~21:30 Bogotá"
+ ],
+ "guion": {
+  "resumen": "UEFA Champions League, fecha 6 de 8 (fase de liga; 1.º–8.º pasan directo, 9.º–24.º juegan repechaje, 25.º en adelante quedan fuera): Borussia Dortmund 11.º (10 pts) y Inter 13.º (9 pts) · Borussia Dortmund 11.º (10 pts, PJ 5, GF 8 GC 6) · Inter 13.º (9 pts, PJ 5, GF 10 GC 6) · Modelo: local 40% · empate 23% · visitante 37%; goles esperados ≈ 3.4 · Árbitro: Michael Oliver (England; ValueStats): 200 partidos, 3.9 amarillas y 0.07 rojas por partido en total; últimos 20 con detalle en arbitros/borussia-dortmund-inter-de-milan.json",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [],
+  "escrito": "22:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -740,3 +740,6 @@ Cuota27 sin modelo ni ficha (solo Sofascore + Betano, una lectura 17:10–17:20,
 
 ## 2026-12-08 19:45 · BB Boost Millonarios–Cali y América–Bucaramanga
 Onces oficiales 19:30/19:36, precio real mc-leg 19:37. Principales: Millonarios 4 patas @5,30 (p 0,179); América 3 patas @5,60 (p sim 0,192, hándicaps sin modelo). Pendiente calificar en el balance siguiente.
+
+## 2026-12-08 22:50 · Recolección etapa 1 de la jornada del 9-dic
+40 partidos con Betano (14 Nivel A, 4 Nivel B, 16 Youth League, 6 ACL Two) + 2 Sub-19 solo datos. Una lectura de Betano (≈ 21:17–21:30), Sofascore principal (once probable), árbitros ValueStats 34 de 39, previas Flashscore 9 (Champions). Youth con muchos partidos sin estadísticas. Pendiente: onces oficiales, relectura de cuotas y análisis a fondo. Detalle: `jornadas/2026-12-09/ESTADO.md`.

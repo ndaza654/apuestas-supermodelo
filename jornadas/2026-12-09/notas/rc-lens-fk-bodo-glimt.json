@@ -1,0 +1,40 @@
+{
+ "se_juega": "UEFA Champions League, fecha 6 de 8 (fase de liga; 1.º–8.º pasan directo, 9.º–24.º juegan repechaje, 25.º en adelante quedan fuera): RC Lens 35.º (3 pts) y Bodø/Glimt 24.º (7 pts)",
+ "importancia": "alta",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "tabla": "RC Lens 35.º (3 pts, PJ 5, GF 5 GC 19) · Bodø/Glimt 24.º (7 pts, PJ 5, GF 5 GC 9)",
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 1G 1E 3P, 8 goles a favor y 9 en contra"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 5G 0E 0P, 17 goles a favor y 3 en contra"
+ },
+ "arbitro": "Danny Makkelie (Netherlands; ValueStats): 199 partidos, 3.51 amarillas y 0.1 rojas por partido en total; últimos 20 con detalle en arbitros/rc-lens-fk-bodo-glimt.json",
+ "onces": "Once probable (Sofascore, leído 8-dic ~21:20 Bogotá; por confirmar con el oficial): local 3-4-2-1, ausentes: Maik Nawrocki (baja), Odsonne Édouard (baja). Visitante 4-3-3, ausentes: August Mikkelsen (baja), Håkon Evjen (baja).",
+ "flags": "necesita_ganar / le_sirve_empate salen por regla de la posición en la tabla (no leídos de prensa); sin lectura de previa salvo las Champions con Preview de Flashscore",
+ "fuentes": [
+  "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",
+  "Betano 8-dic ~21:30 Bogotá"
+ ],
+ "guion": {
+  "resumen": "UEFA Champions League, fecha 6 de 8 (fase de liga; 1.º–8.º pasan directo, 9.º–24.º juegan repechaje, 25.º en adelante quedan fuera): RC Lens 35.º (3 pts) y Bodø/Glimt 24.º (7 pts) · RC Lens 35.º (3 pts, PJ 5, GF 5 GC 19) · Bodø/Glimt 24.º (7 pts, PJ 5, GF 5 GC 9) · Modelo: local 39% · empate 24% · visitante 36%; goles esperados ≈ 3.6 · Árbitro: Danny Makkelie (Netherlands; ValueStats): 199 partidos, 3.51 amarillas y 0.1 rojas por partido en total; últimos 20 con detalle en arbitros/rc-lens-fk-bodo-glimt.json",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 4.5,
+    "cuota": 1.42
+   }
+  ],
+  "escrito": "22:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

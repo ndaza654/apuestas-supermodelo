@@ -1,0 +1,44 @@
+{
+ "se_juega": "Championship, jornada 20: Lincoln City 21.º (16 pts) y Stoke City 4.º (38 pts); ascenso directo 1.º–2.º, playoff 3.º–6.º, descenso 22.º–24.º",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "tabla": "Lincoln City 21.º (16 pts, PJ 19, GF 17 GC 34) · Stoke City 4.º (38 pts, PJ 19, GF 28 GC 20)",
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 0G 1E 4P, 3 goles a favor y 10 en contra"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "últimos 5: 4G 0E 1P, 6 goles a favor y 3 en contra"
+ },
+ "arbitro": "Matthew Corlett (England; ValueStats): 111 partidos, 4.58 amarillas y 0.1 rojas por partido en total; últimos 20 con detalle en arbitros/lincoln-city-stoke-city.json",
+ "onces": "Once probable (Sofascore, leído 8-dic ~21:20 Bogotá; por confirmar con el oficial): local 4-4-2, ausentes: Conor McGrandles (baja), Tendayi Darikwa (baja), Mikkel Ladefoged (duda). Visitante 3-4-3, ausentes: Ato Ampah (baja), Djibril Soumaré (baja), Lamine Cissé (baja).",
+ "flags": "necesita_ganar / le_sirve_empate salen por regla de la posición en la tabla (no leídos de prensa); sin lectura de previa salvo las Champions con Preview de Flashscore",
+ "fuentes": [
+  "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",
+  "Betano 8-dic ~21:30 Bogotá"
+ ],
+ "guion": {
+  "resumen": "Championship, jornada 20: Lincoln City 21.º (16 pts) y Stoke City 4.º (38 pts); ascenso directo 1.º–2.º, playoff 3.º–6.º, descenso 22.º–24.º · Lincoln City 21.º (16 pts, PJ 19, GF 17 GC 34) · Stoke City 4.º (38 pts, PJ 19, GF 28 GC 20) · Modelo: local 31% · empate 27% · visitante 43%; goles esperados ≈ 2.6 · Árbitro: Matthew Corlett (England; ValueStats): 111 partidos, 4.58 amarillas y 0.1 rojas por partido en total; últimos 20 con detalle en arbitros/lincoln-city-stoke-city.json",
+  "domina": "parejo",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 6.5,
+    "cuota": 1.35
+   },
+   {
+    "tipo": "corners_mas",
+    "linea": 8.5,
+    "cuota": 1.5
+   }
+  ],
+  "escrito": "22:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

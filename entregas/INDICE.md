@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 22:50 | Recolección etapa 1 de la jornada del 9-dic: 40 partidos (14 Nivel A, 4 Nivel B, 16 Youth League, 6 ACL Two) + 2 Sub-19 solo datos | Champions, Championship, Youth League, ACL Two, Colombia, Segunda | entregas/2026-12-08/2250_recoleccion_9dic.md |
 | 2026-12-08 | 19:45 | BB Boost | Millonarios–Cali, América–Bucaramanga | entregas/2026-12-08/1945_bb_boost_millonarios_america.md |
 | 2026-12-08 | 18:03 | Balance del 8-dic (parcial: 19 partidos; faltan 2 finales y 2 colombianos): 3 boletos −$50.500 + n288, filtro v1 5 de 19, BB Boost 0 de 2, líneas de equipo y jugador | Champions, Champions Sub-19 | entregas/2026-12-08/1803_balance_8dic.md |
 | 2026-12-08 | 17:15 | Mini BB cuota ≈3 de las dos finales (Univ combo bueno 3,25; Cartagena combo flojo 2,65), una lectura, sin modelo | Real Cartagena–Envigado; Universitario–Alianza Lima | entregas/2026-12-08/1715_mini_bb_finales.md |
