@@ -764,3 +764,6 @@ Pedido del usuario 11:45. Catálogo 11:46 (`bb/catalogo_ucl_1146.json`), precio 
 
 ## 2026-12-09 14:15 · BB Boost Arsenal–Real Madrid con once oficial
 Once oficial (Sofascore confirmed 13:53): Vinícius y Rüdiger en la banca. 5 agentes + precio real mc-leg 14:00 (24 combos). Principal: tarjetas Más 3,5 + fueras totales Más 3,5 + saques de meta totales Más 13,5, precio 5,20, conjunto 3/9·5/10, p 17,7 % vs equilibrio 16,0 %. Alternativa 5,60 (SOT Arsenal Menos 5,5). Registrado en `bb/bb_boost_resumen.json` antes de enviarse.
+
+## 2026-12-09 17:50 · BB Boost Nacional–Caldas vs Santa Fe–Medellín (Mejora Diaria Primera A, 19:30)
+Catálogo 17:20, mc-leg 17:25, onces probables 17:33 (sin oficial: el navegador se desconectó). 5 agentes + 2 críticos de combinadas, ~270 combos con precio real. Principal Nacional N9 (córners Más 8,5 + hándicap córners Caldas +2,5 + goles Menos 2,5; precio 5,30; 2 de 3 patas cumplen); SFM S2 solo opcional (5,00 justo, 1 de 3 patas cumple). Boost a Nacional–Caldas.

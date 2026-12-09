@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-09 | 17:50 | BB Boost Mejora Diaria: a qué partido va | Nacional – Once Caldas · Santa Fe – Medellín | entregas/2026-12-09/1750_bb_boost_nacional_caldas_vs_santafe_medellin.md |
 | 2026-12-09 | 14:15 | BB Boost FINAL con once oficial | Arsenal – Real Madrid | entregas/2026-12-09/1415_bb_boost_arsenal_real_madrid.md |
 | 2026-12-09 | 12:05 | Mini BB Champions (8 partidos, sin Arsenal–Real Madrid) con alineaciones | Slovan–Shakhtar, Betis–Como, Stuttgart–Lille, PSV–Atlético, Liverpool–Porto, Lens–Bodø, LASK–Fenerbahçe, Dortmund–Inter | entregas/2026-12-09/1150_mini_bb_2026-12-09.md |
 | 2026-12-09 | 11:25 | Revisión del cupón del usuario (4 patas, 5,30) | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1125_revision_cupon_usuario_palmeiras_toluca.md |
