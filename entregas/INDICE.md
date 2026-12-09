@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-09 | 11:25 | Revisión del cupón del usuario (4 patas, 5,30) | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1125_revision_cupon_usuario_palmeiras_toluca.md |
 | 2026-12-09 | 11:05 | BB Boost FINAL con onces oficiales | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1105_bb_boost_final_palmeiras_toluca.md |
 | 2026-12-09 | 10:30 | BB Boost: principal precio real 5,70 (córners Toluca Más 4,5 + tarjetas Palmeiras Más 1,5 + remates Palmeiras Menos 16,5) y alternativa 5,40; respaldo débil, onces probables | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1030_bb_boost_palmeiras_toluca.md |
 | 2026-12-08 | 23:58 | Recolección 9-dic completada con Flashscore: estadísticas de Youth League y ACL Two (24 partidos), ranking recalculado (no apto 14 → 12), regla de fuentes | Youth League, ACL Two | jornadas/2026-12-09/ESTADO.md |
