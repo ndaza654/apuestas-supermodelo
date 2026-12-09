@@ -755,3 +755,6 @@ Pedido del usuario con la captura del Bet Builder Boost (mínimo 5,00 y 1,50 por
 
 ## 2026-12-09 10:40 · Regla: «X de 10 conjunto» siempre en la respuesta de cualquier Bet Builder
 Pedido del usuario (10:17): el conjunto faltó en el chat del BB Boost de Palmeiras–Toluca. Quedó en CLAUDE.md (6c del BB Boost) y `bb_ficha.py validar` exige `conjunto` desde la jornada del 9-dic.
+
+## 2026-12-09 11:05 · BB Boost FINAL Palmeiras–Toluca con onces oficiales
+Onces oficiales (Sofascore confirmed 10:50 + Flashscore): Toluca con un solo punta (Paulinho), 5-4-1/3-4-2-1, sin Angulo, Guzmán, Díaz ni Viñas; Palmeiras igual. Se relanzaron los 5 agentes con `onces_oficiales_1055.md` y se repreció con `mc-leg` (10:57). Principal: córners Más 8,5 + tarjetas totales Más 4,5 + Palmeiras Menos 1,5 goles, precio real 5,20, conjunto 3/10 · 2/8, p 18,0 % vs 16,0 % de equilibrio. Alternativa: remates Palmeiras Más 14,5 + tarjetas Toluca Más 2,5 + Palmeiras Menos 1,5, precio 6,60, conjunto 2/10 · 2/8. Ninguna pata cumple 7 de 10 en ambos equipos. Los combos del 10:30 quedaron en `bb/combos_probable_1030.json`.
