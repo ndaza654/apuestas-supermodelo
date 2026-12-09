@@ -11,9 +11,10 @@ Campos obligatorios de un combo «bb_boost» (los que pinta la página BB Boost 
   solidez_patas, solidez, pago_boost, ev_sin_boost, ev_con_boost, p_equilibrio_boost, cumple (true/false según precio ≥ 5,00 y cada pata ≥ 1,50),
   boost_pct, tipo, nota, y x_de_10 o conjunto.
 Combos «cuota27» (sin boost): patas, cuotas_cupon o cuotas_catalogo, precio_bb o precio_producto, p_modelo, p_prudente.
+Desde el 9-dic el `conjunto` («X de 10 conjunto», `bb_conjunto.py`) es obligatorio y debe ir también en la respuesta al usuario.
 Si el modelo no calcula alguna pata (p. ej. la línea de faltas del partido), el combo lleva `"sin_modelo": "<motivo>"` y las p pueden ir vacías: se declara, no se omite en silencio.
 No se rellena a ojo: lo que no se puede derivar ni calcular (solidez, x de 10) debe escribirlo quien arma el combo."""
-import json, math, os, sys
+import json, math, os, re, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BB = ['patas', 'ids', 'cuotas_catalogo', 'cuotas_cupon', 'producto_cupon', 'precio_bb', 'p_modelo', 'p_prudente', 'p_stress', 'p_patas',
@@ -83,6 +84,9 @@ def validar_jornada(jor):
         fmt = m.get('formato', 'bb_boost')
         for i, c in enumerate(m['combos']):
             p = problemas(c, fmt)
+            # regla del usuario 9-dic-2026: «X de 10 conjunto» obligatorio en TODO Bet Builder (desde la jornada del 9-dic)
+            if os.path.basename(jor.rstrip('/')) >= '2026-12-09' and not re.search(r'\d+ de \d+', str(c.get('conjunto') or '')):
+                p = list(p) + ['falta conjunto («X de 10 conjunto»: Local N de M · Visitante N de M juntos; bb_conjunto.py)']
             if p:
                 out[f"{k} · combo {i + 1} ({c.get('tipo', '?')})"] = p
     return out

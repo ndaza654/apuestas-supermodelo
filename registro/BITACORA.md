@@ -752,3 +752,6 @@ Se corrió `flashscore_extraer.js` en los 24 partidos de Youth League y ACL Two 
 
 ## 2026-12-09 10:30 · BB Boost Palmeiras–Toluca (Copa Intercontinental)
 Pedido del usuario con la captura del Bet Builder Boost (mínimo 5,00 y 1,50 por pata, +25 %). Agentes córners, partido, goles-resultado y tarjetas; catálogo 09:55, 150 combos del modelo con precio real `mc-leg`, más 70 combos armados con las patas que respaldan los agentes. Ninguna línea ≥ 1,50 cumple el 7 de 10 en ambos; las patas sólidas «Más» se parecen y Betano baja el precio (< 5,00). Principal: córners Toluca Más 4,5 + tarjetas Palmeiras Más 1,5 + remates Palmeiras Menos 16,5, precio real 5,70, p modelo 18,8 %; alternativa con tiros al arco Toluca Más 4,5 (5,40). Onces probables; releer ≈ 11:00. Archivos: `jornadas/2026-12-09/bb/`, `agentes/palmeiras-toluca_*.md`, `entregas/2026-12-09/1030_bb_boost_palmeiras_toluca.md`.
+
+## 2026-12-09 10:40 · Regla: «X de 10 conjunto» siempre en la respuesta de cualquier Bet Builder
+Pedido del usuario (10:17): el conjunto faltó en el chat del BB Boost de Palmeiras–Toluca. Quedó en CLAUDE.md (6c del BB Boost) y `bb_ficha.py validar` exige `conjunto` desde la jornada del 9-dic.

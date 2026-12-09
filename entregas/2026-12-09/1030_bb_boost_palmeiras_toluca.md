@@ -15,13 +15,13 @@ Ninguna línea de ≥ 1,50 llega al 7 de 10 en los dos equipos (solo cumplen lí
 | Tarjetas Palmeiras Más 1,5 | 1,55 | 7/10 · 6/8 (casi) | Eliminatoria única, Palmeiras 15,4 faltas por partido, Mariani 4,35 puntos por partido (últimos 20). En contra: serie solo de amarillas. |
 | Remates Palmeiras Menos 16,5 | 1,60 | 6/10 · 7/10 (casi) | Esperado 15,75 (colchón +0,75): si va por delante, Toluca se vuelca. En contra: cae si Palmeiras va perdiendo y presiona. Única pata «Menos de un equipo». |
 
-- «X de 10 conjunto»: Palmeiras 3 de 10 · Toluca 3 de 8 (tarjetas: 8 partidos).
+- **X de 10 conjunto: Palmeiras 3 de 10 · Toluca 3 de 8** (tarjetas: 8 partidos). Sin los córners de Toluca (tarjetas + remates): Palmeiras 6 de 10 · Toluca 4 de 8; sin las tarjetas (córners + remates): 3 de 10 · 6 de 10. Los córners de Toluca son los que más bajan el conjunto.
 - Modelo: p 18,8 % (stress 16,7 %); equilibrio con boost +25 % ≈ 14,5 % (pago 6,88). EV con boost +14,9 %; sin boost −4,8 % (p prudente 16,7 %).
 - Pata más débil: córners de Toluca (solidez 0). Más sólida: tarjetas de Palmeiras.
 - Qué lo rompe: Toluca se adelanta pronto; Palmeiras sin tarjetas; baja de último momento en el once (Piquerez en duda).
 
 ### Alternativa — precio real **5,40**
-Cambia córners por **tiros al arco Toluca Más 4,5 @2,15** (Toluca 9/10; Palmeiras concede ≥ 5 en 5/10; colchón +0,5). En contra: Palmeiras concedió 2, 2 y 3 al arco en sus últimos 3. p 17,3 %, EV con boost +12,4 %.
+Cambia córners por **tiros al arco Toluca Más 4,5 @2,15** (Toluca 9/10; Palmeiras concede ≥ 5 en 5/10; colchón +0,5). **X de 10 conjunto: Palmeiras 3 de 10 · Toluca 4 de 8.** En contra: Palmeiras concedió 2, 2 y 3 al arco en sus últimos 3. p 17,3 %, EV con boost +12,4 %.
 
 ## Descartadas y por qué
 - Combos con las patas más sólidas todas «Más» (tarjetas + córners + tiros al arco de Toluca): precio real 3,5–4,9 (< 5,00).
