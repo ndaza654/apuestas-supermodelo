@@ -737,3 +737,6 @@ Cuota27 sin modelo ni ficha (solo Sofascore + Betano, una lectura 17:10–17:20,
 
 ## 2026-12-08 18:03 · Balance del 8-dic (parcial)
 19 partidos calificados (9 Champions + 10 Sub-19 con solo goles/tarjetas); pendientes: Cartagena–Envigado, Universitario–Alianza, Millonarios–Cali, América–Bucaramanga. Boletos: Betano sin sesión; solo los 3 cupones del chat (n288 Villa–PSG BB @5,10, n289 Barça–City BB @5,60 $37.500, n290 combinada 5 bloques @14,88 $13.000), todos Perdidos por UNA pata (−$50.500 + stake de n288). Filtro v1: 5 de 19 (26 %). BB Boost 0 de 2; acumulado 15 de 67 (22,4 %), ROI con boost +47 %. Mini BB: Viking ✓✓, Villarreal principal ✗ / alternativa ✓. Equipo: calibrado, con cumple 81,5 % vs 41,1 % sin cumple. Jugador: modelo inflado 7–20 pts. Guion 21 de 41. Detalle: `entregas/2026-12-08/1803_balance_8dic.md`.
+
+## 2026-12-08 19:45 · BB Boost Millonarios–Cali y América–Bucaramanga
+Onces oficiales 19:30/19:36, precio real mc-leg 19:37. Principales: Millonarios 4 patas @5,30 (p 0,179); América 3 patas @5,60 (p sim 0,192, hándicaps sin modelo). Pendiente calificar en el balance siguiente.
