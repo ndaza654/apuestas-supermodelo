@@ -112,9 +112,17 @@ def evaluar(pata, partido, R, kw, prefijo=False):
     if re.search(r'\b1t\b', t) and k + '1' in R[partido]:
         k = k + '1'
     v = R[partido][k]
+    seg = ' 1T' if k != k0 else ''
+    # segundo tiempo (desde el 8-dic): 2T = total − 1T; sin la serie del 1T no se califica (antes se usaba el total del partido en silencio)
+    if re.search(r'\b2t\b', t):
+        if k0 + '1' not in R[partido]:
+            return None, 'sin dato 2T'
+        v1 = R[partido][k0 + '1']
+        v = [v[0] - v1[0], v[1] - v1[1]]
+        seg = ' 2T'
     val = (v[0] + v[1]) if ie is None else v[ie]
     ok = val > linea if lado == 'mas' else val < linea
-    return ok, f"{val:g} {ETQ[k0]}" + (' 1T' if k != k0 else '') + ('' if ie is None else f" ({'local' if ie == 0 else 'visitante'})")
+    return ok, f"{val:g} {ETQ[k0]}" + seg + ('' if ie is None else f" ({'local' if ie == 0 else 'visitante'})")
 
 
 def combo(pat, partidos, R, kw, equipos, fijo=None, prefijo=False):

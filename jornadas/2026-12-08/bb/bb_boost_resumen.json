@@ -621,19 +621,19 @@
     "ev_con_boost": null,
     "p_equilibrio_boost": null,
     "nota": "Sin boost (total < 5,00).",
-    "resultado": "pendiente",
+    "resultado": "cumplió",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles 1T"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "13 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles 2T"
      ]
     ],
     "jugada": false,
@@ -689,19 +689,19 @@
     "ev_con_boost": null,
     "p_equilibrio_boost": null,
     "nota": "Sin boost (total < 5,00).",
-    "resultado": "pendiente",
+    "resultado": "cumplió",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "2 goles"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles 2T"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "2 goles (local)"
      ]
     ],
     "jugada": false,
@@ -770,19 +770,19 @@
     "ev_con_boost": null,
     "p_equilibrio_boost": null,
     "nota": "Sin boost (total < 5,00).",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles 2T"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "5 córners"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "9 puntos de tarjetas"
      ]
     ],
     "jugada": false,
@@ -839,19 +839,19 @@
     "ev_con_boost": null,
     "p_equilibrio_boost": null,
     "nota": "Sin boost (total < 5,00).",
-    "resultado": "pendiente",
+    "resultado": "falló",
     "patas_real": [
      [
-      null,
-      "sin resultado"
+      true,
+      "1 goles 2T"
      ],
      [
-      null,
-      "sin resultado"
+      false,
+      "5 córners"
      ],
      [
-      null,
-      "sin resultado"
+      true,
+      "3 puntos de tarjetas (local)"
      ]
     ],
     "jugada": false,
@@ -919,7 +919,7 @@
     "alternativa": "Cambiar «Millonarios Menos 1.5» por «Ambos marcan: No» @1,65 (precio real 5,20; Cali marca en 8 de 10).",
     "modo": "pedido 8-dic 19:23: BB Boost de los dos partidos de las 20:15 con onces (Millonarios–Cali OFICIAL; América–Bucaramanga OFICIAL 19:36)",
     "monto_sugerido_u": 0.5,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "cuotas_cupon": [
      1.57,
@@ -937,7 +937,25 @@
     "ev_con_boost": 0.142,
     "cumple": true,
     "sin_modelo": null,
-    "solidez_texto": "media-baja: ninguna pata cumple 7 de 10 en ambos"
+    "solidez_texto": "media-baja: ninguna pata cumple 7 de 10 en ambos",
+    "patas_real": [
+     [
+      false,
+      "1 puntos de tarjetas (local)"
+     ],
+     [
+      false,
+      "4 goles"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      false,
+      "2 goles (local)"
+     ]
+    ]
    },
    {
     "patas": [
@@ -987,7 +1005,7 @@
     "alternativa": "La principal.",
     "modo": "pedido 8-dic 19:23: BB Boost de los dos partidos de las 20:15 con onces (Millonarios–Cali OFICIAL; América–Bucaramanga OFICIAL 19:36)",
     "monto_sugerido_u": 0.5,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "cuotas_cupon": [
      1.57,
@@ -1004,7 +1022,25 @@
     "ev_sin_boost": -0.069,
     "ev_con_boost": 0.119,
     "cumple": true,
-    "solidez_texto": "media-baja"
+    "solidez_texto": "media-baja",
+    "patas_real": [
+     [
+      false,
+      "1 puntos de tarjetas (local)"
+     ],
+     [
+      false,
+      "4 goles"
+     ],
+     [
+      false,
+      "2-2"
+     ],
+     [
+      true,
+      "9 córners"
+     ]
+    ]
    }
   ]
  },
@@ -1062,7 +1098,7 @@
     "alternativa": "Cambiar goles Menos 2.5 por Rojas Menos 0.5 @1,55 (árbitro Pitalua 0,19 rojas por partido): 3 patas no suman 5,00 con las dos de hándicap (producto 4,88); con goles queda en 5,60.",
     "modo": "pedido 8-dic 19:23: BB Boost de los dos partidos de las 20:15 con onces (Millonarios–Cali OFICIAL; América–Bucaramanga OFICIAL 19:36)",
     "monto_sugerido_u": 0.5,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "cuotas_cupon": [
      1.75,
@@ -1079,7 +1115,21 @@
     "ev_con_boost": 0.148,
     "cumple": true,
     "sin_modelo": "hándicap de córners/tarjetas: el modelo del repo no los traduce; p = simulación cruda (sin ajuste al mercado), p_prudente = min(p, 0,95/precio)",
-    "solidez_texto": "media: 2 de 3 patas cumplen 7 de 10 en ambos (hándicaps)"
+    "solidez_texto": "media: 2 de 3 patas cumplen 7 de 10 en ambos (hándicaps)",
+    "patas_real": [
+     [
+      false,
+      "4-5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "4-2 córners"
+     ],
+     [
+      false,
+      "3 goles"
+     ]
+    ]
    },
    {
     "patas": [
@@ -1124,7 +1174,7 @@
     "alternativa": "La principal.",
     "modo": "pedido 8-dic 19:23: BB Boost de los dos partidos de las 20:15 con onces (Millonarios–Cali OFICIAL; América–Bucaramanga OFICIAL 19:36)",
     "monto_sugerido_u": 0.5,
-    "resultado": "pendiente",
+    "resultado": "falló",
     "jugada": false,
     "cuotas_cupon": [
      1.78,
@@ -1141,7 +1191,21 @@
     "ev_con_boost": 0.145,
     "cumple": true,
     "sin_modelo": "hándicap de córners/tarjetas: el modelo del repo no los traduce; p = simulación cruda (sin ajuste al mercado), p_prudente = min(p, 0,95/precio)",
-    "solidez_texto": "media-baja: ninguna pata cumple"
+    "solidez_texto": "media-baja: ninguna pata cumple",
+    "patas_real": [
+     [
+      true,
+      "5 puntos de tarjetas (visitante)"
+     ],
+     [
+      false,
+      "3 goles"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas (local)"
+     ]
+    ]
    }
   ]
  }

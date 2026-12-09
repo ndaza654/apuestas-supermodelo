@@ -86,7 +86,7 @@ def cargar():
                 if ld is None:
                     ld, ln = lado_linea(txts[i])
             legs.append(dict(txt=t, ok=ok, fam=fam or 'Otro', lado=ld, linea=ln, valor=valor(l[2]) if len(l) > 2 else None))
-        B.append(dict(n=x['n'], fecha=x['fecha'], tipo=x['tipo'], stake=float(x['stake']), gratis=bool(x.get('gratis')), cuota=float(x['cuota'] or 0),
+        B.append(dict(n=x['n'], fecha=x['fecha'], tipo=x['tipo'], stake=float(x.get('stake') or 0), gratis=bool(x.get('gratis')), cuota=float(x['cuota'] or 0),
                       res=x['resultado'], cobrado=float(x.get('cobrado') or 0), legs=legs,
                       partidos_n=max(1, len([t for t in re.split(r' · | \| ', x.get('partidos', '')) if t.strip()]))))
     for b in B:
