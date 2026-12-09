@@ -761,3 +761,6 @@ Onces oficiales (Sofascore confirmed 10:50 + Flashscore): Toluca con un solo pun
 
 ## 2026-12-09 12:05 · Mini BB (cuota27) de la Champions, 8 partidos, sin Arsenal–Real Madrid
 Pedido del usuario 11:45. Catálogo 11:46 (`bb/catalogo_ucl_1146.json`), precio real mc-leg 11:48, onces Sofascore 11:47 (`onces_ucl_1147.md`: confirmados solo Slovan–Shakhtar y Betis–Como). Precios reales 2,27–2,72; en todos la p del modelo (30–39 %) queda por debajo de 1/precio (37–44 %): sin ventaja demostrada. Registrados en `bb/bb_boost_resumen.json` (formato cuota27) antes de enviarse. Pendiente: releer onces oficiales ≈ 14:00 para los de las 15:00 y calificar en el balance.
+
+## 2026-12-09 14:15 · BB Boost Arsenal–Real Madrid con once oficial
+Once oficial (Sofascore confirmed 13:53): Vinícius y Rüdiger en la banca. 5 agentes + precio real mc-leg 14:00 (24 combos). Principal: tarjetas Más 3,5 + fueras totales Más 3,5 + saques de meta totales Más 13,5, precio 5,20, conjunto 3/9·5/10, p 17,7 % vs equilibrio 16,0 %. Alternativa 5,60 (SOT Arsenal Menos 5,5). Registrado en `bb/bb_boost_resumen.json` antes de enviarse.
