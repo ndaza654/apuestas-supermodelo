@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-09 | 12:05 | Mini BB Champions (8 partidos, sin Arsenal–Real Madrid) con alineaciones | Slovan–Shakhtar, Betis–Como, Stuttgart–Lille, PSV–Atlético, Liverpool–Porto, Lens–Bodø, LASK–Fenerbahçe, Dortmund–Inter | entregas/2026-12-09/1150_mini_bb_2026-12-09.md |
 | 2026-12-09 | 11:25 | Revisión del cupón del usuario (4 patas, 5,30) | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1125_revision_cupon_usuario_palmeiras_toluca.md |
 | 2026-12-09 | 11:05 | BB Boost FINAL con onces oficiales | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1105_bb_boost_final_palmeiras_toluca.md |
 | 2026-12-09 | 10:30 | BB Boost: principal precio real 5,70 (córners Toluca Más 4,5 + tarjetas Palmeiras Más 1,5 + remates Palmeiras Menos 16,5) y alternativa 5,40; respaldo débil, onces probables | Palmeiras SP – Deportivo Toluca FC | entregas/2026-12-09/1030_bb_boost_palmeiras_toluca.md |
