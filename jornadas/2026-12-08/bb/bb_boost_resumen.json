@@ -615,7 +615,7 @@
      0.65,
      0.6
     ],
-    "solidez": "criterio propio",
+    "solidez": 0.68,
     "pago_boost": null,
     "ev_sin_boost": null,
     "ev_con_boost": null,
@@ -636,7 +636,8 @@
       "sin resultado"
      ]
     ],
-    "jugada": false
+    "jugada": false,
+    "solidez_texto": "criterio propio"
    },
    {
     "patas": [
@@ -682,7 +683,7 @@
      0.65,
      0.8
     ],
-    "solidez": "criterio propio",
+    "solidez": 0.68,
     "pago_boost": null,
     "ev_sin_boost": null,
     "ev_con_boost": null,
@@ -703,7 +704,8 @@
       "sin resultado"
      ]
     ],
-    "jugada": false
+    "jugada": false,
+    "solidez_texto": "criterio propio"
    }
   ]
  },
@@ -762,7 +764,7 @@
      0.7,
      0.8
     ],
-    "solidez": "criterio propio",
+    "solidez": 0.78,
     "pago_boost": null,
     "ev_sin_boost": null,
     "ev_con_boost": null,
@@ -783,7 +785,8 @@
       "sin resultado"
      ]
     ],
-    "jugada": false
+    "jugada": false,
+    "solidez_texto": "criterio propio"
    },
    {
     "patas": [
@@ -830,7 +833,7 @@
      0.7,
      0.8
     ],
-    "solidez": "criterio propio",
+    "solidez": 0.78,
     "pago_boost": null,
     "ev_sin_boost": null,
     "ev_con_boost": null,
@@ -851,7 +854,8 @@
       "sin resultado"
      ]
     ],
-    "jugada": false
+    "jugada": false,
+    "solidez_texto": "criterio propio"
    }
   ]
  },
@@ -898,7 +902,7 @@
      0.6,
      0.55
     ],
-    "solidez": "media-baja: ninguna pata cumple 7 de 10 en ambos",
+    "solidez": 0.59,
     "tipo": "principal",
     "tag": "principal",
     "formato": "bb_boost",
@@ -932,7 +936,8 @@
     "ev_sin_boost": -0.051,
     "ev_con_boost": 0.142,
     "cumple": true,
-    "sin_modelo": null
+    "sin_modelo": null,
+    "solidez_texto": "media-baja: ninguna pata cumple 7 de 10 en ambos"
    },
    {
     "patas": [
@@ -968,7 +973,7 @@
      0.4,
      0.6
     ],
-    "solidez": "media-baja",
+    "solidez": 0.55,
     "tipo": "alternativa",
     "tag": "alternativa",
     "formato": "bb_boost",
@@ -998,7 +1003,8 @@
     "p_prudente": 0.179,
     "ev_sin_boost": -0.069,
     "ev_con_boost": 0.119,
-    "cumple": true
+    "cumple": true,
+    "solidez_texto": "media-baja"
    }
   ]
  },
@@ -1040,7 +1046,7 @@
      0.8,
      0.5
     ],
-    "solidez": "media: 2 de 3 patas cumplen 7 de 10 en ambos (hándicaps)",
+    "solidez": 0.67,
     "tipo": "principal",
     "tag": "principal",
     "formato": "bb_boost",
@@ -1072,7 +1078,8 @@
     "ev_sin_boost": -0.048,
     "ev_con_boost": 0.148,
     "cumple": true,
-    "sin_modelo": "hándicap de córners/tarjetas: el modelo del repo no los traduce; p = simulación cruda (sin ajuste al mercado), p_prudente = min(p, 0,95/precio)"
+    "sin_modelo": "hándicap de córners/tarjetas: el modelo del repo no los traduce; p = simulación cruda (sin ajuste al mercado), p_prudente = min(p, 0,95/precio)",
+    "solidez_texto": "media: 2 de 3 patas cumplen 7 de 10 en ambos (hándicaps)"
    },
    {
     "patas": [
@@ -1103,7 +1110,7 @@
      0.5,
      0.5
     ],
-    "solidez": "media-baja: ninguna pata cumple",
+    "solidez": 0.5,
     "tipo": "alternativa",
     "tag": "alternativa",
     "formato": "bb_boost",
@@ -1133,7 +1140,8 @@
     "ev_sin_boost": -0.049,
     "ev_con_boost": 0.145,
     "cumple": true,
-    "sin_modelo": "hándicap de córners/tarjetas: el modelo del repo no los traduce; p = simulación cruda (sin ajuste al mercado), p_prudente = min(p, 0,95/precio)"
+    "sin_modelo": "hándicap de córners/tarjetas: el modelo del repo no los traduce; p = simulación cruda (sin ajuste al mercado), p_prudente = min(p, 0,95/precio)",
+    "solidez_texto": "media-baja: ninguna pata cumple"
    }
   ]
  }

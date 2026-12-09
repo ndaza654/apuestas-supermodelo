@@ -25,7 +25,7 @@ const ensureEst=()=>{ST.est=Object.assign({},DEF.strat,ST.est||ST.strat)};ensure
 const sActiva=()=>location.hash.indexOf('#/estrategia')===0?ST.est:ST.strat;
 const save=()=>{try{localStorage.setItem('mando2',JSON.stringify(ST))}catch(e){}};
 /* ===== formato ===== */
-const f2=v=>v==null?'–':v.toFixed(2).replace('.',','),f1=v=>v==null?'–':(Math.round(v*10)/10).toString().replace('.',',');
+const f2=v=>typeof v!=='number'?'–':v.toFixed(2).replace('.',','),f1=v=>v==null?'–':(Math.round(v*10)/10).toString().replace('.',',');
 const pc=(v,d=0)=>v==null||isNaN(v)?'–':(v*100).toFixed(d).replace('.',',')+' %';
 const sg=v=>v==null||isNaN(v)?'–':(v>0?'+':'')+(v*100).toFixed(1).replace('.',',')+' %';
 const cop=v=>'$'+Math.round(v).toLocaleString('es-CO');
