@@ -13,18 +13,18 @@
   "mercado": "corners",
   "titulo": "Córners",
   "n_local": 4,
-  "n_visitante": 4,
+  "n_visitante": 5,
   "n_directos": 0,
   "esperado": {
-   "local": 5.75,
-   "visitante": 3.12,
-   "total": 8.88
+   "local": 6.15,
+   "visitante": 3.15,
+   "total": 9.3
   },
   "promedios": {
    "local_a_favor": 4.5,
    "local_en_contra": 3.5,
-   "visitante_a_favor": 2.75,
-   "visitante_en_contra": 7.0
+   "visitante_a_favor": 2.8,
+   "visitante_en_contra": 7.8
   },
   "series": {
    "local": [
@@ -46,6 +46,10 @@
     ]
    ],
    "visitante": [
+    [
+     3.0,
+     11.0
+    ],
     [
      0.0,
      7.0
@@ -80,10 +84,10 @@
    {
     "ambito": "local",
     "linea": 8.5,
-    "esperado": 5.75,
+    "esperado": 6.15,
     "mas": {
      "cuota": 2.07,
-     "colchon": -2.75,
+     "colchon": -2.35,
      "reg_local": {
       "x": 0,
       "n": 4,
@@ -91,9 +95,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 1,
-      "n": 4,
-      "txt": "1 de 4",
+      "x": 2,
+      "n": 5,
+      "txt": "2 de 5",
       "cumple": false
      },
      "directos": null,
@@ -103,10 +107,10 @@
    {
     "ambito": "total",
     "linea": 9.5,
-    "esperado": 8.88,
+    "esperado": 9.3,
     "mas": {
      "cuota": 1.6,
-     "colchon": -0.62,
+     "colchon": -0.2,
      "reg_local": {
       "x": 0,
       "n": 4,
@@ -114,9 +118,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 2,
-      "n": 4,
-      "txt": "2 de 4",
+      "x": 3,
+      "n": 5,
+      "txt": "3 de 5",
       "cumple": false
      },
      "directos": null,
@@ -124,7 +128,7 @@
     },
     "menos": {
      "cuota": 2.2,
-     "colchon": 0.62,
+     "colchon": 0.2,
      "reg_local": {
       "x": 4,
       "n": 4,
@@ -133,8 +137,8 @@
      },
      "reg_visitante": {
       "x": 2,
-      "n": 4,
-      "txt": "2 de 4",
+      "n": 5,
+      "txt": "2 de 5",
       "cumple": false
      },
      "directos": null,
@@ -144,10 +148,10 @@
    {
     "ambito": "total",
     "linea": 10.5,
-    "esperado": 8.88,
+    "esperado": 9.3,
     "mas": {
      "cuota": 2.0,
-     "colchon": -1.62,
+     "colchon": -1.2,
      "reg_local": {
       "x": 0,
       "n": 4,
@@ -155,9 +159,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 2,
-      "n": 4,
-      "txt": "2 de 4",
+      "x": 3,
+      "n": 5,
+      "txt": "3 de 5",
       "cumple": false
      },
      "directos": null,
@@ -165,7 +169,7 @@
     },
     "menos": {
      "cuota": 1.72,
-     "colchon": 1.62,
+     "colchon": 1.2,
      "reg_local": {
       "x": 4,
       "n": 4,
@@ -174,8 +178,8 @@
      },
      "reg_visitante": {
       "x": 2,
-      "n": 4,
-      "txt": "2 de 4",
+      "n": 5,
+      "txt": "2 de 5",
       "cumple": false
      },
      "directos": null,
@@ -185,10 +189,10 @@
    {
     "ambito": "total",
     "linea": 11.5,
-    "esperado": 8.88,
+    "esperado": 9.3,
     "mas": {
      "cuota": 2.57,
-     "colchon": -2.62,
+     "colchon": -2.2,
      "reg_local": {
       "x": 0,
       "n": 4,
@@ -196,9 +200,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 2,
-      "n": 4,
-      "txt": "2 de 4",
+      "x": 3,
+      "n": 5,
+      "txt": "3 de 5",
       "cumple": false
      },
      "directos": null,
@@ -206,7 +210,7 @@
     },
     "menos": {
      "cuota": 1.45,
-     "colchon": 2.62,
+     "colchon": 2.2,
      "reg_local": {
       "x": 4,
       "n": 4,
@@ -215,8 +219,8 @@
      },
      "reg_visitante": {
       "x": 2,
-      "n": 4,
-      "txt": "2 de 4",
+      "n": 5,
+      "txt": "2 de 5",
       "cumple": false
      },
      "directos": null,
@@ -226,10 +230,10 @@
    {
     "ambito": "visitante",
     "linea": 1.5,
-    "esperado": 3.12,
+    "esperado": 3.15,
     "mas": {
      "cuota": 1.52,
-     "colchon": 1.62,
+     "colchon": 1.65,
      "reg_local": {
       "x": 4,
       "n": 4,
@@ -237,9 +241,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
-      "n": 4,
-      "txt": "3 de 4",
+      "x": 4,
+      "n": 5,
+      "txt": "4 de 5",
       "cumple": false
      },
      "directos": null,
@@ -253,7 +257,7 @@
    "mercado": "faltas",
    "titulo": "Faltas",
    "n_local": 0,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "aviso": "sin estadísticas suficientes en los últimos partidos",
    "lineas": []
@@ -262,7 +266,7 @@
    "mercado": "fueras",
    "titulo": "Fueras de juego",
    "n_local": 0,
-   "n_visitante": 4,
+   "n_visitante": 5,
    "n_directos": 0,
    "aviso": "sin estadísticas suficientes en los últimos partidos",
    "lineas": []
@@ -271,7 +275,7 @@
    "mercado": "saques_banda",
    "titulo": "Saques de banda",
    "n_local": 0,
-   "n_visitante": 4,
+   "n_visitante": 5,
    "n_directos": 0,
    "aviso": "sin estadísticas suficientes en los últimos partidos",
    "lineas": []
@@ -289,7 +293,7 @@
    "mercado": "remates",
    "titulo": "Remates",
    "n_local": 0,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "aviso": "sin estadísticas suficientes en los últimos partidos",
    "lineas": []
@@ -298,7 +302,7 @@
    "mercado": "al_arco",
    "titulo": "Tiros al arco",
    "n_local": 0,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "aviso": "sin estadísticas suficientes en los últimos partidos",
    "lineas": []
@@ -1078,19 +1082,19 @@
   "mercado": "tarjetas",
   "titulo": "Tarjetas (solo amarillas)",
   "n_local": 7,
-  "n_visitante": 7,
+  "n_visitante": 8,
   "n_directos": 0,
   "nota": "Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas.",
   "esperado": {
-   "local": 2.21,
-   "visitante": 1.36,
-   "total": 3.57
+   "local": 2.35,
+   "visitante": 1.46,
+   "total": 3.8
   },
   "promedios": {
    "local_a_favor": 2.57,
    "local_en_contra": 1.29,
-   "visitante_a_favor": 1.43,
-   "visitante_en_contra": 1.86
+   "visitante_a_favor": 1.62,
+   "visitante_en_contra": 2.12
   },
   "series": {
    "local": [
@@ -1131,6 +1135,10 @@
     [
      3.0,
      3.0
+    ],
+    [
+     3.0,
+     4.0
     ],
     [
      1.0,
@@ -1301,13 +1309,38 @@
    }
   },
   "visitante": {
+   "pos": {
+    "fav": 48.8,
+    "con": 51.2,
+    "n": 5
+   },
+   "fk": {
+    "fav": 8.6,
+    "con": 3.4,
+    "n": 5
+   },
    "y": {
-    "fav": 1.43,
-    "con": 1.86,
-    "n": 7
+    "fav": 1.62,
+    "con": 2.12,
+    "n": 8
+   },
+   "c": {
+    "fav": 2.8,
+    "con": 7.8,
+    "n": 5
+   },
+   "off": {
+    "fav": 1.6,
+    "con": 1.0,
+    "n": 5
+   },
+   "ti": {
+    "fav": 15.8,
+    "con": 15.2,
+    "n": 5
    }
   },
-  "hay": false
+  "hay": true
  },
  "contexto": {
   "arbitro": "Ghaltakhchyan A.",
@@ -1332,12 +1365,8 @@
   "bajas": [],
   "dudas": [
    "Sofascore: Sofascore aún no publica once ni ausentes",
-   "Sofascore: local: sin estadísticas 2026-12-06 vs Le Havre U19",
-   "Sofascore: local: sin estadísticas 2026-10-31 vs Valenciennes U19",
-   "Sofascore: local: sin estadísticas 2026-10-17 vs Amiens U19",
-   "Sofascore: visitante: sin estadísticas 2026-10-20 vs Napoli U19",
-   "Sofascore: visitante: sin estadísticas 2026-06-17 vs Tromsø IL U19",
-   "Sofascore: visitante: sin estadísticas 2026-04-15 vs Tromsø IL U19"
+   "Sofascore: 2 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)",
+   "Contraste con Flashscore (11 partidos comunes): 18/24 cifras iguales, 2 con diferencia > 1 → 2026-09-10 FC Bayern München U19 sh[1] Sofascore 37 · Flashscore 33; 2026-09-10 FC Bayern München U19 sot[1] Sofascore 19 · Flashscore 22"
   ],
   "fuentes": [
    "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",

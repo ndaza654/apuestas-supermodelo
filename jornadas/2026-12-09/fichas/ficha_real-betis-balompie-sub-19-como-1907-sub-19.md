@@ -154,4 +154,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: visitante: sin estadísticas 2026-10-28 vs Pescara U20']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: visitante: sin estadísticas 2026-10-28 vs Pescara U20', 'Contraste con Flashscore (5 partidos comunes): 8/10 cifras iguales, 0 con diferencia > 1']

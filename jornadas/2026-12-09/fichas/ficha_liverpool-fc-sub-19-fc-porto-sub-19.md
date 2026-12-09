@@ -140,4 +140,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 54/70 cifras iguales, 10 con diferencia > 1 → 2026-10-20 Villarreal U19 sot[1] Sofascore 1 · Flashscore 3; 2026-10-20 Villarreal U19 f[0] Sofascore 7 · Flashscore 14; 2026-10-20 Villarreal U19 f[1] Sofascore 7 · Flashscore 14; 2026-10-20 Villarreal U19 ti[0] Sofascore 10 · Flashscore 21']

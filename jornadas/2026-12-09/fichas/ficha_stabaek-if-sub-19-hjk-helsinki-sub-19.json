@@ -13,18 +13,18 @@
   "mercado": "corners",
   "titulo": "Córners",
   "n_local": 6,
-  "n_visitante": 3,
+  "n_visitante": 4,
   "n_directos": 0,
   "esperado": {
-   "local": 4.0,
+   "local": 4.33,
    "visitante": 2.75,
-   "total": 6.75
+   "total": 7.08
   },
   "promedios": {
    "local_a_favor": 3.67,
    "local_en_contra": 3.5,
    "visitante_a_favor": 2.0,
-   "visitante_en_contra": 4.33
+   "visitante_en_contra": 5.0
   },
   "series": {
    "local": [
@@ -65,6 +65,10 @@
     [
      3.0,
      3.0
+    ],
+    [
+     2.0,
+     7.0
     ]
    ],
    "directos": []
@@ -84,10 +88,10 @@
    {
     "ambito": "total",
     "linea": 8.5,
-    "esperado": 6.75,
+    "esperado": 7.08,
     "mas": {
      "cuota": 1.67,
-     "colchon": -1.75,
+     "colchon": -1.42,
      "reg_local": {
       "x": 2,
       "n": 6,
@@ -95,9 +99,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 0,
-      "n": 3,
-      "txt": "0 de 3",
+      "x": 1,
+      "n": 4,
+      "txt": "1 de 4",
       "cumple": false
      },
      "directos": null,
@@ -105,7 +109,7 @@
     },
     "menos": {
      "cuota": 2.07,
-     "colchon": 1.75,
+     "colchon": 1.42,
      "reg_local": {
       "x": 4,
       "n": 6,
@@ -114,8 +118,8 @@
      },
      "reg_visitante": {
       "x": 3,
-      "n": 3,
-      "txt": "3 de 3",
+      "n": 4,
+      "txt": "3 de 4",
       "cumple": false
      },
      "directos": null,
@@ -125,10 +129,10 @@
    {
     "ambito": "total",
     "linea": 9.5,
-    "esperado": 6.75,
+    "esperado": 7.08,
     "mas": {
      "cuota": 2.12,
-     "colchon": -2.75,
+     "colchon": -2.42,
      "reg_local": {
       "x": 1,
       "n": 6,
@@ -137,8 +141,8 @@
      },
      "reg_visitante": {
       "x": 0,
-      "n": 3,
-      "txt": "0 de 3",
+      "n": 4,
+      "txt": "0 de 4",
       "cumple": false
      },
      "directos": null,
@@ -146,7 +150,7 @@
     },
     "menos": {
      "cuota": 1.65,
-     "colchon": 2.75,
+     "colchon": 2.42,
      "reg_local": {
       "x": 5,
       "n": 6,
@@ -154,9 +158,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
-      "n": 3,
-      "txt": "3 de 3",
+      "x": 4,
+      "n": 4,
+      "txt": "4 de 4",
       "cumple": false
      },
      "directos": null,
@@ -166,10 +170,10 @@
    {
     "ambito": "total",
     "linea": 10.5,
-    "esperado": 6.75,
+    "esperado": 7.08,
     "mas": {
      "cuota": 2.82,
-     "colchon": -3.75,
+     "colchon": -3.42,
      "reg_local": {
       "x": 1,
       "n": 6,
@@ -178,8 +182,8 @@
      },
      "reg_visitante": {
       "x": 0,
-      "n": 3,
-      "txt": "0 de 3",
+      "n": 4,
+      "txt": "0 de 4",
       "cumple": false
      },
      "directos": null,
@@ -187,7 +191,7 @@
     },
     "menos": {
      "cuota": 1.38,
-     "colchon": 3.75,
+     "colchon": 3.42,
      "reg_local": {
       "x": 5,
       "n": 6,
@@ -195,9 +199,9 @@
       "cumple": false
      },
      "reg_visitante": {
-      "x": 3,
-      "n": 3,
-      "txt": "3 de 3",
+      "x": 4,
+      "n": 4,
+      "txt": "4 de 4",
       "cumple": false
      },
      "directos": null,
@@ -211,18 +215,18 @@
    "mercado": "faltas",
    "titulo": "Faltas",
    "n_local": 4,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "esperado": {
-    "local": 9.29,
-    "visitante": 11.21,
-    "total": 20.5
+    "local": 9.0,
+    "visitante": 11.0,
+    "total": 20.0
    },
    "promedios": {
     "local_a_favor": 9.25,
     "local_en_contra": 12.75,
-    "visitante_a_favor": 9.67,
-    "visitante_en_contra": 9.33
+    "visitante_a_favor": 9.25,
+    "visitante_en_contra": 8.75
    },
    "series": {
     "local": [
@@ -255,6 +259,10 @@
      [
       11.0,
       13.0
+     ],
+     [
+      8.0,
+      7.0
      ]
     ],
     "directos": []
@@ -265,18 +273,18 @@
    "mercado": "fueras",
    "titulo": "Fueras de juego",
    "n_local": 6,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "esperado": {
-    "local": 1.58,
-    "visitante": 1.5,
-    "total": 3.08
+    "local": 1.75,
+    "visitante": 1.58,
+    "total": 3.33
    },
    "promedios": {
     "local_a_favor": 1.5,
     "local_en_contra": 1.67,
-    "visitante_a_favor": 1.33,
-    "visitante_en_contra": 1.67
+    "visitante_a_favor": 1.5,
+    "visitante_en_contra": 2.0
    },
    "series": {
     "local": [
@@ -317,6 +325,10 @@
      [
       0.0,
       1.0
+     ],
+     [
+      2.0,
+      3.0
      ]
     ],
     "directos": []
@@ -327,18 +339,18 @@
    "mercado": "saques_banda",
    "titulo": "Saques de banda",
    "n_local": 6,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "esperado": {
-    "local": 15.0,
-    "visitante": 11.25,
-    "total": 26.25
+    "local": 14.42,
+    "visitante": 12.25,
+    "total": 26.67
    },
    "promedios": {
     "local_a_favor": 12.33,
     "local_en_contra": 10.5,
-    "visitante_a_favor": 12.0,
-    "visitante_en_contra": 17.67
+    "visitante_a_favor": 14.0,
+    "visitante_en_contra": 16.5
    },
    "series": {
     "local": [
@@ -379,6 +391,10 @@
      [
       13.0,
       14.0
+     ],
+     [
+      20.0,
+      13.0
      ]
     ],
     "directos": []
@@ -451,18 +467,18 @@
    "mercado": "remates",
    "titulo": "Remates",
    "n_local": 3,
-   "n_visitante": 2,
+   "n_visitante": 3,
    "n_directos": 0,
    "esperado": {
-    "local": 21.0,
-    "visitante": 9.25,
-    "total": 30.25
+    "local": 18.5,
+    "visitante": 10.0,
+    "total": 28.5
    },
    "promedios": {
     "local_a_favor": 16.0,
     "local_en_contra": 11.0,
-    "visitante_a_favor": 7.5,
-    "visitante_en_contra": 26.0
+    "visitante_a_favor": 9.0,
+    "visitante_en_contra": 21.0
    },
    "series": {
     "local": [
@@ -487,6 +503,10 @@
      [
       7.0,
       21.0
+     ],
+     [
+      12.0,
+      11.0
      ]
     ],
     "directos": []
@@ -497,17 +517,17 @@
    "mercado": "al_arco",
    "titulo": "Tiros al arco",
    "n_local": 4,
-   "n_visitante": 3,
+   "n_visitante": 4,
    "n_directos": 0,
    "esperado": {
     "local": 6.88,
-    "visitante": 3.25,
-    "total": 10.12
+    "visitante": 3.5,
+    "total": 10.38
    },
    "promedios": {
     "local_a_favor": 5.75,
     "local_en_contra": 3.5,
-    "visitante_a_favor": 3.0,
+    "visitante_a_favor": 3.5,
     "visitante_en_contra": 8.0
    },
    "series": {
@@ -541,6 +561,10 @@
      [
       2.0,
       7.0
+     ],
+     [
+      5.0,
+      8.0
      ]
     ],
     "directos": []
@@ -1507,19 +1531,19 @@
   "mercado": "tarjetas",
   "titulo": "Tarjetas (solo amarillas)",
   "n_local": 8,
-  "n_visitante": 9,
+  "n_visitante": 10,
   "n_directos": 1,
   "nota": "Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas.",
   "esperado": {
-   "local": 2.47,
-   "visitante": 2.18,
-   "total": 4.65
+   "local": 2.55,
+   "visitante": 2.17,
+   "total": 4.72
   },
   "promedios": {
    "local_a_favor": 2.5,
    "local_en_contra": 2.25,
-   "visitante_a_favor": 2.11,
-   "visitante_en_contra": 2.44
+   "visitante_a_favor": 2.1,
+   "visitante_en_contra": 2.6
   },
   "series": {
    "local": [
@@ -1584,6 +1608,10 @@
     [
      2.0,
      2.0
+    ],
+    [
+     2.0,
+     4.0
     ],
     [
      3.0,
@@ -1875,9 +1903,9 @@
   },
   "visitante": {
    "y": {
-    "fav": 2.11,
-    "con": 2.44,
-    "n": 9
+    "fav": 2.1,
+    "con": 2.6,
+    "n": 10
    }
   },
   "hay": true
@@ -1905,9 +1933,8 @@
   "bajas": [],
   "dudas": [
    "Sofascore: Sofascore aún no publica once ni ausentes",
-   "Sofascore: local: sin estadísticas 2026-06-18 vs Fredrikstad FK U19",
-   "Sofascore: local: sin estadísticas 2026-03-22 vs Odds BK U19",
-   "Sofascore: visitante: sin estadísticas 2025-12-10 vs KRC Genk U19"
+   "Sofascore: 1 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)",
+   "Contraste con Flashscore (16 partidos comunes): 35/56 cifras iguales, 13 con diferencia > 1 → 2026-10-28 Cardiff Metropolitan University FC U19 sot[0] Sofascore 7 · Flashscore 14; 2026-10-28 Cardiff Metropolitan University FC U19 f[0] Sofascore 8 · Flashscore 14; 2026-10-28 Cardiff Metropolitan University FC U19 f[1] Sofascore 13 · Flashscore 19; 2026-10-28 Cardiff Metropolitan University FC U19 ti[0] Sofascore 8 · Flashscore 17"
   ],
   "fuentes": [
    "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",

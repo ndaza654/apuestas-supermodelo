@@ -71,7 +71,7 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 0.9, visitante 1.65
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
-Muestra: local 9, visitante 10, directos 1. Esperado: local 2.46, visitante 2.19, **total 4.65** (local 2.11 a favor / 1.89 en contra; visitante 2.5 / 2.8).
+Muestra: local 10, visitante 10, directos 1. Esperado: local 2.45, visitante 2.15, **total 4.6** (local 2.1 a favor / 1.8 en contra; visitante 2.5 / 2.8).
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -120,7 +120,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 | Tiros libres a favor (= faltas recibidas) | — | — | 8.2 | 6.9 | —/10 |
 | Pases largos | — | — | 47.3 | 42.7 | —/10 |
 | Faltas cometidas | — | — | 13.4 | 13.4 | —/10 |
-| Tarjetas (pts) | 2.1 | 1.9 | 2.5 | 2.8 | 9/10 |
+| Tarjetas (pts) | 2.1 | 1.8 | 2.5 | 2.8 | 10/10 |
 | Córners | — | — | 4.7 | 5.1 | —/10 |
 | Remates | — | — | 14.6 | 11.2 | —/10 |
 | Tiros al arco | — | — | 5.3 | 3.7 | —/10 |
@@ -137,4 +137,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-12-04 vs Mes Shahr Babak']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: 1 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)', "Contraste con Flashscore (20 partidos comunes): 171/210 cifras iguales, 20 con diferencia > 1 → 2026-10-19 Esteghlal FC y[1] Sofascore 2 · Flashscore 7; 2026-12-05 A'ali sh[0] Sofascore 17 · Flashscore 12; 2026-11-29 Al Najma sh[0] Sofascore 20 · Flashscore 14; 2026-11-29 Al Najma sh[1] Sofascore 15 · Flashscore 10"]

@@ -13,35 +13,35 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 ## Córners
 
 ### Córners
-Muestra: local 6, visitante 3, directos 0. Esperado: local 4.0, visitante 2.75, **total 6.75** (local 3.67 a favor / 3.5 en contra; visitante 2.0 / 4.33).
+Muestra: local 6, visitante 4, directos 0. Esperado: local 4.33, visitante 2.75, **total 7.08** (local 3.67 a favor / 3.5 en contra; visitante 2.0 / 5.0).
 
 **total**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 8.5 | @1.67 · col -1.8 · L 2 de 6 · V 0 de 3 | @2.07 · col +1.8 · L 4 de 6 · V 3 de 3 |
-| 9.5 | @2.12 · col -2.8 · L 1 de 6 · V 0 de 3 | @1.65 · col +2.8 · L 5 de 6 · V 3 de 3 |
-| 10.5 | @2.82 · col -3.8 · L 1 de 6 · V 0 de 3 | @1.38 · col +3.8 · L 5 de 6 · V 3 de 3 |
+| 8.5 | @1.67 · col -1.4 · L 2 de 6 · V 1 de 4 | @2.07 · col +1.4 · L 4 de 6 · V 3 de 4 |
+| 9.5 | @2.12 · col -2.4 · L 1 de 6 · V 0 de 4 | @1.65 · col +2.4 · L 5 de 6 · V 4 de 4 |
+| 10.5 | @2.82 · col -3.4 · L 1 de 6 · V 0 de 4 | @1.38 · col +3.4 · L 5 de 6 · V 4 de 4 |
 
 ## Estadísticas del partido
 
 ### Faltas
-Muestra: local 4, visitante 3, directos 0. Esperado: local 9.29, visitante 11.21, **total 20.5** (local 9.25 a favor / 12.75 en contra; visitante 9.67 / 9.33).
+Muestra: local 4, visitante 4, directos 0. Esperado: local 9.0, visitante 11.0, **total 20.0** (local 9.25 a favor / 12.75 en contra; visitante 9.25 / 8.75).
 
 ### Fueras de juego
-Muestra: local 6, visitante 3, directos 0. Esperado: local 1.58, visitante 1.5, **total 3.08** (local 1.5 a favor / 1.67 en contra; visitante 1.33 / 1.67).
+Muestra: local 6, visitante 4, directos 0. Esperado: local 1.75, visitante 1.58, **total 3.33** (local 1.5 a favor / 1.67 en contra; visitante 1.5 / 2.0).
 
 ### Saques de banda
-Muestra: local 6, visitante 3, directos 0. Esperado: local 15.0, visitante 11.25, **total 26.25** (local 12.33 a favor / 10.5 en contra; visitante 12.0 / 17.67).
+Muestra: local 6, visitante 4, directos 0. Esperado: local 14.42, visitante 12.25, **total 26.67** (local 12.33 a favor / 10.5 en contra; visitante 14.0 / 16.5).
 
 ### Saques de meta
 Muestra: local 6, visitante 3, directos 0. Esperado: local 4.58, visitante 6.58, **total 11.17** (local 3.17 a favor / 5.5 en contra; visitante 7.67 / 6.0).
 
 ### Remates
-Muestra: local 3, visitante 2, directos 0. Esperado: local 21.0, visitante 9.25, **total 30.25** (local 16.0 a favor / 11.0 en contra; visitante 7.5 / 26.0).
+Muestra: local 3, visitante 3, directos 0. Esperado: local 18.5, visitante 10.0, **total 28.5** (local 16.0 a favor / 11.0 en contra; visitante 9.0 / 21.0).
 
 ### Tiros al arco
-Muestra: local 4, visitante 3, directos 0. Esperado: local 6.88, visitante 3.25, **total 10.12** (local 5.75 a favor / 3.5 en contra; visitante 3.0 / 8.0).
+Muestra: local 4, visitante 4, directos 0. Esperado: local 6.88, visitante 3.5, **total 10.38** (local 5.75 a favor / 3.5 en contra; visitante 3.5 / 8.0).
 
 ## Goles y tarjetas (también entran en el resumen y en el análisis; detalle para los agentes goles-resultado y tarjetas)
 
@@ -81,7 +81,7 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 2.25, visitante 2.0
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
-Muestra: local 8, visitante 9, directos 1. Esperado: local 2.47, visitante 2.18, **total 4.65** (local 2.5 a favor / 2.25 en contra; visitante 2.11 / 2.44).
+Muestra: local 8, visitante 10, directos 1. Esperado: local 2.55, visitante 2.17, **total 4.72** (local 2.5 a favor / 2.25 en contra; visitante 2.1 / 2.6).
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -118,7 +118,7 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 |---|---|---|---|---|---|
 | Posesión % | 54.8 | 45.2 | — | — | 6/— |
 | Tiros libres a favor (= faltas recibidas) | 2.7 | 1.5 | — | — | 6/— |
-| Tarjetas (pts) | 2.5 | 2.2 | 2.1 | 2.4 | 8/9 |
+| Tarjetas (pts) | 2.5 | 2.2 | 2.1 | 2.6 | 8/10 |
 | Córners | 3.7 | 3.5 | — | — | 6/— |
 | Fueras de juego | 1.5 | 1.7 | — | — | 6/— |
 | Saques de banda | 12.3 | 10.5 | — | — | 6/— |
@@ -131,4 +131,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-06-18 vs Fredrikstad FK U19', 'Sofascore: local: sin estadísticas 2026-03-22 vs Odds BK U19', 'Sofascore: visitante: sin estadísticas 2025-12-10 vs KRC Genk U19']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: 1 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)', 'Contraste con Flashscore (16 partidos comunes): 35/56 cifras iguales, 13 con diferencia > 1 → 2026-10-28 Cardiff Metropolitan University FC U19 sot[0] Sofascore 7 · Flashscore 14; 2026-10-28 Cardiff Metropolitan University FC U19 f[0] Sofascore 8 · Flashscore 14; 2026-10-28 Cardiff Metropolitan University FC U19 f[1] Sofascore 13 · Flashscore 19; 2026-10-28 Cardiff Metropolitan University FC U19 ti[0] Sofascore 8 · Flashscore 17']

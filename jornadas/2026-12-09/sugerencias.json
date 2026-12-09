@@ -330,7 +330,7 @@
    "nombre": "Córners Más 7.5",
    "partidos": "Southampton FC - Burnley",
    "cuota": 1.2,
-   "p": 0.798,
+   "p": 0.7976,
    "p_modelo": 0.7998,
    "patas": [
     {
@@ -445,7 +445,7 @@
    "nombre": "Goles visitante Más 0.5",
    "partidos": "VfB Stuttgart Sub-19 - Lille OSC Sub-19",
    "cuota": 1.2,
-   "p": 0.7941,
+   "p": 0.7942,
    "p_modelo": 0.8005,
    "patas": [
     {
@@ -925,29 +925,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates local Menos 20.5",
-   "partidos": "Southampton FC - Burnley",
-   "cuota": 1.22,
-   "p": 0.7814,
-   "p_modelo": 0.7858,
-   "patas": [
-    {
-     "partido": "Southampton FC - Burnley",
-     "texto": "Remates local Menos 20.5",
-     "cuota": 1.22,
-     "clave": [
-      "Southampton FC - Burnley",
-      "remates",
-      "local",
-      "20.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tarjetas local Menos 3.5",
    "partidos": "SK Slovan Bratislava - FC Shakhtar Donetsk",
    "cuota": 1.22,
@@ -994,22 +971,45 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners visitante Más 2.5",
+   "nombre": "Córners Menos 12.5",
+   "partidos": "Arsenal FC - Real Madrid",
+   "cuota": 1.21,
+   "p": 0.7795,
+   "p_modelo": 0.7974,
+   "patas": [
+    {
+     "partido": "Arsenal FC - Real Madrid",
+     "texto": "Córners Menos 12.5",
+     "cuota": 1.21,
+     "clave": [
+      "Arsenal FC - Real Madrid",
+      "corners",
+      "total",
+      "12.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates local Menos 20.5",
    "partidos": "Southampton FC - Burnley",
-   "cuota": 1.3,
-   "p": 0.7792,
-   "p_modelo": 0.781,
+   "cuota": 1.22,
+   "p": 0.7793,
+   "p_modelo": 0.7858,
    "patas": [
     {
      "partido": "Southampton FC - Burnley",
-     "texto": "Córners visitante Más 2.5",
-     "cuota": 1.3,
+     "texto": "Remates local Menos 20.5",
+     "cuota": 1.22,
      "clave": [
       "Southampton FC - Burnley",
-      "corners",
-      "visitante",
-      "2.5",
-      "Más"
+      "remates",
+      "local",
+      "20.5",
+      "Menos"
      ]
     }
    ]
@@ -1032,29 +1032,6 @@
       "goles",
       "visitante",
       "1.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners Menos 12.5",
-   "partidos": "Arsenal FC - Real Madrid",
-   "cuota": 1.21,
-   "p": 0.779,
-   "p_modelo": 0.7974,
-   "patas": [
-    {
-     "partido": "Arsenal FC - Real Madrid",
-     "texto": "Córners Menos 12.5",
-     "cuota": 1.21,
-     "clave": [
-      "Arsenal FC - Real Madrid",
-      "corners",
-      "total",
-      "12.5",
       "Menos"
      ]
     }
@@ -1086,21 +1063,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Goles visitante Más 0.5",
-   "partidos": "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
-   "cuota": 1.22,
-   "p": 0.778,
-   "p_modelo": 0.7843,
+   "nombre": "Córners visitante Más 2.5",
+   "partidos": "Southampton FC - Burnley",
+   "cuota": 1.3,
+   "p": 0.7789,
+   "p_modelo": 0.781,
    "patas": [
     {
-     "partido": "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
-     "texto": "Goles visitante Más 0.5",
-     "cuota": 1.22,
+     "partido": "Southampton FC - Burnley",
+     "texto": "Córners visitante Más 2.5",
+     "cuota": 1.3,
      "clave": [
-      "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
-      "goles",
+      "Southampton FC - Burnley",
+      "corners",
       "visitante",
-      "0.5",
+      "2.5",
       "Más"
      ]
     }
@@ -1112,7 +1089,7 @@
    "nombre": "Córners Menos 11.5",
    "partidos": "Real Betis Balompié - Como 1907",
    "cuota": 1.21,
-   "p": 0.778,
+   "p": 0.7786,
    "p_modelo": 0.7964,
    "patas": [
     {
@@ -1125,6 +1102,29 @@
       "total",
       "11.5",
       "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Goles visitante Más 0.5",
+   "partidos": "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
+   "cuota": 1.22,
+   "p": 0.7781,
+   "p_modelo": 0.7843,
+   "patas": [
+    {
+     "partido": "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
+     "texto": "Goles visitante Más 0.5",
+     "cuota": 1.22,
+     "clave": [
+      "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
+      "goles",
+      "visitante",
+      "0.5",
+      "Más"
      ]
     }
    ]
@@ -1181,7 +1181,7 @@
    "nombre": "Goles Más 1.5",
    "partidos": "Al Khalidiyah - Kuwait SC",
    "cuota": 1.21,
-   "p": 0.7765,
+   "p": 0.7766,
    "p_modelo": 0.7828,
    "patas": [
     {
@@ -1615,6 +1615,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Córners Menos 12.5",
+   "partidos": "PSV Eindhoven - Atlético Madrid",
+   "cuota": 1.21,
+   "p": 0.7682,
+   "p_modelo": 0.7858,
+   "patas": [
+    {
+     "partido": "PSV Eindhoven - Atlético Madrid",
+     "texto": "Córners Menos 12.5",
+     "cuota": 1.21,
+     "clave": [
+      "PSV Eindhoven - Atlético Madrid",
+      "corners",
+      "total",
+      "12.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Resultado: gana alguno (sin empate)",
    "partidos": "FC Kairat Sub-19 - FC Hradec Kralove Sub-19",
    "cuota": 1.26,
@@ -1641,7 +1664,7 @@
    "nombre": "Goles Más 1.5",
    "partidos": "Al Rayyan - Al Taawoun",
    "cuota": 1.21,
-   "p": 0.7676,
+   "p": 0.7677,
    "p_modelo": 0.7738,
    "patas": [
     {
@@ -1654,29 +1677,6 @@
       "total",
       "1.5",
       "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners Menos 12.5",
-   "partidos": "PSV Eindhoven - Atlético Madrid",
-   "cuota": 1.21,
-   "p": 0.7676,
-   "p_modelo": 0.7858,
-   "patas": [
-    {
-     "partido": "PSV Eindhoven - Atlético Madrid",
-     "texto": "Córners Menos 12.5",
-     "cuota": 1.21,
-     "clave": [
-      "PSV Eindhoven - Atlético Madrid",
-      "corners",
-      "total",
-      "12.5",
-      "Menos"
      ]
     }
    ]
@@ -2236,10 +2236,33 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Córners local Menos 6.5",
+   "partidos": "Borussia Dortmund - Inter de Milán",
+   "cuota": 1.24,
+   "p": 0.7524,
+   "p_modelo": 0.7696,
+   "patas": [
+    {
+     "partido": "Borussia Dortmund - Inter de Milán",
+     "texto": "Córners local Menos 6.5",
+     "cuota": 1.24,
+     "clave": [
+      "Borussia Dortmund - Inter de Milán",
+      "corners",
+      "local",
+      "6.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Goles visitante Más 0.5",
    "partidos": "Lincoln City - Stoke City",
    "cuota": 1.29,
-   "p": 0.7522,
+   "p": 0.7523,
    "p_modelo": 0.7583,
    "patas": [
     {
@@ -2274,52 +2297,6 @@
       "goles",
       "total",
       "3.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners local Menos 6.5",
-   "partidos": "Borussia Dortmund - Inter de Milán",
-   "cuota": 1.24,
-   "p": 0.7518,
-   "p_modelo": 0.7696,
-   "patas": [
-    {
-     "partido": "Borussia Dortmund - Inter de Milán",
-     "texto": "Córners local Menos 6.5",
-     "cuota": 1.24,
-     "clave": [
-      "Borussia Dortmund - Inter de Milán",
-      "corners",
-      "local",
-      "6.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates Menos 32.5",
-   "partidos": "RC Lens - FK Bodo/Glimt",
-   "cuota": 1.27,
-   "p": 0.7511,
-   "p_modelo": 0.7553,
-   "patas": [
-    {
-     "partido": "RC Lens - FK Bodo/Glimt",
-     "texto": "Remates Menos 32.5",
-     "cuota": 1.27,
-     "clave": [
-      "RC Lens - FK Bodo/Glimt",
-      "remates",
-      "total",
-      "32.5",
       "Menos"
      ]
     }
@@ -2374,29 +2351,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners Más 7.5",
-   "partidos": "Palmeiras SP - Deportivo Toluca FC",
-   "cuota": 1.28,
-   "p": 0.7495,
-   "p_modelo": 0.7512,
-   "patas": [
-    {
-     "partido": "Palmeiras SP - Deportivo Toluca FC",
-     "texto": "Córners Más 7.5",
-     "cuota": 1.28,
-     "clave": [
-      "Palmeiras SP - Deportivo Toluca FC",
-      "corners",
-      "total",
-      "7.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Goles visitante Menos 2.5",
    "partidos": "SK Slovan Bratislava Sub-19 - FC Shakhtar Donetsk Sub-19",
    "cuota": 1.3,
@@ -2443,6 +2397,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Córners Más 7.5",
+   "partidos": "Palmeiras SP - Deportivo Toluca FC",
+   "cuota": 1.28,
+   "p": 0.7492,
+   "p_modelo": 0.7512,
+   "patas": [
+    {
+     "partido": "Palmeiras SP - Deportivo Toluca FC",
+     "texto": "Córners Más 7.5",
+     "cuota": 1.28,
+     "clave": [
+      "Palmeiras SP - Deportivo Toluca FC",
+      "corners",
+      "total",
+      "7.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tarjetas Menos 6.5",
    "partidos": "Real Betis Balompié - Como 1907",
    "cuota": 1.25,
@@ -2458,6 +2435,29 @@
       "tarjetas",
       "total",
       "6.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates Menos 32.5",
+   "partidos": "RC Lens - FK Bodo/Glimt",
+   "cuota": 1.27,
+   "p": 0.749,
+   "p_modelo": 0.7553,
+   "patas": [
+    {
+     "partido": "RC Lens - FK Bodo/Glimt",
+     "texto": "Remates Menos 32.5",
+     "cuota": 1.27,
+     "clave": [
+      "RC Lens - FK Bodo/Glimt",
+      "remates",
+      "total",
+      "32.5",
       "Menos"
      ]
     }
@@ -2561,7 +2561,7 @@
    "nombre": "Córners Más 7.5",
    "partidos": "Lincoln City - Stoke City",
    "cuota": 1.27,
-   "p": 0.7475,
+   "p": 0.7472,
    "p_modelo": 0.7492,
    "patas": [
     {
@@ -2604,33 +2604,10 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates local Menos 15.5",
-   "partidos": "Lincoln City - Stoke City",
-   "cuota": 1.25,
-   "p": 0.746,
-   "p_modelo": 0.7502,
-   "patas": [
-    {
-     "partido": "Lincoln City - Stoke City",
-     "texto": "Remates local Menos 15.5",
-     "cuota": 1.25,
-     "clave": [
-      "Lincoln City - Stoke City",
-      "remates",
-      "local",
-      "15.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Goles visitante Más 0.5",
    "partidos": "Arsenal FC - Real Madrid",
    "cuota": 1.27,
-   "p": 0.7459,
+   "p": 0.746,
    "p_modelo": 0.7519,
    "patas": [
     {
@@ -2653,7 +2630,7 @@
    "nombre": "Córners Más 7.5",
    "partidos": "SK Slovan Bratislava - FC Shakhtar Donetsk",
    "cuota": 1.28,
-   "p": 0.7455,
+   "p": 0.7452,
    "p_modelo": 0.7472,
    "patas": [
     {
@@ -2673,21 +2650,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates Menos 32.5",
-   "partidos": "Real Betis Balompié - Como 1907",
+   "nombre": "Remates local Menos 15.5",
+   "partidos": "Lincoln City - Stoke City",
    "cuota": 1.25,
-   "p": 0.7438,
-   "p_modelo": 0.748,
+   "p": 0.744,
+   "p_modelo": 0.7502,
    "patas": [
     {
-     "partido": "Real Betis Balompié - Como 1907",
-     "texto": "Remates Menos 32.5",
+     "partido": "Lincoln City - Stoke City",
+     "texto": "Remates local Menos 15.5",
      "cuota": 1.25,
      "clave": [
-      "Real Betis Balompié - Como 1907",
+      "Lincoln City - Stoke City",
       "remates",
-      "total",
-      "32.5",
+      "local",
+      "15.5",
       "Menos"
      ]
     }
@@ -2696,22 +2673,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners Más 7.5",
-   "partidos": "Independiente Santa Fe - Independiente Medellín",
-   "cuota": 1.28,
-   "p": 0.7437,
-   "p_modelo": 0.7454,
+   "nombre": "Córners local Menos 7.5",
+   "partidos": "VfB Stuttgart - Lille OSC",
+   "cuota": 1.24,
+   "p": 0.7438,
+   "p_modelo": 0.7608,
    "patas": [
     {
-     "partido": "Independiente Santa Fe - Independiente Medellín",
-     "texto": "Córners Más 7.5",
-     "cuota": 1.28,
+     "partido": "VfB Stuttgart - Lille OSC",
+     "texto": "Córners local Menos 7.5",
+     "cuota": 1.24,
      "clave": [
-      "Independiente Santa Fe - Independiente Medellín",
+      "VfB Stuttgart - Lille OSC",
       "corners",
-      "total",
+      "local",
       "7.5",
-      "Más"
+      "Menos"
      ]
     }
    ]
@@ -2742,22 +2719,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners local Menos 7.5",
-   "partidos": "VfB Stuttgart - Lille OSC",
-   "cuota": 1.24,
-   "p": 0.7432,
-   "p_modelo": 0.7608,
+   "nombre": "Córners Más 7.5",
+   "partidos": "Independiente Santa Fe - Independiente Medellín",
+   "cuota": 1.28,
+   "p": 0.7434,
+   "p_modelo": 0.7454,
    "patas": [
     {
-     "partido": "VfB Stuttgart - Lille OSC",
-     "texto": "Córners local Menos 7.5",
-     "cuota": 1.24,
+     "partido": "Independiente Santa Fe - Independiente Medellín",
+     "texto": "Córners Más 7.5",
+     "cuota": 1.28,
      "clave": [
-      "VfB Stuttgart - Lille OSC",
+      "Independiente Santa Fe - Independiente Medellín",
       "corners",
-      "local",
+      "total",
       "7.5",
-      "Menos"
+      "Más"
      ]
     }
    ]
@@ -2788,29 +2765,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners visitante Más 3.5",
-   "partidos": "Preston - Portsmouth FC",
-   "cuota": 1.2,
-   "p": 0.7426,
-   "p_modelo": 0.7443,
-   "patas": [
-    {
-     "partido": "Preston - Portsmouth FC",
-     "texto": "Córners visitante Más 3.5",
-     "cuota": 1.2,
-     "clave": [
-      "Preston - Portsmouth FC",
-      "corners",
-      "visitante",
-      "3.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Goles local Menos 2.5",
    "partidos": "RC Lens - FK Bodo/Glimt",
    "cuota": 1.31,
@@ -2834,10 +2788,56 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Córners visitante Más 3.5",
+   "partidos": "Preston - Portsmouth FC",
+   "cuota": 1.2,
+   "p": 0.7423,
+   "p_modelo": 0.7443,
+   "patas": [
+    {
+     "partido": "Preston - Portsmouth FC",
+     "texto": "Córners visitante Más 3.5",
+     "cuota": 1.2,
+     "clave": [
+      "Preston - Portsmouth FC",
+      "corners",
+      "visitante",
+      "3.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners visitante Menos 6.5",
+   "partidos": "Linzer ASK - Fenerbahce SK",
+   "cuota": 1.24,
+   "p": 0.742,
+   "p_modelo": 0.759,
+   "patas": [
+    {
+     "partido": "Linzer ASK - Fenerbahce SK",
+     "texto": "Córners visitante Menos 6.5",
+     "cuota": 1.24,
+     "clave": [
+      "Linzer ASK - Fenerbahce SK",
+      "corners",
+      "visitante",
+      "6.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Córners Más 7.5",
    "partidos": "Liverpool FC - FC Porto",
    "cuota": 1.27,
-   "p": 0.7422,
+   "p": 0.7419,
    "p_modelo": 0.7439,
    "patas": [
     {
@@ -2857,21 +2857,21 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners visitante Menos 6.5",
-   "partidos": "Linzer ASK - Fenerbahce SK",
-   "cuota": 1.24,
-   "p": 0.7415,
-   "p_modelo": 0.759,
+   "nombre": "Remates Menos 32.5",
+   "partidos": "Real Betis Balompié - Como 1907",
+   "cuota": 1.25,
+   "p": 0.7418,
+   "p_modelo": 0.748,
    "patas": [
     {
-     "partido": "Linzer ASK - Fenerbahce SK",
-     "texto": "Córners visitante Menos 6.5",
-     "cuota": 1.24,
+     "partido": "Real Betis Balompié - Como 1907",
+     "texto": "Remates Menos 32.5",
+     "cuota": 1.25,
      "clave": [
-      "Linzer ASK - Fenerbahce SK",
-      "corners",
-      "visitante",
-      "6.5",
+      "Real Betis Balompié - Como 1907",
+      "remates",
+      "total",
+      "32.5",
       "Menos"
      ]
     }
@@ -2995,22 +2995,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates local Menos 19.5",
-   "partidos": "RC Lens - FK Bodo/Glimt",
-   "cuota": 1.29,
-   "p": 0.7384,
-   "p_modelo": 0.7426,
+   "nombre": "Goles Más 1.5",
+   "partidos": "Arkadag FK - Al Jazira",
+   "cuota": 1.26,
+   "p": 0.738,
+   "p_modelo": 0.7439,
    "patas": [
     {
-     "partido": "RC Lens - FK Bodo/Glimt",
-     "texto": "Remates local Menos 19.5",
-     "cuota": 1.29,
+     "partido": "Arkadag FK - Al Jazira",
+     "texto": "Goles Más 1.5",
+     "cuota": 1.26,
      "clave": [
-      "RC Lens - FK Bodo/Glimt",
-      "remates",
-      "local",
-      "19.5",
-      "Menos"
+      "Arkadag FK - Al Jazira",
+      "goles",
+      "total",
+      "1.5",
+      "Más"
      ]
     }
    ]
@@ -3033,29 +3033,6 @@
       "remates",
       "total",
       "25.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Goles Más 1.5",
-   "partidos": "Arkadag FK - Al Jazira",
-   "cuota": 1.26,
-   "p": 0.7379,
-   "p_modelo": 0.7439,
-   "patas": [
-    {
-     "partido": "Arkadag FK - Al Jazira",
-     "texto": "Goles Más 1.5",
-     "cuota": 1.26,
-     "clave": [
-      "Arkadag FK - Al Jazira",
-      "goles",
-      "total",
-      "1.5",
       "Más"
      ]
     }
@@ -3179,6 +3156,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates local Menos 19.5",
+   "partidos": "RC Lens - FK Bodo/Glimt",
+   "cuota": 1.29,
+   "p": 0.7364,
+   "p_modelo": 0.7426,
+   "patas": [
+    {
+     "partido": "RC Lens - FK Bodo/Glimt",
+     "texto": "Remates local Menos 19.5",
+     "cuota": 1.29,
+     "clave": [
+      "RC Lens - FK Bodo/Glimt",
+      "remates",
+      "local",
+      "19.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Resultado: gana alguno (sin empate)",
    "partidos": "Lincoln City - Stoke City",
    "cuota": 1.32,
@@ -3218,29 +3218,6 @@
       "total",
       "1.5",
       "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates visitante Menos 17.5",
-   "partidos": "PSV Eindhoven - Atlético Madrid",
-   "cuota": 1.28,
-   "p": 0.7357,
-   "p_modelo": 0.7398,
-   "patas": [
-    {
-     "partido": "PSV Eindhoven - Atlético Madrid",
-     "texto": "Remates visitante Menos 17.5",
-     "cuota": 1.28,
-     "clave": [
-      "PSV Eindhoven - Atlético Madrid",
-      "remates",
-      "visitante",
-      "17.5",
-      "Menos"
      ]
     }
    ]
@@ -3340,6 +3317,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates visitante Menos 17.5",
+   "partidos": "PSV Eindhoven - Atlético Madrid",
+   "cuota": 1.28,
+   "p": 0.7337,
+   "p_modelo": 0.7398,
+   "patas": [
+    {
+     "partido": "PSV Eindhoven - Atlético Madrid",
+     "texto": "Remates visitante Menos 17.5",
+     "cuota": 1.28,
+     "clave": [
+      "PSV Eindhoven - Atlético Madrid",
+      "remates",
+      "visitante",
+      "17.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Saques de meta visitante Menos 10.5",
    "partidos": "VfB Stuttgart - Lille OSC",
    "cuota": 1.29,
@@ -3366,7 +3366,7 @@
    "nombre": "Goles Más 1.5",
    "partidos": "Independiente Santa Fe - Independiente Medellín",
    "cuota": 1.28,
-   "p": 0.7331,
+   "p": 0.7332,
    "p_modelo": 0.739,
    "patas": [
     {
@@ -3389,7 +3389,7 @@
    "nombre": "Córners visitante Más 2.5",
    "partidos": "VfB Stuttgart - Lille OSC",
    "cuota": 1.29,
-   "p": 0.7324,
+   "p": 0.7321,
    "p_modelo": 0.7341,
    "patas": [
     {
@@ -3504,7 +3504,7 @@
    "nombre": "Córners local Más 3.5",
    "partidos": "Derby County - Bristol City",
    "cuota": 1.27,
-   "p": 0.7305,
+   "p": 0.7302,
    "p_modelo": 0.7322,
    "patas": [
     {
@@ -3754,29 +3754,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates local Menos 17.5",
-   "partidos": "Borussia Dortmund - Inter de Milán",
-   "cuota": 1.29,
-   "p": 0.7254,
-   "p_modelo": 0.7295,
-   "patas": [
-    {
-     "partido": "Borussia Dortmund - Inter de Milán",
-     "texto": "Remates local Menos 17.5",
-     "cuota": 1.29,
-     "clave": [
-      "Borussia Dortmund - Inter de Milán",
-      "remates",
-      "local",
-      "17.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Goles visitante Más 0.5",
    "partidos": "VfB Stuttgart - Lille OSC",
    "cuota": 1.29,
@@ -3915,6 +3892,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates local Menos 17.5",
+   "partidos": "Borussia Dortmund - Inter de Milán",
+   "cuota": 1.29,
+   "p": 0.7234,
+   "p_modelo": 0.7295,
+   "patas": [
+    {
+     "partido": "Borussia Dortmund - Inter de Milán",
+     "texto": "Remates local Menos 17.5",
+     "cuota": 1.29,
+     "clave": [
+      "Borussia Dortmund - Inter de Milán",
+      "remates",
+      "local",
+      "17.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Goles Más 2.5",
    "partidos": "Arsenal FC Sub-19 - Real Madrid Sub-19",
    "cuota": 1.33,
@@ -3987,7 +3987,7 @@
    "nombre": "Remates local Menos 22.5",
    "partidos": "Liverpool FC - FC Porto",
    "cuota": 1.31,
-   "p": 0.7192,
+   "p": 0.7172,
    "p_modelo": 0.7232,
    "patas": [
     {
@@ -3999,52 +3999,6 @@
       "remates",
       "local",
       "22.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates Menos 32.5",
-   "partidos": "Southampton FC - Burnley",
-   "cuota": 1.32,
-   "p": 0.7186,
-   "p_modelo": 0.7226,
-   "patas": [
-    {
-     "partido": "Southampton FC - Burnley",
-     "texto": "Remates Menos 32.5",
-     "cuota": 1.32,
-     "clave": [
-      "Southampton FC - Burnley",
-      "remates",
-      "total",
-      "32.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates Menos 32.5",
-   "partidos": "Linzer ASK - Fenerbahce SK",
-   "cuota": 1.29,
-   "p": 0.7175,
-   "p_modelo": 0.7215,
-   "patas": [
-    {
-     "partido": "Linzer ASK - Fenerbahce SK",
-     "texto": "Remates Menos 32.5",
-     "cuota": 1.29,
-     "clave": [
-      "Linzer ASK - Fenerbahce SK",
-      "remates",
-      "total",
-      "32.5",
       "Menos"
      ]
     }
@@ -4076,6 +4030,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates Menos 32.5",
+   "partidos": "Southampton FC - Burnley",
+   "cuota": 1.32,
+   "p": 0.7166,
+   "p_modelo": 0.7226,
+   "patas": [
+    {
+     "partido": "Southampton FC - Burnley",
+     "texto": "Remates Menos 32.5",
+     "cuota": 1.32,
+     "clave": [
+      "Southampton FC - Burnley",
+      "remates",
+      "total",
+      "32.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tarjetas Menos 5.5",
    "partidos": "Borussia Dortmund - Inter de Milán",
    "cuota": 1.31,
@@ -4099,10 +4076,33 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Remates Menos 32.5",
+   "partidos": "Linzer ASK - Fenerbahce SK",
+   "cuota": 1.29,
+   "p": 0.7155,
+   "p_modelo": 0.7215,
+   "patas": [
+    {
+     "partido": "Linzer ASK - Fenerbahce SK",
+     "texto": "Remates Menos 32.5",
+     "cuota": 1.29,
+     "clave": [
+      "Linzer ASK - Fenerbahce SK",
+      "remates",
+      "total",
+      "32.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Córners visitante Más 3.5",
    "partidos": "Derby County - Bristol City",
    "cuota": 1.3,
-   "p": 0.714,
+   "p": 0.7137,
    "p_modelo": 0.7156,
    "patas": [
     {
@@ -4217,7 +4217,7 @@
    "nombre": "Remates Menos 32.5",
    "partidos": "Arsenal FC - Real Madrid",
    "cuota": 1.32,
-   "p": 0.7102,
+   "p": 0.7083,
    "p_modelo": 0.7142,
    "patas": [
     {
@@ -4229,29 +4229,6 @@
       "remates",
       "total",
       "32.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates visitante Menos 17.5",
-   "partidos": "SK Slovan Bratislava - FC Shakhtar Donetsk",
-   "cuota": 1.32,
-   "p": 0.7101,
-   "p_modelo": 0.7141,
-   "patas": [
-    {
-     "partido": "SK Slovan Bratislava - FC Shakhtar Donetsk",
-     "texto": "Remates visitante Menos 17.5",
-     "cuota": 1.32,
-     "clave": [
-      "SK Slovan Bratislava - FC Shakhtar Donetsk",
-      "remates",
-      "visitante",
-      "17.5",
       "Menos"
      ]
     }
@@ -4276,6 +4253,29 @@
       "total",
       "11.5",
       "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates visitante Menos 17.5",
+   "partidos": "SK Slovan Bratislava - FC Shakhtar Donetsk",
+   "cuota": 1.32,
+   "p": 0.7082,
+   "p_modelo": 0.7141,
+   "patas": [
+    {
+     "partido": "SK Slovan Bratislava - FC Shakhtar Donetsk",
+     "texto": "Remates visitante Menos 17.5",
+     "cuota": 1.32,
+     "clave": [
+      "SK Slovan Bratislava - FC Shakhtar Donetsk",
+      "remates",
+      "visitante",
+      "17.5",
+      "Menos"
      ]
     }
    ]
@@ -4352,29 +4352,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Córners Más 8.5",
-   "partidos": "Derby County - Bristol City",
-   "cuota": 1.36,
-   "p": 0.705,
-   "p_modelo": 0.7066,
-   "patas": [
-    {
-     "partido": "Derby County - Bristol City",
-     "texto": "Córners Más 8.5",
-     "cuota": 1.36,
-     "clave": [
-      "Derby County - Bristol City",
-      "corners",
-      "total",
-      "8.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Goles Menos 3.5",
    "partidos": "CD Castellón - SD Eibar",
    "cuota": 1.39,
@@ -4391,6 +4368,29 @@
       "total",
       "3.5",
       "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Más 8.5",
+   "partidos": "Derby County - Bristol City",
+   "cuota": 1.36,
+   "p": 0.7047,
+   "p_modelo": 0.7066,
+   "patas": [
+    {
+     "partido": "Derby County - Bristol City",
+     "texto": "Córners Más 8.5",
+     "cuota": 1.36,
+     "clave": [
+      "Derby County - Bristol City",
+      "corners",
+      "total",
+      "8.5",
+      "Más"
      ]
     }
    ]
@@ -4447,7 +4447,7 @@
    "nombre": "Goles visitante Más 1.5",
    "partidos": "Arsenal FC Sub-19 - Real Madrid Sub-19",
    "cuota": 1.38,
-   "p": 0.7034,
+   "p": 0.7035,
    "p_modelo": 0.7091,
    "patas": [
     {
@@ -4700,7 +4700,7 @@
    "nombre": "Córners Más 8.5",
    "partidos": "SK Slovan Bratislava - FC Shakhtar Donetsk",
    "cuota": 1.5,
-   "p": 0.6294,
+   "p": 0.6292,
    "p_modelo": 0.6309,
    "patas": [
     {
@@ -4792,7 +4792,7 @@
    "nombre": "Córners Más 8.5",
    "partidos": "Lincoln City - Stoke City",
    "cuota": 1.5,
-   "p": 0.6277,
+   "p": 0.6274,
    "p_modelo": 0.6291,
    "patas": [
     {
@@ -4907,7 +4907,7 @@
    "nombre": "Córners Más 8.5",
    "partidos": "Atletico Nacional - Once Caldas",
    "cuota": 1.5,
-   "p": 0.6201,
+   "p": 0.6198,
    "p_modelo": 0.6215,
    "patas": [
     {
@@ -4953,7 +4953,7 @@
    "nombre": "Goles visitante Más 0.5",
    "partidos": "SL Benfica Sub-19 - GNK Dinamo Zagreb Sub-19",
    "cuota": 1.5,
-   "p": 0.6153,
+   "p": 0.6154,
    "p_modelo": 0.6203,
    "patas": [
     {
@@ -4996,33 +4996,10 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Córners visitante Menos 5.5",
-   "partidos": "Linzer ASK - Fenerbahce SK",
-   "cuota": 1.5,
-   "p": 0.6099,
-   "p_modelo": 0.6243,
-   "patas": [
-    {
-     "partido": "Linzer ASK - Fenerbahce SK",
-     "texto": "Córners visitante Menos 5.5",
-     "cuota": 1.5,
-     "clave": [
-      "Linzer ASK - Fenerbahce SK",
-      "corners",
-      "visitante",
-      "5.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Resultado: Al-Muharraq SC o empate",
    "partidos": "Gol Gohar - Al-Muharraq SC",
    "cuota": 1.52,
-   "p": 0.6088,
+   "p": 0.6123,
    "p_modelo": 0.6306,
    "patas": [
     {
@@ -5035,6 +5012,29 @@
       "total",
       "",
       "X2"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Córners visitante Menos 5.5",
+   "partidos": "Linzer ASK - Fenerbahce SK",
+   "cuota": 1.5,
+   "p": 0.6103,
+   "p_modelo": 0.6243,
+   "patas": [
+    {
+     "partido": "Linzer ASK - Fenerbahce SK",
+     "texto": "Córners visitante Menos 5.5",
+     "cuota": 1.5,
+     "clave": [
+      "Linzer ASK - Fenerbahce SK",
+      "corners",
+      "visitante",
+      "5.5",
+      "Menos"
      ]
     }
    ]
@@ -5058,6 +5058,29 @@
       "visitante",
       "2.5",
       "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Resultado: RCD Mallorca o empate",
+   "partidos": "FC Andorra - RCD Mallorca",
+   "cuota": 1.53,
+   "p": 0.6021,
+   "p_modelo": 0.6201,
+   "patas": [
+    {
+     "partido": "FC Andorra - RCD Mallorca",
+     "texto": "Resultado: RCD Mallorca o empate",
+     "cuota": 1.53,
+     "clave": [
+      "FC Andorra - RCD Mallorca",
+      "resultado",
+      "total",
+      "",
+      "X2"
      ]
     }
    ]
@@ -5111,29 +5134,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Resultado: RCD Mallorca o empate",
-   "partidos": "FC Andorra - RCD Mallorca",
-   "cuota": 1.53,
-   "p": 0.5986,
-   "p_modelo": 0.6201,
-   "patas": [
-    {
-     "partido": "FC Andorra - RCD Mallorca",
-     "texto": "Resultado: RCD Mallorca o empate",
-     "cuota": 1.53,
-     "clave": [
-      "FC Andorra - RCD Mallorca",
-      "resultado",
-      "total",
-      "",
-      "X2"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Remates Más 26.5",
    "partidos": "PSV Eindhoven - Atlético Madrid",
    "cuota": 1.6,
@@ -5160,7 +5160,7 @@
    "nombre": "Resultado: FK Bodo/Glimt o empate",
    "partidos": "RC Lens - FK Bodo/Glimt",
    "cuota": 1.6,
-   "p": 0.5837,
+   "p": 0.5871,
    "p_modelo": 0.6046,
    "patas": [
     {
@@ -5295,29 +5295,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Remates visitante Menos 15.5",
-   "partidos": "PSV Eindhoven - Atlético Madrid",
-   "cuota": 1.65,
-   "p": 0.5696,
-   "p_modelo": 0.5728,
-   "patas": [
-    {
-     "partido": "PSV Eindhoven - Atlético Madrid",
-     "texto": "Remates visitante Menos 15.5",
-     "cuota": 1.65,
-     "clave": [
-      "PSV Eindhoven - Atlético Madrid",
-      "remates",
-      "visitante",
-      "15.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Tiros al arco local Menos 6.5",
    "partidos": "VfB Stuttgart - Lille OSC",
    "cuota": 1.65,
@@ -5364,10 +5341,33 @@
   {
    "tipo": "sencilla",
    "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Remates visitante Menos 15.5",
+   "partidos": "PSV Eindhoven - Atlético Madrid",
+   "cuota": 1.65,
+   "p": 0.568,
+   "p_modelo": 0.5728,
+   "patas": [
+    {
+     "partido": "PSV Eindhoven - Atlético Madrid",
+     "texto": "Remates visitante Menos 15.5",
+     "cuota": 1.65,
+     "clave": [
+      "PSV Eindhoven - Atlético Madrid",
+      "remates",
+      "visitante",
+      "15.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
    "nombre": "Remates local Menos 15.5",
    "partidos": "Borussia Dortmund - Inter de Milán",
    "cuota": 1.67,
-   "p": 0.5599,
+   "p": 0.5584,
    "p_modelo": 0.5631,
    "patas": [
     {
@@ -5379,6 +5379,29 @@
       "remates",
       "local",
       "15.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "sencilla 1,50–1,99",
+   "nombre": "Córners local Menos 5.5",
+   "partidos": "RC Lens - FK Bodo/Glimt",
+   "cuota": 1.65,
+   "p": 0.5565,
+   "p_modelo": 0.5693,
+   "patas": [
+    {
+     "partido": "RC Lens - FK Bodo/Glimt",
+     "texto": "Córners local Menos 5.5",
+     "cuota": 1.65,
+     "clave": [
+      "RC Lens - FK Bodo/Glimt",
+      "corners",
+      "local",
+      "5.5",
       "Menos"
      ]
     }
@@ -5402,29 +5425,6 @@
       "tarjetas",
       "visitante",
       "2.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "sencilla 1,50–1,99",
-   "nombre": "Córners local Menos 5.5",
-   "partidos": "RC Lens - FK Bodo/Glimt",
-   "cuota": 1.65,
-   "p": 0.5561,
-   "p_modelo": 0.5693,
-   "patas": [
-    {
-     "partido": "RC Lens - FK Bodo/Glimt",
-     "texto": "Córners local Menos 5.5",
-     "cuota": 1.65,
-     "clave": [
-      "RC Lens - FK Bodo/Glimt",
-      "corners",
-      "local",
-      "5.5",
       "Menos"
      ]
     }
@@ -5482,7 +5482,7 @@
    "nombre": "Goles Más 2.5",
    "partidos": "Al Khalidiyah - Kuwait SC",
    "cuota": 1.65,
-   "p": 0.552,
+   "p": 0.5521,
    "p_modelo": 0.5565,
    "patas": [
     {

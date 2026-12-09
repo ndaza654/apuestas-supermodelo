@@ -11,18 +11,18 @@ _Ninguna._
 ## Córners
 
 ### Córners
-Muestra: local 6, visitante 3, directos 0. Esperado: local 5.42, visitante 3.0, **total 8.42** (local 5.17 a favor / 4.0 en contra; visitante 2.0 / 5.67).
+Muestra: local 6, visitante 7, directos 0. Esperado: local 5.23, visitante 3.36, **total 8.58** (local 5.17 a favor / 4.0 en contra; visitante 2.71 / 5.29).
 
 ## Estadísticas del partido
 
 ### Faltas
-_sin estadísticas suficientes en los últimos partidos_
+Muestra: local 1, visitante 4, directos 0. Esperado: local 8.5, visitante 8.88, **total 17.38** (local 4.0 a favor / 8.0 en contra; visitante 9.75 / 13.0).
 
 ### Fueras de juego
-_sin estadísticas suficientes en los últimos partidos_
+Muestra: local 4, visitante 3, directos 0. Esperado: local 2.21, visitante 1.58, **total 3.79** (local 1.75 a favor / 2.5 en contra; visitante 0.67 / 2.67).
 
 ### Saques de banda
-_sin estadísticas suficientes en los últimos partidos_
+Muestra: local 4, visitante 3, directos 0. Esperado: local 21.92, visitante 17.71, **total 39.62** (local 16.5 a favor / 16.75 en contra; visitante 18.67 / 27.33).
 
 ### Saques de meta
 _sin estadísticas suficientes en los últimos partidos_
@@ -31,7 +31,7 @@ _sin estadísticas suficientes en los últimos partidos_
 _sin estadísticas suficientes en los últimos partidos_
 
 ### Tiros al arco
-_sin estadísticas suficientes en los últimos partidos_
+Muestra: local 1, visitante 4, directos 0. Esperado: local 4.88, visitante 6.0, **total 10.88** (local 2.0 a favor / 8.0 en contra; visitante 4.0 / 7.75).
 
 ## Goles y tarjetas (también entran en el resumen y en el análisis; detalle para los agentes goles-resultado y tarjetas)
 
@@ -47,7 +47,7 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 2.45, visitante 0.9
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
-Muestra: local 8, visitante 6, directos 1. Esperado: local 2.52, visitante 2.19, **total 4.71** (local 1.88 a favor / 2.38 en contra; visitante 2.0 / 3.17).
+Muestra: local 8, visitante 10, directos 1. Esperado: local 2.29, visitante 2.29, **total 4.58** (local 1.88 a favor / 2.38 en contra; visitante 2.2 / 2.7).
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -76,8 +76,8 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 | Dato | Local fav | Local con | Visitante fav | Visitante con | n L/V |
 |---|---|---|---|---|---|
 | Posesión % | 57.7 | 42.3 | — | — | 6/— |
-| Tarjetas (pts) | 1.9 | 2.4 | 2.0 | 3.2 | 8/6 |
-| Córners | 5.2 | 4.0 | — | — | 6/— |
+| Tarjetas (pts) | 1.9 | 2.4 | 2.2 | 2.7 | 8/10 |
+| Córners | 5.2 | 4.0 | 2.7 | 5.3 | 6/7 |
 
 ## Contexto para juzgar los criterios no numéricos
 
@@ -86,4 +86,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-12-05 vs Hapoel Raanana U19', 'Sofascore: local: sin estadísticas 2026-11-21 vs Ashdod FC U19', 'Sofascore: visitante: sin estadísticas 2023-10-04 vs FK Turan U19', 'Sofascore: visitante: sin estadísticas 2021-12-07 vs Shakhtar Donetsk U19', 'Sofascore: visitante: sin estadísticas 2021-11-24 vs Real Madrid U19', 'Sofascore: visitante: sin estadísticas 2021-11-03 vs Inter U19']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: 4 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)', 'Contraste con Flashscore (11 partidos comunes): 24/30 cifras iguales, 4 con diferencia > 1 → 2026-10-28 FC Zürich U19 sot[0] Sofascore 2 · Flashscore 4; 2026-10-28 FC Zürich U19 sot[1] Sofascore 8 · Flashscore 10; 2026-10-28 FC Zürich U19 f[0] Sofascore 4 · Flashscore 11; 2026-10-28 FC Zürich U19 f[1] Sofascore 8 · Flashscore 15']

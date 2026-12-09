@@ -137,4 +137,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (18 partidos comunes): 203/214 cifras iguales, 4 con diferencia > 1 → 2026-10-22 Ajman sh[0] Sofascore 16 · Flashscore 1; 2026-10-22 Ajman sh[1] Sofascore 9 · Flashscore 1; 2026-10-22 Ajman sot[0] Sofascore 5 · Flashscore 1; 2026-10-22 Ajman sot[1] Sofascore 3 · Flashscore 1']

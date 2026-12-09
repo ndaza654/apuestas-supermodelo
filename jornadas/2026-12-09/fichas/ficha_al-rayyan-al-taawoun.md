@@ -139,4 +139,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 302/318 cifras iguales, 11 con diferencia > 1 → 2026-10-23 Al-Sailiya y[0] Sofascore 3 · Flashscore 1; 2026-10-18 Al-Gharafa c[0] Sofascore 3 · Flashscore 5; 2026-10-18 Al-Gharafa c[1] Sofascore 5 · Flashscore 3; 2026-10-18 Al-Gharafa sh[0] Sofascore 6 · Flashscore 15']

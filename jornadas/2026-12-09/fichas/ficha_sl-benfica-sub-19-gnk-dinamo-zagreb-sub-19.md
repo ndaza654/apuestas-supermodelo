@@ -128,4 +128,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (13 partidos comunes): 19/30 cifras iguales, 8 con diferencia > 1 → 2026-10-28 Pafos FC U19 sot[0] Sofascore 13 · Flashscore 19; 2026-10-28 Pafos FC U19 f[0] Sofascore 2 · Flashscore 11; 2026-10-28 Pafos FC U19 f[1] Sofascore 2 · Flashscore 5; 2026-10-28 Qarabağ U19 c[0] Sofascore 3 · Flashscore 5']

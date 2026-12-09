@@ -160,4 +160,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (13 partidos comunes): 32/36 cifras iguales, 0 con diferencia > 1']

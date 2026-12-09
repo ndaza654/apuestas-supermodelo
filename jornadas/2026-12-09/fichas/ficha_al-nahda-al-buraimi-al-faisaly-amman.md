@@ -136,4 +136,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-10-02 vs Sohar SC']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-10-02 vs Sohar SC', 'Contraste con Flashscore (20 partidos comunes): 169/204 cifras iguales, 17 con diferencia > 1 → 2026-11-29 Samail SC sot[0] Sofascore 2 · Flashscore 6; 2026-11-29 Samail SC sot[1] Sofascore 0 · Flashscore 2; 2026-11-29 Samail SC off[0] Sofascore 2 · Flashscore 4; 2026-11-29 Samail SC ti[0] Sofascore 4 · Flashscore 21']

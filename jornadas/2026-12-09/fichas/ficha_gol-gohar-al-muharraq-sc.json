@@ -1196,23 +1196,27 @@
  "tarjetas": {
   "mercado": "tarjetas",
   "titulo": "Tarjetas (solo amarillas)",
-  "n_local": 9,
+  "n_local": 10,
   "n_visitante": 10,
   "n_directos": 1,
   "nota": "Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas.",
   "esperado": {
-   "local": 2.46,
-   "visitante": 2.19,
-   "total": 4.65
+   "local": 2.45,
+   "visitante": 2.15,
+   "total": 4.6
   },
   "promedios": {
-   "local_a_favor": 2.11,
-   "local_en_contra": 1.89,
+   "local_a_favor": 2.1,
+   "local_en_contra": 1.8,
    "visitante_a_favor": 2.5,
    "visitante_en_contra": 2.8
   },
   "series": {
    "local": [
+    [
+     2.0,
+     1.0
+    ],
     [
      3.0,
      2.0
@@ -1536,9 +1540,9 @@
   "n_min": 5,
   "local": {
    "y": {
-    "fav": 2.11,
-    "con": 1.89,
-    "n": 9
+    "fav": 2.1,
+    "con": 1.8,
+    "n": 10
    }
   },
   "visitante": {
@@ -1684,7 +1688,8 @@
   "dudas": [
    "Sofascore: árbitro no anunciado en Sofascore",
    "Sofascore: Sofascore aún no publica once ni ausentes",
-   "Sofascore: local: sin estadísticas 2026-12-04 vs Mes Shahr Babak"
+   "Sofascore: 1 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)",
+   "Contraste con Flashscore (20 partidos comunes): 171/210 cifras iguales, 20 con diferencia > 1 → 2026-10-19 Esteghlal FC y[1] Sofascore 2 · Flashscore 7; 2026-12-05 A'ali sh[0] Sofascore 17 · Flashscore 12; 2026-11-29 Al Najma sh[0] Sofascore 20 · Flashscore 14; 2026-11-29 Al Najma sh[1] Sofascore 15 · Flashscore 10"
   ],
   "fuentes": [
    "Sofascore standings/total y event, leído 8-dic ~21:25 Bogotá",

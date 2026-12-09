@@ -15,27 +15,27 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 ## Córners
 
 ### Córners
-Muestra: local 4, visitante 4, directos 0. Esperado: local 5.75, visitante 3.12, **total 8.88** (local 4.5 a favor / 3.5 en contra; visitante 2.75 / 7.0).
+Muestra: local 4, visitante 5, directos 0. Esperado: local 6.15, visitante 3.15, **total 9.3** (local 4.5 a favor / 3.5 en contra; visitante 2.8 / 7.8).
 
 **total**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 9.5 | @1.6 · col -0.6 · L 0 de 4 · V 2 de 4 | @2.2 · col +0.6 · L 4 de 4 · V 2 de 4 |
-| 10.5 | @2.0 · col -1.6 · L 0 de 4 · V 2 de 4 | @1.72 · col +1.6 · L 4 de 4 · V 2 de 4 |
-| 11.5 | @2.57 · col -2.6 · L 0 de 4 · V 2 de 4 | @1.45 · col +2.6 · L 4 de 4 · V 2 de 4 |
+| 9.5 | @1.6 · col -0.2 · L 0 de 4 · V 3 de 5 | @2.2 · col +0.2 · L 4 de 4 · V 2 de 5 |
+| 10.5 | @2.0 · col -1.2 · L 0 de 4 · V 3 de 5 | @1.72 · col +1.2 · L 4 de 4 · V 2 de 5 |
+| 11.5 | @2.57 · col -2.2 · L 0 de 4 · V 3 de 5 | @1.45 · col +2.2 · L 4 de 4 · V 2 de 5 |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 8.5 | @2.07 · col -2.8 · L 0 de 4 · V 1 de 4 | — |
+| 8.5 | @2.07 · col -2.4 · L 0 de 4 · V 2 de 5 | — |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 1.5 | @1.52 · col +1.6 · L 4 de 4 · V 3 de 4 | — |
+| 1.5 | @1.52 · col +1.6 · L 4 de 4 · V 4 de 5 | — |
 
 ## Estadísticas del partido
 
@@ -94,7 +94,7 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 2.95, visitante 1.6
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
-Muestra: local 7, visitante 7, directos 0. Esperado: local 2.21, visitante 1.36, **total 3.57** (local 2.57 a favor / 1.29 en contra; visitante 1.43 / 1.86).
+Muestra: local 7, visitante 8, directos 0. Esperado: local 2.35, visitante 1.46, **total 3.8** (local 2.57 a favor / 1.29 en contra; visitante 1.62 / 2.12).
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -122,9 +122,16 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
 _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
-## Estilo de juego (posesión, centros, toques en el área…)
+## Estilo de juego (media de los últimos partidos; «fav» = lo que hace el equipo, «con» = lo que concede)
 
-Sin datos: la recolección de este partido es anterior al 25-nov (el extractor no guardaba estas estadísticas).
+| Dato | Local fav | Local con | Visitante fav | Visitante con | n L/V |
+|---|---|---|---|---|---|
+| Posesión % | — | — | 48.8 | 51.2 | —/5 |
+| Tiros libres a favor (= faltas recibidas) | — | — | 8.6 | 3.4 | —/5 |
+| Tarjetas (pts) | 2.6 | 1.3 | 1.6 | 2.1 | 7/8 |
+| Córners | — | — | 2.8 | 7.8 | —/5 |
+| Fueras de juego | — | — | 1.6 | 1.0 | —/5 |
+| Saques de banda | — | — | 15.8 | 15.2 | —/5 |
 
 ## Contexto para juzgar los criterios no numéricos
 
@@ -133,4 +140,4 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: local: sin estadísticas 2026-12-06 vs Le Havre U19', 'Sofascore: local: sin estadísticas 2026-10-31 vs Valenciennes U19', 'Sofascore: local: sin estadísticas 2026-10-17 vs Amiens U19', 'Sofascore: visitante: sin estadísticas 2026-10-20 vs Napoli U19', 'Sofascore: visitante: sin estadísticas 2026-06-17 vs Tromsø IL U19', 'Sofascore: visitante: sin estadísticas 2026-04-15 vs Tromsø IL U19']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: 2 partido(s) sin estadísticas en Sofascore se rellenaron con las de Flashscore (misma fecha y marcador)', 'Contraste con Flashscore (11 partidos comunes): 18/24 cifras iguales, 2 con diferencia > 1 → 2026-09-10 FC Bayern München U19 sh[1] Sofascore 37 · Flashscore 33; 2026-09-10 FC Bayern München U19 sot[1] Sofascore 19 · Flashscore 22']

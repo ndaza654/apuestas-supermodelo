@@ -138,4 +138,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 217/252 cifras iguales, 18 con diferencia > 1 → 2026-12-03 PFK Xorazm sh[1] Sofascore 17 · Flashscore 10; 2026-12-03 PFK Xorazm sot[0] Sofascore 6 · Flashscore 4; 2026-12-03 PFK Xorazm sot[1] Sofascore 5 · Flashscore 0; 2026-11-29 FC OKMK sh[0] Sofascore 11 · Flashscore 8']

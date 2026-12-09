@@ -182,4 +182,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Alineación probable: sin casar con Betano → Asprilla W., Chaux E., Córdoba J. (ambiguo: Jaidinson Cordoba / Juan Cordoba)', 'Helibelton Palacios: Flashscore lo lista en el XI probable y también como baja; se toma como baja']
+- Dudas: ['Alineación probable: sin casar con Betano → Asprilla W., Chaux E., Córdoba J. (ambiguo: Jaidinson Cordoba / Juan Cordoba)']

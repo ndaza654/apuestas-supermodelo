@@ -138,4 +138,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 203/260 cifras iguales, 24 con diferencia > 1 → 2026-12-04 Malkiya sh[0] Sofascore 17 · Flashscore 13; 2026-12-04 Malkiya sot[0] Sofascore 7 · Flashscore 9; 2026-11-29 Hidd sh[0] Sofascore 22 · Flashscore 18; 2026-11-29 Hidd sh[1] Sofascore 13 · Flashscore 10']

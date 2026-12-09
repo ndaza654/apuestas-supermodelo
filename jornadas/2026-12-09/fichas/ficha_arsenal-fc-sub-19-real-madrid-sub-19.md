@@ -136,4 +136,4 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: visitante: sin estadísticas 2026-10-31 vs CD Toledo U19', 'Sofascore: visitante: sin estadísticas 2026-10-24 vs Merida U19']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Sofascore: visitante: sin estadísticas 2026-10-31 vs CD Toledo U19', 'Sofascore: visitante: sin estadísticas 2026-10-24 vs Merida U19', 'Contraste con Flashscore (13 partidos comunes): 35/50 cifras iguales, 5 con diferencia > 1 → 2026-10-21 FC Bayern München U19 sh[0] Sofascore 11 · Flashscore 6; 2026-10-21 FC Bayern München U19 sot[1] Sofascore 4 · Flashscore 6; 2025-11-26 FC Bayern München U19 sh[1] Sofascore 27 · Flashscore 22; 2025-11-26 FC Bayern München U19 sot[0] Sofascore 7 · Flashscore 5']

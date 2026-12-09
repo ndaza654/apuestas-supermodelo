@@ -19,29 +19,29 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 13 | Derby County - Bristol City | 65 | apto | apto (100 · 3) | apto (80 · 1) | apto (90 · 2) |  |
 | 14 | Palmeiras SP - Deportivo Toluca FC | 69 | apto | apto (100 · 1) | apto (80 · 4) | apto (80 · 1) |  |
 | 15 | Atletico Nacional - Once Caldas | 72 | apto | apto (100 · 1) | no lo ofrece | no apto (50 · 0) | partido: Betano no lo ofrece; jugadores: datos 50 < 60 |
-| 16 | Independiente Santa Fe - Independiente Medellín | 59 | apto | apto (100 · 1) | no lo ofrece | no apto (48 · 0) | partido: Betano no lo ofrece; jugadores: datos 48 < 60 |
-| 17 | Crvena Zvezda Sub-19 - FC Red Bull Salzburg Sub-19 | 72 | apto | apto (86 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 18 | SK Slovan Bratislava Sub-19 - FC Shakhtar Donetsk Sub-19 | 62 | apto | apto (79 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 19 | SL Benfica Sub-19 - GNK Dinamo Zagreb Sub-19 | 82 | apto | apto (75 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 16 | Independiente Santa Fe - Independiente Medellín | 62 | apto | apto (100 · 1) | no lo ofrece | no apto (49 · 0) | partido: Betano no lo ofrece; jugadores: datos 49 < 60 |
+| 17 | Crvena Zvezda Sub-19 - FC Red Bull Salzburg Sub-19 | 69 | apto | apto (86 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 18 | SK Slovan Bratislava Sub-19 - FC Shakhtar Donetsk Sub-19 | 59 | apto | apto (79 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 19 | SL Benfica Sub-19 - GNK Dinamo Zagreb Sub-19 | 79 | apto | apto (75 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 20 | CD Castellón - SD Eibar | 51 | apto | apto (79 · 0) | no lo ofrece | no apto (47 · 0) | partido: Betano no lo ofrece; jugadores: datos 47 < 60 |
-| 21 | Al Khalidiyah - Kuwait SC | 74 | apto | apto (77 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 22 | Al Rayyan - Al Taawoun | 69 | apto | apto (77 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 23 | Al Wahda (UAE) - Nasaf | 74 | apto | apto (77 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 24 | Al Nahda Al-Buraimi - Al Faisaly Amman | 66 | apto | apto (74 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 25 | Liverpool FC Sub-19 - FC Porto Sub-19 | 57 | apto | apto (68 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 26 | PSV Eindhoven Sub-19 - Atlético Madrid Sub-19 | 51 | apto | apto (65 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 27 | FC Andorra - RCD Mallorca | 56 | apto | apto (79 · 0) | no lo ofrece | no apto (47 · 0) | partido: Betano no lo ofrece; jugadores: datos 47 < 60 |
-| 28 | Real Betis Balompié Sub-19 - Como 1907 Sub-19 | 64 | apto | apto (79 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 29 | RC Lens Sub-19 - FK Bodo/Glimt Sub-19 | 61 | no apto | no apto (58 · 0) | no lo ofrece | no lo ofrece | córners: datos 58 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 30 | SK Super Nova Sub-19 - Legia Warszawa Sub-19 | 76 | no apto | no apto (40 · 0) | no lo ofrece | no lo ofrece | córners: datos 40 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 31 | Arsenal FC Sub-19 - Real Madrid Sub-19 | 51 | no apto | no apto (54 · 0) | no lo ofrece | no lo ofrece | córners: datos 54 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 32 | AC Fiorentina Sub-19 - FC Dinamo Tbilisi Sub-19 | 76 | no apto | no apto (50 · 0) | no lo ofrece | no lo ofrece | córners: datos 50 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 33 | St Patricks Athletic Sub-19 - Tallinna FC Flora Sub-19 | 71 | no apto | no apto (33 · 0) | no lo ofrece | no lo ofrece | córners: datos 33 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 34 | Arkadag FK - Al Jazira | 69 | no apto | no apto (56 · 0) | no lo ofrece | no lo ofrece | córners: datos 56 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 35 | Gol Gohar - Al-Muharraq SC | 71 | no apto | no apto (56 · 0) | no lo ofrece | no lo ofrece | córners: datos 56 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 36 | Stabaek IF Sub-19 - HJK Helsinki Sub-19 | 66 | no apto | no apto (54 · 0) | no lo ofrece | no lo ofrece | córners: datos 54 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 37 | LASK Linz Sub-19 - Fenerbahce SK Sub-19 | 60 | no apto | no apto (30 · 0) | no lo ofrece | no lo ofrece | córners: datos 30 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
-| 38 | FC Kairat Sub-19 - FC Hradec Kralove Sub-19 | 77 | no ofrece | no lo ofrece | no lo ofrece | no lo ofrece | córners: Betano no lo ofrece; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 21 | RC Lens Sub-19 - FK Bodo/Glimt Sub-19 | 61 | apto | apto (62 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 22 | Al Khalidiyah - Kuwait SC | 71 | apto | apto (77 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 23 | Al Rayyan - Al Taawoun | 66 | apto | apto (77 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 24 | Al Wahda (UAE) - Nasaf | 71 | apto | apto (77 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 25 | Al Nahda Al-Buraimi - Al Faisaly Amman | 66 | apto | apto (74 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 26 | Liverpool FC Sub-19 - FC Porto Sub-19 | 54 | apto | apto (68 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 27 | PSV Eindhoven Sub-19 - Atlético Madrid Sub-19 | 51 | apto | apto (65 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 28 | FC Andorra - RCD Mallorca | 56 | apto | apto (79 · 0) | no lo ofrece | no apto (47 · 0) | partido: Betano no lo ofrece; jugadores: datos 47 < 60 |
+| 29 | Real Betis Balompié Sub-19 - Como 1907 Sub-19 | 61 | apto | apto (79 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 30 | LASK Linz Sub-19 - Fenerbahce SK Sub-19 | 51 | apto | apto (62 · 0) | no lo ofrece | no lo ofrece | partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 31 | SK Super Nova Sub-19 - Legia Warszawa Sub-19 | 76 | no apto | no apto (40 · 0) | no lo ofrece | no lo ofrece | córners: datos 40 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 32 | Arsenal FC Sub-19 - Real Madrid Sub-19 | 51 | no apto | no apto (54 · 0) | no lo ofrece | no lo ofrece | córners: datos 54 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 33 | AC Fiorentina Sub-19 - FC Dinamo Tbilisi Sub-19 | 76 | no apto | no apto (50 · 0) | no lo ofrece | no lo ofrece | córners: datos 50 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 34 | St Patricks Athletic Sub-19 - Tallinna FC Flora Sub-19 | 71 | no apto | no apto (33 · 0) | no lo ofrece | no lo ofrece | córners: datos 33 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 35 | Arkadag FK - Al Jazira | 66 | no apto | no apto (56 · 0) | no lo ofrece | no lo ofrece | córners: datos 56 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 36 | Stabaek IF Sub-19 - HJK Helsinki Sub-19 | 66 | no apto | no apto (57 · 0) | no lo ofrece | no lo ofrece | córners: datos 57 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 37 | Gol Gohar - Al-Muharraq SC | 71 | no apto | no apto (56 · 0) | no lo ofrece | no lo ofrece | córners: datos 56 < 60; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
+| 38 | FC Kairat Sub-19 - FC Hradec Kralove Sub-19 | 74 | no ofrece | no lo ofrece | no lo ofrece | no lo ofrece | córners: Betano no lo ofrece; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 39 | VfB Stuttgart Sub-19 - Lille OSC Sub-19 | 51 | no ofrece | no lo ofrece | no lo ofrece | no lo ofrece | córners: Betano no lo ofrece; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 | 40 | Maccabi Tel Aviv Sub-19 - FC Sheriff Tiraspol Sub-19 | 76 | no ofrece | no lo ofrece | no lo ofrece | no lo ofrece | córners: Betano no lo ofrece; partido: Betano no lo ofrece; jugadores: Betano no lo ofrece |
 
@@ -151,32 +151,32 @@ Datos 85 · Situación 72 · por mercado: {'Córners': 1, 'Goles': 5}
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; -3 1 duda(s) abierta(s) en la ficha
 
 ## Independiente Santa Fe - Independiente Medellín (Colombia Categoría Primera A)
-Datos 84 · Situación 59 · por mercado: {'Córners': 1, 'Goles': 4}
+Datos 84 · Situación 62 · por mercado: {'Córners': 1, 'Goles': 4}
 
-**Datos:** Córners: 12 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: 18 con línea, 0% con ≥7 partidos de historial, 100% titulares probables → 48 | Árbitro con promedio: +5; directos con estadística: 6 (+5)
+**Datos:** Córners: 12 líneas, muestra de 10 al 100% → 100 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: 19 con línea, 0% con ≥7 partidos de historial, 100% titulares probables → 49 | Árbitro con promedio: +5; directos con estadística: 6 (+5)
 
-**Situación:** +15 importancia alta; -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; -3 1 duda(s) abierta(s) en la ficha
 
 ## Crvena Zvezda Sub-19 - FC Red Bull Salzburg Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
-Datos 91 · Situación 72 · por mercado: {'Goles': 4}
+Datos 91 · Situación 69 · por mercado: {'Goles': 4}
 
 **Datos:** Córners: 6 líneas, muestra de 10 al 90% → 86 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 1 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
 
 ## SK Slovan Bratislava Sub-19 - FC Shakhtar Donetsk Sub-19 (UEFA Clubs Youth League)
-Datos 79 · Situación 62 · por mercado: {'Goles': 3}
+Datos 79 · Situación 59 · por mercado: {'Goles': 3}
 
 **Datos:** Córners: 8 líneas, muestra de 10 al 70% → 79 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## SL Benfica Sub-19 - GNK Dinamo Zagreb Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
-Datos 75 · Situación 82 · por mercado: {'Goles': 3}
+Datos 75 · Situación 79 · por mercado: {'Goles': 3}
 
 **Datos:** Córners: 6 líneas, muestra de 10 al 75% → 75 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (64%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (64%, según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## CD Castellón - SD Eibar (España Segunda División)
 Datos 68 · Situación 51 · por mercado: {'Goles': 3}
@@ -185,47 +185,54 @@ Datos 68 · Situación 51 · por mercado: {'Goles': 3}
 
 **Situación:** +10 un equipo necesita ganar; -9 4 duda(s) abierta(s) en la ficha
 
+## RC Lens Sub-19 - FK Bodo/Glimt Sub-19 (UEFA Clubs Youth League)
+Datos 67 · Situación 61 · por mercado: {'Goles': 3}
+
+**Datos:** Córners: 8 líneas, muestra de 10 al 45% → 62 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
+
+**Situación:** +10 un equipo necesita ganar; +10 favorito claro (88%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
+
 ## Al Khalidiyah - Kuwait SC (AFC Clubs AFC Champions League Two)
-Datos 82 · Situación 74 · por mercado: {'Goles': 2}
+Datos 82 · Situación 71 · por mercado: {'Goles': 2}
 
 **Datos:** Córners: 2 líneas, muestra de 10 al 100% → 77 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 1 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
 ## Al Rayyan - Al Taawoun (AFC Clubs AFC Champions League Two)
-Datos 82 · Situación 69 · por mercado: {'Goles': 1}
+Datos 82 · Situación 66 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 2 líneas, muestra de 10 al 100% → 77 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 1 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
 
 ## Al Wahda (UAE) - Nasaf (AFC Clubs AFC Champions League Two)
-Datos 82 · Situación 74 · por mercado: {'Goles': 1}
+Datos 82 · Situación 71 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 2 líneas, muestra de 10 al 100% → 77 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 2 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
 ## Al Nahda Al-Buraimi - Al Faisaly Amman (AFC Clubs AFC Champions League Two)
 Datos 79 · Situación 66 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 2 líneas, muestra de 10 al 95% → 74 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 1 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 4 duda(s) abierta(s) en la ficha
 
 ## Liverpool FC Sub-19 - FC Porto Sub-19 (UEFA Clubs Youth League)
-Datos 68 · Situación 57 · por mercado: {'Goles': 1}
+Datos 68 · Situación 54 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 8 líneas, muestra de 10 al 55% → 68 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 1 (0)
 
-**Situación:** +10 un equipo necesita ganar; -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
 
 ## PSV Eindhoven Sub-19 - Atlético Madrid Sub-19 (UEFA Clubs Youth League)
 Datos 65 · Situación 51 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 8 líneas, muestra de 10 al 50% → 65 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +10 un equipo necesita ganar; -9 8 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; -9 9 duda(s) abierta(s) en la ficha
 
 ## FC Andorra - RCD Mallorca (España Segunda División)
 Datos 63 · Situación 56 · por mercado: {'Goles': 1}
@@ -235,92 +242,85 @@ Datos 63 · Situación 56 · por mercado: {'Goles': 1}
 **Situación:** +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 4 duda(s) abierta(s) en la ficha
 
 ## Real Betis Balompié Sub-19 - Como 1907 Sub-19 (UEFA Clubs Youth League)
-Datos 84 · Situación 64 · por mercado: ninguna línea cumple
+Datos 84 · Situación 61 · por mercado: ninguna línea cumple
 
 **Datos:** Córners: 8 líneas, muestra de 10 al 70% → 79 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +10 un equipo necesita ganar; +10 favorito claro (72%, según cuotas); -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; +10 favorito claro (72%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
-## RC Lens Sub-19 - FK Bodo/Glimt Sub-19 (UEFA Clubs Youth League)
-Datos 63 · Situación 61 · por mercado: {'Goles': 3}
+## LASK Linz Sub-19 - Fenerbahce SK Sub-19 (UEFA Clubs Youth League)
+Datos 67 · Situación 51 · por mercado: ninguna línea cumple
 
-**Datos:** Córners: 8 líneas, muestra de 10 al 40% → 58 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
+**Datos:** Córners: 8 líneas, muestra de 10 al 45% → 62 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +10 un equipo necesita ganar; +10 favorito claro (88%, según cuotas); -9 7 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; -9 6 duda(s) abierta(s) en la ficha
 
 ## SK Super Nova Sub-19 - Legia Warszawa Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
 Datos 45 · Situación 76 · por mercado: {'Goles': 3}
 
 **Datos:** Córners: 6 líneas, muestra de 10 al 25% → 40 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (72%, según cuotas); -9 10 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (72%, según cuotas); -9 11 duda(s) abierta(s) en la ficha
 
 ## Arsenal FC Sub-19 - Real Madrid Sub-19 (UEFA Clubs Youth League)
 Datos 59 · Situación 51 · por mercado: {'Goles': 2}
 
 **Datos:** Córners: 8 líneas, muestra de 10 al 35% → 54 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; -9 4 duda(s) abierta(s) en la ficha
 
 ## AC Fiorentina Sub-19 - FC Dinamo Tbilisi Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
 Datos 50 · Situación 76 · por mercado: {'Goles': 2}
 
 **Datos:** Córners: 6 líneas, muestra de 10 al 40% → 50 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (73%, según cuotas); -9 7 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (73%, según cuotas); -9 8 duda(s) abierta(s) en la ficha
 
 ## St Patricks Athletic Sub-19 - Tallinna FC Flora Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
 Datos 33 · Situación 71 · por mercado: {'Goles': 2}
 
 **Datos:** Córners: 6 líneas, muestra de 10 al 15% → 33 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 9 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 10 duda(s) abierta(s) en la ficha
 
 ## Arkadag FK - Al Jazira (AFC Clubs AFC Champions League Two)
-Datos 61 · Situación 69 · por mercado: {'Goles': 1}
+Datos 61 · Situación 66 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 2 líneas, muestra de 10 al 70% → 56 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 1 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
+
+## Stabaek IF Sub-19 - HJK Helsinki Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
+Datos 57 · Situación 66 · por mercado: {'Goles': 1}
+
+**Datos:** Córners: 6 líneas, muestra de 10 al 50% → 57 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
+
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
 
 ## Gol Gohar - Al-Muharraq SC (AFC Clubs AFC Champions League Two)
 Datos 56 · Situación 71 · por mercado: {'Goles': 1}
 
 **Datos:** Córners: 2 líneas, muestra de 10 al 70% → 56 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 1 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 3 duda(s) abierta(s) en la ficha
-
-## Stabaek IF Sub-19 - HJK Helsinki Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
-Datos 54 · Situación 66 · por mercado: {'Goles': 1}
-
-**Datos:** Córners: 6 líneas, muestra de 10 al 45% → 54 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
-
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 4 duda(s) abierta(s) en la ficha
-
-## LASK Linz Sub-19 - Fenerbahce SK Sub-19 (UEFA Clubs Youth League)
-Datos 35 · Situación 60 · por mercado: ninguna línea cumple
-
-**Datos:** Córners: 8 líneas, muestra de 10 al 0% → 30 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
-
-**Situación:** +10 un equipo necesita ganar
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 4 duda(s) abierta(s) en la ficha
 
 ## FC Kairat Sub-19 - FC Hradec Kralove Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
-Datos 0 · Situación 77 · por mercado: {'Goles': 4}
+Datos 0 · Situación 74 · por mercado: {'Goles': 4}
 
 **Datos:** Córners: Betano no ofrece líneas de equipo/total | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## VfB Stuttgart Sub-19 - Lille OSC Sub-19 (UEFA Clubs Youth League)
 Datos 5 · Situación 51 · por mercado: {'Goles': 2}
 
 **Datos:** Córners: Betano no ofrece líneas de equipo/total | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +10 un equipo necesita ganar; -9 11 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; -9 12 duda(s) abierta(s) en la ficha
 
 ## Maccabi Tel Aviv Sub-19 - FC Sheriff Tiraspol Sub-19 (UEFA Clubs Youth League Ruta de los campeones nacionales)
 Datos 0 · Situación 76 · por mercado: ninguna línea cumple
 
 **Datos:** Córners: Betano no ofrece líneas de equipo/total | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (84%, según cuotas); -9 7 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (84%, según cuotas); -9 3 duda(s) abierta(s) en la ficha

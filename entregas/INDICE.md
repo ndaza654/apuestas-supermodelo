@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-08 | 23:58 | Recolección 9-dic completada con Flashscore: estadísticas de Youth League y ACL Two (24 partidos), ranking recalculado (no apto 14 → 12), regla de fuentes | Youth League, ACL Two | jornadas/2026-12-09/ESTADO.md |
 | 2026-12-08 | 23:55 | Balance COMPLETO del 8-dic (23 partidos, todo calificado con Flashscore+Sofascore): filtro v1 7 de 24, BB Boost 0 de 4, mini BB finales Cartagena ✓✓ / Universitario ✗✗; regla «nunca sin estadísticas sin probar todas las fuentes» | Champions, Sub-19, Colombia, finales | entregas/2026-12-08/2355_balance_8dic_completo.md |
 | 2026-12-08 | 22:50 | Recolección etapa 1 de la jornada del 9-dic: 40 partidos (14 Nivel A, 4 Nivel B, 16 Youth League, 6 ACL Two) + 2 Sub-19 solo datos | Champions, Championship, Youth League, ACL Two, Colombia, Segunda | entregas/2026-12-08/2250_recoleccion_9dic.md |
 | 2026-12-08 | 19:45 | BB Boost | Millonarios–Cali, América–Bucaramanga | entregas/2026-12-08/1945_bb_boost_millonarios_america.md |

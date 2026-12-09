@@ -123,9 +123,9 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: Gal Levi; derbi: False; importancia: alta; clima: None
+- Árbitro: Levi G.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (20 partidos comunes): 91/122 cifras iguales, 26 con diferencia > 1 → 2025-11-05 Inter U19 sh[0] Sofascore 18 · Flashscore 14; 2025-11-05 Inter U19 sh[1] Sofascore 9 · Flashscore 11; 2025-11-05 Inter U19 f[0] Sofascore 26 · Flashscore 23; 2025-11-05 Inter U19 f[1] Sofascore 12 · Flashscore 7']

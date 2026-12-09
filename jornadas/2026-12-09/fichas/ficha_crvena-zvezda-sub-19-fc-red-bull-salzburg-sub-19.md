@@ -149,4 +149,4 @@ _Ninguna línea de jugador cumple 7 de 10 con muestra suficiente._
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes']
+- Dudas: ['Sofascore: Sofascore aún no publica once ni ausentes', 'Contraste con Flashscore (19 partidos comunes): 80/130 cifras iguales, 24 con diferencia > 1 → 2026-11-25 Red Bull Salzburg U19 sh[1] Sofascore 35 · Flashscore 23; 2026-11-25 Red Bull Salzburg U19 sot[1] Sofascore 9 · Flashscore 6; 2026-11-25 Red Bull Salzburg U19 f[0] Sofascore 10 · Flashscore 7; 2026-11-25 Red Bull Salzburg U19 f[1] Sofascore 12 · Flashscore 8']
