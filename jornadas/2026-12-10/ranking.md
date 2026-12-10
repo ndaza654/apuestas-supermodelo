@@ -109,9 +109,9 @@ Datos 98 · Situación 79 · por mercado: {'Córners': 4, 'Faltas': 1, 'Fueras d
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (66%, según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## Stade Rennais FC - GNK Dinamo Zagreb (UEFA Europa League Europa League)
-Datos 98 · Situación 54 · por mercado: {'Córners': 4, 'Fueras de juego': 2, 'Remates': 7, 'Tiros al arco': 5, 'Goles': 5, 'Tarjetas': 1}
+Datos 93 · Situación 54 · por mercado: {'Córners': 4, 'Fueras de juego': 2, 'Remates': 7, 'Tiros al arco': 5, 'Goles': 5, 'Tarjetas': 1}
 
-**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 20 con línea, 83% con ≥7 partidos de historial, 100% titulares probables → 91 | Árbitro con promedio: +5; directos con estadística: 0 (0)
+**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 20 con línea, 83% con ≥7 partidos de historial, 100% titulares probables → 91 | Árbitro con promedio: 0 (sin dato); directos con estadística: 0 (0)
 
 **Situación:** +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
 

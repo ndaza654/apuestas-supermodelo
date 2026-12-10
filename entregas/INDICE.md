@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-10 | 11:35 | Mini BB (cuota27) de los 18 partidos de las 12:45, UN solo documento (precio real, p, X de 10, contexto, once por pata) | 18 de Europa League y Conference League | entregas/2026-12-10/1135_mini_bb_documento.html (+ .md) |
 | 2026-12-10 | 10:30 | Mini BB (cuota27) Kairat–Craiova | FC Kairat - Universitatea Craiova | entregas/2026-12-10/1030_mini_bb_kairat_craiova.md |
 | 2026-12-09 | 22:45 | Recolección etapa 1 y selección del 10-dic (16 a fondo, 40 con Betano) | 40 de Europa/Conference, Liga MX y Arabia | entregas/2026-12-09/2245_recoleccion_10dic_seleccion.md |
 | 2026-12-09 | 21:55 | Balance del 9-dic (40 partidos, todo calificado con Sofascore+Flashscore): BB Boost 0 de 4, mini BB Champions 7 de 8 partidos, filtro v1 11 de 21; boletos del usuario sin leer (sin sesión en Betano) | Champions, Youth League, ACL Two, Colombia, Intercontinental | entregas/2026-12-09/2155_balance_9dic.md |

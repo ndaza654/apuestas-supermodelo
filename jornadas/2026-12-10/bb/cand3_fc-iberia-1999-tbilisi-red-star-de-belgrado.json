@@ -2,7 +2,7 @@
  "partido": "FC Iberia 1999 Tbilisi - Red Star de Belgrado",
  "hora": 1796924700000,
  "leida": "2026-12-10T16:11:19.750Z",
- "n_patas_cumple": 3,
+ "n_patas_cumple": 5,
  "pool": [
   {
    "id": "10357010678",
@@ -57,6 +57,32 @@
    "nombre": "Menos 10.5"
   },
   {
+   "id": "10989780250",
+   "mercado": "corners",
+   "ambito": "local",
+   "linea": 4.5,
+   "lado": "Menos",
+   "precio": 1.42,
+   "x_local": [
+    7,
+    9
+   ],
+   "x_visit": [
+    8,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "3.49",
+   "colchon": "1.01",
+   "p_modelo": "0.6724",
+   "alerta": "",
+   "nombre": "Menos 4.5"
+  },
+  {
    "id": "10989780270",
    "mercado": "corners",
    "ambito": "visitante",
@@ -81,7 +107,326 @@
    "p_modelo": "0.6667",
    "alerta": "",
    "nombre": "Menos 6.5"
+  },
+  {
+   "id": "10986945096",
+   "mercado": "remates",
+   "ambito": "local",
+   "linea": 12.5,
+   "lado": "Menos",
+   "precio": 1.45,
+   "x_local": [
+    7,
+    9
+   ],
+   "x_visit": [
+    7,
+    8
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "9.71",
+   "colchon": "2.79",
+   "p_modelo": "0.6507",
+   "alerta": "",
+   "nombre": "Menos 12.5"
   }
  ],
- "trios": []
+ "trios": [
+  {
+   "patas": [
+    {
+     "id": "10357010678",
+     "mercado": "goles",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.53,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.6",
+     "colchon": "0.9",
+     "p_modelo": "0.6311",
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    },
+    {
+     "id": "10961069612",
+     "mercado": "corners",
+     "ambito": "total",
+     "linea": 10.5,
+     "lado": "Menos",
+     "precio": 1.44,
+     "x_local": [
+      9,
+      9
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "7.9",
+     "colchon": "2.6",
+     "p_modelo": "0.6566",
+     "alerta": "",
+     "nombre": "Menos 10.5"
+    },
+    {
+     "id": "10986945096",
+     "mercado": "remates",
+     "ambito": "local",
+     "linea": 12.5,
+     "lado": "Menos",
+     "precio": 1.45,
+     "x_local": [
+      7,
+      9
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.71",
+     "colchon": "2.79",
+     "p_modelo": "0.6507",
+     "alerta": "",
+     "nombre": "Menos 12.5"
+    }
+   ],
+   "producto": 3.19,
+   "conjunto": {
+    "local": [
+     6,
+     9
+    ],
+    "visitante": [
+     5,
+     8
+    ]
+   },
+   "suma": 11,
+   "minimo": 5,
+   "p_modelo": 0.27,
+   "precio_real": 2.9
+  },
+  {
+   "patas": [
+    {
+     "id": "10357010678",
+     "mercado": "goles",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.53,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.6",
+     "colchon": "0.9",
+     "p_modelo": "0.6311",
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    },
+    {
+     "id": "10989780250",
+     "mercado": "corners",
+     "ambito": "local",
+     "linea": 4.5,
+     "lado": "Menos",
+     "precio": 1.42,
+     "x_local": [
+      7,
+      9
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "3.49",
+     "colchon": "1.01",
+     "p_modelo": "0.6724",
+     "alerta": "",
+     "nombre": "Menos 4.5"
+    },
+    {
+     "id": "10986945096",
+     "mercado": "remates",
+     "ambito": "local",
+     "linea": 12.5,
+     "lado": "Menos",
+     "precio": 1.45,
+     "x_local": [
+      7,
+      9
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.71",
+     "colchon": "2.79",
+     "p_modelo": "0.6507",
+     "alerta": "",
+     "nombre": "Menos 12.5"
+    }
+   ],
+   "producto": 3.15,
+   "conjunto": {
+    "local": [
+     5,
+     9
+    ],
+    "visitante": [
+     5,
+     8
+    ]
+   },
+   "suma": 10,
+   "minimo": 5,
+   "p_modelo": 0.276,
+   "precio_real": 2.72
+  },
+  {
+   "patas": [
+    {
+     "id": "10357010678",
+     "mercado": "goles",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.53,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.6",
+     "colchon": "0.9",
+     "p_modelo": "0.6311",
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    },
+    {
+     "id": "10989780270",
+     "mercado": "corners",
+     "ambito": "visitante",
+     "linea": 6.5,
+     "lado": "Menos",
+     "precio": 1.44,
+     "x_local": [
+      8,
+      9
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.41",
+     "colchon": "2.09",
+     "p_modelo": "0.6667",
+     "alerta": "",
+     "nombre": "Menos 6.5"
+    },
+    {
+     "id": "10986945096",
+     "mercado": "remates",
+     "ambito": "local",
+     "linea": 12.5,
+     "lado": "Menos",
+     "precio": 1.45,
+     "x_local": [
+      7,
+      9
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.71",
+     "colchon": "2.79",
+     "p_modelo": "0.6507",
+     "alerta": "",
+     "nombre": "Menos 12.5"
+    }
+   ],
+   "producto": 3.19,
+   "conjunto": {
+    "local": [
+     5,
+     9
+    ],
+    "visitante": [
+     5,
+     8
+    ]
+   },
+   "suma": 10,
+   "minimo": 5,
+   "p_modelo": 0.274,
+   "precio_real": 3.1
+  }
+ ],
+ "precio_leido": "2026-12-10 11:30 (Bogotá) mc-leg (relectura solo de Iberia, tras corregir el bug de nombres)"
 }
