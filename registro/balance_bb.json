@@ -24,12 +24,12 @@
  ],
  "agregados": {
   "todos": {
-   "partidos": 69,
+   "partidos": 73,
    "ganados": 15,
-   "acierto": 0.217,
-   "con_precio": 65,
-   "retorno_por_unidad": 1.425,
-   "roi": 0.425
+   "acierto": 0.205,
+   "con_precio": 69,
+   "retorno_por_unidad": 1.342,
+   "roi": 0.342
   },
   "por_dia": {
    "2026-11-19": {
@@ -215,16 +215,24 @@
     "con_precio": 4,
     "retorno_por_unidad": 0.0,
     "roi": -1.0
+   },
+   "2026-12-09": {
+    "partidos": 4,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 4,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
    }
   },
   "por_patas": {
    "3": {
-    "partidos": 45,
+    "partidos": 49,
     "ganados": 11,
-    "acierto": 0.244,
-    "con_precio": 42,
-    "retorno_por_unidad": 1.571,
-    "roi": 0.571
+    "acierto": 0.224,
+    "con_precio": 46,
+    "retorno_por_unidad": 1.435,
+    "roi": 0.435
    },
    "4": {
     "partidos": 24,
@@ -237,12 +245,12 @@
   },
   "por_precio": {
    "5,0–5,4": {
-    "partidos": 27,
+    "partidos": 31,
     "ganados": 8,
-    "acierto": 0.296,
-    "con_precio": 27,
-    "retorno_por_unidad": 1.824,
-    "roi": 0.824
+    "acierto": 0.258,
+    "con_precio": 31,
+    "retorno_por_unidad": 1.589,
+    "roi": 0.589
    },
    "5,5–5,9": {
     "partidos": 22,
@@ -263,19 +271,24 @@
   },
   "patas": {
    "Córners": {
-    "ok": 21,
-    "n": 50,
-    "acierto": 0.42
+    "ok": 24,
+    "n": 55,
+    "acierto": 0.436
    },
    "Goles": {
     "ok": 22,
-    "n": 38,
-    "acierto": 0.579
+    "n": 40,
+    "acierto": 0.55
    },
    "Tarjetas": {
-    "ok": 24,
-    "n": 35,
-    "acierto": 0.686
+    "ok": 26,
+    "n": 38,
+    "acierto": 0.684
+   },
+   "Córners · Más": {
+    "ok": 18,
+    "n": 33,
+    "acierto": 0.545
    },
    "Remates": {
     "ok": 21,
@@ -287,15 +300,10 @@
     "n": 28,
     "acierto": 0.571
    },
-   "Córners · Más": {
-    "ok": 15,
-    "n": 28,
-    "acierto": 0.536
-   },
    "Tarjetas · Más": {
-    "ok": 14,
-    "n": 25,
-    "acierto": 0.56
+    "ok": 15,
+    "n": 27,
+    "acierto": 0.556
    },
    "Córners · Menos": {
     "ok": 6,
@@ -304,8 +312,8 @@
    },
    "Goles · Menos": {
     "ok": 8,
-    "n": 19,
-    "acierto": 0.421
+    "n": 21,
+    "acierto": 0.381
    },
    "Tiros al arco · Más": {
     "ok": 10,
@@ -343,19 +351,19 @@
     "acierto": 0.727
    },
    "Tarjetas · Menos": {
-    "ok": 10,
-    "n": 10,
+    "ok": 11,
+    "n": 11,
     "acierto": 1.0
+   },
+   "Otro": {
+    "ok": 4,
+    "n": 10,
+    "acierto": 0.4
    },
    "Faltas · Menos": {
     "ok": 7,
     "n": 10,
     "acierto": 0.7
-   },
-   "Otro": {
-    "ok": 4,
-    "n": 8,
-    "acierto": 0.5
    },
    "Resultado / doble op. · Otro": {
     "ok": 3,
@@ -387,15 +395,15 @@
     "n": 6,
     "acierto": 0.667
    },
+   "Otro · Más": {
+    "ok": 1,
+    "n": 5,
+    "acierto": 0.2
+   },
    "Otro · Menos": {
     "ok": 3,
     "n": 5,
     "acierto": 0.6
-   },
-   "Otro · Más": {
-    "ok": 1,
-    "n": 3,
-    "acierto": 0.333
    },
    "Goles · Otro": {
     "ok": 1,
@@ -419,16 +427,16 @@
    }
   },
   "patas_total": {
-   "ok": 134,
-   "n": 228
+   "ok": 139,
+   "n": 240
   },
   "perdidos": {
-   "n": 54,
-   "una_pata": 25,
-   "dos_patas": 19,
+   "n": 58,
+   "una_pata": 26,
+   "dos_patas": 22,
    "tres_mas": 10,
    "familia_de_la_unica_pata": {
-    "Córners": 8,
+    "Córners": 9,
     "Tiros al arco": 6,
     "Tarjetas": 3,
     "Goles": 2,
@@ -438,27 +446,27 @@
    }
   },
   "calibracion": {
-   "n": 64,
-   "p_prudente_media": 0.157,
+   "n": 68,
+   "p_prudente_media": 0.158,
    "ganados": 12,
-   "acierto": 0.188,
-   "p_equilibrio_media": 0.147
+   "acierto": 0.176,
+   "p_equilibrio_media": 0.148
   },
   "recomendados": {
-   "partidos": 59,
+   "partidos": 62,
    "ganados": 13,
-   "acierto": 0.22,
-   "con_precio": 58,
-   "retorno_por_unidad": 1.466,
-   "roi": 0.466
+   "acierto": 0.21,
+   "con_precio": 61,
+   "retorno_por_unidad": 1.393,
+   "roi": 0.393
   },
   "no_recomendados": {
-   "partidos": 10,
+   "partidos": 11,
    "ganados": 2,
-   "acierto": 0.2,
-   "con_precio": 7,
-   "retorno_por_unidad": 1.089,
-   "roi": 0.089
+   "acierto": 0.182,
+   "con_precio": 8,
+   "retorno_por_unidad": 0.953,
+   "roi": -0.047
   },
   "jugadas": {
    "partidos": 9,
@@ -469,7 +477,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 215,
+   "combos": 223,
    "ganados": 39
   }
  },
@@ -4983,6 +4991,226 @@
      "tag": "alternativa",
      "res": "falló",
      "precio": 5.5
+    }
+   ]
+  },
+  {
+   "j": "2026-12-09",
+   "slug": "palmeiras-sp-deportivo-toluca-fc",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.2,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total corners 8.5 Más",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "total",
+     "ok": true,
+     "real": "9 córners",
+     "cuota": 1.5
+    },
+    {
+     "t": "total tarjetas 4.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": false,
+     "real": "3 puntos de tarjetas",
+     "cuota": 1.87
+    },
+    {
+     "t": "local goles 1.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": false,
+     "real": "2 goles (local)",
+     "cuota": 1.85
+    }
+   ],
+   "n": 3,
+   "ok": 1,
+   "fal": 2,
+   "p_prud": 0.18,
+   "p_mod": 0.18,
+   "eq": 0.16,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple (precio real 5,20 ≥ 5,00; patas 1,50–1,87 ≥ 1,50). Respaldo ",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 6.6
+    }
+   ]
+  },
+  {
+   "j": "2026-12-09",
+   "slug": "arsenal-fc-real-madrid",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.2,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total tarjetas 3.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": true,
+     "real": "5 puntos de tarjetas",
+     "cuota": 1.8
+    },
+    {
+     "t": "total fueras 3.5 Más",
+     "fam": "Otro",
+     "lado": "Más",
+     "amb": "total",
+     "ok": false,
+     "real": "3 fueras de juego",
+     "cuota": 1.75
+    },
+    {
+     "t": "total saques_meta 13.5 Más",
+     "fam": "Otro",
+     "lado": "Más",
+     "amb": "total",
+     "ok": false,
+     "real": "12 saques de meta",
+     "cuota": 1.62
+    }
+   ],
+   "n": 3,
+   "ok": 1,
+   "fal": 2,
+   "p_prud": 0.177,
+   "p_mod": 0.177,
+   "eq": 0.16,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple (precio real 5,20 ≥ 5,00; patas 1,62–1,80 ≥ 1,50). Respaldo ",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 5.6
+    }
+   ]
+  },
+  {
+   "j": "2026-12-09",
+   "slug": "atletico-nacional-once-caldas",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.3,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total córners 8.5 Más",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "total",
+     "ok": true,
+     "real": "12 córners",
+     "cuota": 1.5
+    },
+    {
+     "t": "hándicap córners Once Caldas +2.5",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": false,
+     "real": "9-3 córners",
+     "cuota": 1.65
+    },
+    {
+     "t": "total goles 2.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": false,
+     "real": "4 goles",
+     "cuota": 1.87
+    }
+   ],
+   "n": 3,
+   "ok": 1,
+   "fal": 2,
+   "p_prud": 0.167,
+   "p_mod": 0.167,
+   "eq": 0.1567,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple (precio real 5,30 ≥ 5,00; patas 1,50–1,87 ≥ 1,50). RECOMENDA",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 5.9
+    }
+   ]
+  },
+  {
+   "j": "2026-12-09",
+   "slug": "independiente-santa-fe-independiente-medellin",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.0,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total córners 8.5 Más",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "total",
+     "ok": true,
+     "real": "12 córners",
+     "cuota": 1.52
+    },
+    {
+     "t": "hándicap córners Independiente Medellín +1.5",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": false,
+     "real": "9-3 córners",
+     "cuota": 1.7
+    },
+    {
+     "t": "total tarjetas 7.5 Menos",
+     "fam": "Tarjetas",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "4 puntos de tarjetas",
+     "cuota": 1.85
+    }
+   ],
+   "n": 3,
+   "ok": 2,
+   "fal": 1,
+   "p_prud": 0.19,
+   "p_mod": 0.193,
+   "eq": 0.1667,
+   "elegible": true,
+   "rec": false,
+   "nota": "BB Boost: cumple en el límite (precio real 5,00 justo; patas ≥ 1,52). NO recomen",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 6.5
     }
    ]
   }

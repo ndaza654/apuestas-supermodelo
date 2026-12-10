@@ -146,6 +146,10 @@ def main(jor, resf, mapaf=None):
     for part in set(M.values()):
         a_, b_ = part.split(' - ')
         La, Vb = pal(a_), pal(b_)
+        comun = set(La) & set(Vb)   # 9-dic: «Independiente Santa Fe» y «Independiente Medellín» comparten «independiente»: la pata de Medellín se calificaba contra Santa Fe
+        if comun:
+            La = [w for w in La if w not in comun] or La
+            Vb = [w for w in Vb if w not in comun] or Vb
         if 'salt' in Vb: Vb.append('rsl')
         kw[part] = (La, Vb)
     equipos = kw
