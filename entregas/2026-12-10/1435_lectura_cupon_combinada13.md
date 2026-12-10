@@ -1,0 +1,6 @@
+# Lectura del cupón «Combinada de 13» @50,59 (10-dic, todos 15:00 Bogotá)
+Fecha y hora: 10-dic-2026, 14:35 (Bogotá). Cuotas del cupón (captura del usuario, 14:29); p y X de 10 de `registro/lineas.csv` (lectura de la mañana; cuotas del registro pueden diferir 0,01–0,03). Límites: Mjällby–Pafos, Hearts–Borac y «Brighton goles del equipo Menos 2,5» no se encontraron en el registro (p estimada por la cuota); sin onces oficiales en la mayoría de los partidos; el usuario decide y apuesta.
+- 12 de las 13 selecciones con línea en el registro «cumplen» (≥7 de 10 en ambos equipos). 9 son córners Más (7,5 casi todas) y 1 BB (córners 7,5 + tarjetas 2,5, Real Sociedad–Torreense).
+- p del modelo por pata: Aarhus .80, Egnatia .76, Sint-Truiden .75, Lyon .74, Thun .76, Real Sociedad BB ≈.64 (córners .78 × tarjetas .80 correlacionadas), Benfica tarjetas .69, Salzburg tiros al arco .69, Lech/Ferencváros córners .66, Hajduk córners .66; Mjällby, Hearts y Brighton ≈.70–.74 (estimadas).
+- Probabilidad conjunta ≈1,3 % (≈1 de cada 75) contra 2,0 % que paga el precio (1/50,59): EV ≈ −33 %. Las patas más flojas: Hajduk 7,5 @1,45, Lech–Ferencváros 3,5 @1,40, Salzburg tiros al arco 7,5 @1,34, Benfica tarjetas @1,47.
+- Para cobrar caen 13 de 13: con 0,95 de acierto medio por pata sería 51 %, con 0,75 es 2 %.
