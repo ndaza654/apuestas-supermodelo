@@ -1300,5 +1300,253 @@
     "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
    }
   ]
+ },
+ "ac-milan-sunderland": {
+  "partido": "AC Milan - Sunderland",
+  "cortos": [
+   "AC Milan",
+   "Sunderland"
+  ],
+  "hora_bogota": "15:00",
+  "formato": "bb_boost",
+  "leido_hora": "2026-12-10 14:17 (Bogotá): precio real mc-leg releído 14:17 (los cuatro combos sin cambio salvo Leverkusen alternativa 5,90→5,80); catálogo 14:10; onces OFICIALES de Sofascore (≈14:12)",
+  "onces": "OFICIALES de Sofascore (≈14:12)",
+  "veredicto": "BB Boost: SÍ cumple, pero el precio queda pegado al mínimo (5,00): reconfirmar en el cupón justo antes de apostar",
+  "nota": "Milan rota (sin Tomori, Estupiñán, Modrić, Pulišić; 3 centrales con carrileros, Camarda de 9) y Sunderland más ofensivo. Guion: Milan con pocos tiros al arco y pocos córners, Sunderland con pocos saques de meta (no se encierra).",
+  "combos": [
+   {
+    "patas": [
+     "córners AC Milan 5.5 Menos",
+     "tiros al arco AC Milan 5.5 Menos",
+     "saques de meta Sunderland 8.5 Menos"
+    ],
+    "ids": [
+     "10986072987",
+     "10986275256",
+     "10986358130"
+    ],
+    "cuotas_catalogo": [
+     1.65,
+     1.67,
+     1.91
+    ],
+    "cuotas_cupon": [
+     1.65,
+     1.67,
+     1.91
+    ],
+    "precio_bb": 5.0,
+    "conjunto": "AC Milan 4 de 10 · Sunderland 5 de 10 juntos",
+    "x_de_10": "córners Milan Menos 5.5: 8/10 y 7/10 (cumple); tiros al arco Milan Menos 5.5: 7/10 y 7/10 (cumple); saques de meta Sunderland Menos 8.5: 8/10 y 6/10 (no cumple)",
+    "tipo": "principal",
+    "tag": "principal",
+    "boost_pct": 25,
+    "nota": "Principal Milan–Sunderland. 2 de 3 patas cumplen el 7 de 10. Dos patas «Milan Menos» comparten guion (Milan pasivo); cae si Milan domina con carrileros.",
+    "solidez_patas": [
+     "sólida",
+     "sólida",
+     "media"
+    ],
+    "solidez": "media",
+    "modo": "pedido 10-dic 14:06 (BB Boost de cada partido, onces oficiales)",
+    "p_modelo": 0.179,
+    "p_stress": 0.161,
+    "p_patas": [
+     0.57,
+     0.57,
+     0.5
+    ],
+    "producto_cupon": 5.26,
+    "precio_producto": 5.26,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.1667,
+    "p_prudente": 0.179,
+    "ev_sin_boost": -0.105,
+    "ev_con_boost": 0.074,
+    "cumple": true
+   },
+   {
+    "patas": [
+     "tarjetas total 3.5 Más",
+     "tiros al arco AC Milan 5.5 Menos",
+     "saques de meta Sunderland 8.5 Menos"
+    ],
+    "ids": [
+     "10986242724",
+     "10986275256",
+     "10986358130"
+    ],
+    "cuotas_catalogo": [
+     1.52,
+     1.67,
+     1.91
+    ],
+    "cuotas_cupon": [
+     1.52,
+     1.67,
+     1.91
+    ],
+    "precio_bb": 5.0,
+    "conjunto": "AC Milan 2 de 10 · Sunderland 4 de 10 juntos",
+    "x_de_10": "tarjetas total Más 3.5: 6/10 y 7/10 (no cumple); tiros al arco Milan Menos 5.5: 7/7 (cumple); saques de meta Sunderland Menos 8.5: 8/6 (no cumple)",
+    "tipo": "alternativa",
+    "tag": "alternativa",
+    "boost_pct": 25,
+    "nota": "Alternativa: cambia córners Milan por tarjetas (árbitro Siebert 5,06 amarillas en UEFA) para no depender de los córners de los carrileros. Solo 1 de 3 cumple el 7 de 10.",
+    "solidez_patas": [
+     "media",
+     "sólida",
+     "media"
+    ],
+    "solidez": "floja",
+    "modo": "pedido 10-dic 14:06 (BB Boost de cada partido, onces oficiales)",
+    "p_modelo": 0.176,
+    "p_stress": 0.158,
+    "p_patas": [
+     0.63,
+     0.57,
+     0.5
+    ],
+    "producto_cupon": 4.85,
+    "precio_producto": 4.85,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.1667,
+    "p_prudente": 0.176,
+    "ev_sin_boost": -0.12,
+    "ev_con_boost": 0.056,
+    "cumple": true
+   }
+  ]
+ },
+ "bayer-04-leverkusen-besiktas-jk": {
+  "partido": "Bayer 04 Leverkusen - Besiktas JK",
+  "cortos": [
+   "Leverkusen",
+   "Besiktas"
+  ],
+  "hora_bogota": "15:00",
+  "formato": "bb_boost",
+  "leido_hora": "2026-12-10 14:17 (Bogotá): precio real mc-leg releído 14:17 (los cuatro combos sin cambio salvo Leverkusen alternativa 5,90→5,80); catálogo 14:10; onces OFICIALES de Sofascore (≈14:12)",
+  "onces": "OFICIALES de Sofascore (≈14:12)",
+  "veredicto": "BB Boost: SÍ cumple (precio real ≥ 5,00 y cada pata ≥ 1,50); la pata de faltas de Besiktas está justo en 1,50: reconfirmar en el cupón",
+  "nota": "Leverkusen domina; Besiktas necesita ganar y sale más ofensivo (sin Ndidi ni Vlahović; Miretti, Poku, Trossard, Oh). Guion: ritmo abierto, Besiktas remata y comete faltas, tiros al arco totales altos.",
+  "combos": [
+   {
+    "patas": [
+     "tarjetas total 3.5 Más",
+     "tiros al arco total 9.5 Más",
+     "remates Besiktas 10.5 Más",
+     "faltas Besiktas 10.5 Más"
+    ],
+    "ids": [
+     "10986464155",
+     "10986491527",
+     "10986492527",
+     "10986509120"
+    ],
+    "cuotas_catalogo": [
+     1.55,
+     1.67,
+     1.65,
+     1.5
+    ],
+    "cuotas_cupon": [
+     1.55,
+     1.67,
+     1.65,
+     1.5
+    ],
+    "precio_bb": 5.0,
+    "conjunto": "Bayer 04 Leverkusen 3 de 10 · Besiktas JK 4 de 10 juntos",
+    "x_de_10": "tarjetas Más 3.5: 6/10 y 7/10 (no cumple); tiros al arco total Más 9.5: 7/10 y 8/10 (cumple); remates Besiktas Más 10.5: 7/10 y 8/10 (cumple); faltas Besiktas Más 10.5: 7/10 y 8/10 (cumple)",
+    "tipo": "principal",
+    "tag": "principal",
+    "boost_pct": 25,
+    "nota": "Principal Leverkusen–Besiktas (4 patas, 3 de 4 cumplen). Precio justo en 5,00 y faltas Besiktas en 1,50: confirmar en el cupón.",
+    "solidez_patas": [
+     "media",
+     "sólida",
+     "sólida",
+     "sólida"
+    ],
+    "solidez": "media",
+    "modo": "pedido 10-dic 14:06 (BB Boost de cada partido, onces oficiales)",
+    "producto_cupon": 6.41,
+    "precio_producto": 6.41,
+    "pago_boost": 6.0,
+    "p_equilibrio_boost": 0.1667,
+    "cumple": true,
+    "p_modelo": 0.142,
+    "p_stress": 0.122,
+    "p_patas": [
+     0.61,
+     0.56,
+     0.55,
+     0.65
+    ],
+    "sin_modelo": "faltas de Besiktas Más 10,5 no está en el modelo: p de esa pata 0,65 (rango 0,62–0,68 del agente partido) multiplicada a la conjunta de las otras tres (sin correlación con ellas)",
+    "p_prudente": 0.142,
+    "ev_sin_boost": -0.29,
+    "ev_con_boost": -0.148
+   },
+   {
+    "patas": [
+     "córners Leverkusen 5.5 Más",
+     "tiros al arco total 9.5 Más",
+     "remates Besiktas 10.5 Más",
+     "faltas Besiktas 10.5 Más"
+    ],
+    "ids": [
+     "10986463069",
+     "10986491527",
+     "10986492527",
+     "10986509120"
+    ],
+    "cuotas_catalogo": [
+     1.7,
+     1.67,
+     1.65,
+     1.5
+    ],
+    "cuotas_cupon": [
+     1.7,
+     1.67,
+     1.65,
+     1.5
+    ],
+    "precio_bb": 5.8,
+    "conjunto": "Bayer 04 Leverkusen 3 de 10 · Besiktas JK 0 de 10 juntos",
+    "x_de_10": "córners Leverkusen Más 5.5: 8/10 y 0/10 (no cumple; Besiktas nunca concedió 6+); tiros al arco total Más 9.5, remates Besiktas Más 10.5, faltas Besiktas Más 10.5: 7/10 y 8/10 (cumplen)",
+    "tipo": "alternativa",
+    "tag": "alternativa",
+    "boost_pct": 25,
+    "nota": "Alternativa de precio más alto (5,80): cambia tarjetas por córners de Leverkusen en casa (10,7 por partido, n 6). La pata de córners no tiene respaldo en la serie de Besiktas.",
+    "solidez_patas": [
+     "floja",
+     "sólida",
+     "sólida",
+     "sólida"
+    ],
+    "solidez": "media",
+    "modo": "pedido 10-dic 14:06 (BB Boost de cada partido, onces oficiales)",
+    "producto_cupon": 7.03,
+    "precio_producto": 7.03,
+    "pago_boost": 7.0,
+    "p_equilibrio_boost": 0.1429,
+    "cumple": true,
+    "p_modelo": 0.127,
+    "p_stress": 0.109,
+    "p_patas": [
+     0.54,
+     0.56,
+     0.55,
+     0.65
+    ],
+    "sin_modelo": "faltas de Besiktas Más 10,5 no está en el modelo: p de esa pata 0,65 (rango 0,62–0,68 del agente partido) multiplicada a la conjunta de las otras tres (sin correlación con ellas)",
+    "p_prudente": 0.127,
+    "ev_sin_boost": -0.263,
+    "ev_con_boost": -0.111
+   }
+  ]
  }
 }
