@@ -1,5 +1,14 @@
 # Mini BB (cuota27) · NK Celje – Olympiacos Piraeus · Europa League, jornada 6 de 8 · 10-dic-2026 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — CAMBIA el trío
+Fuente: `onces_oficiales_1150.md` (Sofascore, confirmado). **Celje:** entra Kučys y **sale Kramer** (su delantero centro del once probable); ausentes Tutyškinas y Pišek. **Olympiacos:** entran Saliakas, Tiknizyan, **Fortounis y Yaremchuk**; salen Smajlović, Bruno, Pedersen y **Armando González**; ausentes El Kaabi, Puerta, Bailey (la fuente no da la formación oficial). Olympiacos recupera un delantero centro (Yaremchuk) y un creador (Fortounis) respecto al probable.
+Efecto sobre las patas del combo anterior (tiros al arco Olympiacos Menos 6,5 + fueras Olympiacos Más 0,5 + saques de meta Olympiacos Más 3,5, 2,60):
+1. **Tiros al arco Olympiacos Menos 6,5: en contra.** La historia de «ataque diezmado» se debilita con Yaremchuk y Fortounis, y sin Kramer Celje pierde peso ofensivo, así que Olympiacos controla más.
+2. **Fueras de juego Olympiacos Más 0,5: sin efecto claro** (otro delantero centro, mismo guion de ataque; no se leyó fueras por jugador).
+3. **Saques de meta Olympiacos Más 3,5: en contra.** Son los remates desviados y centros de Celje; sin Kramer y con Olympiacos dominando, Celje remata menos y los saques de Olympiacos bajan; además cae junto con la pata 1.
+**Trío de reemplazo (precio real 2,77): córners totales Menos 10,5 @1,44 + fueras Olympiacos Más 0,5 @1,34 + saques de meta totales Más 11,5 @1,38.** X de 10 conjunto: Celje 5 de 10 · Olympiacos 5 de 10 (verificado). p del modelo 0,317 contra 0,361 exigido (88 %); calidad **media-baja**. Es más neutra al guion: los saques totales suman también los de Celje (remates desviados de Olympiacos) y los córners totales Menos 10,5 (esperado 9,25) no dependen de quién domine, aunque el colchón es corto (+1,25). Alternativa con precio real 2,65: tiros al arco Olympiacos Menos 6,5 + fueras + saques de meta totales Más 11,5 (conjunto 6 y 5, p 0,324 contra 0,377), que conserva la pata más contestada.
+
+
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano a las 11:13 Bogotá; catálogo, fichas y notas de la noche del 9-dic (≈ 22:00–22:40); once PROBABLE de Sofascore (leído 9-dic ≈ 22:00, `confirmada: false`), sin once oficial. Criterios de tipsters sin resultados verificados; el «X de 10 conjunto» y la p del modelo no son probabilidad real ni ventaja demostrada.
 
 ## Combo elegido (principal)

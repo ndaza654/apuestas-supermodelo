@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · Riga FC – Atalanta · Conference League · jueves 10-dic-2026, 12:45 Bogotá
 
+## Con onces oficiales (11:48) — el trío SE MANTIENE
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48). Riga pasa a 4-1-4-1 con 6 cambios (entran Paulo, Salazar, Ankrah, Diop, Pedro, Badamosi; ausentes Pirić, Augusto, Varslavāns). Atalanta cambia 5 (entran Zappacosta, Scalvini, Gaetano, Elmas, De Ketelaere; salen Bellanova, Kossounou, Pašalić, Zalewski, Samardžić; ausentes Kessié, Raspadori, Carnesecchi). Scamacca y Rowe no figuran entre los que salen. El archivo no nombra quién sale de Riga, así que **no sé si Aouani y Oulad M'Hand siguen de titulares**.
+- **Córners Riga Más 3,5: a favor leve.** Atalanta rota 5 (mitad de la defensa y el medio) y Riga sigue necesitando ganar; con un rival menos rodado, Riga debería tener más pelota. No hay dato de cuáles de sus nuevos titulares son extremos o laterales.
+- **Tarjetas totales Más 2,5: sin efecto.** Depende del árbitro (Xhaja, ~4,9 por partido). Defensas y medios nuevos en Atalanta no cambian la lectura.
+- **Tiros al arco Riga Más 2,5: sin efecto, con incertidumbre.** Mi frase de las 11:13 («Aouani y Oulad M'Hand son titulares») ya no está confirmada. Atalanta mantiene a De Ketelaere y Elmas arriba y baja su calidad defensiva por la rotación (a favor), pero el 4-1-4-1 no se sabe si coloca a un rematador fijo. Pata a vigilar.
+- **Conclusión:** la rotación de Atalanta apoya más las patas de ataque de Riga que las contradice; el guion «Riga llega» se refuerza. No cambio el trío. Conjunto y precio (2,70) son los leídos a las 11:13, sin releer.
+
+---
+
+
 **Qué se leyó y cuándo:** precio real del cupón (`mc-leg`) a las 11:13 Bogotá del 10-dic (`bb/cand3_riga-fc-atalanta.json`); series de 10 partidos de Sofascore; once PROBABLE de Sofascore (leído 9-dic ≈ 22:00; **sin once oficial**: se publica ≈ 11:45); árbitro de ValueStats (9-dic ≈ 22:22); previa de Flashscore (9-dic ≈ 22:20). Tarjetas: la serie solo trae amarillas (Betano cuenta puntos). Cuota de cada pata en el cupón: no leída (solo el precio total). Criterios de tipsters sin resultados verificados.
 
 ## Combo elegido (principal) — calidad: MEDIA

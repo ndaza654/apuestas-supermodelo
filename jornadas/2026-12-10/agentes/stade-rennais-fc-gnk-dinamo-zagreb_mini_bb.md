@@ -1,5 +1,14 @@
 # Mini BB · Stade Rennais – GNK Dinamo Zagreb (Europa League, jornada 6 de 8) · jueves 10-dic 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE el trío, con la pata 1 más débil
+Fuente: `onces_oficiales_1150.md`. **Rennes:** entran G. Oliveira y Nordin; salen Rouault y Mayenda; siguen fuera Samba, Do Marcolino y Merlin. **Dinamo:** cinco cambios (entran Galešić, Vinlöf, Kravtsov, D. Rodríguez, Hoxha; salen Domínguez, Goda, Mišić, Lisica, **Oršić**); ausente Zagorac. Con el historial de 10 partidos: Oršić 2,2 tiros al arco por 90 (el de mayor ritmo del visitante), Beljo 1,8, Stojković 1,3; Mišić, Lisica, Domínguez y Goda aportan casi nada, así que la rotación quita sobre todo a Oršić. Los 5 que entran no tienen historial guardado.
+1. **Tiros al arco Dinamo Más 2.5 — en contra leve** (era «a favor» con el probable): pierde a su mejor rematador por ritmo y juega con cinco cambios; Rennes sigue con portero suplente y sin Merlin/Rouault. Sube el riesgo de quedar en 2.
+2. **Remates Rennes Menos 18.5 — en contra leve:** un Dinamo rotado puede ceder más pelota; Rennes ataca con Dia y Lepaul (sale Mayenda); sigue lejos del promedio (15,9) y pasó de 18 solo 2 veces de 10.
+3. **Tarjetas total Más 2.5 — sin efecto.**
+- **Por qué no cambio el trío:** probé reemplazos con el cand3 (todos los trios con precio real incluyen la pata de Dinamo) y con una versión «de partido» (tiros al arco total Más 7.5 @1,42 + tarjetas + faltas, sin equipo concreto): su conjunto cae a 5 de 10 y 5 de 10, peor que el actual (6/10 y 9/10). El guion «Rennes domina, Dinamo rotado» empuja en contra a las patas 1 y 2 a la vez: **la calidad queda en media, en el límite de floja; no recomiendo subir el stake**; si el usuario quiere cubrirse, la alternativa de faltas (mismo precio 2,80) sigue dependiendo de la pata 1.
+---
+
+
 **Combo elegido (calidad: media, no «precio bajo»):** tiros al arco Dinamo Más 2.5 @1,47 + remates Rennes Menos 18.5 @1,35 + tarjetas total Más 2.5 @1,40 · **precio real 2,80** (leído en Betano a las 11:13 Bogotá) · producto de cuotas 2,78.
 Orden de ids: [10985185038, 10995251859, 10985165836].
 

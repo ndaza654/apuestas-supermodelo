@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · AC Omonia Nicosia – Celtic FC · Europa League, jornada 6 de 8 · 12:45 Bogotá
 
+## Con onces oficiales (11:48): SE MANTIENE el trío, calidad media (límite bajo)
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48 Bogotá) frente al probable del 9-dic. Solo viene la diferencia (no la posición de cada jugador nuevo), así que no afirmo funciones de Balkovec, Costa, Nygren ni Jota.
+- **Omonia** (4-2-3-1, igual formación): entran Fabiano (portero), Balkovec y Costa; salen Kaminski, Šatka y Tănase. Sigue con Diony como único delantero, Marić y Andreou de pivotes y Montnor/Tanković; pierde a Tănase y a un central.
+- **Celtic** (4-2-3-1): entran **Carter-Vickers** (la duda se resolvió: juega), Nygren y Jota; salen Trusty, McCowan y Tounekti. Ausentes: Osmand, Baur y Murray.
+- **Pata 1 Córners Omonia Menos 5,5: a favor.** Omonia pierde a Tănase (el once ofensivo es más corto) y Celtic sigue con cuatro atacantes (Durán, Yang, Nygren, Jota); la duda sobre Celtic era solo de defensa.
+- **Pata 2 Remates Omonia Menos 15,5: a favor (la duda anterior desaparece).** Carter-Vickers vuelve al centro de la defensa del Celtic (el que concede ≤ 15 en 10 de 10) y Omonia pierde un creativo.
+- **Pata 3 Faltas Omonia Más 8,5: sin efecto.** Montnor y Andreou siguen de titulares; los nuevos (Balkovec, Costa) no tienen historial en el archivo (las líneas de jugador no se usan).
+- Conjunto y precio real no cambian (no dependen del once): Omonia 5/10 · Celtic 8/10, 2,50. No hay motivo para reemplazar; el riesgo de fondo sigue siendo que Omonia deba empujar (los dos necesitan ganar).
+
+
 Hecho el 10-dic-2026 con: `bb/cand3_ac-omonia-nicosia-celtic-fc.json` (catálogo y precio real `mc-leg` leídos 11:13 Bogotá, una sola lectura), ficha de 10 partidos (Sofascore), contexto/notas, árbitro (ValueStats), previa de Flashscore y once PROBABLE de Sofascore (leído el 9-dic ≈ 22:00; **no es el oficial**). Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas (Betano cuenta puntos); no se leyó la cuota por pata del cupón (se usa la del catálogo).
 
 ## Combo elegido: calidad MEDIA (en el límite bajo) · precio real 2,50 (producto de cuotas 2,68)

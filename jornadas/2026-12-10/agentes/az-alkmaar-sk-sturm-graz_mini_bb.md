@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · AZ Alkmaar – SK Sturm Graz · Europa League, jornada 6 de 8 · 12:45 Bogotá
 
+## Con onces oficiales (11:48): SE MANTIENE el trío, calidad media pero con dos patas algo peor
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48 Bogotá) frente al probable del 9-dic. Solo viene la diferencia, no la posición de cada nuevo.
+- **AZ** pasa de 4-2-3-1 a **4-3-3**: entran Kwakman, Meerdink y Daal; salen Clasie, Bouziane y **Kovács** (el delantero fijo). Ausentes: Oufkir, Smit, Resink. Más gente arriba y menos pivote.
+- **Sturm** pasa de 4-3-2-1 a **4-3-1-2** con rotación: entran **Helac (portero suplente)**, Malić, Koller y Seidl; salen Stejskal, Soglo, **Vallci** y **Jatta**. Ausente: Khudyakov.
+- **Pata 1 Córners AZ Menos 7,5: en contra leve.** Un 4-3-3 contra un Sturm con portero y defensa cambiados empuja a AZ a más presencia en ataque; AZ sacó ≤ 7 córners en 8 de 10, pero el once es más ofensivo que el probable.
+- **Pata 2 Tiros al arco Sturm Más 2,5: sin efecto claro.** Sturm pasa a dos delanteros con un mediapunta (más gente al ataque), pero con portero y defensa de rotación y sin Jatta; si AZ domina más, los tiros de Sturm bajan. Sigue siendo la pata más débil.
+- **Pata 3 Remates AZ Menos 20,5: en contra leve.** Mismo motivo que la pata 1: tres delanteros y un rival rotado; AZ solo pasó de 20 remates en 1 de sus últimos 10.
+- No hay reemplazo mejor: los 7 tríos con precio real sin «goles Sturm» llevan todos córners AZ Menos 7,5, y los que cargan menos sobre el volumen de AZ pagan 2,20 con p al 75 % de lo exigido (la alternativa d, que ahora es comparable: sus patas de remates/tiros de Sturm no mejoran con el once rotado de Sturm). Se mantiene e, con la lectura de que **el partido puede inclinarse más hacia AZ que lo previsto**. Conjunto y precio real no cambian (6/10 y 9/10, 2,50). A releer el precio real si el usuario lo juega.
+
+
 Hecho el 10-dic-2026 con: `bb/cand3_az-alkmaar-sk-sturm-graz.json` (catálogo y precio real `mc-leg` leídos 11:13 Bogotá, una sola lectura), ficha de 10 partidos (Sofascore), contexto/notas, árbitro (ValueStats), previa de Flashscore y once PROBABLE de Sofascore (leído el 9-dic ≈ 22:00; **no es el oficial**). Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas; no se leyó la cuota por pata del cupón (se usa la del catálogo).
 
 ## Combo elegido: calidad MEDIA · precio real 2,50 (producto de cuotas 2,64)

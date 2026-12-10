@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · SC Friburgo – Panathinaikos · Conference League · jueves 10-dic-2026, 12:45 Bogotá
 
+## Con onces oficiales (11:48) — el trío SE MANTIENE (goles de Friburgo, más expuesta)
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48). Friburgo: entran Makengo y Yamamoto; salen Günter y Engelhardt; sigue sin Scherhant. Panathinaikos: entran Palmer Brown, Kristiansen, Louza y Taborda; salen Tsapras, Katris, Camara y Tetteh; **5 ausentes** (Salah-Eddine, Ounahi, Pantelidis, Drongelen e Ioannou: se suma Drongelen). Grifo y Matanović siguen sin figurar entre los cambios.
+- **Goles Friburgo Menos 2,5: en contra, algo mayor que antes.** Panathinaikos renueva 4 de 11 y suma una baja más, con cambios en la defensa (salen Tsapras y Katris) mientras Friburgo mantiene su ataque. Sube el riesgo de que Friburgo llegue a 3 goles (el 3-0 y el 3-1 son los resultados que rompen la pata). Sigue siendo la pata de menor riesgo por p (74,5 %), pero ese número se calculó con el once probable. Nota: la alternativa de goles totales Menos 3,5 tolera un 3-0 y queda casi equivalente.
+- **Tiros al arco totales Menos 10,5: a favor leve.** Sale Tetteh de la delantera visitante y Panathinaikos queda más débil; Friburgo cambia dos piezas pero conserva su once ofensivo. Menos recursos del visitante para tirar al arco.
+- **Tarjetas Panathinaikos Menos 3,5: sin efecto.** Sale Camara y entra Louza en el medio; el árbitro Kooij sigue siendo de pocas amarillas.
+- **Conclusión:** el once empuja hacia un Friburgo dominador, lo que favorece tiros al arco y tarjetas Menos y complica la pata de goles. No cambio el trío: ya había conjunto 7/6 y es el mejor disponible, pero quien lo juegue debe saber que la pata de goles es ahora la más expuesta. Conjunto y precio (2,45) son los de las 11:13, sin releer.
+
+---
+
+
 **Qué se leyó y cuándo:** precio real (`mc-leg`) a las 11:13 Bogotá del 10-dic (`bb/cand3_sc-friburgo-panathinaikos.json`); series de 10 partidos (Sofascore); once PROBABLE de Sofascore (9-dic ≈ 22:00, **sin oficial**); árbitro ValueStats (9-dic ≈ 22:22); previa Flashscore (9-dic ≈ 22:20). Tarjetas: la serie solo trae amarillas. Cuota de cada pata en el cupón no leída. Criterios de tipsters sin resultados verificados.
 
 ## Combo elegido (principal) — calidad: MEDIA (precio en el límite de «bajo»)

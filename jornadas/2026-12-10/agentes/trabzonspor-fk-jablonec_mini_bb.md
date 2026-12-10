@@ -1,5 +1,14 @@
 # Mini BB · Trabzonspor – FK Jablonec (Conference League, jornada 5 de 6) · jueves 10-dic 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE el trío
+Fuente: `onces_oficiales_1150.md`. **Trabzon:** entran Akaydın, Eskihellaç, Kabasakal y Mendy; salen Nwaiwu, Lopes Cabral, Tufan y Fabinho; siguen fuera Şimşir y Yokuşlu. **Jablonec:** entran Kuol, Suchan y Polidar; salen Cedidla, Hollý y Alioum. Los cuatro de ataque de Trabzon (Onuachu, Salah, Muçi, Saviolo) no cambian; la rotación es de defensa y medio. Los 7 que entran no tienen historial guardado.
+1. **Córners Trabzon Menos 6.5 — sin efecto / en contra leve:** sale Lopes Cabral (lateral con más centros) pero el 9 sigue (Onuachu); la pata sigue siendo la más frágil (p 0,66, contexto «necesita ganar»).
+2. **Tiros al arco Trabzon Menos 7.5 — a favor leve:** salen Tufan y Fabinho; el ataque no cambia.
+3. **Tarjetas Jablonec Menos 3.5 — sin efecto:** Jablonec pierde a Alioum (rematador) y a Hollý; no hay cambios de perfil defensivo conocidos; Brooks sigue siendo el riesgo (5,25 tarjetas por partido).
+- El conjunto histórico (7/10 y 8/10) y el precio real 2,75 no cambian: **no hay razón para cambiar el trío**. Si el once pesa algo, es a favor de «Menos» (medio rotado) y un riesgo de que Trabzon, sin freno de medios, domine más.
+---
+
+
 **Combo elegido (calidad: media):** córners Trabzonspor Menos 6.5 @1,52 + tiros al arco Trabzonspor Menos 7.5 @1,42 + tarjetas Jablonec Menos 3.5 @1,30 · **precio real 2,75** (Betano, leído a las 11:13 Bogotá) · producto de cuotas 2,81.
 Orden de ids: [10989730094, 10986824687, 10986822801].
 

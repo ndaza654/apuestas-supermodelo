@@ -1,5 +1,15 @@
 # Mini BB (cuota ≈ 3) · FC Copenhague – FC Lugano · Conference League, jornada 5 de 6 · 12:45 Bogotá (Parken)
 
+## Con onces oficiales (11:48 Bogotá)  [fuente: `onces_oficiales_1150.md`]
+**Se mantiene el trío (ids iguales), pero la pata de goles queda más débil y la calidad baja a «media-floja» (se deja «media» con aviso).** Los probables del 9-dic estaban desactualizados.
+- **Copenhague** pasa de 3-4-2-1 a **4-2-3-1**: entran Clem, Maseko, Robert y Cornelius; salen Král, Németh, Carrizo y Dadason; siguen ausentes Markgráf, Delaney, Sørensen y Ramaj. (Que Cornelius sea delantero centro es mi conocimiento de plantillas; la posición no viene en el archivo.)
+- **Lugano** mantiene el 3-5-2 pero con **6 cambios**: entran Kelvin, Zanotti, Cimignani, Dos Santos, Marques y Moncada; salen Mai, Karimov, Kendouci, Pihlström, Alioski y Ajeti; sigue sin Behrens. Es un Lugano claramente rotado.
+- **Pata 1, córners total Menos 11,5: a favor leve.** Lugano rotado (sin Karimov ni Alioski) debería generar menos córners; Copenhague sube su volumen pero nunca pasó de 8 totales.
+- **Pata 2, tarjetas total Más 3,5: sin efecto claro.** Un partido más desigual con un Lugano rotado puede bajar la fricción; Copenhague sigue sin su mediocentro de contención. Sigue siendo la pata más frágil (árbitro sin ValueStats).
+- **Pata 3, goles de Copenhague Menos 2,5: en contra.** Entra un nueve natural y 4-2-3-1 más ofensivo, contra una zaga de Lugano sin Mai y rotada: la probabilidad de 3+ sube de ≈ 16 % (mi estimación del modelo) a algo más alto que no puedo medir con los datos. Es ahora la pata que menos conviene.
+- **Reemplazo:** no hay trío de `cand3` con precio real que lo mejore (sin la pata de goles, los tríos usan «Copenhague produce poco» —córners/tiros de Copenhague Menos—, que el nuevo once empeora aún más). Alternativa T-a (córners de Copenhague Menos 6,5) ahora es peor por la misma razón. Si prefieres no depender de «Copenhague marca poco», queda «no jugar» este partido.
+- X de 10 conjunto no cambia (6 y 5): usa series pasadas, no el once de hoy.
+
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano el 10-dic 11:13 Bogotá (`bb/cand3_fc-copenhagen-fc-lugano.json`); ficha de 10 partidos (Sofascore); once PROBABLE de Sofascore leído el 9-dic ≈ 22:00 (no hay oficial); previa de Flashscore 9-dic ≈ 22:20. Una sola lectura de precios. Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas en la serie (Betano cuenta puntos).
 
 ## Veredicto

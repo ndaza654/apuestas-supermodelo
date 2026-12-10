@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · FC Ararat-Armenia – NEC Nijmegen · Europa League, jornada 6 de 8 · 12:45 Bogotá
 
+## Con onces oficiales (11:48): SE MANTIENE el trío, pero la calidad baja de media a FLOJA
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48 Bogotá) frente al probable del 9-dic. Solo viene la diferencia, no la posición de cada nuevo.
+- **Ararat** pasa de 4-3-3 a **4-2-3-1 con SIETE cambios**: entran Nersesyan, Bueno, Martins, Pereira, França, Hovhannisyan y Lima; salen Bravim (portero), Oliveira, Malis, Grigoryan, Carlier, Ndour y Shaghoyan. Solo repiten Wilson, Muradyan, Balanta y Serobyan. Es un once muy distinto del que mide la ficha de 10 partidos.
+- **NEC** mantiene 3-4-2-1: entran Brás y Monteiro; salen Storm y Nejašmić; ausente Sandler. Sigue completo arriba (Tadić, Chery, Linssen no aparecen como cambios).
+- **Pata 1 Córners Ararat Más 2,5: en contra.** Un Ararat rotado y último de la fase de liga contra un NEC intacto: si NEC controla, Ararat puede quedarse en ≤ 2 córners; además la ficha mide a otro once (7 de 10 del rival y 9 de 10 propio ya no describen a estos jugadores).
+- **Pata 2 Tarjetas totales Más 2,5: sin efecto** (o a favor leve: un equipo débil rotado suele frenar con faltas; el árbitro Berka sigue igual).
+- **Pata 3 Tiros al arco NEC Menos 8,5: en contra leve.** NEC intacto contra un Ararat con otro portero y otra defensa: la goleada (que la previa de 3,5+ goles ya insinuaba) sube los tiros al arco de NEC; la ficha de «Ararat concede ≤ 8 en 9 de 10» mide a la defensa anterior.
+- **Reemplazo:** no hay un trío con precio real que corrija esto sin empeorar: los que quitan córners Ararat y tiros al arco NEC o llevan «goles Menos 4,5» (previa +3,5 y goleada posible), o dos patas «Menos» de NEC, o salen por debajo de 2,2. Se mantiene, pero ya no es el mejor combo del día por sí mismo: **calidad floja** (dos de tres patas con el once en contra y la ficha midiendo a otro Ararat). Conjunto y precio real no cambian (7/10 y 7/10, 2,67); el conjunto ya no describe al once que jugará.
+
+
 Hecho el 10-dic-2026 con: `bb/cand3_fc-ararat-armenia-nec-nijmegen.json` (catálogo y precio real `mc-leg` leídos 11:13 Bogotá, una sola lectura), ficha de 10 partidos (Sofascore), contexto/notas, árbitro (ValueStats), previa de Flashscore y once PROBABLE de Sofascore (leído el 9-dic ≈ 22:00; **no es el oficial**). Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas (Betano cuenta puntos); no se leyó la cuota por pata del cupón (se usa la del catálogo).
 
 ## Combo elegido: calidad MEDIA (el mejor de los tres partidos) · precio real 2,67 (producto de cuotas 2,63)

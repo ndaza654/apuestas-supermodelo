@@ -1,12 +1,39 @@
-{"clave":"trabzonspor-fk-jablonec",
- "principal":{"ids":["10989730094","10986824687","10986822801"],"calidad":"media",
-  "breve":["Córners Trabzon Menos 6.5 @1,52: 8/10 y 8/10, colchón +1,65, p 0,66 (la más frágil); choca con «Trabzon necesita ganar».",
-           "Tiros al arco Trabzon Menos 7.5 @1,42: 8/10 y 9/10, colchón +2,15; respalda la previa de pocos goles; cae junto con la pata 1 si Trabzon arrasa.",
-           "Tarjetas Jablonec Menos 3.5 @1,30: 9/10 y 9/10, p 0,74 (la más sólida), solo amarillas; Brooks (5,25 tarjetas por partido) es el riesgo."],
-  "respaldo":["regularidad","ambos","regularidad"],
-  "efecto_once":["en contra leve: Onuachu de punta y 16,5 centros por partido, aunque sin Şimşir pierde un extremo","sin efecto: sin Şimşir pierde un atacante de banda; ataque restante intacto","sin efecto: Jablonec sin bajas y con perfil de contraataque"],
-  "contexto_breve":"Trabzon 8º (corte del top 8) contra Jablonec 18º; modelo 72 %, 2,4 goles; previa Menos 2,5 goles; árbitro Brooks con 5,25 tarjetas por partido y 0,40 penales.",
-  "rompe_breve":"Trabzon domina y se adelanta con muchos centros (≥7 córners o ≥8 tiros al arco), o Jablonec suma 4+ puntos de tarjeta, o el partido pasa de 3 goles.",
-  "por_que":"Mayor conjunto de los trios con precio real y p modelada (7/10 y 8/10), p 0,328 = 90 % de 1/2,75; se descartaron las tarjetas totales/Trabzon Menos porque el árbitro Brooks las contradice y los demás trios tienen conjunto 5–6 o precio <2,5."},
- "alternativa":{"ids":["10961012205","10986822801","10986824700"],"texto":"Precio real 2,60: córners total Menos 11.5 @1,32 + tarjetas Jablonec Menos 3.5 @1,30 + remates Jablonec Más 9.5 @1,45; conjunto 6/10 y 7/9, p modelo 0,341 (89 % de lo que exige el precio)."},
- "no_arma":null}
+{
+ "clave": "trabzonspor-fk-jablonec",
+ "principal": {
+  "ids": [
+   "10989730094",
+   "10986824687",
+   "10986822801"
+  ],
+  "calidad": "media",
+  "breve": [
+   "Córners Trabzon Menos 6.5 @1,52: 8/10 y 8/10, colchón +1,65, p 0,66 (la más frágil); choca con «Trabzon necesita ganar».",
+   "Tiros al arco Trabzon Menos 7.5 @1,42: 8/10 y 9/10, colchón +2,15; respalda la previa de pocos goles; cae junto con la pata 1 si Trabzon arrasa.",
+   "Tarjetas Jablonec Menos 3.5 @1,30: 9/10 y 9/10, p 0,74 (la más sólida), solo amarillas; Brooks (5,25 tarjetas por partido) es el riesgo."
+  ],
+  "respaldo": [
+   "regularidad",
+   "ambos",
+   "regularidad"
+  ],
+  "efecto_once": [
+   "en contra leve / sin efecto: Trabzon cambia 4 (salen Nwaiwu, Lopes Cabral —el lateral que más centraba—, Tufan y Fabinho; entran Akaydın, Eskihellaç, Kabasakal y Mendy); el ataque (Onuachu, Salah, Muçi, Saviolo) queda igual y siguen fuera Şimşir y Yokuşlu",
+   "a favor leve: salen Tufan (0,7 tiros al arco por 90) y Fabinho; los cuatro de arriba, que son los que más tiran, siguen; un once más rotado en el medio tira algo menos",
+   "sin efecto: Jablonec cambia a Cedidla, Hollý y Alioum (su mejor rematador del medio, 1,45 tiros al arco por 90) por Kuol, Suchan y Polidar; sin cambios que alteren las tarjetas; árbitro Brooks sigue siendo el riesgo"
+  ],
+  "contexto_breve": "Trabzon 8º (corte del top 8) contra Jablonec 18º; modelo 72 %, 2,4 goles; previa Menos 2,5 goles; árbitro Brooks con 5,25 tarjetas por partido y 0,40 penales.",
+  "rompe_breve": "Trabzon domina y se adelanta con muchos centros (≥7 córners o ≥8 tiros al arco), o Jablonec suma 4+ puntos de tarjeta, o el partido pasa de 3 goles.",
+  "por_que": "Mayor conjunto de los trios con precio real y p modelada (7/10 y 8/10), p 0,328 = 90 % de 1/2,75; se descartaron las tarjetas totales/Trabzon Menos porque el árbitro Brooks las contradice y los demás trios tienen conjunto 5–6 o precio <2,5."
+ },
+ "alternativa": {
+  "ids": [
+   "10961012205",
+   "10986822801",
+   "10986824700"
+  ],
+  "texto": "Precio real 2,60: córners total Menos 11.5 @1,32 + tarjetas Jablonec Menos 3.5 @1,30 + remates Jablonec Más 9.5 @1,45; conjunto 6/10 y 7/9, p modelo 0,341 (89 % de lo que exige el precio)."
+ },
+ "no_arma": null,
+ "once_oficial": "se mantiene"
+}

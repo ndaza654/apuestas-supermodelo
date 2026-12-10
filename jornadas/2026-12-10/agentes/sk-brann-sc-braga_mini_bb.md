@@ -1,5 +1,14 @@
 # Mini BB · SK Brann – SC Braga (Conference League, jornada 5 de 6) · jueves 10-dic 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE «no se arma»
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`). Cambios: **Brann** entra Dragsnes, sale Knudsen (ausentes igual: Kjartansson, Tronstad, Pedersen). **Braga** pasa de 4-2-3-1 a **4-3-3**: entran Barcia, Bajrami, Tıknaz y Horta; salen Víctor Gómez, Lagerbielke, Gorby y Dorgeles.
+- **Córners total Menos 11.5 — sin efecto / a favor leve:** Braga pierde sus dos vías por banda (Gómez y Dorgeles); menos centros, pero sigue dominando. Única pata que cumple.
+- **Tarjetas total Más 2.5 — sin efecto:** Brann casi igual, sin Tronstad; no hay árbitro leído.
+- **Remates Braga Más 14.5 — en contra leve:** sale Dorgeles (21 remates en 474 min en el historial, el de mayor ritmo) y entra Horta; el ataque (Pau Víctor, Navarro, Gabriel Martínez) sigue. Más ajustado, p no recalculada (el modelo no lee onces).
+- Conclusión: el conjunto (Brann 3/8 · Braga 6/9) no cambia, sigue habiendo una sola pata con «cumple» y no hay precio real: **no se arma**. Los 4 nuevos titulares de Braga no tienen historial guardado.
+---
+
+
 **Veredicto: NO SE ARMA como mini BB «cuota27» decente.** Solo 1 pata del partido cumple 7 de 10 en ambos equipos (córners total Menos 11.5 @1,31) y no hay ningún trío con «cumple» en `cand3` (`n_patas_cumple = 1`, `trios = []`). Abajo va el **mejor trío posible armado con casi-cumple**, declarando lo que le falta. Calidad: **floja**. **No hay `precio_real` leído** (ningún trío de Brann está en `cand3`); el precio mostrado es solo el producto de las cuotas del catálogo de las 11:13 Bogotá, un techo, no un precio de cupón.
 
 Lectura: catálogo Betano 11:11–11:13 Bogotá (`catalogo_1245.json`), ficha de las 21:55 del 9-dic, once PROBABLE de Sofascore (leído ≈ 22:00 del 9-dic, sin oficial). Criterios de tipsters sin resultados verificados; tarjetas: la serie solo trae amarillas (Betano cuenta puntos).

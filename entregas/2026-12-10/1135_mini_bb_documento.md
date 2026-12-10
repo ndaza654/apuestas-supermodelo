@@ -1,6 +1,6 @@
 # Mini BB · Europa League y Conference League 12:45
 
-**jueves 10-dic-2026** · todos los partidos de las 12:45 (Bogotá). Precios REALES del cupón (`mc-leg` de Betano) leídos a las 11:13 (Bogotá). Onces: probables de Sofascore (leídos el 9-dic ≈22:00).
+**jueves 10-dic-2026** · todos los partidos de las 12:45 (Bogotá). Precios REALES del cupón (`mc-leg` de Betano) leídos a las 11:13 (Iberia 11:30) (Bogotá). Onces: OFICIALES de Sofascore (≈11:48; Getafe ≈11:55).
 
 Formato `cuota27`: Bet Builder de un partido, 3 patas de familias distintas, cuota por pata ≈ 1,30–1,55, sin boost. El usuario decide y apuesta.
 
@@ -10,15 +10,15 @@ Formato `cuota27`: Bet Builder de un partido, 3 patas de familias distintas, cuo
 |---|---|---|---|---|---|---|
 | AC Omonia Nicosia – Celtic FC | AC Omonia Nicosia · Córners Menos 5,5 @1,40 + AC Omonia Nicosia · Remates Menos 15,5 @1,33 + AC Omonia Nicosia · Faltas Más 8,5 @1,44 | 2,50 | 5 de 10 · 8 de 10 | — | 40 % | media |
 | AZ Alkmaar – SK Sturm Graz | AZ Alkmaar · Córners Menos 7,5 @1,33 + SK Sturm Graz · Tiros al arco Más 2,5 @1,45 + AZ Alkmaar · Remates Menos 20,5 @1,37 | 2,50 | 6 de 10 · 9 de 10 | 32 % | 40 % | media |
-| FC Ararat-Armenia – NEC Nijmegen | FC Ararat-Armenia · Córners Más 2,5 @1,50 + Total · Tarjetas Más 2,5 @1,33 + NEC Nijmegen · Tiros al arco Menos 8,5 @1,32 | 2,67 | 7 de 10 · 7 de 10 | 32 % | 37 % | media |
+| FC Ararat-Armenia – NEC Nijmegen | FC Ararat-Armenia · Córners Más 2,5 @1,50 + Total · Tarjetas Más 2,5 @1,33 + NEC Nijmegen · Tiros al arco Menos 8,5 @1,32 | 2,67 | 7 de 10 · 7 de 10 | 32 % | 37 % | floja |
 | FC Copenhagen – FC Lugano | Total · Córners Menos 11,5 @1,31 + Total · Tarjetas Más 3,5 @1,47 + FC Copenhagen · Goles Menos 2,5 @1,30 | 2,62 | 6 de 10 · 5 de 10 | 39 % | 38 % | media |
-| FC Iberia 1999 Tbilisi – Red Star de Belgrado | Total · Goles Menos 3,5 @1,53 + Total · Córners Menos 10,5 @1,44 + FC Iberia 1999 Tbilisi · Remates Menos 12,5 @1,45 | 2,90 | 6 de 9 · 5 de 8 | 27 % | 34 % | floja |
-| Getafe CF – Inter Club de Escaldes | Inter Club de Escaldes · Córners Más 1,5 @1,30 + Total · Tarjetas Más 3,5 @1,44 + Getafe CF · Tiros al arco Menos 8,5 @1,42 | 2,75 | 8 de 10 · 8 de 10 | 38 % | 36 % | buena |
+| FC Iberia 1999 Tbilisi – Red Star de Belgrado | Total · Goles Menos 3,5 @1,53 + FC Iberia 1999 Tbilisi · Córners Menos 4,5 @1,42 + FC Iberia 1999 Tbilisi · Remates Menos 12,5 @1,45 | 2,72 | 5 de 9 · 5 de 8 | 28 % | 37 % | floja |
+| Getafe CF – Inter Club de Escaldes | Total · Goles Menos 3,5 @1,47 + Total · Tarjetas Más 3,5 @1,44 + Getafe CF · Tiros al arco Menos 8,5 @1,42 | 2,65 | 7 de 10 · 7 de 10 | 32 % | 38 % | media |
 | Hapoel Beer Sheva – Juventus FC | Total · Goles Menos 4,5 @1,33 + Hapoel Beer Sheva · Córners Más 2,5 @1,52 + Total · Tarjetas Más 2,5 @1,40 | 2,87 | 7 de 10 · 6 de 9 | 32 % | 35 % | media |
 | Jagiellonia Bialystok – Crystal Palace FC | Total · Córners Más 7,5 @1,30 + Crystal Palace FC · Goles Menos 2,5 @1,39 + Jagiellonia Bialystok · Tiros al arco Más 2,5 @1,38 | 2,47 | 8 de 10 · 8 de 10 | 35 % | 40 % | media |
 | Kuopio PS – PFC CSKA Sofia | Total · Córners Más 8,5 @1,52 + PFC CSKA Sofia · Goles Menos 2,5 @1,30 + PFC CSKA Sofia · Tarjetas Más 1,5 @1,42 | 2,80 | 5 de 10 · 5 de 10 | 36 % | 36 % | media |
-| Lincoln Red Imps FC – FC Midtjylland | FC Midtjylland · Córners Menos 8,5 @1,39 + FC Midtjylland · Goles Menos 3,5 @1,33 + Lincoln Red Imps FC · Tarjetas Menos 3,5 @1,35 | 2,60 | 8 de 10 · 9 de 10 | 38 % | 38 % | media |
-| NK Celje – Olympiacos Piraeus | Olympiacos Piraeus · Tiros al arco Menos 6,5 @1,45 + Olympiacos Piraeus · Fueras de juego Más 0,5 @1,34 + Olympiacos Piraeus · Saques de meta Más 3,5 @1,33 | 2,60 | 5 de 10 · 5 de 10 | 34 % | 38 % | media |
+| Lincoln Red Imps FC – FC Midtjylland | Total · Goles Menos 4,5 @1,32 + Total · Córners Menos 11,5 @1,40 + Lincoln Red Imps FC · Tarjetas Menos 3,5 @1,35 | 2,55 | 5 de 10 · 6 de 10 | 38 % | 39 % | media |
+| NK Celje – Olympiacos Piraeus | Total · Córners Menos 10,5 @1,44 + Olympiacos Piraeus · Fueras de juego Más 0,5 @1,34 + Total · Saques de meta Más 11,5 @1,38 | 2,77 | 5 de 10 · 5 de 10 | 32 % | 36 % | media |
 | Olympique Marseille – RC Celta de Vigo | Olympique Marseille · Córners Menos 5,5 @1,42 + RC Celta de Vigo · Remates Más 9,5 @1,32 + Total · Faltas Más 21,5 @1,42 | 2,62 | 5 de 10 · 6 de 10 | — | 38 % | media |
 | RSC Anderlecht – TSG 1899 Hoffenheim | TSG 1899 Hoffenheim · Córners Más 3,5 @1,42 + Total · Tarjetas Más 3,5 @1,32 + Total · Tiros al arco Menos 11,5 @1,34 | 2,60 | 6 de 10 · 6 de 10 | 38 % | 38 % | media |
 | Riga FC – Atalanta | Riga FC · Córners Más 3,5 @1,52 + Total · Tarjetas Más 2,5 @1,33 + Riga FC · Tiros al arco Más 2,5 @1,37 | 2,70 | 7 de 9 · 7 de 9 | 34 % | 37 % | media |
@@ -33,19 +33,30 @@ Formato `cuota27`: Bet Builder de un partido, 3 patas de familias distintas, cuo
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| AC Omonia Nicosia · Córners Menos 5,5 | 1,40 | 7/10 · 9/10 | 0/0 | 4,05 | 1,45 | 68 % | ambos | a favor: Omonia 4-2-3-1 con un solo delantero (Diony) y Celtic con Tounekti, Durán, McCowan y Yang con balón; once probable, no oficial |
-| AC Omonia Nicosia · Remates Menos 15,5 | 1,33 | 7/10 · 10/10 | 0/0 | 11,85 | 3,65 | 73 % | ambos | a favor con duda: Celtic con Carter-Vickers y Murray en duda podría conceder algo más, aunque concede ≤15 remates en 10/10 |
-| AC Omonia Nicosia · Faltas Más 8,5 | 1,44 | 9/10 · 9/10 | 0/0 | None | None | sin modelo | regularidad | sin efecto claro: Montnor y Andreou, titulares probables de Omonia, hacen 1+ falta en 7 de 10 partidos; once probable |
+| AC Omonia Nicosia · Córners Menos 5,5 | 1,40 | 7/10 · 9/10 | 0/0 | 4,05 | 1,45 | 68 % | ambos | a favor: once OFICIAL; Omonia sin Tănase (un creativo menos) y sigue con Diony solo; Celtic mantiene cuatro atacantes (Durán, Yang, Nygren, Jota), sin cambio hacia más volumen de Omonia |
+| AC Omonia Nicosia · Remates Menos 15,5 | 1,33 | 7/10 · 10/10 | 0/0 | 11,85 | 3,65 | 73 % | ambos | a favor: once OFICIAL; Carter-Vickers juega en Celtic (la duda se resolvió) y Omonia pierde a Tănase y a un central, Celtic concede ≤15 remates en 10/10 |
+| AC Omonia Nicosia · Faltas Más 8,5 | 1,44 | 9/10 · 9/10 | 0/0 | None | None | sin modelo | regularidad | sin efecto: once OFICIAL; Montnor y Andreou siguen de titulares; Balkovec y Costa (nuevos) no tienen historial en el archivo |
 
 - **Por pata:** (1) Córners Omonia Menos 5,5 @1,40 (7/10 y 9/10; esp. 4,05, col +1,45): Omonia sacó 2–4 córners en sus 3 partidos europeos y Celtic concede ≤5 en 9 de 10, pero si Omonia va perdiendo empuja y es la pata de menor colchón. · (2) Remates Omonia Menos 15,5 @1,33 (7/10 y 10/10; esp. 11,85, col +3,65): la más sólida; Omonia hizo 13, 6 y 7 remates en Europa y Celtic concede ≤15 en 10 de 10, aunque Celtic llega con dos centrales en duda. · (3) Faltas Omonia Más 8,5 @1,44 (9/10 y 9/10; sin p del modelo, ficha 12,45): línea baja y regular, pero ante la Juventus (dominado) Omonia solo hizo 3 faltas.
 - **Contexto:** Omonia 26º y Celtic 25º, ambos en zona de eliminación y necesitados de ganar; modelo Celtic 46 %, goles esperados 3,4; el guion de las tres patas es Celtic maneja y Omonia con poco volumen.
-- **Lo que lo rompe:** Celtic marca pronto y Omonia empuja (6+ córners o 16+ remates a la vez) u Omonia se adelanta y domina en casa; las tres patas comparten el mismo guion.
+- **Lo que lo rompe:** Celtic marca pronto y Omonia empuja (6+ córners o 16+ remates a la vez) u Omonia se adelanta y domina en casa; las tres patas comparten el mismo guion. (Onces oficiales: sin cambio.)
 - **Por qué este:** Es el trío con precio real que mejor une un solo guion coherente (Celtic domina), Celtic 8/10 de conjunto y sin la pata de tarjetas, que el árbitro Al-Hakim (solo 43 % de sus partidos con 3+ tarjetas en 7 de Suecia) contradice; el trío con mejor conjunto (6/10 y 6/9, 2,67) lleva esa pata de tarjetas y remates totales Menos en un partido de ritmo abierto. Conjunto 5/10 en Omonia, sin p del modelo en faltas y p ≈ 87 % de lo que exige el precio: calidad media, en el límite bajo.
+- **Once oficial (≈11:48):** no revisado
 - **Alternativa:** Total · Tarjetas Más 2,5 @1,47 + Total · Remates Menos 31,5 @1,34 + AC Omonia Nicosia · Faltas Más 8,5 @1,44 → precio real 2,67, conjunto 6 de 10 · 6 de 9. Tarjetas total Más 2,5 @1,47 + Remates totales Menos 31,5 @1,34 + Faltas Omonia Más 8,5 @1,44: precio real 2,67 (producto 2,84), conjunto Omonia 6/10 y Celtic 6/9; la tarjeta se apoya en 9/10 y 7/9 pero el árbitro Al-Hakim solo supera 2,5 tarjetas en 43 % de 7 partidos de Suecia y el 31,5 de remates choca con el ritmo abierto; calidad media.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · AC Omonia Nicosia – Celtic FC · Europa League, jornada 6 de 8 · 12:45 Bogotá
+
+## Con onces oficiales (11:48): SE MANTIENE el trío, calidad media (límite bajo)
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48 Bogotá) frente al probable del 9-dic. Solo viene la diferencia (no la posición de cada jugador nuevo), así que no afirmo funciones de Balkovec, Costa, Nygren ni Jota.
+- **Omonia** (4-2-3-1, igual formación): entran Fabiano (portero), Balkovec y Costa; salen Kaminski, Šatka y Tănase. Sigue con Diony como único delantero, Marić y Andreou de pivotes y Montnor/Tanković; pierde a Tănase y a un central.
+- **Celtic** (4-2-3-1): entran **Carter-Vickers** (la duda se resolvió: juega), Nygren y Jota; salen Trusty, McCowan y Tounekti. Ausentes: Osmand, Baur y Murray.
+- **Pata 1 Córners Omonia Menos 5,5: a favor.** Omonia pierde a Tănase (el once ofensivo es más corto) y Celtic sigue con cuatro atacantes (Durán, Yang, Nygren, Jota); la duda sobre Celtic era solo de defensa.
+- **Pata 2 Remates Omonia Menos 15,5: a favor (la duda anterior desaparece).** Carter-Vickers vuelve al centro de la defensa del Celtic (el que concede ≤ 15 en 10 de 10) y Omonia pierde un creativo.
+- **Pata 3 Faltas Omonia Más 8,5: sin efecto.** Montnor y Andreou siguen de titulares; los nuevos (Balkovec, Costa) no tienen historial en el archivo (las líneas de jugador no se usan).
+- Conjunto y precio real no cambian (no dependen del once): Omonia 5/10 · Celtic 8/10, 2,50. No hay motivo para reemplazar; el riesgo de fondo sigue siendo que Omonia deba empujar (los dos necesitan ganar).
+
 
 Hecho el 10-dic-2026 con: `bb/cand3_ac-omonia-nicosia-celtic-fc.json` (catálogo y precio real `mc-leg` leídos 11:13 Bogotá, una sola lectura), ficha de 10 partidos (Sofascore), contexto/notas, árbitro (ValueStats), previa de Flashscore y once PROBABLE de Sofascore (leído el 9-dic ≈ 22:00; **no es el oficial**). Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas (Betano cuenta puntos); no se leyó la cuota por pata del cupón (se usa la del catálogo).
 
@@ -101,19 +112,30 @@ Tarjetas total Más 2,5 @1,47 (9/10 · 7/9; esperado 4,61; p 0,685) + Remates to
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| AZ Alkmaar · Córners Menos 7,5 | 1,33 | 8/10 · 9/10 | 0/0 | 4,85 | 2,65 | 72 % | ambos | a favor leve: AZ sin Smit, Oufkir ni Resink (tres mediocampistas) y con un solo delantero; once probable, no oficial |
-| SK Sturm Graz · Tiros al arco Más 2,5 | 1,45 | 7/10 · 10/10 | 0/0 | 4,35 | 1,85 | 65 % | ambos | sin efecto claro: Sturm 4-3-2-1 con Jatta y Diakité y sin Malić ni Khudyakov; AZ concede 3+ tiros al arco en 7 de 10 |
-| AZ Alkmaar · Remates Menos 20,5 | 1,37 | 9/10 · 9/10 | 0/0 | 14,35 | 6,15 | 68 % | ambos | a favor leve: mismas ausencias del medio de AZ; solo 1 de sus últimos 10 partidos pasó de 20 remates |
+| AZ Alkmaar · Córners Menos 7,5 | 1,33 | 8/10 · 9/10 | 0/0 | 4,85 | 2,65 | 72 % | ambos | en contra leve: once OFICIAL; AZ 4-3-3 (entran Kwakman, Meerdink, Daal; sale el delantero fijo Kovács) y Sturm con portero suplente y defensa rotada: AZ llega con más gente al ataque |
+| SK Sturm Graz · Tiros al arco Más 2,5 | 1,45 | 7/10 · 10/10 | 0/0 | 4,35 | 1,85 | 65 % | ambos | sin efecto claro: once OFICIAL; Sturm 4-3-1-2 con dos delanteros pero sin Jatta ni Vallci y con portero suplente; si AZ domina más, Sturm tira menos |
+| AZ Alkmaar · Remates Menos 20,5 | 1,37 | 9/10 · 9/10 | 0/0 | 14,35 | 6,15 | 68 % | ambos | en contra leve: once OFICIAL; AZ con tres delanteros contra un Sturm rotado atrás; solo 1 de sus últimos 10 partidos pasó de 20 remates |
 
 - **Por pata:** (1) Córners AZ Menos 7,5 @1,33 (AZ 8/10, Sturm concede 9/10; esp. 4,85, col +2,65): la más sólida del trío (p 0,721); cae si AZ arrasa con 8+ córners. · (2) Tiros al arco Sturm Más 2,5 @1,45 (Sturm 10/10, AZ concede 7/10; esp. 4,35, col +1,85): la más débil (p 0,653); en Europa Sturm sacó 6, 7 y 5 al arco, pero AZ es 70 % favorito y puede anularlo si se adelanta. · (3) Remates AZ Menos 20,5 @1,37 (9/10 y 9/10; esp. 14,35, col +6,15): AZ solo pasó de 20 remates en 1 de sus últimos 10; es la de menor colchón relativo, aunque el colchón no predice qué pata cae.
 - **Contexto:** AZ 10º pelea el top 8 y Sturm 31º en zona de eliminación; modelo AZ 70 %, goles esperados 3,5, ritmo abierto; la previa va por AZ sin recibir gol, por eso no hay patas de gol del Sturm.
 - **Lo que lo rompe:** AZ arrasa pronto (21+ remates u 8+ córners, juntas las patas 1 y 3) o Sturm se encierra y solo tira 2 veces al arco; un penal a favor de AZ (el árbitro pita 0,25 por partido) también cambia el guion.
 - **Por qué este:** Es el trío con precio real dentro del rango (2,50) que no lleva gol del equipo débil (los 13 tríos con goles Sturm Más quedan fuera por regla y porque la previa va en contra) ni dos patas de volumen de AZ; los de mejor conjunto (7/10 y 8/10) pagan 2,10–2,30 con p de 74 %–72 % de lo exigido. Conjunto 6 y 9, p ≈ 80,5 % de lo que exige el precio: calidad media.
+- **Once oficial (≈11:48):** no revisado
 - **Alternativa:** AZ Alkmaar · Córners Menos 7,5 @1,33 + SK Sturm Graz · Tiros al arco Más 2,5 @1,45 + SK Sturm Graz · Remates Más 8,5 @1,31 → precio real 2,20, conjunto 6 de 10 · 9 de 10. Córners AZ Menos 7,5 @1,33 + Tiros al arco Sturm Más 2,5 @1,45 + Remates Sturm Más 8,5 @1,31: precio real 2,20 (producto 2,53, por debajo del rango), conjunto AZ 6/10 y Sturm 9/10, p producto 0,341 (75 % de lo que exige el precio); sin remates Menos pero dos patas de volumen de Sturm que se mueven juntas.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · AZ Alkmaar – SK Sturm Graz · Europa League, jornada 6 de 8 · 12:45 Bogotá
+
+## Con onces oficiales (11:48): SE MANTIENE el trío, calidad media pero con dos patas algo peor
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48 Bogotá) frente al probable del 9-dic. Solo viene la diferencia, no la posición de cada nuevo.
+- **AZ** pasa de 4-2-3-1 a **4-3-3**: entran Kwakman, Meerdink y Daal; salen Clasie, Bouziane y **Kovács** (el delantero fijo). Ausentes: Oufkir, Smit, Resink. Más gente arriba y menos pivote.
+- **Sturm** pasa de 4-3-2-1 a **4-3-1-2** con rotación: entran **Helac (portero suplente)**, Malić, Koller y Seidl; salen Stejskal, Soglo, **Vallci** y **Jatta**. Ausente: Khudyakov.
+- **Pata 1 Córners AZ Menos 7,5: en contra leve.** Un 4-3-3 contra un Sturm con portero y defensa cambiados empuja a AZ a más presencia en ataque; AZ sacó ≤ 7 córners en 8 de 10, pero el once es más ofensivo que el probable.
+- **Pata 2 Tiros al arco Sturm Más 2,5: sin efecto claro.** Sturm pasa a dos delanteros con un mediapunta (más gente al ataque), pero con portero y defensa de rotación y sin Jatta; si AZ domina más, los tiros de Sturm bajan. Sigue siendo la pata más débil.
+- **Pata 3 Remates AZ Menos 20,5: en contra leve.** Mismo motivo que la pata 1: tres delanteros y un rival rotado; AZ solo pasó de 20 remates en 1 de sus últimos 10.
+- No hay reemplazo mejor: los 7 tríos con precio real sin «goles Sturm» llevan todos córners AZ Menos 7,5, y los que cargan menos sobre el volumen de AZ pagan 2,20 con p al 75 % de lo exigido (la alternativa d, que ahora es comparable: sus patas de remates/tiros de Sturm no mejoran con el once rotado de Sturm). Se mantiene e, con la lectura de que **el partido puede inclinarse más hacia AZ que lo previsto**. Conjunto y precio real no cambian (6/10 y 9/10, 2,50). A releer el precio real si el usuario lo juega.
+
 
 Hecho el 10-dic-2026 con: `bb/cand3_az-alkmaar-sk-sturm-graz.json` (catálogo y precio real `mc-leg` leídos 11:13 Bogotá, una sola lectura), ficha de 10 partidos (Sofascore), contexto/notas, árbitro (ValueStats), previa de Flashscore y once PROBABLE de Sofascore (leído el 9-dic ≈ 22:00; **no es el oficial**). Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas; no se leyó la cuota por pata del cupón (se usa la del catálogo).
 
@@ -163,23 +185,34 @@ Córners AZ Menos 7,5 @1,33 + Tiros al arco Sturm Más 2,5 @1,45 + Remates Sturm
 
 ## 12:45 · FC Ararat-Armenia – NEC Nijmegen
 
-**Precio real 2,67** · X de 10 conjunto: 7 de 10 · 7 de 10 · p modelo 32 % contra 37 % que exige el precio · calidad **media**
+**Precio real 2,67** · X de 10 conjunto: 7 de 10 · 7 de 10 · p modelo 32 % contra 37 % que exige el precio · calidad **floja**
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| FC Ararat-Armenia · Córners Más 2,5 | 1,50 | 9/10 · 7/10 | 0/0 | 4,3 | 1,8 | 63 % | regularidad | sin efecto claro: Ararat 4-3-3 sin bajas anotadas; NEC con tres centrales y sin Sandler podría dar espacio por fuera (inferencia); once probable, no oficial |
-| Total · Tarjetas Más 2,5 | 1,33 | 8/10 · 8/10 | 0/0 | 5,4 | 2,9 | 69 % | ambos | sin efecto: el once no cambia la lectura; pesan el árbitro y las series de 8/10 |
-| NEC Nijmegen · Tiros al arco Menos 8,5 | 1,32 | 9/10 · 8/10 | 0/0 | 5,05 | 3,45 | 73 % | ambos | en contra leve: NEC 3-4-2-1 con Tadić, Chery y Linssen contra la peor defensa de la fase; en goleada puede pasar de 8 tiros al arco |
+| FC Ararat-Armenia · Córners Más 2,5 | 1,50 | 9/10 · 7/10 | 0/0 | 4,3 | 1,8 | 63 % | regularidad | en contra: once OFICIAL; Ararat 4-2-3-1 con SIETE cambios (otro portero, otra defensa, sin Ndour ni Shaghoyan) contra un NEC intacto: puede quedarse en 2 córners o menos y la ficha de 10 partidos mide a otro once |
+| Total · Tarjetas Más 2,5 | 1,33 | 8/10 · 8/10 | 0/0 | 5,4 | 2,9 | 69 % | ambos | sin efecto (o a favor leve): once OFICIAL; un Ararat rotado y débil suele frenar con faltas; árbitro Berka sin cambio |
+| NEC Nijmegen · Tiros al arco Menos 8,5 | 1,32 | 9/10 · 8/10 | 0/0 | 5,05 | 3,45 | 73 % | ambos | en contra leve: once OFICIAL; NEC mantiene 3-4-2-1 con sus tres creativos (sin Sandler atrás) frente a un Ararat con otro portero y otra defensa: la goleada sube los tiros al arco |
 
 - **Por pata:** (1) Córners Ararat Más 2,5 @1,50 (Ararat 9/10, NEC concede 7/10; esp. 4,3, col +1,8): la más débil (p 0,630); Ararat sacó 3, 6 y 5 córners en Europa, pero si NEC marca pronto y controla puede quedarse en 2. · (2) Tarjetas totales Más 2,5 @1,33 (8/10 y 8/10; esp. 5,4 solo amarillas, col +2,9): la apoya el árbitro Berka (4,0 tarjetas por partido, 80 % con 3+) y que sus partidos tuvieron 3+ amarillas en 8 de 10 (Ararat) y 8 de 10 (NEC). · (3) Tiros al arco NEC Menos 8,5 @1,32 (NEC 8/10, Ararat concede 9/10; esp. 5,05, col +3,45): la más sólida (p 0,732); solo cae si NEC golea con 9+ tiros al arco (lo hizo 2 de 10).
 - **Contexto:** Ararat 36º (0 pts) contra NEC 8º en el corte del top 8, modelo NEC 70 %, ritmo abierto, previa +3,5 goles y árbitro Berka de 4,0 tarjetas por partido.
 - **Lo que lo rompe:** NEC marca pronto y Ararat queda en 2 córners o menos, un partido limpio con 2 amarillas o menos, o una goleada de NEC con 9+ tiros al arco.
 - **Por qué este:** Único trío con precio real 2,67, conjunto 7/10 y 7/10 y sin descuento de correlación de Betano (real 2,67 contra producto 2,63); los siguientes mejores conjuntos llevan dos patas «Menos» de NEC (tiros al arco y remates) que caen juntas, los de goles Menos 4,5 tienen precio bajo y chocan con la previa de 3,5+ goles, y los de goles Ararat son del equipo débil. Conjunto 7 y 7, p al 85 % de lo que exige el precio.
+- **Once oficial (≈11:48):** no revisado
 - **Alternativa:** FC Ararat-Armenia · Córners Más 2,5 @1,50 + Total · Tarjetas Más 2,5 @1,33 + NEC Nijmegen · Remates Menos 20,5 @1,30 → precio real 2,60, conjunto 6 de 10 · 6 de 10. Córners Ararat Más 2,5 @1,50 + Tarjetas totales Más 2,5 @1,33 + Remates NEC Menos 20,5 @1,30 (NEC 7/10 y Ararat concede 9/10, esp. 14,15, p 0,716): precio real 2,60 (producto 2,59), conjunto Ararat 6/10 y NEC 6/10, p producto 0,312 (83 % de lo que exige el precio); remates Menos bajo 1,50 está vigilado en el repo.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · FC Ararat-Armenia – NEC Nijmegen · Europa League, jornada 6 de 8 · 12:45 Bogotá
+
+## Con onces oficiales (11:48): SE MANTIENE el trío, pero la calidad baja de media a FLOJA
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48 Bogotá) frente al probable del 9-dic. Solo viene la diferencia, no la posición de cada nuevo.
+- **Ararat** pasa de 4-3-3 a **4-2-3-1 con SIETE cambios**: entran Nersesyan, Bueno, Martins, Pereira, França, Hovhannisyan y Lima; salen Bravim (portero), Oliveira, Malis, Grigoryan, Carlier, Ndour y Shaghoyan. Solo repiten Wilson, Muradyan, Balanta y Serobyan. Es un once muy distinto del que mide la ficha de 10 partidos.
+- **NEC** mantiene 3-4-2-1: entran Brás y Monteiro; salen Storm y Nejašmić; ausente Sandler. Sigue completo arriba (Tadić, Chery, Linssen no aparecen como cambios).
+- **Pata 1 Córners Ararat Más 2,5: en contra.** Un Ararat rotado y último de la fase de liga contra un NEC intacto: si NEC controla, Ararat puede quedarse en ≤ 2 córners; además la ficha mide a otro once (7 de 10 del rival y 9 de 10 propio ya no describen a estos jugadores).
+- **Pata 2 Tarjetas totales Más 2,5: sin efecto** (o a favor leve: un equipo débil rotado suele frenar con faltas; el árbitro Berka sigue igual).
+- **Pata 3 Tiros al arco NEC Menos 8,5: en contra leve.** NEC intacto contra un Ararat con otro portero y otra defensa: la goleada (que la previa de 3,5+ goles ya insinuaba) sube los tiros al arco de NEC; la ficha de «Ararat concede ≤ 8 en 9 de 10» mide a la defensa anterior.
+- **Reemplazo:** no hay un trío con precio real que corrija esto sin empeorar: los que quitan córners Ararat y tiros al arco NEC o llevan «goles Menos 4,5» (previa +3,5 y goleada posible), o dos patas «Menos» de NEC, o salen por debajo de 2,2. Se mantiene, pero ya no es el mejor combo del día por sí mismo: **calidad floja** (dos de tres patas con el once en contra y la ficha midiendo a otro Ararat). Conjunto y precio real no cambian (7/10 y 7/10, 2,67); el conjunto ya no describe al once que jugará.
+
 
 Hecho el 10-dic-2026 con: `bb/cand3_fc-ararat-armenia-nec-nijmegen.json` (catálogo y precio real `mc-leg` leídos 11:13 Bogotá, una sola lectura), ficha de 10 partidos (Sofascore), contexto/notas, árbitro (ValueStats), previa de Flashscore y once PROBABLE de Sofascore (leído el 9-dic ≈ 22:00; **no es el oficial**). Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas (Betano cuenta puntos); no se leyó la cuota por pata del cupón (se usa la del catálogo).
 
@@ -235,19 +268,30 @@ Córners Ararat Más 2,5 @1,50 + Tarjetas totales Más 2,5 @1,33 + Remates NEC M
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Total · Córners Menos 11,5 | 1,31 | 10/10 · 7/10 | 0/0 | 8,65 | 2,85 | 77 % | regularidad | sin efecto: los dos con carrileros y el margen (2,85) es amplio; once probable sin confirmar |
-| Total · Tarjetas Más 3,5 | 1,47 | 7/10 · 9/10 | 0/0 | 4,85 | 1,35 | 67 % | ambos | a favor leve: Copenhague sin su mediocentro de contención (Delaney) y con la defensa partida (Markgráf y Sørensen fuera) suele forzar faltas tácticas; lectura mía del once |
-| FC Copenhagen · Goles Menos 2,5 | 1,30 | 9/10 · 9/10 | 0/0 | 1,4 | 1,1 | 76 % | ambos | a favor: ataque joven (Carrizo, Dadason, Elyounoussi) sin delantero de referencia; la baja de Behrens afecta a Lugano, no a esta pata |
+| Total · Córners Menos 11,5 | 1,31 | 10/10 · 7/10 | 0/0 | 8,65 | 2,85 | 77 % | regularidad | a favor leve (once oficial): Lugano rotado (sin Karimov, Alioski, Kendouci; 6 cambios) debería generar menos córners; Copenhague no pasó de 8 córners totales en 10 partidos |
+| Total · Tarjetas Más 3,5 | 1,47 | 7/10 · 9/10 | 0/0 | 4,85 | 1,35 | 67 % | ambos | sin efecto claro (once oficial): Copenhague 4-2-3-1 sin Král ni Németh y Lugano con 6 cambios; un partido más desigual puede bajar las tarjetas, sigue sin Delaney |
+| FC Copenhagen · Goles Menos 2,5 | 1,30 | 9/10 · 9/10 | 0/0 | 1,4 | 1,1 | 76 % | ambos | en contra (once oficial): entra Cornelius (delantero centro, por mi conocimiento) en un 4-2-3-1 más ofensivo contra un Lugano sin Mai y rotado; sube el riesgo de que Copenhague marque 3+ |
 
 - **Por pata:** (1) Córners total Menos 11,5 @1,31: Copenhague nunca pasó de 8 córners totales en 10 partidos (10/10) y Lugano 7/10 (3 partidos de 12+ en marcadores abiertos); esperado 8,65, colchón +2,85. · (2) Tarjetas total Más 3,5 @1,47: 7/10 y 9/10, esperado 4,85 amarillas y partido con algo en juego; árbitro Al-Emara sin ValueStats y media ≈ la línea (≈3,8 pts), y las tarjetas de Copenhague van a la baja (3,0 en los últimos 3). · (3) Goles de Copenhague Menos 2,5 @1,30: 9/10 y 9/10, Copenhague marca 1,1 por partido y la previa lo ve fuera de forma; lo rompe un 3-1 o 3-2 si el partido se abre.
 - **Contexto:** Copenhague 12º (7 pts) y Lugano 6º (9 pts) en la jornada 5 de 6 de la Conference; la previa de Flashscore pide Lugano y ve mal al Copenhague; árbitro Al-Emara sin historial en ValueStats; once probable de Sofascore sin oficial.
 - **Lo que lo rompe:** Partido abierto (Copenhague marca 3+ o 12+ córners) y, sobre todo, un partido con pocas tarjetas (≤3 puntos) con árbitro permisivo.
 - **Por qué este:** Es el que mejor equilibra margen y precio: el córners total (colchón +2,85) es más robusto que el córners de Copenhague Menos 6,5 del trío con conjunto 6/6 (colchón +1,1, Lugano concede 6,2 córners), y da p 0,394 contra 0,382 que exige el precio 2,62; los tríos con tiros al arco quedan por debajo del precio o fuera de rango.
-- **Alternativa:** FC Copenhagen · Córners Menos 6,5 @1,52 + Total · Tarjetas Más 3,5 @1,47 + FC Copenhagen · Goles Menos 2,5 @1,30 → precio real 3,10, conjunto 6 de 10 · 6 de 10. Córners de Copenhague Menos 6,5 (@1,52) + tarjetas total Más 3,5 (@1,47) + goles de Copenhague Menos 2,5 (@1,30): precio real 3,10, conjunto 6/6, p modelo 0,337 contra 0,323 que exige el precio; sube el precio pero su pata de córners tiene colchón +1,1 y Lugano concede 6,2 córners por partido.
+- **Once oficial (≈11:48):** cambia: Copenhague pasa a 4-2-3-1 con Cornelius y Lugano rota 6 jugadores (sin Mai, Karimov, Alioski, Ajeti); la pata de goles de Copenhague Menos 2,5 queda más débil; sin reemplazo con precio real mejor; se mantiene el trío con aviso (o no jugar)
+- **Alternativa:** FC Copenhagen · Córners Menos 6,5 @1,52 + Total · Tarjetas Más 3,5 @1,47 + FC Copenhagen · Goles Menos 2,5 @1,30 → precio real 3,10, conjunto 6 de 10 · 6 de 10. Córners de Copenhague Menos 6,5 (@1,52) + tarjetas total Más 3,5 (@1,47) + goles de Copenhague Menos 2,5 (@1,30): precio real 3,10, conjunto 6/6, p modelo 0,337 contra 0,323 que exige el precio; sube el precio pero su pata de córners tiene colchón +1,1 y Lugano concede 6,2 córners por partido. Con el once oficial es peor (Copenhague más dominante y con delantero natural: córners propios más altos).
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota ≈ 3) · FC Copenhague – FC Lugano · Conference League, jornada 5 de 6 · 12:45 Bogotá (Parken)
+
+## Con onces oficiales (11:48 Bogotá)  [fuente: `onces_oficiales_1150.md`]
+**Se mantiene el trío (ids iguales), pero la pata de goles queda más débil y la calidad baja a «media-floja» (se deja «media» con aviso).** Los probables del 9-dic estaban desactualizados.
+- **Copenhague** pasa de 3-4-2-1 a **4-2-3-1**: entran Clem, Maseko, Robert y Cornelius; salen Král, Németh, Carrizo y Dadason; siguen ausentes Markgráf, Delaney, Sørensen y Ramaj. (Que Cornelius sea delantero centro es mi conocimiento de plantillas; la posición no viene en el archivo.)
+- **Lugano** mantiene el 3-5-2 pero con **6 cambios**: entran Kelvin, Zanotti, Cimignani, Dos Santos, Marques y Moncada; salen Mai, Karimov, Kendouci, Pihlström, Alioski y Ajeti; sigue sin Behrens. Es un Lugano claramente rotado.
+- **Pata 1, córners total Menos 11,5: a favor leve.** Lugano rotado (sin Karimov ni Alioski) debería generar menos córners; Copenhague sube su volumen pero nunca pasó de 8 totales.
+- **Pata 2, tarjetas total Más 3,5: sin efecto claro.** Un partido más desigual con un Lugano rotado puede bajar la fricción; Copenhague sigue sin su mediocentro de contención. Sigue siendo la pata más frágil (árbitro sin ValueStats).
+- **Pata 3, goles de Copenhague Menos 2,5: en contra.** Entra un nueve natural y 4-2-3-1 más ofensivo, contra una zaga de Lugano sin Mai y rotada: la probabilidad de 3+ sube de ≈ 16 % (mi estimación del modelo) a algo más alto que no puedo medir con los datos. Es ahora la pata que menos conviene.
+- **Reemplazo:** no hay trío de `cand3` con precio real que lo mejore (sin la pata de goles, los tríos usan «Copenhague produce poco» —córners/tiros de Copenhague Menos—, que el nuevo once empeora aún más). Alternativa T-a (córners de Copenhague Menos 6,5) ahora es peor por la misma razón. Si prefieres no depender de «Copenhague marca poco», queda «no jugar» este partido.
+- X de 10 conjunto no cambia (6 y 5): usa series pasadas, no el once de hoy.
 
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano el 10-dic 11:13 Bogotá (`bb/cand3_fc-copenhagen-fc-lugano.json`); ficha de 10 partidos (Sofascore); once PROBABLE de Sofascore leído el 9-dic ≈ 22:00 (no hay oficial); previa de Flashscore 9-dic ≈ 22:20. Una sola lectura de precios. Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas en la serie (Betano cuenta puntos).
 
@@ -310,23 +354,33 @@ Once probable sin confirmar (releer el oficial ≈ 1 h antes; si Copenhague mete
 
 ## 12:45 · FC Iberia 1999 Tbilisi – Red Star de Belgrado
 
-**Precio real 2,90** · X de 10 conjunto: 6 de 9 · 5 de 8 · p modelo 27 % contra 34 % que exige el precio · calidad **floja**
+**Precio real 2,72** · X de 10 conjunto: 5 de 9 · 5 de 8 · p modelo 28 % contra 37 % que exige el precio · calidad **floja**
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Total · Goles Menos 3,5 | 1,53 | 8/10 · 7/10 | 0/0 | 2,6 | 0,9 | 63 % | regularidad | a favor leve: el once probable de Estrella Roja no trae delantero de referencia (Arnautović, Dieng ni Bukari aparecen); si juegan, pasa a neutro |
-| Total · Córners Menos 10,5 | 1,44 | 9/9 · 8/10 | 0/0 | 7,9 | 2,6 | 66 % | regularidad | sin efecto claro: Estrella Roja 3-4-1-2 con carrileros; once probable sin confirmar |
-| FC Iberia 1999 Tbilisi · Remates Menos 12,5 | 1,45 | 7/9 · 7/8 | 0/0 | 9,71 | 2,79 | 65 % | ambos | a favor: Iberia 4-3-3 sin cambios frente a un rival que concede solo 7,8 remates de media |
+| Total · Goles Menos 3,5 | 1,53 | 8/10 · 7/10 | 0/0 | 2,6 | 0,9 | 63 % | regularidad | en contra (once oficial): Estrella Roja pasa a 4-2-3-1 con Arnautović, Bukari y Händel de titulares; sube el riesgo de 3+ goles suyos |
+| FC Iberia 1999 Tbilisi · Córners Menos 4,5 | 1,42 | 7/9 · 8/10 | 0/0 | 3,49 | 1,01 | 67 % | ambos | a favor (once oficial): Iberia 4-3-3 sin bajas frente a un Estrella Roja más ofensivo y dominante; Iberia casi no tiene el balón para generar córners |
+| FC Iberia 1999 Tbilisi · Remates Menos 12,5 | 1,45 | 7/9 · 7/8 | 0/0 | 9,71 | 2,79 | 65 % | ambos | a favor (once oficial): mismo guion de dominio de Estrella Roja con su ataque completo; Iberia sin cambios relevantes (entra Natchkebia, sale Kobuladze) |
 
-- **Por pata:** (1) Goles total Menos 3,5 @1,53: Iberia 8/10 y Estrella Roja 7/10, la previa dice que Iberia no marca; pero Estrella Roja es favorita al 67 % y marcó 3+ en 5 de 10 (liga serbia); p 0,631, la más baja. · (2) Córners total Menos 10,5 @1,44: Iberia 9/9 y Estrella Roja 8/10, esperado 7,9; falla si Estrella Roja se vuelca (13 y 16 córners totales en dos de sus partidos). · (3) Remates de Iberia Menos 12,5 @1,45: 7/9 y 7/8; Estrella Roja domina (64 % posesión, concede 7,8) e Iberia tiró 12, 5 y 7 en Europa; muestras de 9 y 8.
-- **Contexto:** Iberia 24º (4 pts, en el corte) y Estrella Roja 19º (5 pts), esta favorita al 67 %; la previa de Flashscore pide Estrella Roja sin recibir gol; árbitro Radina de muchas tarjetas (4,4 amarillas), que no respalda estas patas.
-- **Lo que lo rompe:** Que Estrella Roja gane 3-1 o 4-0, se vuelque y saque 11+ córners, o que Iberia tire 13+ remates yendo por detrás.
-- **Por qué este:** Es el único trío de 3 familias distintas con las 3 patas «cumple» (goles, córners, remates de Iberia; las líneas de Iberia estaban fuera de cand3 por un desajuste de nombre): conjunto 6/9 y 5/8; el del pool original repite córners; el que usa tarjetas (respaldadas por el árbitro) da 2 de 9 en Estrella Roja. [Actualizado 11:30: tras corregir el bug de nombres de cuota3_candidatos, este trío tiene precio real 2,90 (producto 3,19: Betano lo rebajó 9 %). p modelo 0,27 contra 0,345 que exige el precio (78 %, «precio bajo»). Solo 5 patas cumplen en este partido; es el mejor trío posible, no un combo recomendado.]
-- **Alternativa:** Total · Goles Menos 3,5 @1,53 + FC Iberia 1999 Tbilisi · Córners Menos 4,5 @1,42 + FC Iberia 1999 Tbilisi · Remates Menos 12,5 @1,45 → precio real 2,72, conjunto 5 de 9 · 5 de 8. Cambia córners totales Menos 10,5 por córners de Iberia Menos 4,5: precio real 2,72, conjunto 5/9 y 5/8, p 0,276 contra 0,368 (75 %).
+- **Por pata:** (1) Goles total Menos 3,5 @1,53: 8/10 y 7/10; con Arnautović y Bukari de titulares de Estrella Roja el 3+ sube; es la pata más débil (p 0,631). · (2) Córners de Iberia Menos 4,5 @1,42: 7/9 y 8/10, esperado 3,49; Iberia sacó 3, 2 y 2 córners en Europa y Estrella Roja favorita al 67 % domina; colchón +1,0. · (3) Remates de Iberia Menos 12,5 @1,45: 7/9 y 7/8, esperado 9,71; Estrella Roja domina (64 % de posesión, concede 7,8) e Iberia tiró 12, 5 y 7 en Europa; muestras de 9 y 8.
+- **Contexto:** Iberia 24º (en el corte) y Estrella Roja 19º, favorita al 67 %; once oficial de Estrella Roja 4-2-3-1 con Arnautović y Bukari; previa: Estrella Roja sin recibir gol; árbitro Radina de muchas tarjetas, que no respalda estas patas.
+- **Lo que lo rompe:** Que Estrella Roja marque 3+ con su ataque completo (goles) o que Iberia, yendo por detrás, tire 13+ remates o saque 5+ córners.
+- **Por qué este:** Con el once oficial se quita el córners total (Bukari y un 4-2-3-1 abierto) y se usa el córners de Iberia, que depende solo de que Iberia no tenga el balón; precio real 2,72 leído; sigue siendo floja: precio bajo (p 0,276 vs 0,368) y goles Menos 3,5 empeora con Arnautović. [Veredicto final: no se recomienda: Sigue sin recomendarse: precio real 2,72 con p independiente 0,276 (precio bajo, 75 % de 1/precio), conjunto 5 en Estrella Roja con muestras de 8 y 9, y la pata de goles empeora con el once oficial (Arnautović y Bukari de titulares).]
+- **Once oficial (≈11:48):** cambia: Estrella Roja 4-2-3-1 con Arnautović, Bukari y Händel; se sustituye córners total Menos 10,5 por córners de Iberia Menos 4,5 (precio real 2,72)
+- **Alternativa:** Total · Goles Menos 3,5 @1,53 + Red Star de Belgrado · Córners Menos 6,5 @1,44 + FC Iberia 1999 Tbilisi · Remates Menos 12,5 @1,45 → precio real 3,10, conjunto 5 de 9 · 5 de 8. Goles total Menos 3,5 + córners de Estrella Roja Menos 6,5 (@1,44) + remates de Iberia Menos 12,5: precio real 3,10, conjunto 5/9 y 5/8, p 0,274 contra 0,323; mejor p frente al precio pero esa pata de córners queda más expuesta con Bukari y Arnautović.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota ≈ 3) · FC Iberia 1999 – Estrella Roja (Crvena zvezda) · Conference League, jornada 5 de 6 · 12:45 Bogotá (Mikheil Meskhi Stadium, Tiflis)
+
+## Con onces oficiales (11:48 Bogotá) y precio real  [fuente: `onces_oficiales_1150.md`; `cand3` releído 11:30]
+**CAMBIA el trío: córners total Menos 10,5 → córners de Iberia Menos 4,5.** Nuevo trío: goles total Menos 3,5 (10357010678) + córners de Iberia Menos 4,5 @1,42 (10989780250) + remates de Iberia Menos 12,5 @1,45 (10986945096) · **precio real 2,72** (producto 3,15) · conjunto Iberia 5 de 9 · Estrella Roja 5 de 8 · calidad **FLOJA** · p independiente 0,276 contra 1/2,72 = 0,368 (**precio bajo**: 75 %).
+- **Once oficial:** Iberia 4-3-3 (entra Natchkebia, sale Kobuladze; sin bajas). **Estrella Roja pasa de 3-4-1-2 a 4-2-3-1 con Arnautović, Bukari y Händel de titulares** (salen Bajo, Loizou y Abu Fani); ausentes Avdić y Ristić. El ataque de Estrella Roja es más fuerte de lo que suponía el probable.
+- **Goles total Menos 3,5: en contra.** Con Arnautović y Bukari el 3+ de Estrella Roja sube; sigue siendo la pata más débil (p 0,631).
+- **Córners total Menos 10,5 (sale): en contra leve.** Bukari y un 4-2-3-1 abierto dan más centros; los 13 y 16 totales de Estrella Roja pesan más.
+- **Córners de Iberia Menos 4,5 (entra): a favor.** Si Estrella Roja domina (favorito al 67 %), Iberia casi no saca córners: tuvo 3, 2 y 2 en sus tres partidos europeos; 7/9 y 8/10; esperado 3,49, colchón +1,0 (el más ajustado en unidades, pero depende solo de Iberia).
+- **Remates de Iberia Menos 12,5: a favor.** Mismo guion de dominio rival; Iberia sin cambios relevantes.
+- **Por qué este y no los otros dos precios leídos:** el de 2,90 (córners total) y el de 3,10 (córners de Estrella Roja Menos 6,5) dependen de que Estrella Roja con Bukari/Arnautović no se vuelque; el de 3,10 tiene el mejor p frente al precio (0,274 vs 0,323, 85 %) pero esa pata de córners propios de Estrella Roja es la más expuesta al once nuevo. Los tres tienen conjunto 5 en Estrella Roja. **Sigue sin recomendarse jugar:** precio bajo y p independiente 0,276; el único argumento a favor es que Betano recorta el precio porque las patas se parecen (correlación positiva), lo que sugiere que la conjunta real es mayor que el producto, sin medirla.
 
 Fuentes y hora: catálogo del Bet Builder leído en Betano el 10-dic 11:11 Bogotá (`bb/catalogo_1245.json`); **precio real (`mc-leg`) NO leído para este partido** (`cand3` quedó sin tríos y no se pidió precio); ficha de 10 partidos (Sofascore); once PROBABLE de Sofascore leído el 9-dic ≈ 22:00 (sin oficial); previa de Flashscore y árbitro ValueStats 9-dic ≈ 22:20. Criterios de tipsters sin resultados verificados.
 
@@ -393,25 +447,33 @@ Sin precio real; muestra de 9 y 8 en la tercera pata; once probable sin confirma
 
 ## 12:45 · Getafe CF – Inter Club de Escaldes
 
-**Precio real 2,75** · X de 10 conjunto: 8 de 10 · 8 de 10 · p modelo 38 % contra 36 % que exige el precio · calidad **buena**
+**Precio real 2,65** · X de 10 conjunto: 7 de 10 · 7 de 10 · p modelo 32 % contra 38 % que exige el precio · calidad **media**
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Inter Club de Escaldes · Córners Más 1,5 | 1,30 | 9/10 · 9/10 | 0/0 | 4,55 | 3,05 | 79 % | regularidad | a favor leve: Getafe sale con 5 bajas (Mangala, Abqar, Carvajal, Djené, Femenía) y Escaldes con su 4-3-3 completo |
-| Total · Tarjetas Más 3,5 | 1,44 | 10/10 · 9/10 | 0/0 | 6,35 | 2,85 | 70 % | ambos | a favor leve: plantel mermado por 5 bajas y once con Gudelj y A. García (regularidad de faltas en la ficha); el árbitro es lo que lo frena; once sin confirmar |
-| Getafe CF · Tiros al arco Menos 8,5 | 1,42 | 9/10 · 10/10 | 0/0 | 4,1 | 4,4 | 68 % | ambos | a favor: Mayoral y Satriano arriba, un ataque que marcó 0 goles en 8 de 10; la previa pide Menos goles |
+| Total · Goles Menos 3,5 | 1,47 | 7/10 · 7/10 | 0/0 | 2,7 | 0,8 | 67 % | ambos | a favor (once oficial): Escaldes 5-4-1 con bloque bajo y Getafe con Ünal y Satriano que marcaron poco (0 goles en 8 de 10) |
+| Total · Tarjetas Más 3,5 | 1,44 | 10/10 · 9/10 | 0/0 | 6,35 | 2,85 | 70 % | ambos | a favor (once oficial): Getafe frustrado ante 5 defensas y transiciones de Escaldes dan faltas tácticas; Karlsen es el freno |
+| Getafe CF · Tiros al arco Menos 8,5 | 1,42 | 9/10 · 10/10 | 0/0 | 4,1 | 4,4 | 68 % | ambos | en contra leve (once oficial): Getafe dominará un 5-4-1 y rematará más; en bloques bajos suele ser de lejos y pocos al arco, solo 1 de 10 partidos pasó de 8 |
 
-- **Por pata:** (1) Córners de Escaldes Más 1,5 @1,30: 9/10 y 9/10, esperado 4,55; Getafe concede 3,8 y llega con 5 bajas; ojo, la serie de Escaldes viene de la liga andorrana (en Europa sacó 1, 3 y 3). · (2) Tarjetas total Más 3,5 @1,44: Getafe 10/10 y Escaldes 9/10, esperado 6,35 amarillas, ambos en zona de eliminación; Karlsen promedia 3,6 tarjetas y pasa de 3,5 solo en el 55 % de sus partidos. · (3) Tiros al arco de Getafe Menos 8,5 @1,42: 9/10 y 10/10, promedia 3,8 y solo pasó de 8 contra un equipo de Copa; la previa recuerda que no marca (0 goles en 8 de 10); p del modelo la más baja (0,6775) por ser favorito 83 %.
-- **Contexto:** Getafe 34º (1 pt) y Escaldes 28º (3 pts), ambos en zona de eliminación en la jornada 5 de 6; Getafe favorito al 83 %; previa de Flashscore: Menos de 2,5 goles; árbitro Karlsen (3,6 tarjetas por partido, 55 % de pasar 3,5).
-- **Lo que lo rompe:** Que Getafe aplaste (9+ tiros al arco y Escaldes con 0–1 córners rompe dos patas a la vez) o que Karlsen pite poco (≤ 3 puntos de tarjetas).
-- **Por qué este:** Es el de mayor conjunto (8 y 8) y el de mayor p (0,376 contra 0,364 del precio 2,75); el trío con córners de Getafe Menos 7,5 (precio 3,15) depende de que Getafe no repita los 11 y 8 córners que sacó contra rivales menores de Copa, y los de goles total o córners total quedan con p muy por debajo del precio.
-- **Alternativa:** Getafe CF · Córners Menos 7,5 @1,53 + Total · Tarjetas Más 3,5 @1,44 + Getafe CF · Tiros al arco Menos 8,5 @1,42 → precio real 3,15, conjunto 8 de 10 · 9 de 10. Córners de Getafe Menos 7,5 (@1,53) + tarjetas total Más 3,5 (@1,44) + tiros al arco de Getafe Menos 8,5 (@1,42): precio real 3,15, conjunto 8/9, p modelo 0,338 contra 0,317 que exige el precio; Getafe falló 7,5 córners solo contra los dos rivales de Copa y dos patas comparten el guion «Getafe produce poco».
+- **Por pata:** (1) Goles total Menos 3,5 @1,47: 7/10 y 7/10, esperado 2,7; Getafe marcó 0 en 8 de 10, la previa pide Menos de 2,5 y Escaldes se encierra con 5 atrás. · (2) Tarjetas total Más 3,5 @1,44: Getafe 10/10 y Escaldes 9/10, esperado 6,35 amarillas; Getafe frustrado y faltas tácticas de Escaldes; Karlsen promedia 3,6 y pasa de 3,5 en el 55 %. · (3) Tiros al arco de Getafe Menos 8,5 @1,42: 9/10 y 10/10, promedia 3,8; contra un bloque bajo Getafe remata mucho pero de lejos (Ávila: 12 remates, 4 al arco); p del modelo 0,6775, la más baja.
+- **Contexto:** Getafe 34º y Escaldes 28º, ambos en zona de eliminación; Getafe favorito al 83 % contra un Escaldes que sale 5-4-1 encerrado; previa de Flashscore: Menos de 2,5 goles; árbitro Karlsen (3,6 tarjetas, 55 % de pasar 3,5).
+- **Lo que lo rompe:** Que Getafe abra el bloque y llegue a 9+ tiros al arco, que haya 4+ goles, o que Karlsen pite poco (≤3 puntos).
+- **Por qué este:** Con Escaldes en 5-4-1 se quita la pata de córners de Escaldes (casi no tendrá la pelota) y se evita subir los córners de Getafe; este trío es el de mayor conjunto (7/7) sin córners y va con la previa; su p queda por debajo del precio 2,65 (0,319 contra 0,377).
+- **Once oficial (≈11:48):** cambia: Escaldes sale 5-4-1 con bloque bajo (adiós córners de Escaldes Más 1,5); Getafe 4-4-2 con Ünal y Satriano, sin Mangala, Abqar, Carvajal, Djené, Valou ni Femenía; el trío pasa a goles total Menos 3,5 + tarjetas Más 3,5 + tiros al arco Getafe Menos 8,5 (precio real 2,65)
+- **Alternativa:** Inter Club de Escaldes · Córners Más 1,5 @1,30 + Total · Tarjetas Más 3,5 @1,44 + Getafe CF · Tiros al arco Menos 8,5 @1,42 → precio real 2,75, conjunto 8 de 10 · 8 de 10. Córners de Escaldes Más 1,5 + tarjetas total Más 3,5 + tiros al arco de Getafe Menos 8,5: precio real 2,75, conjunto 8/8, p 0,376 contra 0,364; con el 5-4-1 oficial la pata de córners de Escaldes queda en contra.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota ≈ 3) · Getafe – Inter Club d'Escaldes · Conference League, jornada 5 de 6 · 12:45 Bogotá (Coliseum Alfonso Pérez)
 
-Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano el 10-dic 11:13 Bogotá (`bb/cand3_getafe-cf-inter-club-de-escaldes.json`); ficha de 10 partidos (Sofascore); once PROBABLE de Sofascore leído el 9-dic ≈ 22:00 (sin oficial); previa de Flashscore y árbitro en ValueStats leídos el 9-dic ≈ 22:20. Una sola lectura de precios. Criterios de tipsters sin resultados verificados; tarjetas = solo amarillas en la serie.
+## Con onces oficiales (11:48 Bogotá; Getafe–Escaldes confirmado después)  [fuente: `onces_oficiales_1150.md`]
+**CAMBIA el trío: se quitan córners de Escaldes Más 1,5 y se pone goles total Menos 3,5.** Nuevo trío: goles total Menos 3,5 @1,47 (10356899209) + tarjetas total Más 3,5 @1,44 (10986923138) + tiros al arco de Getafe Menos 8,5 @1,42 (10986928778) · **precio real 2,65** (producto 3,01) · conjunto Getafe 7 de 10 · Escaldes 7 de 10 · p independiente 0,319 contra 1/2,65 = 0,377 (85 %, no «precio bajo») · calidad **MEDIA** (p por debajo del precio; antes «buena»).
+- **Once oficial:** Getafe 4-4-2 (Soria; A. García, Boselli, Z. Romero, Davinchi; Terrats, F. Serrano, M. Martín, Monzón; Ünal, Satriano); ausentes Mangala, Abqar, Carvajal, Djené, Valou, Femenía. Escaldes **5-4-1 con bloque bajo** (Díaz; Pochettino, Lafarge, Á. Sánchez, A. Hernández, J. Torres; Diaby, Molina, V. Alonso, D. López; Chouaib): se encierra, no el 4-3-3 con posesión del probable.
+- **Córners de Escaldes Más 1,5: EN CONTRA (sale).** Un 5-4-1 encerrado casi no ataca; con 70 % de posesión contra Copenhague ya sacó solo 1 córner; el 9/10 viene de la liga andorrana.
+- **Tiros al arco de Getafe Menos 8,5: en contra leve (se mantiene).** Getafe dominará contra el bloque bajo, pero ese guion le da muchos remates de lejos y pocos al arco (contra Real Ávila: 12 remates y 4 al arco); solo superó 8 una vez (10 contra Lebrijana, de Copa). El 8,5 deja +4,4 de colchón; sigue siendo la pata de menor p (0,6775).
+- **Tarjetas total Más 3,5: a favor.** Getafe frustrado contra 5 defensas y faltas tácticas de Escaldes en transición; sigue el freno de Karlsen (3,6 por partido, 55 % de pasar 3,5).
+- **Goles total Menos 3,5: a favor.** Escaldes cierra con 5 y solo marca cuando le sobran ocasiones; Getafe marcó 0 goles en 8 de 10; la previa pide Menos de 2,5; conjunto 7/7.
+- **Por qué no el trío anterior (córners Escaldes, 2,75):** depende de que un equipo encerrado saque 2 córners. **Por qué no córners de Getafe Menos 7,5 (3,15) ni córners total Menos 10,5 (3,00):** contra un bloque bajo Getafe sube sus córners (11 y 8 contra rivales menores de Copa). Alternativa con precio real: el trío anterior (10982356315, 10986923138, 10986928778) a 2,75, p 0,376 contra 0,364, ahora con la pata de córners de Escaldes en contra.
 
 ## Veredicto
 **Combo principal: córners de Escaldes Más 1,5 + tarjetas total Más 3,5 + tiros al arco de Getafe Menos 8,5 · precio real 2,75 (producto de cuotas 2,66) · X de 10 conjunto: Getafe 8 de 10 · Escaldes 8 de 10 · calidad BUENA (con reservas).**
@@ -475,19 +537,30 @@ Once probable sin confirmar (releer el oficial ≈ 1 h antes); una sola lectura 
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Total · Goles Menos 4,5 | 1,33 | 8/10 · 9/10 | 0/0 | 3,25 | 1,25 | 75 % | ambos | a favor leve: Hapoel sin su delantero Zlatanović ni Ventura y con portero suplente (Marciano fuera) tiene menos pólvora; Juve sin Zhegrova, Thuram ni Locatelli pierde algo de volumen, aunque Kolo Muani, Boga y González siguen. Once probable, no oficial. |
-| Hapoel Beer Sheva · Córners Más 2,5 | 1,52 | 8/10 · 8/10 | 0/0 | 4,65 | 2,15 | 62 % | ambos | a favor leve: Hapoel (4-3-3 con Malede, Zahi Ahmed y João Victor abiertos) necesita ganar y Juve sin Thuram ni Locatelli en el medio puede cederle campo; en contra si Juve se adelanta pronto y Hapoel no llega a banda. |
-| Total · Tarjetas Más 2,5 | 1,40 | 10/10 · 7/9 | 0/0 | 5,33 | 2,83 | 68 % | ambos | sin efecto claro: los ausentes no tocan la tensión del partido; el contexto (Hapoel 35º necesitado, Juve con mediocampo recompuesto) suma faltas, pero el árbitro lo frena. |
+| Total · Goles Menos 4,5 | 1,33 | 8/10 · 9/10 | 0/0 | 3,25 | 1,25 | 75 % | ambos | sin efecto / levemente en contra: con el oficial Hapoel recupera a Zlatanović de delantero centro (antes dado por baja) y Juve cambia Kelly, McKennie y Boga por Bremer, Çelik y Ekhator (más defensa, menos creación); los goles de Hapoel suben un poco, los de Juve bajan un poco, el total Menos 4.5 sigue holgado. |
+| Hapoel Beer Sheva · Córners Más 2,5 | 1,52 | 8/10 · 8/10 | 0/0 | 4,65 | 2,15 | 62 % | ambos | en contra leve: salen Malede y João Victor, los extremos de Hapoel, y Diop; Zlatanović es un 9 de área, así que hay menos llegada por banda; Hapoel sigue necesitando ganar contra una línea de tres con Bremer. |
+| Total · Tarjetas Más 2,5 | 1,40 | 10/10 · 7/9 | 0/0 | 5,33 | 2,83 | 68 % | ambos | sin efecto: los cambios no tocan la tensión del partido; Juve con Bremer y Çelik no cambia el cuadro de faltas ni el árbitro. |
 
 - **Por pata:** (1) Goles total Menos 4.5 @1,33 (8/10 y 9/10; esperado 3,25): la más sólida; Juve metió 5 en total solo 1 de sus últimos 10 y Hapoel marca poco (2 goles en 5 jornadas de UEL). · (2) Córners de Hapoel Más 2.5 @1,52 (8/10 y 8/10; esperado 4,65): la más débil por p (0,617); depende de que Hapoel vaya a buscar el partido y no quede aplastado como ante Union SG (0 córners). · (3) Tarjetas total Más 2.5 @1,40 (10/10 y 7/9, solo amarillas; esperado 5,33): regularidad muy fuerte, pero el árbitro Weinberger cerró 40 % de sus últimos 20 partidos con 0-2 tarjetas.
 - **Contexto:** UEL jornada 6 de 8: Hapoel 35º con 1 pt (necesita ganar), Juve 2º con 13 pts y el mejor ataque (15 goles en 5); previa de Flashscore: gana Juve sin recibir gol; árbitro Weinberger 3,45 tarjetas por partido en sus últimos 20 (3,65 en puntos Betano).
 - **Lo que lo rompe:** Que Juve marque 4 o más y Hapoel 1 (total 5+; Juve hizo 4+ goles en 3 de sus últimos 10), que Hapoel quede encerrado y saque 2 córners o menos, o que el árbitro termine con 0-2 tarjetas.
 - **Por qué este:** Es el único trío con precio real dentro de ≈2,5–3,3 (2,87) y familias distintas (goles, córners, tarjetas), sin patas Menos de remates/tiros de Juve que choquen con 'mejor ataque del torneo'; Menos 4.5 total aguanta 4-0 y 3-1 mientras Menos 3.5 de Juve cae con 4-0 (el trío 9 de cand3 paga 2,90 con p 0,314). Los tríos de Juve Menos (goles/tiros al arco/remates) pagan 1,90-2,45, repiten la pata de remates/tiros y contradicen la previa.
+- **Once oficial (≈11:48):** se mantiene: mismos ids; la pata de córners de Hapoel queda algo más frágil (salen sus extremos Malede y João Victor); onces oficiales 11:48, formaciones Hapoel 4-3-3 y Juve 3-4-2-1.
 - **Alternativa:** Total · Tarjetas Más 2,5 @1,40 + Juventus FC · Goles Menos 3,5 @1,33 + Juventus FC · Tiros al arco Menos 8,5 @1,37 → precio real 2,30, conjunto 7 de 10 · 6 de 9. Tarjetas total Más 2.5 + Juve goles Menos 3.5 + Juve tiros al arco Menos 8.5 @2,30 (conjunto 7/10 y 6/9, p modelo 0,355, la más probable de las del partido pero paga menos de 2,5 y apuesta a que Juve, el mejor ataque del torneo, se quede corto: va contra la previa y el 'mejor ataque'; goles 3.5 de Juve cayó 3 de sus últimos 10).
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · Hapoel Be'er Sheva – Juventus · jueves 10-dic-2026 12:45 Bogotá
+
+## Con onces oficiales (11:48)
+Fuente: `onces_oficiales_1150.md` (Sofascore confirmado). Hapoel 4-3-3: entran Nachmias, Peretz, Zlatanović; salen Diop, João Victor, Malede; ausentes Ventura y Marciano. Juventus 3-4-2-1: entran Bremer, Çelik, Ekhator; salen Kelly, McKennie, Boga; ausentes Zhegrova, Cabal, Grabara, Thuram, Locatelli. (Solo tengo el resumen de entran/salen, no las posiciones exactas de cada uno.)
+- **Goles total Menos 4.5: sin efecto / levemente en contra.** Vuelve Zlatanović (delantero que el probable daba por baja), así que Hapoel marca algo más; a cambio Juve pierde a Boga (creación) y McKennie, y gana a Bremer atrás. El total sigue lejos de 5 (esperado 3,25); se mantiene.
+- **Córners de Hapoel Más 2.5: en contra leve.** Salen los extremos Malede y João Victor y Diop; entra un 9 de área. Menos centros y llegada por banda, aunque Hapoel sigue obligado a ganar. Sigue siendo la pata más débil (p 0,617).
+- **Tarjetas total Más 2.5: sin efecto.** El árbitro y la tensión no cambian.
+- **Veredicto: se mantiene** el trío (ids 10350819729, 10985523179, 10985523439; precio real 2,87, conjunto 7/10 y 6/9, calidad MEDIA). Nada obliga a reemplazarlo. Si el usuario quiere evitar la pata de córners, el único trío con precio real sin ella es el de Juve Menos que ya descarté por contexto; no recomiendo cambiarlo.
+
+---
+
 
 Fuentes y hora: `bb/cand3_*.json` (catálogo y precio real `mc-leg` leído 10-dic 11:13 Bogotá; la cuota por pata del cupón NO se leyó, se usa la del catálogo), ficha, contexto, notas, previa de Flashscore (9-dic 22:20), árbitro de ValueStats (9-dic 22:21), once PROBABLE de Sofascore (leído 9-dic ≈ 22:00; **no es el oficial**). Directos: 0 (sin enfrentamientos en la muestra). Criterios de tipsters sin resultados verificados; la p del modelo no es una probabilidad real ni una ventaja demostrada.
 
@@ -546,19 +619,30 @@ Once oficial (≈ 11:45 Bogotá) y relectura de precio; cuota por pata en el cup
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Total · Córners Más 7,5 | 1,30 | 10/10 · 10/10 | 0/0 | 11,7 | 4,2 | 74 % | ambos | sin efecto: el colchón es enorme (11,7 esperados contra 7,5); Jag con Jóźwiak y Szmyt abiertos sumaría córners; el Palace sin Sarr ni Pino saca pocos propios, pero no los necesita. |
-| Crystal Palace FC · Goles Menos 2,5 | 1,39 | 9/10 · 9/10 | 0/0 | 1,0 | 1,5 | 68 % | ambos | a favor: Palace sin Sarr, Pino, Mitchell ni Riad, con Nketiah y Strand Larsen arriba y McNeil como único extremo natural, tiene menos filo; en contra: defensa de Jag sin cambios y el Palace concede mucho a los suyos. |
-| Jagiellonia Bialystok · Tiros al arco Más 2,5 | 1,38 | 9/10 · 9/10 | 0/0 | 6,15 | 3,65 | 69 % | ambos | a favor: Prelec, Szmyt, Imaz y Jóźwiak son titulares probables y el Palace juega sin Riad ni Mitchell (Chilwell, Disasi, Richards, Mingueza atrás). Once probable, no oficial. |
+| Total · Córners Más 7,5 | 1,30 | 10/10 · 10/10 | 0/0 | 11,7 | 4,2 | 74 % | ambos | a favor leve: el Palace pasa a 3-4-2-1 con carrileros (Khalaili) y rotación fuerte; Jagiellonia a 4-4-2 con bandas; ambos formatos dan centros y córners y el colchón (11,7 contra 7,5) es enorme. |
+| Crystal Palace FC · Goles Menos 2,5 | 1,39 | 9/10 · 9/10 | 0/0 | 1,0 | 1,5 | 68 % | ambos | a favor: el Palace rota 5 (salen Mingueza, Richards, Chilwell, Kamada y Wharton; entran Tomiyasu, Ahanor, Khalaili, Hughes y Osorio) y pierde el control del medio; sigue sin Sarr, Pino, Mitchell y Riad; ataque con menos filo. |
+| Jagiellonia Bialystok · Tiros al arco Más 2,5 | 1,38 | 9/10 · 9/10 | 0/0 | 6,15 | 3,65 | 69 % | ambos | sin efecto / leve en contra: Jagiellonia pierde a Imaz (mediapunta) y a dos defensas (Rodrigo Conceição, Vital), pasa a 4-4-2 con dos delanteros; el Palace rotado y con tres centrales jóvenes da más espacio, así que se espera que sigan llegando al arco. |
 
 - **Por pata:** (1) Córners total Más 7.5 @1,30 (10/10 y 10/10; esperado 11,7): la más sólida; nunca bajó de 8 córners totales en 20 partidos entre los dos. · (2) Palace goles Menos 2.5 @1,39 (9/10 y 9/10; esperado 1,0): la más débil por p (0,681); cae con 3 goles del Palace (como el 3-3 ante Aston Villa) y la previa pide que marque. · (3) Jagiellonia tiros al arco Más 2.5 @1,38 (9/10 y 9/10; esperado 6,15; colchón +3,65): la local necesita ganar y el Palace concede 6,4 tiros al arco por partido.
 - **Contexto:** UEL jornada 6 de 8: Jag 30º (4 pts, en eliminación, necesita ganar) contra Palace 12º (8 pts, playoff) con cuatro bajas importantes; modelo: 20 % local, 21 % empate, 59 % Palace; previa: gana Palace y ambos marcan; árbitro Vergoote 3,85 tarjetas por partido (no entra en este trío).
 - **Lo que lo rompe:** Que el partido se abra con 3 goles del Palace, o que Jagiellonia sea encerrada y no llegue a 3 tiros al arco (le pasó 1 de 10 en su serie: 2 ante Levski en Europa); los córners difícilmente fallan.
 - **Por qué este:** Familias distintas (córners, goles, tiros al arco), las tres patas de equipos con 'cumple' alto, conjunto 8/10 y 8/10 (el más alto entre los tríos con precio real que no llevan la pata de gol de Jagiellonia, el equipo débil; el único con 9/10 y 8/10 la lleva) y todas apuntan al mismo guion coherente (Jag empuja en casa, Palace mermado). Se descartó el trío con 'Jag marca' (pata de gol del equipo débil, 2,22-2,60) y los de 'Palace tiros al arco Menos' (paga 2,35 con p 0,326 pero repite un guion de Palace apagado ya cubierto por goles Menos). El 17 (corners 7.5 + Palace goles Menos 2.5 + tiros al arco total Más 7.5, 2,67) tiene la mayor p pero conjunto 7/10 y 7/10.
+- **Once oficial (≈11:48):** se mantiene: mismos ids; la rotación fuerte del Palace (5 cambios, 3-4-2-1) refuerza goles Menos 2.5 y no daña córners; onces oficiales 11:48.
 - **Alternativa:** Total · Córners Más 7,5 @1,30 + Crystal Palace FC · Goles Menos 2,5 @1,39 + Total · Tiros al arco Más 7,5 @1,36 → precio real 2,67, conjunto 7 de 10 · 7 de 10. Córners total Más 7.5 + Palace goles Menos 2.5 + tiros al arco total Más 7.5 @2,67 (conjunto 7/10 y 7/10, p modelo 0,354: la mejor relación p/precio de la lista, pero la tercera pata depende de los dos equipos y el colchón es menor, +2,75).
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · Jagiellonia Białystok – Crystal Palace · jueves 10-dic-2026 12:45 Bogotá
+
+## Con onces oficiales (11:48)
+Fuente: `onces_oficiales_1150.md` (Sofascore confirmado). Jagiellonia 4-4-2 (antes 4-3-3): entran Wojtuszek, Konstantopoulos, Sow; salen Rodrigo Conceição, Vital, Imaz. Crystal Palace 3-4-2-1 (antes 4-3-3), CINCO cambios: entran Tomiyasu, Ahanor, Khalaili, Hughes, Osorio; salen Mingueza, Richards, Chilwell, Kamada, Wharton. (Solo tengo el resumen de entran/salen.)
+- **Córners total Más 7.5: a favor leve / sin efecto.** Carrileros del Palace y bandas del 4-4-2 de Jag dan centros; el colchón sigue enorme.
+- **Palace goles Menos 2.5: a favor.** El Palace rota medio equipo (sin Kamada ni Wharton en el medio) y sigue sin Sarr, Pino, Mitchell y Riad. Contradice solo la previa (gana Palace y ambos marcan).
+- **Jagiellonia tiros al arco Más 2.5: sin efecto / leve en contra.** Jag pierde a Imaz y a dos defensas y juega con dos delanteros; el rival rotado y con tres centrales jóvenes les deja espacio. Colchón +3,65.
+- **Veredicto: se mantiene** el trío (ids 10961473870, 10350833865, 10985613855; precio real 2,47, conjunto 8/10 y 8/10, calidad MEDIA). La rotación del Palace es el dato más favorable de los tres partidos.
+
+---
+
 
 Fuentes y hora: `bb/cand3_*.json` (catálogo y precio real `mc-leg` leído 10-dic 11:13 Bogotá; cuota por pata del cupón no leída, se usa la del catálogo), ficha, contexto, notas, previa de Flashscore (9-dic 22:20), árbitro de ValueStats (9-dic 22:21), once PROBABLE de Sofascore (≈ 9-dic 22:00, **no oficial**). Directos: 0. Criterios de tipsters sin resultados verificados; la p del modelo no es probabilidad real ni ventaja demostrada.
 
@@ -617,19 +701,30 @@ Once oficial (≈ 11:45 Bogotá) y relectura de precio; cuota por pata del cupó
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Total · Córners Más 8,5 | 1,52 | 8/10 · 7/10 | 0/0 | 10,9 | 2,4 | 64 % | ambos | a favor leve: Kuopio (4-2-3-1) necesita ganar contra el 5-3-2 del CSKA, que ataca por los carrileros; no hay ausentes publicados en ninguno (Sofascore no los trae: no es lo mismo que 'sin bajas'). |
-| PFC CSKA Sofia · Goles Menos 2,5 | 1,30 | 8/10 · 8/10 | 0/0 | 1,7 | 0,8 | 76 % | ambos | a favor: el 5-3-2 visitante (Gbamin, Almeida, Ouorou) y un Kuopio sin gol (2 goles en 4 jornadas) frenan el marcador del CSKA; Zwarts y Godoy arriba pueden marcar, la cuenta no se va de 2. |
-| PFC CSKA Sofia · Tarjetas Más 1,5 | 1,42 | 8/10 · 9/10 | 0/0 | 2,7 | 1,2 | 73 % | ambos | a favor: Sensi, Jordão y Ebong en el medio y cinco defensas con muchos duelos; Kuopio con 2 mediocentros (Pasanen, Pennanen). Once probable, no oficial. |
+| Total · Córners Más 8,5 | 1,52 | 8/10 · 7/10 | 0/0 | 10,9 | 2,4 | 64 % | ambos | sin efecto: ambos equipos siguen necesitando ganar; el CSKA mantiene el 5-3-2 con carrileros y Kuopio rehace seis puestos pero mantiene el 4-2-3-1, así que la estructura que da córners no cambia. |
+| PFC CSKA Sofia · Goles Menos 2,5 | 1,30 | 8/10 · 8/10 | 0/0 | 1,7 | 0,8 | 76 % | ambos | sin efecto: en el CSKA solo cambia el delantero (Pittas por Zwarts); el Kuopio cambia seis (sale su delantero Moreno, entra Parzyszek), sin evidencia de más gol; se mantiene el 5-3-2. |
+| PFC CSKA Sofia · Tarjetas Más 1,5 | 1,42 | 8/10 · 9/10 | 0/0 | 2,7 | 1,2 | 73 % | ambos | sin efecto: no cambia el árbitro ni la tensión; el CSKA mantiene sus cinco defensas y el medio. |
 
 - **Por pata:** (1) Córners total Más 8.5 @1,52 (8/10 y 7/10; esperado 10,9; colchón +2,4): la más débil por p (0,638); en los 4 partidos europeos del CSKA solo 2 llegaron a 9 córners (5 y 7 contra Trabzonspor y Nordsjælland). · (2) CSKA goles Menos 2.5 @1,30 (8/10 y 8/10; esperado 1,7): la más sólida (p 0,759); el CSKA juega con 5 defensas y el Kuopio marca 0,7 por partido, pero 7 penales del árbitro en 20 partidos pueden romperla. · (3) CSKA tarjetas Más 1.5 @1,42 (8/10 y 9/10, solo amarillas; esperado 2,7): árbitro Ebner con 4,45 tarjetas por partido y 80 % de sus partidos por encima de 3,5; los dos equipos necesitan ganar.
 - **Contexto:** Conference jornada 5 de 6: Kuopio 36º (1 pt, 2-10) y CSKA 32º (1 pt, 5-8), los dos en zona de eliminación y necesitados; previa de Flashscore: empate al descanso (arranque cauto); árbitro Ebner 4,45 tarjetas por partido y 7 penales en 20 partidos.
 - **Lo que lo rompe:** Que el CSKA marque 3 (penal incluido) o que el partido trabado no llegue a 9 córners; el conjunto de las tres patas es solo 5/10 y 5/10 en sus últimos partidos.
 - **Por qué este:** Solo hay 4 tríos con precio real (el pool tiene 5 patas): este tiene la mayor p modelo (0,356, igual al 1/precio de 2,80) y es el único que llega a 5/10 y 5/10 de conjunto (los otros bajan a 4, 3 y 2 en el Kuopio). Calidad media por el margen justo, no por holgura.
+- **Once oficial (≈11:48):** se mantiene: mismos ids; ninguna pata cambia de guion con el once oficial (CSKA solo cambia Pittas por Zwarts), pero el Kuopio rota seis y su serie de 10 partidos se calculó con otros jugadores; la confianza baja.
 - **Alternativa:** Total · Goles Menos 3,5 @1,44 + Total · Córners Más 8,5 @1,52 + PFC CSKA Sofia · Tarjetas Más 1,5 @1,42 → precio real 3,15, conjunto 4 de 10 · 5 de 10. Goles total Menos 3.5 + córners total Más 8.5 + CSKA tarjetas Más 1.5 @3,15 (p modelo 0,324, algo por encima de lo que exige el precio, 0,317; conjunto 4/10 y 5/10: floja por historial conjunto, y la pata de goles 1,44 tiene colchón de solo +0,9).
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · Kuopion Palloseura – CSKA Sofía · jueves 10-dic-2026 12:45 Bogotá
+
+## Con onces oficiales (11:48)
+Fuente: `onces_oficiales_1150.md` (Sofascore confirmado). Kuopio 4-2-3-1, SEIS cambios: entran Riihimäki, Adams, Antwi, Luyeye-Lutumba, Jyry, Parzyszek; salen Kreidl, Savolainen, Kujasalo, Pasanen, Aiki, Moreno. CSKA 5-3-2: entra Pittas, sale Zwarts. (Solo tengo el resumen de entran/salen; no hay ausentes publicados.)
+- **Córners total Más 8.5: sin efecto.** Misma estructura (Kuopio 4-2-3-1 contra el 5-3-2). Sigue siendo la pata más débil (p 0,638).
+- **CSKA goles Menos 2.5: sin efecto.** El CSKA cambia solo de delantero; el Kuopio rehace medio equipo sin señal de más gol.
+- **CSKA tarjetas Más 1.5: sin efecto.** Árbitro y guion iguales.
+- **Veredicto: se mantiene** el trío (ids 10960725731, 10356902316, 10986929742; precio real 2,80, conjunto 5/10 y 5/10, calidad MEDIA). Aviso: seis cambios en el Kuopio, incluido el portero, hacen que su historial de 10 partidos describa a un equipo distinto (lo que concede y hace); el 5/10 conjunto era ya el mínimo, así que es el combo con menos confianza de los tres.
+
+---
+
 
 Fuentes y hora: `bb/cand3_*.json` (catálogo y precio real `mc-leg` leído 10-dic 11:13 Bogotá; cuota por pata del cupón no leída), ficha, contexto, notas, previa de Flashscore (9-dic 22:20), árbitro de ValueStats (9-dic 22:21), once PROBABLE de Sofascore (≈ 9-dic 22:00, **no oficial**; sin ausentes publicados en ninguno de los dos, lo cual no prueba que no haya bajas). Directos: 0. Partido de Nivel B de la selección (reserva): solo 5 patas con «cumple» y solo 4 tríos con precio real. Criterios de tipsters sin resultados verificados.
 
@@ -684,23 +779,33 @@ Once oficial y relectura de precio; cuota por pata del cupón; directos (0); tar
 
 ## 12:45 · Lincoln Red Imps FC – FC Midtjylland
 
-**Precio real 2,60** · X de 10 conjunto: 8 de 10 · 9 de 10 · p modelo 38 % contra 38 % que exige el precio · calidad **media**
+**Precio real 2,55** · X de 10 conjunto: 5 de 10 · 6 de 10 · p modelo 38 % contra 39 % que exige el precio · calidad **media**
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| FC Midtjylland · Córners Menos 8,5 | 1,39 | 9/10 · 9/10 | 0/0 | 4,0 | 4,5 | 74 % | ambos | sin efecto: sin ausentes en ninguno y la formación (4-4-2) no cambia los promedios; once probable de Sofascore, no oficial |
-| FC Midtjylland · Goles Menos 3,5 | 1,33 | 9/10 · 10/10 | 0/0 | 1,45 | 2,05 | 74 % | regularidad | sin efecto: Midtjylland sale con su once completo y Lincoln sin ausentes; ninguna baja mueve los goles |
-| Lincoln Red Imps FC · Tarjetas Menos 3,5 | 1,35 | 10/10 · 9/10 | 0/0 | 1,6 | 1,9 | 69 % | ambos | sin efecto: sin ausentes; el riesgo viene del guion (Lincoln defendiendo y cometiendo faltas, 10, 20 y 8 en Europa), no del once |
+| Total · Goles Menos 4,5 | 1,32 | 7/10 · 7/10 | 0/0 | 3,35 | 1,15 | 74 % | regularidad | en contra: Midtjylland pasa a 3-4-3 con tres delanteros contra un Lincoln con portero y defensa nuevos (5-3-2); la línea total 4,5 tolera un 4-0 pero no una goleada mayor |
+| Total · Córners Menos 11,5 | 1,40 | 7/10 · 9/10 | 0/0 | 9,8 | 1,7 | 73 % | ambos | en contra: carrileros de Midtjylland contra un 5-3-2 empujan centros y córners; por eso se usa la línea total 11,5 y no la de Midtjylland 8,5 |
+| Lincoln Red Imps FC · Tarjetas Menos 3,5 | 1,35 | 10/10 · 9/10 | 0/0 | 1,6 | 1,9 | 69 % | ambos | en contra: cinco defensores y bloque bajo de Lincoln cometen más faltas y amarillas; sigue siendo la pata más frágil |
 
-- **Por pata:** (1) Córners Midtjylland Menos 8,5: promedia 4,2 y solo superó 8 una vez en 10 (esperado 4,0); Lincoln concedió 10, 8 y 6 en Europa, y un bloque bajo con goleada podría subirlos. · (2) Goles Midtjylland Menos 3,5: nunca pasó de 3 en sus últimos 10 y la previa pide su portería a cero; es la pata de cola: favorito al 79 % y un 4-0 o un penal (árbitro con 9 en 20) la rompen. · (3) Tarjetas Lincoln Menos 3,5 (puntos): máx. 3 amarillas en 10 y esperado 1,6; la más floja (p 0,69) porque defenderá mucho con árbitro tarjetero y solo se cuentan amarillas.
-- **Contexto:** Los dos en zona de eliminación (Lincoln 29º, Midtjylland 25º, jornada 5 de 6), Midtjylland gana 79 %, previa pide su portería a cero, árbitro Dechepy con 4,40 tarjetas por partido y 0,45 penales; serie de Lincoln inflada por la liga de Gibraltar (7 de 10).
-- **Lo que lo rompe:** Una goleada o un penal de Midtjylland (rompe goles y puede empujar córners), una roja de Lincoln, o un once oficial muy distinto del probable.
-- **Por qué este:** Mejor conjunto del partido (8 y 9 de 10), tres familias distintas, p 0,381 contra 0,385 exigido y precio real 2,60; el trío con goles totales Menos 4,5 baja a 6 y 6 de 10 y el de córners totales Menos 11,5 tiene menos colchón.
-- **Alternativa:** Total · Goles Menos 4,5 @1,32 + FC Midtjylland · Córners Menos 8,5 @1,39 + Lincoln Red Imps FC · Tarjetas Menos 3,5 @1,35 → precio real 2,57, conjunto 6 de 10 · 6 de 10. Goles totales Menos 4,5 @1,32 + córners Midtjylland Menos 8,5 @1,39 + tarjetas Lincoln Menos 3,5 @1,35: precio real 2,57, conjunto 6 de 10 y 6 de 10, p modelo 0,381 contra 0,389 exigido; tolera un 4-0 pero tiene menos regularidad conjunta.
+- **Por pata:** (1) Goles totales Menos 4,5: 7 y 7 de 10, esperado 3,35 (+1,1); tolera un 4-0 de Midtjylland, pero un 5-0 o un penal lo rompe. · (2) Córners totales Menos 11,5: Lincoln 7 y Midtjylland 9 de 10, esperado 9,8 (+1,7); absorbe más córners de Midtjylland con carrileros y Lincoln casi no saca córners en Europa. · (3) Tarjetas Lincoln Menos 3,5 (puntos): máx. 3 amarillas en 10, pero con 5-3-2 y bloque bajo defiende más y es la pata más frágil (p 0,69); solo se cuentan amarillas.
+- **Contexto:** Los dos en zona de eliminación (Lincoln 29º, Midtjylland 25º), Midtjylland gana 79 %; con onces oficiales Lincoln se cierra con 5-3-2 y Midtjylland ataca con 3-4-3; árbitro Dechepy con 4,40 tarjetas por partido y 0,45 penales.
+- **Lo que lo rompe:** Goleada de 5 o más o un penal (rompe goles), muchos córners de Midtjylland por fuera (11,5), o dos amarillas más una roja de Lincoln.
+- **Por qué este:** Con los onces oficiales las patas de Midtjylland Menos (córners 8,5 y goles 3,5) pierden respaldo; el trío con las líneas totales tolera más del nuevo guion y tiene precio real 2,55 con p 0,375 contra 0,392, aunque el conjunto baja a 5 y 6.
+- **Once oficial (≈11:48):** cambia: Lincoln 5-3-2 con portero y defensa nuevos y Midtjylland 3-4-3 con tres delanteros; se reemplazan córners y goles de Midtjylland Menos por las líneas totales (córners 11,5, goles 4,5)
+- **Alternativa:** Total · Goles Menos 4,5 @1,32 + FC Midtjylland · Córners Menos 8,5 @1,39 + Lincoln Red Imps FC · Tarjetas Menos 3,5 @1,35 → precio real 2,57, conjunto 6 de 10 · 6 de 10. Goles totales Menos 4,5 @1,32 + córners Midtjylland Menos 8,5 @1,39 + tarjetas Lincoln Menos 3,5 @1,35: precio real 2,57, conjunto 6 y 6, p 0,381 contra 0,389; mantiene la pata de córners de Midtjylland, que con el 3-4-3 pierde respaldo.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · Lincoln Red Imps – FC Midtjylland · Conference League, jornada 5 de 6 · 10-dic-2026 12:45 Bogotá
+
+## Con onces oficiales (11:48 Bogotá) — CAMBIA el trío
+Fuente: `onces_oficiales_1150.md` (Sofascore, confirmado). **Lincoln pasa de 4-3-3 a 5-3-2** (entran Hankins, G. García, Mula, Idrissi; salen Nauzet, Cardozo, B. Lopes, Romero: cambia el portero y la línea defensiva). **Midtjylland pasa de 4-4-2 a 3-4-3** (entran Diao, Erlić, Wätjen, Gogorza; salen Kristensen, Emefile, Hong, Johannesen): tres delanteros y carrileros. Cho, Billing y Maxsø siguen fuera del once. Sin ausentes listados.
+Efecto sobre las patas del combo anterior (córners Midtjylland Menos 8,5 + goles Midtjylland Menos 3,5 + tarjetas Lincoln Menos 3,5, 2,60):
+1. **Córners Midtjylland Menos 8,5: en contra.** 3-4-3 con carrileros contra un 5-3-2 replegado empuja el juego por fuera y los centros; Midtjylland solo superó 8 una vez en 10 con otros dibujos, y esa serie ya no representa este once. Se pasa a la línea de córners TOTALES Menos 11,5 (esperado 9,8, +1,7; 7 y 9 de 10; Lincoln casi no saca córners en Europa: 0, 0 y 1) que absorbe 2–3 córners más de Midtjylland.
+2. **Goles Midtjylland Menos 3,5: en contra.** Tres delanteros contra un portero y una línea de cinco nuevos: sube la cola de goleada. Se pasa a goles TOTALES Menos 4,5 (un 4-0 pasa); sigue rompiéndose con 5 goles o más.
+3. **Tarjetas Lincoln Menos 3,5: en contra (leve).** Cinco defensores y un bloque bajo que defiende todo el partido cometen más faltas (en Europa ya hacía 10, 20 y 8); sigue siendo la pata más frágil. Se mantiene por falta de mejor opción con precio real (tarjetas totales Menos 5,5 tiene 7 y 7 de 10 y árbitro de 4,40).
+**Trío de reemplazo (precio real 2,55): goles totales Menos 4,5 @1,32 + córners totales Menos 11,5 @1,40 + tarjetas Lincoln Menos 3,5 @1,35.** X de 10 conjunto: Lincoln 5 de 10 · Midtjylland 6 de 10 (verificado). p del modelo 0,375 contra 0,392 exigido (96 %); calidad **media** (conjunto bajó de 8 y 9 a 5 y 6 porque se pide menos de Midtjylland y más de la defensa). Es honesto decir que el combo es más tolerante al nuevo guion pero con menos regularidad conjunta. Alternativa con precio real 2,57: goles totales Menos 4,5 + córners Midtjylland Menos 8,5 + tarjetas Lincoln Menos 3,5 (conjunto 6 y 6). Lo que ya no vale: el trío anterior con las dos patas de Midtjylland Menos.
+
 
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano a las 11:13 Bogotá; cuotas de catálogo, fichas y notas de la noche del 9-dic (≈ 22:00–22:40); once PROBABLE de Sofascore (leído 9-dic ≈ 22:00, `confirmada: false`), sin once oficial. Criterios de tipsters sin resultados verificados; el «X de 10 conjunto» y la p del modelo no son una probabilidad real ni una ventaja demostrada. Tarjetas: la serie solo trae amarillas y Betano cuenta puntos (roja = 2).
 
@@ -762,23 +867,33 @@ Calidad **media**: la mejor serie de los tres partidos (conjunto 8/9, 3 familias
 
 ## 12:45 · NK Celje – Olympiacos Piraeus
 
-**Precio real 2,60** · X de 10 conjunto: 5 de 10 · 5 de 10 · p modelo 34 % contra 38 % que exige el precio · calidad **media**
+**Precio real 2,77** · X de 10 conjunto: 5 de 10 · 5 de 10 · p modelo 32 % contra 36 % que exige el precio · calidad **media**
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Olympiacos Piraeus · Tiros al arco Menos 6,5 | 1,45 | 8/10 · 7/10 | 0/0 | 4,5 | 2,0 | 67 % | ambos | a favor: sin El Kaabi ni Bailey y con Armando González de único delantero baja su volumen a puerta (once probable de Sofascore, no oficial) |
-| Olympiacos Piraeus · Fueras de juego Más 0,5 | 1,34 | 7/10 · 9/10 | 0/0 | 1,6 | 1,1 | 72 % | regularidad | sin efecto: sin El Kaabi el 9 es Armando González; no se leyó el dato de fueras por jugador |
-| Olympiacos Piraeus · Saques de meta Más 3,5 | 1,33 | 7/10 · 7/10 | 0/0 | 5,8 | 2,3 | 70 % | regularidad | sin efecto: no cambia los remates desviados de Celje; el once de Celje tiene solo dos ausentes (Tutyškinas, Pišek) |
+| Total · Córners Menos 10,5 | 1,44 | 7/10 · 7/10 | 0/0 | 9,25 | 1,25 | 65 % | regularidad | sin efecto: Olympiacos recupera a Yaremchuk y Fortounis y Celje pierde a Kramer, lo que apunta a más control visitante, pero el total de córners depende de los dos; once oficial |
+| Olympiacos Piraeus · Fueras de juego Más 0,5 | 1,34 | 7/10 · 9/10 | 0/0 | 1,6 | 1,1 | 72 % | regularidad | sin efecto: Yaremchuk de delantero centro mantiene el ataque en profundidad; no se leyó el dato de fueras por jugador |
+| Total · Saques de meta Más 11,5 | 1,38 | 8/10 · 8/10 | 0/0 | 13,6 | 2,1 | 67 % | ambos | a favor: con Olympiacos dominando Celje tiene muchos saques de meta y con Celje presionando los de Olympiacos suben; la suma es robusta al guion |
 
-- **Por pata:** (1) Tiros al arco Olympiacos Menos 6,5: cumplió 7 de 10, en Europa 5, 3 y 2, y le faltan El Kaabi y Bailey; pero el mercado le da 65 % y Celje concedió 6 y 7 a puerta en Europa (de visitante): la más contestada. · (2) Fueras de juego Olympiacos Más 0,5: al menos 1 en 9 de sus últimos 10 y Celje concedió 1 o más en 7 de 10; funciona con cualquier guion donde Olympiacos ataque, la más sólida (p 0,72). · (3) Saques de meta Olympiacos Más 3,5: 4 o más en 7 de 10 (8, 5 y 6 en Europa), esperado 5,8; depende de que Celje tire desviado (necesita ganar) y cae junto con la pata 1 si Olympiacos domina.
-- **Contexto:** Celje 28º (necesita ganar) contra Olympiacos 9º con 4 bajas de ataque y medio (previa: gana sin recibir, partido de defensa primero); modelo 65 % Olympiacos; árbitro De Burgos con 3,30 tarjetas por partido (50 % de sus partidos con 0–2), por eso no entra tarjetas; series de ligas eslovena y griega, inflan lo que concede Celje.
-- **Lo que lo rompe:** Que Olympiacos domine con un once ofensivo como el del mercado (λ ≈ 2 goles) o marque pronto: caen a la vez los tiros al arco Menos y los saques de meta, y el conjunto es solo 5 de 10 y 5 de 10.
-- **Por qué este:** Mejor mezcla entre p (0,336), conjunto 5 y 5, tres familias distintas y respaldo de las bajas; los tríos con remates Menos + tiros Menos del mismo equipo (7 de 9) rompen la regla y tienen precio bajo (2,27), y el de saques totales (6 y 5) depende de los remates de Olympiacos que la pata 1 quiere bajos.
-- **Alternativa:** Total · Córners Menos 10,5 @1,44 + Olympiacos Piraeus · Fueras de juego Más 0,5 @1,34 + Total · Saques de meta Más 11,5 @1,38 → precio real 2,77, conjunto 5 de 10 · 5 de 10. Córners totales Menos 10,5 @1,44 + fueras Olympiacos Más 0,5 @1,34 + saques de meta totales Más 11,5 @1,38: precio real 2,77, conjunto 5 y 5, p modelo 0,317 contra 0,361 exigido; más neutra al guion (no depende de que Olympiacos remate poco), pero con la p más baja en córners (0,653) y colchón corto (+1,25).
+- **Por pata:** (1) Córners totales Menos 10,5: 7 y 7 de 10, esperado 9,25 (+1,25); los córners de los partidos de Olympiacos bajan (6,0 en los 3 últimos); colchón corto y la p más baja (0,653). · (2) Fueras de juego Olympiacos Más 0,5: al menos 1 en 9 de sus últimos 10 y Celje concedió 1 o más en 7 de 10; funciona con cualquier guion de ataque, la más sólida (p 0,72). · (3) Saques de meta totales Más 11,5: 8 y 8 de 10, esperado 13,6 (+2,1); suma los de ambos y no depende de quién domine.
+- **Contexto:** Celje 28º sin Kramer (necesita ganar) contra Olympiacos 9º, que recupera a Yaremchuk y Fortounis pero sigue sin El Kaabi, Puerta y Bailey; modelo 65 % Olympiacos; árbitro De Burgos con 3,30 tarjetas por partido (por eso no entra tarjetas); series de ligas eslovena y griega.
+- **Lo que lo rompe:** Un partido abierto con más de 10 córners totales (rompe la 1) o un 0-0 muy cerrado con pocos remates desviados (rompe la 3).
+- **Por qué este:** Con el once oficial las patas de Olympiacos Menos de tiros al arco y saques de meta propios pierden respaldo (Yaremchuk, Fortounis y Celje sin Kramer); este trío es neutro al guion, con precio real 2,77 y p 0,317 contra 0,361.
+- **Once oficial (≈11:48):** cambia: Celje sin Kramer y Olympiacos con Yaremchuk y Fortounis; se reemplazan tiros al arco y saques de meta propios de Olympiacos por córners totales Menos 10,5 y saques de meta totales Más 11,5, conservando fueras de Olympiacos
+- **Alternativa:** Olympiacos Piraeus · Tiros al arco Menos 6,5 @1,45 + Olympiacos Piraeus · Fueras de juego Más 0,5 @1,34 + Total · Saques de meta Más 11,5 @1,38 → precio real 2,65, conjunto 6 de 10 · 5 de 10. Tiros al arco Olympiacos Menos 6,5 @1,45 + fueras Olympiacos Más 0,5 @1,34 + saques de meta totales Más 11,5 @1,38: precio real 2,65, conjunto 6 y 5, p 0,324 contra 0,377; conserva la pata más contestada del once nuevo.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · NK Celje – Olympiacos Piraeus · Europa League, jornada 6 de 8 · 10-dic-2026 12:45 Bogotá
+
+## Con onces oficiales (11:48 Bogotá) — CAMBIA el trío
+Fuente: `onces_oficiales_1150.md` (Sofascore, confirmado). **Celje:** entra Kučys y **sale Kramer** (su delantero centro del once probable); ausentes Tutyškinas y Pišek. **Olympiacos:** entran Saliakas, Tiknizyan, **Fortounis y Yaremchuk**; salen Smajlović, Bruno, Pedersen y **Armando González**; ausentes El Kaabi, Puerta, Bailey (la fuente no da la formación oficial). Olympiacos recupera un delantero centro (Yaremchuk) y un creador (Fortounis) respecto al probable.
+Efecto sobre las patas del combo anterior (tiros al arco Olympiacos Menos 6,5 + fueras Olympiacos Más 0,5 + saques de meta Olympiacos Más 3,5, 2,60):
+1. **Tiros al arco Olympiacos Menos 6,5: en contra.** La historia de «ataque diezmado» se debilita con Yaremchuk y Fortounis, y sin Kramer Celje pierde peso ofensivo, así que Olympiacos controla más.
+2. **Fueras de juego Olympiacos Más 0,5: sin efecto claro** (otro delantero centro, mismo guion de ataque; no se leyó fueras por jugador).
+3. **Saques de meta Olympiacos Más 3,5: en contra.** Son los remates desviados y centros de Celje; sin Kramer y con Olympiacos dominando, Celje remata menos y los saques de Olympiacos bajan; además cae junto con la pata 1.
+**Trío de reemplazo (precio real 2,77): córners totales Menos 10,5 @1,44 + fueras Olympiacos Más 0,5 @1,34 + saques de meta totales Más 11,5 @1,38.** X de 10 conjunto: Celje 5 de 10 · Olympiacos 5 de 10 (verificado). p del modelo 0,317 contra 0,361 exigido (88 %); calidad **media-baja**. Es más neutra al guion: los saques totales suman también los de Celje (remates desviados de Olympiacos) y los córners totales Menos 10,5 (esperado 9,25) no dependen de quién domine, aunque el colchón es corto (+1,25). Alternativa con precio real 2,65: tiros al arco Olympiacos Menos 6,5 + fueras + saques de meta totales Más 11,5 (conjunto 6 y 5, p 0,324 contra 0,377), que conserva la pata más contestada.
+
 
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano a las 11:13 Bogotá; catálogo, fichas y notas de la noche del 9-dic (≈ 22:00–22:40); once PROBABLE de Sofascore (leído 9-dic ≈ 22:00, `confirmada: false`), sin once oficial. Criterios de tipsters sin resultados verificados; el «X de 10 conjunto» y la p del modelo no son probabilidad real ni ventaja demostrada.
 
@@ -843,19 +958,28 @@ Calidad **media-baja**: conjunto 5 y 5, precio 13 pts de p por debajo, serie inf
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Olympique Marseille · Córners Menos 5,5 | 1,42 | 8/10 · 9/10 | 0/0 | 3,55 | 1,95 | 68 % | regularidad | sin efecto: Marseille sin extremos ausentes (solo Cornelius y Emerson) y Celta con 3-4-3; once probable de Sofascore, no oficial |
-| RC Celta de Vigo · Remates Más 9,5 | 1,32 | 9/10 · 8/10 | 0/0 | 14,15 | 4,65 | 68 % | ambos | en contra: sin Aspas (ausente confirmado por Sofascore) y Faye/Núñez, aunque sale con tres delanteros y necesita ganar |
-| Total · Faltas Más 21,5 | 1,42 | 8/10 · 7/10 | 0/0 | None | None | sin modelo | ambos | sin efecto: ningún ausente cambia la intensidad del partido; el árbitro tarjetero y el partido decisivo la respaldan |
+| Olympique Marseille · Córners Menos 5,5 | 1,42 | 8/10 · 9/10 | 0/0 | 3,55 | 1,95 | 68 % | regularidad | a favor: Marsella sale sin Weah ni Paixão (dos bandas) y sin Højbjerg, con 4-3-3; menos centros por fuera; once oficial |
+| RC Celta de Vigo · Remates Más 9,5 | 1,32 | 9/10 · 8/10 | 0/0 | 14,15 | 4,65 | 68 % | ambos | a favor: entra Iglesias como referencia de área en el 3-4-3 del Celta y Marsella pierde a su pivote; sigue sin Aspas |
+| Total · Faltas Más 21,5 | 1,42 | 8/10 · 7/10 | 0/0 | None | None | sin modelo | ambos | sin efecto: medios nuevos en ambos (Moriba en Celta, Marsella sin Højbjerg) favorecen cortes tácticos; el árbitro sigue siendo tarjetero |
 
 - **Por pata:** (1) Córners Marseille Menos 5,5: promedia 4,1 y solo 2 de 10 superaron 5; Celta concede 3,0 (esperado 3,55), pero Marseille necesita ganar y la línea es algo cara. · (2) Remates Celta Más 9,5: tiró 10 o más en 8 de 10 (los 2 bajos fueron en Barcelona y Real Madrid) y Marseille concede 13,8; colchón +4,65, el mayor del combo, aunque sin Aspas. · (3) Faltas totales Más 21,5: 8 y 7 de 10, esperado 24,85 y árbitro con 6 tarjetas por partido en sus 10 últimos; la pata sin p del modelo y sin estadística de faltas del árbitro.
-- **Contexto:** Marseille 24º y Celta 32º (jornada 6 de 8), los dos necesitan ganar; previa «ambos marcan: No», modelo 41 / 26 / 32; árbitro Kruashvili con 4,40 tarjetas por partido (6,0 en los 10 últimos) y Celta sin Aspas, Faye y Núñez.
+- **Contexto:** Marseille 24º y Celta 32º (jornada 6 de 8), los dos necesitan ganar; previa «ambos marcan: No», modelo 41 / 26 / 32; árbitro Kruashvili con 4,40 tarjetas por partido (6,0 en los 10 últimos) y Celta sin Aspas, Faye y Núñez. Onces oficiales: Marsella 4-3-3 sin Weah, Højbjerg ni Paixão; Celta 3-4-3 con Iglesias y sin Aspas.
 - **Lo que lo rompe:** Un Marseille dominador con muchos córners, un Celta encerrado que no pase de 9 remates, o un partido limpio con menos de 22 faltas.
 - **Por qué este:** Única opción con conjunto ≥ 5 en ambos y tres familias distintas sin precio bajo; el trío con goles totales Menos 3,5 tiene mejor p/precio pero conjunto de 4 en Marseille, y los que usan tiros a puerta + remates tienen precio bajo (2,22–2,52).
+- **Once oficial (≈11:48):** se mantiene: Marsella sin Weah, Paixão ni Højbjerg apoya córners Menos; Celta con Iglesias de referencia apoya remates Más
 - **Alternativa:** Total · Goles Menos 3,5 @1,35 + Olympique Marseille · Córners Menos 5,5 @1,42 + RC Celta de Vigo · Remates Más 9,5 @1,32 → precio real 2,67, conjunto 4 de 10 · 7 de 10. Goles totales Menos 3,5 @1,35 + córners Marseille Menos 5,5 @1,42 + remates Celta Más 9,5 @1,32: precio real 2,67 (por encima del producto 2,53), conjunto Marseille 4 de 10 y Celta 7 de 10 (calidad floja), p modelo 0,332 contra 0,375 exigido; la respalda la previa y el guion de goles Menos, no la regularidad conjunta.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · Olympique Marseille – RC Celta de Vigo · Europa League, jornada 6 de 8 · 10-dic-2026 12:45 Bogotá
+
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE el trío
+Fuente: `onces_oficiales_1150.md` (Sofascore, confirmado). **Marsella pasa de 4-2-3-1 a 4-3-3:** entran Bezahaf, Nnadi y Harit; salen **Weah, Højbjerg y Paixão** (Højbjerg figura además como ausente); siguen ausentes Cornelius y Emerson. **Celta (3-4-3):** entran Cáceres, Moriba, Galán e **Iglesias**; salen Lago, Rueda, Febas y Driouech; ausentes Faye, Aspas, Núñez y Miller.
+1. **Córners Marsella Menos 5,5: a favor.** Marsella pierde dos de sus tres bandas del once probable (Weah y Paixão) y a su pivote Højbjerg: menos centros y llegadas por fuera.
+2. **Remates Celta Más 9,5: a favor / sin efecto.** Entra Iglesias como referencia de área (en lugar de Driouech) y con Marsella sin Højbjerg el Celta puede tener más pelota; sigue sin Aspas. Si el 3-4-3 con carrileros nuevos se descoordina, el riesgo es el de siempre (bajar de 10 como en Barcelona y Real Madrid).
+3. **Faltas totales Más 21,5: sin efecto / a favor leve.** Un medio de Marsella sin su pivote y un Celta con medios nuevos (Moriba) favorecen cortes tácticos; el árbitro sigue siendo tarjetero.
+El trío **se mantiene** (precio real 2,62 sin cambios leídos aquí; hay que releer el precio): X de 10 conjunto Marsella 5 de 10 · Celta 6 de 10, calidad **media**. La estimación de p (≈ 0,32 contra 0,382) no cambia: el modelo no conoce los onces oficiales.
+
 
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano a las 11:13 Bogotá; catálogo, fichas y notas de la noche del 9-dic (≈ 22:00–22:40); once PROBABLE de Sofascore (leído 9-dic ≈ 22:00, `confirmada: false`), sin once oficial. Criterios de tipsters sin resultados verificados; el «X de 10 conjunto» y la p del modelo no son probabilidad real ni ventaja demostrada.
 
@@ -919,19 +1043,30 @@ Calidad **media**: patas con «cumple», las tres de familias distintas y el cup
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| TSG 1899 Hoffenheim · Córners Más 3,5 | 1,42 | 7/10 · 10/10 | 0/0 | 5,65 | 2,15 | 67 % | regularidad | sin efecto: Hoffenheim sin Kramarić, Hajdari, Bernardo y De Cat pero con Wimmer y Prass abiertos y Coufal; sigue siendo el equipo que centra |
-| Total · Tarjetas Más 3,5 | 1,32 | 9/10 · 7/10 | 1/1 | 5,75 | 2,25 | 78 % | ambos | sin efecto: lo decide el árbitro; el once no cambia el nivel de choque |
-| Total · Tiros al arco Menos 11,5 | 1,34 | 8/10 · 7/10 | 0/1 | 9,65 | 1,85 | 73 % | regularidad | a favor leve: Hoffenheim sin Kramarić (no está en el once) resta volumen ofensivo, con el contrapeso de Anderlecht con dos delanteros (Cvetković y Bentayeb) |
+| TSG 1899 Hoffenheim · Córners Más 3,5 | 1,42 | 7/10 · 10/10 | 0/0 | 5,65 | 2,15 | 67 % | regularidad | en contra leve: Hoffenheim pasa a 4-1-3-2 sin Wimmer (un abierto menos) y Anderlecht sube a un 4-3-3 con más iniciativa; sigue ≥ 4 en sus 10 partidos |
+| Total · Tarjetas Más 3,5 | 1,32 | 9/10 · 7/10 | 1/1 | 5,75 | 2,25 | 78 % | ambos | sin efecto: lo decide el árbitro Gil Manzano; el pivote nuevo de Hoffenheim no lo cambia |
+| Total · Tiros al arco Menos 11,5 | 1,34 | 8/10 · 7/10 | 0/1 | 9,65 | 1,85 | 73 % | regularidad | a favor leve: Hoffenheim con dos delanteros pero sin Kramarić y sin Wimmer; Anderlecht pierde a Bentayeb y no se sabe quién acompaña a Sikan |
 
 - **Por pata:** (1) Córners de Hoffenheim Más 3,5 @1,42: Hoffenheim ≥ 4 en sus 10 partidos (promedio 6,9) y Anderlecht concede ≥ 4 en 7 de 10; la más débil (67 %), cae si Anderlecht domina la pelota. · (2) Tarjetas totales Más 3,5 @1,32: 9/10 y 7/10; Gil Manzano supera 3,5 en 85 % de sus partidos y 6,5 de media en los últimos 10; la más sólida (77 %). · (3) Tiros al arco totales Menos 11,5 @1,34: 8/10 y 7/10, esperado 9,65; el menor colchón (+1,85) y el contexto de «necesita ganar» empuja al otro lado; solo respaldo de regularidad.
 - **Contexto:** Anderlecht 11º y Hoffenheim 15º, ambos en playoff, partido parejo (38/25/37); árbitro Gil Manzano con ~5,9 tarjetas por partido y 0,45 penales; previa a favor de Hoffenheim; once probable sin oficial.
 - **Lo que lo rompe:** Partido de ida y vuelta con 12+ tiros al arco, o Anderlecht con la pelota y Hoffenheim con ≤ 3 córners, o un partido sin tarjetas (≤ 3 puntos, ~15 % de los partidos del árbitro).
 - **Por qué este:** Conjunto 6/10 y 6/10 con p del modelo al 98 % de lo que exige el precio (2,60), la más cercana a justa de los tres partidos; elegí tarjetas totales por el respaldo del árbitro sobre tarjetas de Anderlecht (casi idénticas), y descarté las que llevan faltas (sin modelo) o tiros al arco de Anderlecht (conjuntos 5–6 y precio más bajo).
+- **Once oficial (≈11:48):** no revisado
 - **Alternativa:** TSG 1899 Hoffenheim · Córners Más 3,5 @1,42 + Total · Tiros al arco Menos 11,5 @1,34 + RSC Anderlecht · Tarjetas Más 1,5 @1,31 → precio real 2,60, conjunto 6 de 10 · 6 de 10. Córners Hoffenheim Más 3,5 + Tiros al arco totales Menos 11,5 + Tarjetas Anderlecht Más 1,5 (@1,31): precio real 2,60, conjunto 6/10 y 6/10, p modelo 37,9 % (exige 38,5 %); casi idéntica al principal, solo cambia el respaldo de la pata de tarjetas.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · RSC Anderlecht – Hoffenheim · Europa League · jueves 10-dic-2026, 12:45 Bogotá
+
+## Con onces oficiales (11:48) — el trío SE MANTIENE (córners, más frágil)
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48). Anderlecht pasa de 4-4-2 a 4-3-3: entran Augustinsson y Sikan; salen Reabciuk y Bentayeb. Hoffenheim pasa de 4-4-2 a 4-1-3-2: entra Conté y sale Wimmer (uno de los dos abiertos). Siguen ausentes Hey (Anderlecht) y Kramarić, Hajdari, Bernardo y De Cat (Hoffenheim).
+- **Córners Hoffenheim Más 3,5: en contra leve.** Sin Wimmer y con 4-1-3-2 (un pivote, tres medios y dos delanteros), el visitante tiene un abierto menos para centrar, y Anderlecht en 4-3-3 busca más el partido. Mi frase anterior («mantiene a Wimmer y Prass abiertos») ya no vale. La serie sigue siendo 10 de 10 con ≥ 4, pero es la pata más frágil y queda algo peor.
+- **Tarjetas totales Más 3,5: sin efecto.** Lo decide el árbitro (Gil Manzano, 85 % de sus partidos > 3,5). Un pivote nuevo en Hoffenheim no cambia esa lectura.
+- **Tiros al arco totales Menos 11,5: sin efecto neto, a favor leve.** Hoffenheim sale con dos delanteros y sin Kramarić; Anderlecht cambia a un solo 9 de referencia al salir Bentayeb (no se sabe quién juega con Sikan). No hay razón nueva para subir el volumen.
+- **Conclusión:** el once no rompe el guion de ninguna pata; solo debilita algo los córners del visitante. Conjunto y precio (2,60) son los de las 11:13, sin releer. Si el usuario quiere quitar la pata de córners, el único trío con precio real sin córners y con modelo en las tres patas es el de tiros al arco de Anderlecht (conjuntos 5–6, precio más bajo), peor que este.
+
+---
+
 
 **Qué se leyó y cuándo:** precio real (`mc-leg`) a las 11:13 Bogotá del 10-dic (`bb/cand3_rsc-anderlecht-tsg-1899-hoffenheim.json`); series de 10 partidos (Sofascore); once PROBABLE de Sofascore (9-dic ≈ 22:00, **sin oficial**); árbitro ValueStats (9-dic ≈ 22:22); previa Flashscore (9-dic ≈ 22:20). Tarjetas: la serie solo trae amarillas. Cuota de cada pata en el cupón no leída. Criterios de tipsters sin resultados verificados.
 
@@ -993,19 +1128,30 @@ Once oficial; cuota por pata del cupón; faltas sin modelo; tarjetas solo amaril
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Riga FC · Córners Más 3,5 | 1,52 | 8/9 · 9/10 | 0/0 | 5,97 | 2,47 | 64 % | ambos | sin efecto: las 3 bajas de Riga no están en el once y Atalanta (sin Kessié, Raspadori ni Carnesecchi) mantiene Scamacca, Rowe y Samardžić |
-| Total · Tarjetas Más 2,5 | 1,33 | 9/9 · 9/9 | 0/0 | 5,89 | 3,39 | 73 % | ambos | sin efecto: la línea depende del árbitro y de que ambos reciban amarillas; el once no la cambia |
-| Riga FC · Tiros al arco Más 2,5 | 1,37 | 8/9 · 9/10 | 0/0 | 5,42 | 2,92 | 73 % | regularidad | a favor leve: Aouani y Oulad M'Hand, rematadores habituales de Riga, son titulares probables y Atalanta juega con Sportiello por la baja de Carnesecchi |
+| Riga FC · Córners Más 3,5 | 1,52 | 8/9 · 9/10 | 0/0 | 5,97 | 2,47 | 64 % | ambos | a favor leve: Atalanta rota 5 titulares (sale media defensa y medio) y Riga, en 4-1-4-1, sigue necesitando ganar |
+| Total · Tarjetas Más 2,5 | 1,33 | 9/9 · 9/9 | 0/0 | 5,89 | 3,39 | 73 % | ambos | sin efecto: depende del árbitro Xhaja (~4,9 tarjetas por partido); la rotación de Atalanta no lo cambia |
+| Riga FC · Tiros al arco Más 2,5 | 1,37 | 8/9 · 9/10 | 0/0 | 5,42 | 2,92 | 73 % | regularidad | sin efecto, con incertidumbre: el once oficial de Riga (6 cambios, 4-1-4-1) no confirma si Aouani y Oulad M'Hand son titulares; Atalanta rotada baja su nivel defensivo |
 
 - **Por pata:** (1) Córners de Riga Más 3,5 @1,52: 8/9 y 9/10, Atalanta concede 6,6 por partido; es la pata más débil (en Conference Riga hizo 5, 5, 4 y 2) y su serie está inflada por rivales letones. · (2) Tarjetas totales Más 2,5 @1,33: 9/9 en ambos, árbitro Xhaja ~4,9 por partido (solo 5 % de sus partidos con 0–2); la más sólida. · (3) Tiros al arco de Riga Más 2,5 @1,37: 8/9 y 9/10; fallaron 2 (Jablonec); depende del mismo guion que los córners.
 - **Contexto:** Riga 27º (zona de eliminación, 3 pts) recibe a Atalanta 14º (playoff, 64 % del modelo); Riga necesita puntos y suele tener la pelota; árbitro albanés con ~4,9 tarjetas; once probable sin oficial.
 - **Lo que lo rompe:** Atalanta se adelanta, se encierra y Riga se queda con ≤ 3 córners y ≤ 2 tiros al arco a la vez (córners y tiros comparten guion), o un partido limpio con ≤ 2 tarjetas.
 - **Por qué este:** Conjunto 7/9 y 7/9 con p del modelo al 93 % de lo que exige el precio (2,70) y tres familias distintas; el trío con remates de Riga tiene mejor conjunto (8/9) pero p al 80 %, y los que usan remates de Atalanta Menos o goles de Atalanta Menos contradicen que el favorito llega.
+- **Once oficial (≈11:48):** no revisado
 - **Alternativa:** Riga FC · Córners Más 3,5 @1,52 + Total · Tarjetas Más 2,5 @1,33 + Riga FC · Remates Más 10,5 @1,52 → precio real 2,75, conjunto 8 de 9 · 8 de 9. Córners Riga Más 3,5 + Tarjetas totales Más 2,5 + Remates Riga Más 10,5: precio real 2,75, conjunto 8/9 y 8/9, p modelo 29,1 % (exige 36,4 %, 80 %); la pata de remates tiene la p más baja (61,4 %) por el nivel del rival.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · Riga FC – Atalanta · Conference League · jueves 10-dic-2026, 12:45 Bogotá
+
+## Con onces oficiales (11:48) — el trío SE MANTIENE
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48). Riga pasa a 4-1-4-1 con 6 cambios (entran Paulo, Salazar, Ankrah, Diop, Pedro, Badamosi; ausentes Pirić, Augusto, Varslavāns). Atalanta cambia 5 (entran Zappacosta, Scalvini, Gaetano, Elmas, De Ketelaere; salen Bellanova, Kossounou, Pašalić, Zalewski, Samardžić; ausentes Kessié, Raspadori, Carnesecchi). Scamacca y Rowe no figuran entre los que salen. El archivo no nombra quién sale de Riga, así que **no sé si Aouani y Oulad M'Hand siguen de titulares**.
+- **Córners Riga Más 3,5: a favor leve.** Atalanta rota 5 (mitad de la defensa y el medio) y Riga sigue necesitando ganar; con un rival menos rodado, Riga debería tener más pelota. No hay dato de cuáles de sus nuevos titulares son extremos o laterales.
+- **Tarjetas totales Más 2,5: sin efecto.** Depende del árbitro (Xhaja, ~4,9 por partido). Defensas y medios nuevos en Atalanta no cambian la lectura.
+- **Tiros al arco Riga Más 2,5: sin efecto, con incertidumbre.** Mi frase de las 11:13 («Aouani y Oulad M'Hand son titulares») ya no está confirmada. Atalanta mantiene a De Ketelaere y Elmas arriba y baja su calidad defensiva por la rotación (a favor), pero el 4-1-4-1 no se sabe si coloca a un rematador fijo. Pata a vigilar.
+- **Conclusión:** la rotación de Atalanta apoya más las patas de ataque de Riga que las contradice; el guion «Riga llega» se refuerza. No cambio el trío. Conjunto y precio (2,70) son los leídos a las 11:13, sin releer.
+
+---
+
 
 **Qué se leyó y cuándo:** precio real del cupón (`mc-leg`) a las 11:13 Bogotá del 10-dic (`bb/cand3_riga-fc-atalanta.json`); series de 10 partidos de Sofascore; once PROBABLE de Sofascore (leído 9-dic ≈ 22:00; **sin once oficial**: se publica ≈ 11:45); árbitro de ValueStats (9-dic ≈ 22:22); previa de Flashscore (9-dic ≈ 22:20). Tarjetas: la serie solo trae amarillas (Betano cuenta puntos). Cuota de cada pata en el cupón: no leída (solo el precio total). Criterios de tipsters sin resultados verificados.
 
@@ -1066,19 +1212,30 @@ Once oficial (12:45; sale ≈ 11:45); cuota por pata del cupón; ajuste de nivel
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| SC Friburgo · Goles Menos 2,5 | 1,38 | 9/10 · 8/10 | 0/0 | 1,3 | 1,2 | 74 % | regularidad | en contra leve: Panathinaikos juega sin 4 titulares (Salah-Eddine, Ounahi, Pantelidis, Ioannou) y Friburgo con Grifo y Matanović sube el riesgo de 3+ goles, que solo hizo 1 vez en 10 |
-| Total · Tiros al arco Menos 10,5 | 1,47 | 9/10 · 9/10 | 0/0 | 8,4 | 2,1 | 64 % | regularidad | sin efecto neto: las 4 bajas visitantes restan recursos pero Friburgo sale con su once más ofensivo |
-| Panathinaikos · Tarjetas Menos 3,5 | 1,35 | 9/10 · 8/10 | 0/0 | 1,95 | 1,55 | 69 % | ambos | sin efecto: lo decide el árbitro de pocas amarillas; el once de Panathinaikos (4-3-3 con De Vrij y Calabria) no cambia esto |
+| SC Friburgo · Goles Menos 2,5 | 1,38 | 9/10 · 8/10 | 0/0 | 1,3 | 1,2 | 74 % | regularidad | en contra: Panathinaikos renueva 4 titulares y suma una baja más (5 ausentes) mientras Friburgo mantiene su ataque; sube el riesgo de 3+ goles de Friburgo (3-0, 3-1) |
+| Total · Tiros al arco Menos 10,5 | 1,47 | 9/10 · 9/10 | 0/0 | 8,4 | 2,1 | 64 % | regularidad | a favor leve: Panathinaikos sin Tetteh y con más bajas tiene menos recursos para tirar al arco; Friburgo conserva su once ofensivo |
+| Panathinaikos · Tarjetas Menos 3,5 | 1,35 | 9/10 · 8/10 | 0/0 | 1,95 | 1,55 | 69 % | ambos | sin efecto: lo decide el árbitro Kooij (pocas amarillas); Louza por Camara en el medio no lo cambia |
 
 - **Por pata:** (1) Goles de Friburgo Menos 2,5 @1,38: marcó ≤ 2 en 9 de 10 y Panathinaikos concede ≤ 2 en 8 de 10; la más sólida (74,5 %), pero un penal o una goleada ante un rival con 4 bajas la rompe. · (2) Tiros al arco totales Menos 10,5 @1,47: 9/10 y 9/10, esperado 8,4; la más frágil (63,6 %, colchón relativo más bajo) y el módulo de contexto empuja a Más. · (3) Tarjetas de Panathinaikos Menos 3,5 @1,35: 8/10 y 9/10, árbitro Kooij de pocas amarillas (3,75 por partido) y Panathinaikos bajando (3,0 en 3 partidos); su serie trae muchas faltas.
 - **Contexto:** Friburgo 9º y Panathinaikos 5º con 9 pts cada uno, a un paso del top 8 (importancia alta; modelo 56/24/20); árbitro Kooij con 0,45 penales por partido; la previa de Flashscore apunta a Friburgo y ambos marcan; once probable sin oficial.
 - **Lo que lo rompe:** Friburgo con 3+ goles (penal o goleada ante un rival mermado), un partido abierto con 11+ tiros al arco, o Panathinaikos con 4+ puntos de tarjeta.
 - **Por qué este:** Es el trío con mejor conjunto (7/10 y 6/10) y la pata de goles más sólida; ojo: las tres patas son «Menos» del mismo guion, el precio real (2,45) ya fue rebajado 10,6 % por Betano y la p del modelo queda en el 80 % de lo que exige, así que es el caso más justo, no con ventaja. Los demás tienen precio más bajo respecto a la p, o llevan gol del equipo débil.
+- **Once oficial (≈11:48):** no revisado
 - **Alternativa:** Total · Goles Menos 3,5 @1,50 + Total · Tiros al arco Menos 10,5 @1,47 + Panathinaikos · Tarjetas Menos 3,5 @1,35 → precio real 2,55, conjunto 6 de 10 · 6 de 10. Goles totales Menos 3,5 (@1,50) + Tiros al arco totales Menos 10,5 + Tarjetas Panathinaikos Menos 3,5: precio real 2,55, conjunto 6/10 y 6/10, p modelo 31,2 % (exige 39,2 %, 80 %); la pata de goles totales tiene solo 0,7 goles de colchón.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB (cuota27) · SC Friburgo – Panathinaikos · Conference League · jueves 10-dic-2026, 12:45 Bogotá
+
+## Con onces oficiales (11:48) — el trío SE MANTIENE (goles de Friburgo, más expuesta)
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48). Friburgo: entran Makengo y Yamamoto; salen Günter y Engelhardt; sigue sin Scherhant. Panathinaikos: entran Palmer Brown, Kristiansen, Louza y Taborda; salen Tsapras, Katris, Camara y Tetteh; **5 ausentes** (Salah-Eddine, Ounahi, Pantelidis, Drongelen e Ioannou: se suma Drongelen). Grifo y Matanović siguen sin figurar entre los cambios.
+- **Goles Friburgo Menos 2,5: en contra, algo mayor que antes.** Panathinaikos renueva 4 de 11 y suma una baja más, con cambios en la defensa (salen Tsapras y Katris) mientras Friburgo mantiene su ataque. Sube el riesgo de que Friburgo llegue a 3 goles (el 3-0 y el 3-1 son los resultados que rompen la pata). Sigue siendo la pata de menor riesgo por p (74,5 %), pero ese número se calculó con el once probable. Nota: la alternativa de goles totales Menos 3,5 tolera un 3-0 y queda casi equivalente.
+- **Tiros al arco totales Menos 10,5: a favor leve.** Sale Tetteh de la delantera visitante y Panathinaikos queda más débil; Friburgo cambia dos piezas pero conserva su once ofensivo. Menos recursos del visitante para tirar al arco.
+- **Tarjetas Panathinaikos Menos 3,5: sin efecto.** Sale Camara y entra Louza en el medio; el árbitro Kooij sigue siendo de pocas amarillas.
+- **Conclusión:** el once empuja hacia un Friburgo dominador, lo que favorece tiros al arco y tarjetas Menos y complica la pata de goles. No cambio el trío: ya había conjunto 7/6 y es el mejor disponible, pero quien lo juegue debe saber que la pata de goles es ahora la más expuesta. Conjunto y precio (2,45) son los de las 11:13, sin releer.
+
+---
+
 
 **Qué se leyó y cuándo:** precio real (`mc-leg`) a las 11:13 Bogotá del 10-dic (`bb/cand3_sc-friburgo-panathinaikos.json`); series de 10 partidos (Sofascore); once PROBABLE de Sofascore (9-dic ≈ 22:00, **sin oficial**); árbitro ValueStats (9-dic ≈ 22:22); previa Flashscore (9-dic ≈ 22:20). Tarjetas: la serie solo trae amarillas. Cuota de cada pata en el cupón no leída. Criterios de tipsters sin resultados verificados.
 
@@ -1141,6 +1298,15 @@ Once oficial; cuota por pata del cupón; ajuste por nivel de rival en las series
 
 # Mini BB · SK Brann – SC Braga (Conference League, jornada 5 de 6) · jueves 10-dic 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE «no se arma»
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`). Cambios: **Brann** entra Dragsnes, sale Knudsen (ausentes igual: Kjartansson, Tronstad, Pedersen). **Braga** pasa de 4-2-3-1 a **4-3-3**: entran Barcia, Bajrami, Tıknaz y Horta; salen Víctor Gómez, Lagerbielke, Gorby y Dorgeles.
+- **Córners total Menos 11.5 — sin efecto / a favor leve:** Braga pierde sus dos vías por banda (Gómez y Dorgeles); menos centros, pero sigue dominando. Única pata que cumple.
+- **Tarjetas total Más 2.5 — sin efecto:** Brann casi igual, sin Tronstad; no hay árbitro leído.
+- **Remates Braga Más 14.5 — en contra leve:** sale Dorgeles (21 remates en 474 min en el historial, el de mayor ritmo) y entra Horta; el ataque (Pau Víctor, Navarro, Gabriel Martínez) sigue. Más ajustado, p no recalculada (el modelo no lee onces).
+- Conclusión: el conjunto (Brann 3/8 · Braga 6/9) no cambia, sigue habiendo una sola pata con «cumple» y no hay precio real: **no se arma**. Los 4 nuevos titulares de Braga no tienen historial guardado.
+---
+
+
 **Veredicto: NO SE ARMA como mini BB «cuota27» decente.** Solo 1 pata del partido cumple 7 de 10 en ambos equipos (córners total Menos 11.5 @1,31) y no hay ningún trío con «cumple» en `cand3` (`n_patas_cumple = 1`, `trios = []`). Abajo va el **mejor trío posible armado con casi-cumple**, declarando lo que le falta. Calidad: **floja**. **No hay `precio_real` leído** (ningún trío de Brann está en `cand3`); el precio mostrado es solo el producto de las cuotas del catálogo de las 11:13 Bogotá, un techo, no un precio de cupón.
 
 Lectura: catálogo Betano 11:11–11:13 Bogotá (`catalogo_1245.json`), ficha de las 21:55 del 9-dic, once PROBABLE de Sofascore (leído ≈ 22:00 del 9-dic, sin oficial). Criterios de tipsters sin resultados verificados; tarjetas: la serie solo trae amarillas (Betano cuenta puntos).
@@ -1201,19 +1367,29 @@ Precio real del cupón (mc-leg) de este trío; árbitro; once oficial; p de la p
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| GNK Dinamo Zagreb · Tiros al arco Más 2,5 | 1,47 | 10/10 · 10/10 | 0/0 | 5,8 | 3,3 | 64 % | ambos | a favor: Rennes sin Samba (entra Belazzoug) ni Merlin, defensa remendada |
-| Stade Rennais FC · Remates Menos 18,5 | 1,35 | 8/10 · 10/10 | 0/0 | 12,35 | 6,15 | 72 % | regularidad | sin efecto: ataque completo de Rennes (Dia, Mayenda, Lepaul, Szymański); lo protege que Dinamo concede 8,8 remates |
-| Total · Tarjetas Más 2,5 | 1,40 | 8/10 · 9/10 | 0/0 | 4,45 | 1,95 | 69 % | ambos | a favor leve: lateral y portero de reemplazo en Rennes y partido abierto |
+| GNK Dinamo Zagreb · Tiros al arco Más 2,5 | 1,47 | 10/10 · 10/10 | 0/0 | 5,8 | 3,3 | 64 % | ambos | en contra leve: Dinamo cambia 5 (sin Oršić, 2,2 tiros al arco por 90 en su historial, ni Mišić, Lisica, Domínguez, Goda; entran Galešić, Vinlöf, Kravtsov, D. Rodríguez y Hoxha, sin historial guardado); Beljo (1,8 por 90) y Stojković (1,3) siguen; Rennes sigue sin Samba y Merlin, y sin Rouault |
+| Stade Rennais FC · Remates Menos 18,5 | 1,35 | 8/10 · 10/10 | 0/0 | 12,35 | 6,15 | 72 % | regularidad | en contra leve: sale Mayenda (0,9 tiros al arco por 90) y entra Nordin; Dia y Lepaul (2,7 por 90) siguen, y un Dinamo rotado puede dejar más pelota a Rennes: más remates posibles; 18.5 sigue lejos del promedio |
+| Total · Tarjetas Más 2,5 | 1,40 | 8/10 · 9/10 | 0/0 | 4,45 | 1,95 | 69 % | ambos | sin efecto: Dinamo rota defensas y medios (Domínguez, Goda, Mišić) y Rennes cambia a Rouault; sin árbitro confiable |
 
 - **Por pata:** (1) Tiros al arco Dinamo Más 2.5 @1,47: 10/10 y 10/10, colchón +3,3 (≥3 también en sus 3 partidos de Europa League), pero p 0,64 y cifras infladas por la liga croata. · (2) Remates Rennes Menos 18.5 @1,35: 8/10 y 10/10, colchón +6,2, la más sólida (p 0,72); solo 2 de 10 con 19+ remates. · (3) Tarjetas total Más 2.5 @1,40: 8/10 y 9/10, 4,45 esperados, línea baja; sin árbitro confiable y serie solo de amarillas.
 - **Contexto:** Rennes 22º y Dinamo 17º en zona de playoff; modelo Rennes 57 %, 3,9 goles; previa BTTS Sí; el árbitro guardado en ValueStats (Frida Nielsen) no es el del partido (Yigal Frid).
 - **Lo que lo rompe:** Rennes se adelanta pronto, domina y deja a Dinamo en 2 tiros al arco, o Rennes dispara 19+ remates, o el árbitro deja la tarjeta total en 2 puntos.
 - **Por qué este:** Es el trío con precio real de mayor p conjunta del modelo sin caer en precio bajo (0,319 = 89 % de 1/2,80) y con las 3 patas modeladas; el de faltas tiene mejor conjunto (7 y 8 de 10) pero sin p del modelo; los que llevan córners de Rennes o goles de Dinamo salen en precio bajo.
+- **Once oficial (≈11:48):** se mantiene (pata 1 más débil)
 - **Alternativa:** GNK Dinamo Zagreb · Tiros al arco Más 2,5 @1,47 + Stade Rennais FC · Remates Menos 18,5 @1,35 + Total · Faltas Más 21,5 @1,42 → precio real 2,80, conjunto 7 de 10 · 8 de 10. Mismo precio real 2,80: tiros al arco Dinamo Más 2.5 + remates Rennes Menos 18.5 + faltas total Más 21.5 @1,42; conjunto 7/10 y 8/10, faltas 9/10 y 8/10 (esperado 24,4 vs 21,5); sin p del modelo para faltas y sin árbitro fiable.
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB · Stade Rennais – GNK Dinamo Zagreb (Europa League, jornada 6 de 8) · jueves 10-dic 12:45 Bogotá
+
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE el trío, con la pata 1 más débil
+Fuente: `onces_oficiales_1150.md`. **Rennes:** entran G. Oliveira y Nordin; salen Rouault y Mayenda; siguen fuera Samba, Do Marcolino y Merlin. **Dinamo:** cinco cambios (entran Galešić, Vinlöf, Kravtsov, D. Rodríguez, Hoxha; salen Domínguez, Goda, Mišić, Lisica, **Oršić**); ausente Zagorac. Con el historial de 10 partidos: Oršić 2,2 tiros al arco por 90 (el de mayor ritmo del visitante), Beljo 1,8, Stojković 1,3; Mišić, Lisica, Domínguez y Goda aportan casi nada, así que la rotación quita sobre todo a Oršić. Los 5 que entran no tienen historial guardado.
+1. **Tiros al arco Dinamo Más 2.5 — en contra leve** (era «a favor» con el probable): pierde a su mejor rematador por ritmo y juega con cinco cambios; Rennes sigue con portero suplente y sin Merlin/Rouault. Sube el riesgo de quedar en 2.
+2. **Remates Rennes Menos 18.5 — en contra leve:** un Dinamo rotado puede ceder más pelota; Rennes ataca con Dia y Lepaul (sale Mayenda); sigue lejos del promedio (15,9) y pasó de 18 solo 2 veces de 10.
+3. **Tarjetas total Más 2.5 — sin efecto.**
+- **Por qué no cambio el trío:** probé reemplazos con el cand3 (todos los trios con precio real incluyen la pata de Dinamo) y con una versión «de partido» (tiros al arco total Más 7.5 @1,42 + tarjetas + faltas, sin equipo concreto): su conjunto cae a 5 de 10 y 5 de 10, peor que el actual (6/10 y 9/10). El guion «Rennes domina, Dinamo rotado» empuja en contra a las patas 1 y 2 a la vez: **la calidad queda en media, en el límite de floja; no recomiendo subir el stake**; si el usuario quiere cubrirse, la alternativa de faltas (mismo precio 2,80) sigue dependiendo de la pata 1.
+---
+
 
 **Combo elegido (calidad: media, no «precio bajo»):** tiros al arco Dinamo Más 2.5 @1,47 + remates Rennes Menos 18.5 @1,35 + tarjetas total Más 2.5 @1,40 · **precio real 2,80** (leído en Betano a las 11:13 Bogotá) · producto de cuotas 2,78.
 Orden de ids: [10985185038, 10995251859, 10985165836].
@@ -1277,19 +1453,29 @@ Cuota por pata del cupón; árbitro real (el dato guardado es de otra persona); 
 
 | Pata | Cuota | X de 10 (local · visitante) | Directos | Esperado | Colchón | p modelo | Respaldo | Efecto del once |
 |---|---|---|---|---|---|---|---|---|
-| Trabzonspor · Córners Menos 6,5 | 1,52 | 8/10 · 8/10 | 0/0 | 4,85 | 1,65 | 66 % | regularidad | en contra leve: Onuachu de punta y 16,5 centros por partido, aunque sin Şimşir pierde un extremo |
-| Trabzonspor · Tiros al arco Menos 7,5 | 1,42 | 8/10 · 9/10 | 0/0 | 5,35 | 2,15 | 67 % | ambos | sin efecto: sin Şimşir pierde un atacante de banda; ataque restante intacto |
-| FK Jablonec · Tarjetas Menos 3,5 | 1,30 | 9/10 · 9/10 | 0/0 | 2,15 | 1,35 | 74 % | regularidad | sin efecto: Jablonec sin bajas y con perfil de contraataque |
+| Trabzonspor · Córners Menos 6,5 | 1,52 | 8/10 · 8/10 | 0/0 | 4,85 | 1,65 | 66 % | regularidad | en contra leve / sin efecto: Trabzon cambia 4 (salen Nwaiwu, Lopes Cabral —el lateral que más centraba—, Tufan y Fabinho; entran Akaydın, Eskihellaç, Kabasakal y Mendy); el ataque (Onuachu, Salah, Muçi, Saviolo) queda igual y siguen fuera Şimşir y Yokuşlu |
+| Trabzonspor · Tiros al arco Menos 7,5 | 1,42 | 8/10 · 9/10 | 0/0 | 5,35 | 2,15 | 67 % | ambos | a favor leve: salen Tufan (0,7 tiros al arco por 90) y Fabinho; los cuatro de arriba, que son los que más tiran, siguen; un once más rotado en el medio tira algo menos |
+| FK Jablonec · Tarjetas Menos 3,5 | 1,30 | 9/10 · 9/10 | 0/0 | 2,15 | 1,35 | 74 % | regularidad | sin efecto: Jablonec cambia a Cedidla, Hollý y Alioum (su mejor rematador del medio, 1,45 tiros al arco por 90) por Kuol, Suchan y Polidar; sin cambios que alteren las tarjetas; árbitro Brooks sigue siendo el riesgo |
 
 - **Por pata:** (1) Córners Trabzon Menos 6.5 @1,52: 8/10 y 8/10, colchón +1,65, p 0,66 (la más frágil); choca con «Trabzon necesita ganar». · (2) Tiros al arco Trabzon Menos 7.5 @1,42: 8/10 y 9/10, colchón +2,15; respalda la previa de pocos goles; cae junto con la pata 1 si Trabzon arrasa. · (3) Tarjetas Jablonec Menos 3.5 @1,30: 9/10 y 9/10, p 0,74 (la más sólida), solo amarillas; Brooks (5,25 tarjetas por partido) es el riesgo.
 - **Contexto:** Trabzon 8º (corte del top 8) contra Jablonec 18º; modelo 72 %, 2,4 goles; previa Menos 2,5 goles; árbitro Brooks con 5,25 tarjetas por partido y 0,40 penales.
 - **Lo que lo rompe:** Trabzon domina y se adelanta con muchos centros (≥7 córners o ≥8 tiros al arco), o Jablonec suma 4+ puntos de tarjeta, o el partido pasa de 3 goles.
 - **Por qué este:** Mayor conjunto de los trios con precio real y p modelada (7/10 y 8/10), p 0,328 = 90 % de 1/2,75; se descartaron las tarjetas totales/Trabzon Menos porque el árbitro Brooks las contradice y los demás trios tienen conjunto 5–6 o precio <2,5.
+- **Once oficial (≈11:48):** se mantiene
 - **Alternativa:** Total · Córners Menos 11,5 @1,32 + FK Jablonec · Tarjetas Menos 3,5 @1,30 + FK Jablonec · Remates Más 9,5 @1,45 → precio real 2,60, conjunto 6 de 10 · 7 de 9. Precio real 2,60: córners total Menos 11.5 @1,32 + tarjetas Jablonec Menos 3.5 @1,30 + remates Jablonec Más 9.5 @1,45; conjunto 6/10 y 7/9, p modelo 0,341 (89 % de lo que exige el precio).
 
 <details><summary>Análisis completo del partido</summary>
 
 # Mini BB · Trabzonspor – FK Jablonec (Conference League, jornada 5 de 6) · jueves 10-dic 12:45 Bogotá
+
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE el trío
+Fuente: `onces_oficiales_1150.md`. **Trabzon:** entran Akaydın, Eskihellaç, Kabasakal y Mendy; salen Nwaiwu, Lopes Cabral, Tufan y Fabinho; siguen fuera Şimşir y Yokuşlu. **Jablonec:** entran Kuol, Suchan y Polidar; salen Cedidla, Hollý y Alioum. Los cuatro de ataque de Trabzon (Onuachu, Salah, Muçi, Saviolo) no cambian; la rotación es de defensa y medio. Los 7 que entran no tienen historial guardado.
+1. **Córners Trabzon Menos 6.5 — sin efecto / en contra leve:** sale Lopes Cabral (lateral con más centros) pero el 9 sigue (Onuachu); la pata sigue siendo la más frágil (p 0,66, contexto «necesita ganar»).
+2. **Tiros al arco Trabzon Menos 7.5 — a favor leve:** salen Tufan y Fabinho; el ataque no cambia.
+3. **Tarjetas Jablonec Menos 3.5 — sin efecto:** Jablonec pierde a Alioum (rematador) y a Hollý; no hay cambios de perfil defensivo conocidos; Brooks sigue siendo el riesgo (5,25 tarjetas por partido).
+- El conjunto histórico (7/10 y 8/10) y el precio real 2,75 no cambian: **no hay razón para cambiar el trío**. Si el once pesa algo, es a favor de «Menos» (medio rotado) y un riesgo de que Trabzon, sin freno de medios, domine más.
+---
+
 
 **Combo elegido (calidad: media):** córners Trabzonspor Menos 6.5 @1,52 + tiros al arco Trabzonspor Menos 7.5 @1,42 + tarjetas Jablonec Menos 3.5 @1,30 · **precio real 2,75** (Betano, leído a las 11:13 Bogotá) · producto de cuotas 2,81.
 Orden de ids: [10989730094, 10986824687, 10986822801].
@@ -1345,10 +1531,38 @@ Cuota por pata del cupón; once oficial; si Brooks tiene sesgo local/visitante m
 
 </details>
 
+## Onces oficiales frente a los probables
+
+# Onces OFICIALES de los partidos de las 12:45 (Sofascore `/event/<id>/lineups`, `confirmed`, leídos 10-dic ≈11:48 Bogotá)
+
+Comparados con los PROBABLES guardados en `sofascore/<clave>.json` → `alineacion` (leídos el 9-dic ≈22:00). **17 de 18 confirmados; Getafe–Inter Escaldes sigue sin once oficial** (se usa el probable).
+Formato: formación probable→oficial · ENTRA (titular oficial que no estaba en el probable) · SALE (estaba en el probable y no es titular) · AUS (ausentes que lista Sofascore).
+**Los probables del 9-dic estaban desactualizados en casi todos los partidos: cambia el guion de varias patas.**
+
+- **Omonia–Celtic.** Omonia 4-2-3-1→4-2-3-1: entra Fabiano (portero), Balkovec, Costa; salen Kaminski, Šatka, Tănase. Celtic 4-2-3-1: entran Carter-Vickers, Nygren, Jota; salen Trusty, McCowan, Tounekti; AUS Osmand, Baur, Murray.
+- **AZ–Sturm.** AZ 4-2-3-1→4-3-3: entran Kwakman, Meerdink, Daal; salen Clasie, Bouziane, Kovács; AUS Oufkir, Smit, Resink. Sturm 4-3-2-1→4-3-1-2: entran Helac (portero), Malić, Koller, Seidl; salen Stejskal, Soglo, Vallci, Jatta; AUS Khudyakov.
+- **Ararat–NEC.** Ararat 4-3-3→4-2-3-1: SIETE cambios (entran Nersesyan, Bueno, Martins, Pereira, França, Hovhannisyan, Lima; salen Bravim, Oliveira, Malis, Grigoryan, Carlier, Ndour, Shaghoyan). NEC 3-4-2-1: entran Brás, Monteiro; salen Storm, Nejašmić; AUS Sandler.
+- **Copenhague–Lugano.** Copenhague 3-4-2-1→4-2-3-1: entran Clem, Maseko, Robert, Cornelius; salen Král, Németh, Carrizo, Dadason; AUS Markgráf, Delaney, Sørensen, Ramaj. Lugano 3-5-2: SEIS cambios (entran Kelvin, Zanotti, Cimignani, Dos Santos, Marques, Moncada; salen Mai, Karimov, Kendouci, Pihlström, Alioski, Ajeti); AUS Behrens.
+- **Iberia–Estrella Roja.** Iberia 4-3-3: entra Natchkebia, sale Kobuladze. Estrella Roja 3-4-1-2→4-2-3-1: entran Händel, Bukari, Arnautović; salen Bajo, Loizou, Abu Fani; AUS Avdić, Ristić.
+- **Getafe–Escaldes:** ACTUALIZADO ≈11:55: once OFICIAL confirmado. Getafe 4-4-2: Soria; A. García, Boselli, Z. Romero, Davinchi; Terrats, F. Serrano, M. Martín, Monzón; Ünal, Satriano (AUS Mangala, Abqar, Carvajal, Djené, Valou, Femenía). Escaldes 5-4-1 (bloque bajo de 5 defensas): J. Díaz; Pochettino, Lafarge, Á. Sánchez, A. Hernández, J. Torres; Diaby, P. Molina, V. Alonso, D. López; Chouaib.
+- **Hapoel–Juventus.** Hapoel 4-3-3: entran Nachmias, Peretz, Zlatanović; salen Diop, João Victor, Malede; AUS Ventura, Marciano. Juventus 3-4-2-1: entran Bremer, Çelik, Ekhator; salen Kelly, McKennie, Boga; AUS Zhegrova, Cabal, Grabara, Thuram, Locatelli.
+- **Jagiellonia–Palace.** Jagiellonia 4-3-3→4-4-2: entran Wojtuszek, Konstantopoulos, Sow; salen Rodrigo Conceição, Vital, Imaz. Palace 4-3-3→3-4-2-1: CINCO cambios (entran Tomiyasu, Ahanor, Khalaili, Hughes, Osorio; salen Mingueza, Richards, Chilwell, Kamada, Wharton).
+- **Kuopio–CSKA.** Kuopio 4-2-3-1: SEIS cambios (entran Riihimäki, Adams, Antwi, Luyeye-Lutumba, Jyry, Parzyszek; salen Kreidl, Savolainen, Kujasalo, Pasanen, Aiki, Moreno). CSKA 5-3-2: entra Pittas, sale Zwarts.
+- **Lincoln–Midtjylland.** Lincoln 4-3-3→5-3-2: entran Hankins, G. García, Mula, Idrissi; salen Nauzet, Cardozo, B. Lopes, Romero. Midtjylland 4-4-2→3-4-3: entran Diao, Erlić, Wätjen, Gogorza; salen Kristensen, Emefile, Hong, Johannesen.
+- **Celje–Olympiacos.** Celje: entra Kučys, sale Kramer; AUS Tutyškinas, Pišek. Olympiacos: entran Saliakas, Tiknizyan, Fortounis, Yaremchuk; salen Smajlović, Bruno, Pedersen, A. González; AUS El Kaabi, Puerta, Bailey.
+- **Marsella–Celta.** Marsella 4-2-3-1→4-3-3: entran Bezahaf, Nnadi, Harit; salen Weah, Højbjerg, Paixão; AUS Cornelius, Emerson, Højbjerg. Celta 3-4-3: entran Cáceres, Moriba, Galán, Iglesias; salen Lago, Rueda, Febas, Driouech; AUS Faye, Aspas, Núñez, Miller.
+- **Riga–Atalanta.** Riga 4-2-3-1→4-1-4-1: SEIS cambios (entran Paulo, Salazar, Ankrah, Diop, Pedro, Badamosi); AUS Pirić, Augusto, Varslavāns. Atalanta: CINCO cambios (entran Zappacosta, Scalvini, Gaetano, Elmas, De Ketelaere; salen Bellanova, Kossounou, Pašalić, Zalewski, Samardžić); AUS Kessié, Raspadori, Carnesecchi.
+- **Anderlecht–Hoffenheim.** Anderlecht 4-4-2→4-3-3: entran Augustinsson, Sikan; salen Reabciuk, Bentayeb. Hoffenheim 4-4-2→4-1-3-2: entra Conté, sale Wimmer.
+- **Friburgo–Panathinaikos.** Friburgo: entran Makengo, Yamamoto; salen Günter, Engelhardt; AUS Scherhant. Panathinaikos: entran Palmer Brown, Kristiansen, Louza, Taborda; salen Tsapras, Katris, Camara, Tetteh; AUS Salah-Eddine, Ounahi, Pantelidis, Drongelen, Ioannou.
+- **Brann–Braga.** Brann: entra Dragsnes, sale Knudsen; AUS Kjartansson, Tronstad, T. Pedersen. Braga 4-2-3-1→4-3-3: entran Barcia, Bajrami, Tıknaz, Horta; salen V. Gómez, Lagerbielke, Gorby, Dorgeles.
+- **Rennes–Dinamo.** Rennes: entran G. Oliveira, Nordin; salen Rouault, Mayenda; AUS Samba, Marcolino, Merlin. Dinamo: CINCO cambios (entran Galešić, Vinlöf, Kravtsov, D. Rodríguez, Hoxha; salen Domínguez, Goda, Mišić, Lisica, Oršić); AUS Zagorac.
+- **Trabzon–Jablonec.** Trabzon: entran Akaydın, Eskihellaç, Kabasakal, Mendy; salen Nwaiwu, Lopes Cabral, Tufan, Fabinho; AUS Şimşir, Yokuşlu. Jablonec: entran Kuol, Suchan, Polidar; salen Cedidla, Hollý, Alioum.
+
+
 ## Avisos de datos
 
-(1) Rennes–Dinamo: el historial de árbitro que traía la recolección era de otra persona (árbitra de liga femenina); se corrigió y ese partido queda sin respaldo de árbitro. (2) Iberia–Estrella Roja: el generador de candidatos tenía un bug de nombres y no producía tríos; se corrigió y el trío se preció a las 11:30. (3) Brann–Braga: solo 1 pata cumple 7 de 10 en ambos equipos; no se arma. (4) Copenhague, Iberia, Brann: árbitro sin historial en ValueStats (solo ficha corta de Sofascore). (5) Lincoln, Escaldes y Dinamo: gran parte de las series viene de ligas menores (Gibraltar, Andorra, Croacia), por lo que están infladas.
+(1) Los onces OFICIALES (leídos ≈11:48; Getafe ≈11:55) cambiaron mucho frente a los probables del 9-dic: los combos de Iberia, Lincoln, Celje y Getafe se rehicieron con ellos; Ararat–NEC bajó a calidad floja por la rotación de 7 titulares. (2) Rennes–Dinamo: el historial de árbitro de la recolección era de otra persona (árbitra de liga femenina); se corrigió y ese partido queda sin respaldo de árbitro. (3) Iberia–Estrella Roja: el generador de candidatos tenía un bug de nombres; corregido y precio leído a las 11:30; no se recomienda (precio bajo). (4) Brann–Braga: solo 1 pata cumple 7 de 10 en ambos equipos; no se arma. (5) Árbitro sin historial en ValueStats: Copenhague, Iberia, Brann. (6) Lincoln, Escaldes y Dinamo: series infladas por ligas menores (Gibraltar, Andorra, Croacia). (7) Los titulares sorpresa no tienen historial guardado y las series de equipo miden otro once.
 
 ---
 
-**Límites:** una sola lectura de cuotas (11:13); onces probables, no oficiales; los criterios (cumple, X de 10, colchón) son de tipsters y medios sin resultados verificados; la serie de tarjetas solo trae amarillas (Betano cuenta puntos); la p del modelo en patas de jugador/faltas puede faltar; solo se preciaron los 20 mejores tríos de cada partido; el «X de 10 conjunto» mide facilidad, no probabilidad.
+**Límites:** una sola lectura de cuotas (11:13 (Iberia 11:30)); onces probables, no oficiales; los criterios (cumple, X de 10, colchón) son de tipsters y medios sin resultados verificados; la serie de tarjetas solo trae amarillas (Betano cuenta puntos); la p del modelo en patas de jugador/faltas puede faltar; solo se preciaron los 20 mejores tríos de cada partido; el «X de 10 conjunto» mide facilidad, no probabilidad.

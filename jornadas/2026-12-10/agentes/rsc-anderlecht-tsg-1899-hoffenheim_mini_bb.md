@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · RSC Anderlecht – Hoffenheim · Europa League · jueves 10-dic-2026, 12:45 Bogotá
 
+## Con onces oficiales (11:48) — el trío SE MANTIENE (córners, más frágil)
+Fuente: `onces_oficiales_1150.md` (Sofascore `confirmed`, 10-dic ≈ 11:48). Anderlecht pasa de 4-4-2 a 4-3-3: entran Augustinsson y Sikan; salen Reabciuk y Bentayeb. Hoffenheim pasa de 4-4-2 a 4-1-3-2: entra Conté y sale Wimmer (uno de los dos abiertos). Siguen ausentes Hey (Anderlecht) y Kramarić, Hajdari, Bernardo y De Cat (Hoffenheim).
+- **Córners Hoffenheim Más 3,5: en contra leve.** Sin Wimmer y con 4-1-3-2 (un pivote, tres medios y dos delanteros), el visitante tiene un abierto menos para centrar, y Anderlecht en 4-3-3 busca más el partido. Mi frase anterior («mantiene a Wimmer y Prass abiertos») ya no vale. La serie sigue siendo 10 de 10 con ≥ 4, pero es la pata más frágil y queda algo peor.
+- **Tarjetas totales Más 3,5: sin efecto.** Lo decide el árbitro (Gil Manzano, 85 % de sus partidos > 3,5). Un pivote nuevo en Hoffenheim no cambia esa lectura.
+- **Tiros al arco totales Menos 11,5: sin efecto neto, a favor leve.** Hoffenheim sale con dos delanteros y sin Kramarić; Anderlecht cambia a un solo 9 de referencia al salir Bentayeb (no se sabe quién juega con Sikan). No hay razón nueva para subir el volumen.
+- **Conclusión:** el once no rompe el guion de ninguna pata; solo debilita algo los córners del visitante. Conjunto y precio (2,60) son los de las 11:13, sin releer. Si el usuario quiere quitar la pata de córners, el único trío con precio real sin córners y con modelo en las tres patas es el de tiros al arco de Anderlecht (conjuntos 5–6, precio más bajo), peor que este.
+
+---
+
+
 **Qué se leyó y cuándo:** precio real (`mc-leg`) a las 11:13 Bogotá del 10-dic (`bb/cand3_rsc-anderlecht-tsg-1899-hoffenheim.json`); series de 10 partidos (Sofascore); once PROBABLE de Sofascore (9-dic ≈ 22:00, **sin oficial**); árbitro ValueStats (9-dic ≈ 22:22); previa Flashscore (9-dic ≈ 22:20). Tarjetas: la serie solo trae amarillas. Cuota de cada pata en el cupón no leída. Criterios de tipsters sin resultados verificados.
 
 ## Combo elegido (principal) — calidad: MEDIA (casi buena: p ≈ 1/precio)

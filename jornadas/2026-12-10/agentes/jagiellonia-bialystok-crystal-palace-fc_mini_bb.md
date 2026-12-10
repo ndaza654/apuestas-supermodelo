@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · Jagiellonia Białystok – Crystal Palace · jueves 10-dic-2026 12:45 Bogotá
 
+## Con onces oficiales (11:48)
+Fuente: `onces_oficiales_1150.md` (Sofascore confirmado). Jagiellonia 4-4-2 (antes 4-3-3): entran Wojtuszek, Konstantopoulos, Sow; salen Rodrigo Conceição, Vital, Imaz. Crystal Palace 3-4-2-1 (antes 4-3-3), CINCO cambios: entran Tomiyasu, Ahanor, Khalaili, Hughes, Osorio; salen Mingueza, Richards, Chilwell, Kamada, Wharton. (Solo tengo el resumen de entran/salen.)
+- **Córners total Más 7.5: a favor leve / sin efecto.** Carrileros del Palace y bandas del 4-4-2 de Jag dan centros; el colchón sigue enorme.
+- **Palace goles Menos 2.5: a favor.** El Palace rota medio equipo (sin Kamada ni Wharton en el medio) y sigue sin Sarr, Pino, Mitchell y Riad. Contradice solo la previa (gana Palace y ambos marcan).
+- **Jagiellonia tiros al arco Más 2.5: sin efecto / leve en contra.** Jag pierde a Imaz y a dos defensas y juega con dos delanteros; el rival rotado y con tres centrales jóvenes les deja espacio. Colchón +3,65.
+- **Veredicto: se mantiene** el trío (ids 10961473870, 10350833865, 10985613855; precio real 2,47, conjunto 8/10 y 8/10, calidad MEDIA). La rotación del Palace es el dato más favorable de los tres partidos.
+
+---
+
+
 Fuentes y hora: `bb/cand3_*.json` (catálogo y precio real `mc-leg` leído 10-dic 11:13 Bogotá; cuota por pata del cupón no leída, se usa la del catálogo), ficha, contexto, notas, previa de Flashscore (9-dic 22:20), árbitro de ValueStats (9-dic 22:21), once PROBABLE de Sofascore (≈ 9-dic 22:00, **no oficial**). Directos: 0. Criterios de tipsters sin resultados verificados; la p del modelo no es probabilidad real ni ventaja demostrada.
 
 ## Combo elegido: precio real 2,47 · conjunto Jagiellonia 8/10 · Palace 8/10 · calidad MEDIA

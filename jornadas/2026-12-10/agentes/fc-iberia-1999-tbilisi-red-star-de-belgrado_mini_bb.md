@@ -1,5 +1,14 @@
 # Mini BB (cuota ≈ 3) · FC Iberia 1999 – Estrella Roja (Crvena zvezda) · Conference League, jornada 5 de 6 · 12:45 Bogotá (Mikheil Meskhi Stadium, Tiflis)
 
+## Con onces oficiales (11:48 Bogotá) y precio real  [fuente: `onces_oficiales_1150.md`; `cand3` releído 11:30]
+**CAMBIA el trío: córners total Menos 10,5 → córners de Iberia Menos 4,5.** Nuevo trío: goles total Menos 3,5 (10357010678) + córners de Iberia Menos 4,5 @1,42 (10989780250) + remates de Iberia Menos 12,5 @1,45 (10986945096) · **precio real 2,72** (producto 3,15) · conjunto Iberia 5 de 9 · Estrella Roja 5 de 8 · calidad **FLOJA** · p independiente 0,276 contra 1/2,72 = 0,368 (**precio bajo**: 75 %).
+- **Once oficial:** Iberia 4-3-3 (entra Natchkebia, sale Kobuladze; sin bajas). **Estrella Roja pasa de 3-4-1-2 a 4-2-3-1 con Arnautović, Bukari y Händel de titulares** (salen Bajo, Loizou y Abu Fani); ausentes Avdić y Ristić. El ataque de Estrella Roja es más fuerte de lo que suponía el probable.
+- **Goles total Menos 3,5: en contra.** Con Arnautović y Bukari el 3+ de Estrella Roja sube; sigue siendo la pata más débil (p 0,631).
+- **Córners total Menos 10,5 (sale): en contra leve.** Bukari y un 4-2-3-1 abierto dan más centros; los 13 y 16 totales de Estrella Roja pesan más.
+- **Córners de Iberia Menos 4,5 (entra): a favor.** Si Estrella Roja domina (favorito al 67 %), Iberia casi no saca córners: tuvo 3, 2 y 2 en sus tres partidos europeos; 7/9 y 8/10; esperado 3,49, colchón +1,0 (el más ajustado en unidades, pero depende solo de Iberia).
+- **Remates de Iberia Menos 12,5: a favor.** Mismo guion de dominio rival; Iberia sin cambios relevantes.
+- **Por qué este y no los otros dos precios leídos:** el de 2,90 (córners total) y el de 3,10 (córners de Estrella Roja Menos 6,5) dependen de que Estrella Roja con Bukari/Arnautović no se vuelque; el de 3,10 tiene el mejor p frente al precio (0,274 vs 0,323, 85 %) pero esa pata de córners propios de Estrella Roja es la más expuesta al once nuevo. Los tres tienen conjunto 5 en Estrella Roja. **Sigue sin recomendarse jugar:** precio bajo y p independiente 0,276; el único argumento a favor es que Betano recorta el precio porque las patas se parecen (correlación positiva), lo que sugiere que la conjunta real es mayor que el producto, sin medirla.
+
 Fuentes y hora: catálogo del Bet Builder leído en Betano el 10-dic 11:11 Bogotá (`bb/catalogo_1245.json`); **precio real (`mc-leg`) NO leído para este partido** (`cand3` quedó sin tríos y no se pidió precio); ficha de 10 partidos (Sofascore); once PROBABLE de Sofascore leído el 9-dic ≈ 22:00 (sin oficial); previa de Flashscore y árbitro ValueStats 9-dic ≈ 22:20. Criterios de tipsters sin resultados verificados.
 
 ## Veredicto: NO SE ARMA como mini BB recomendable

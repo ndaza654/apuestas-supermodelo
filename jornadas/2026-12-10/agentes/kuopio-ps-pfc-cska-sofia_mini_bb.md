@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · Kuopion Palloseura – CSKA Sofía · jueves 10-dic-2026 12:45 Bogotá
 
+## Con onces oficiales (11:48)
+Fuente: `onces_oficiales_1150.md` (Sofascore confirmado). Kuopio 4-2-3-1, SEIS cambios: entran Riihimäki, Adams, Antwi, Luyeye-Lutumba, Jyry, Parzyszek; salen Kreidl, Savolainen, Kujasalo, Pasanen, Aiki, Moreno. CSKA 5-3-2: entra Pittas, sale Zwarts. (Solo tengo el resumen de entran/salen; no hay ausentes publicados.)
+- **Córners total Más 8.5: sin efecto.** Misma estructura (Kuopio 4-2-3-1 contra el 5-3-2). Sigue siendo la pata más débil (p 0,638).
+- **CSKA goles Menos 2.5: sin efecto.** El CSKA cambia solo de delantero; el Kuopio rehace medio equipo sin señal de más gol.
+- **CSKA tarjetas Más 1.5: sin efecto.** Árbitro y guion iguales.
+- **Veredicto: se mantiene** el trío (ids 10960725731, 10356902316, 10986929742; precio real 2,80, conjunto 5/10 y 5/10, calidad MEDIA). Aviso: seis cambios en el Kuopio, incluido el portero, hacen que su historial de 10 partidos describa a un equipo distinto (lo que concede y hace); el 5/10 conjunto era ya el mínimo, así que es el combo con menos confianza de los tres.
+
+---
+
+
 Fuentes y hora: `bb/cand3_*.json` (catálogo y precio real `mc-leg` leído 10-dic 11:13 Bogotá; cuota por pata del cupón no leída), ficha, contexto, notas, previa de Flashscore (9-dic 22:20), árbitro de ValueStats (9-dic 22:21), once PROBABLE de Sofascore (≈ 9-dic 22:00, **no oficial**; sin ausentes publicados en ninguno de los dos, lo cual no prueba que no haya bajas). Directos: 0. Partido de Nivel B de la selección (reserva): solo 5 patas con «cumple» y solo 4 tríos con precio real. Criterios de tipsters sin resultados verificados.
 
 ## Combo elegido: precio real 2,80 · conjunto Kuopio 5/10 · CSKA 5/10 · calidad MEDIA (en el límite)

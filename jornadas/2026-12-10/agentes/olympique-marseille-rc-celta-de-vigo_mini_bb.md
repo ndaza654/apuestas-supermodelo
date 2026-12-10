@@ -1,5 +1,13 @@
 # Mini BB (cuota27) · Olympique Marseille – RC Celta de Vigo · Europa League, jornada 6 de 8 · 10-dic-2026 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — SE MANTIENE el trío
+Fuente: `onces_oficiales_1150.md` (Sofascore, confirmado). **Marsella pasa de 4-2-3-1 a 4-3-3:** entran Bezahaf, Nnadi y Harit; salen **Weah, Højbjerg y Paixão** (Højbjerg figura además como ausente); siguen ausentes Cornelius y Emerson. **Celta (3-4-3):** entran Cáceres, Moriba, Galán e **Iglesias**; salen Lago, Rueda, Febas y Driouech; ausentes Faye, Aspas, Núñez y Miller.
+1. **Córners Marsella Menos 5,5: a favor.** Marsella pierde dos de sus tres bandas del once probable (Weah y Paixão) y a su pivote Højbjerg: menos centros y llegadas por fuera.
+2. **Remates Celta Más 9,5: a favor / sin efecto.** Entra Iglesias como referencia de área (en lugar de Driouech) y con Marsella sin Højbjerg el Celta puede tener más pelota; sigue sin Aspas. Si el 3-4-3 con carrileros nuevos se descoordina, el riesgo es el de siempre (bajar de 10 como en Barcelona y Real Madrid).
+3. **Faltas totales Más 21,5: sin efecto / a favor leve.** Un medio de Marsella sin su pivote y un Celta con medios nuevos (Moriba) favorecen cortes tácticos; el árbitro sigue siendo tarjetero.
+El trío **se mantiene** (precio real 2,62 sin cambios leídos aquí; hay que releer el precio): X de 10 conjunto Marsella 5 de 10 · Celta 6 de 10, calidad **media**. La estimación de p (≈ 0,32 contra 0,382) no cambia: el modelo no conoce los onces oficiales.
+
+
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano a las 11:13 Bogotá; catálogo, fichas y notas de la noche del 9-dic (≈ 22:00–22:40); once PROBABLE de Sofascore (leído 9-dic ≈ 22:00, `confirmada: false`), sin once oficial. Criterios de tipsters sin resultados verificados; el «X de 10 conjunto» y la p del modelo no son probabilidad real ni ventaja demostrada.
 
 ## Combo elegido (principal)

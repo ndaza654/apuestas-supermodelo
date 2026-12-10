@@ -1,5 +1,15 @@
 # Mini BB (cuota27) · Hapoel Be'er Sheva – Juventus · jueves 10-dic-2026 12:45 Bogotá
 
+## Con onces oficiales (11:48)
+Fuente: `onces_oficiales_1150.md` (Sofascore confirmado). Hapoel 4-3-3: entran Nachmias, Peretz, Zlatanović; salen Diop, João Victor, Malede; ausentes Ventura y Marciano. Juventus 3-4-2-1: entran Bremer, Çelik, Ekhator; salen Kelly, McKennie, Boga; ausentes Zhegrova, Cabal, Grabara, Thuram, Locatelli. (Solo tengo el resumen de entran/salen, no las posiciones exactas de cada uno.)
+- **Goles total Menos 4.5: sin efecto / levemente en contra.** Vuelve Zlatanović (delantero que el probable daba por baja), así que Hapoel marca algo más; a cambio Juve pierde a Boga (creación) y McKennie, y gana a Bremer atrás. El total sigue lejos de 5 (esperado 3,25); se mantiene.
+- **Córners de Hapoel Más 2.5: en contra leve.** Salen los extremos Malede y João Victor y Diop; entra un 9 de área. Menos centros y llegada por banda, aunque Hapoel sigue obligado a ganar. Sigue siendo la pata más débil (p 0,617).
+- **Tarjetas total Más 2.5: sin efecto.** El árbitro y la tensión no cambian.
+- **Veredicto: se mantiene** el trío (ids 10350819729, 10985523179, 10985523439; precio real 2,87, conjunto 7/10 y 6/9, calidad MEDIA). Nada obliga a reemplazarlo. Si el usuario quiere evitar la pata de córners, el único trío con precio real sin ella es el de Juve Menos que ya descarté por contexto; no recomiendo cambiarlo.
+
+---
+
+
 Fuentes y hora: `bb/cand3_*.json` (catálogo y precio real `mc-leg` leído 10-dic 11:13 Bogotá; la cuota por pata del cupón NO se leyó, se usa la del catálogo), ficha, contexto, notas, previa de Flashscore (9-dic 22:20), árbitro de ValueStats (9-dic 22:21), once PROBABLE de Sofascore (leído 9-dic ≈ 22:00; **no es el oficial**). Directos: 0 (sin enfrentamientos en la muestra). Criterios de tipsters sin resultados verificados; la p del modelo no es una probabilidad real ni una ventaja demostrada.
 
 ## Combo elegido: precio real 2,87 · conjunto Hapoel 7/10 · Juventus 6/9 · calidad MEDIA

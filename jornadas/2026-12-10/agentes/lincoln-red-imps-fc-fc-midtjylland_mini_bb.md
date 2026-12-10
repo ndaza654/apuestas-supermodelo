@@ -1,5 +1,14 @@
 # Mini BB (cuota27) · Lincoln Red Imps – FC Midtjylland · Conference League, jornada 5 de 6 · 10-dic-2026 12:45 Bogotá
 
+## Con onces oficiales (11:48 Bogotá) — CAMBIA el trío
+Fuente: `onces_oficiales_1150.md` (Sofascore, confirmado). **Lincoln pasa de 4-3-3 a 5-3-2** (entran Hankins, G. García, Mula, Idrissi; salen Nauzet, Cardozo, B. Lopes, Romero: cambia el portero y la línea defensiva). **Midtjylland pasa de 4-4-2 a 3-4-3** (entran Diao, Erlić, Wätjen, Gogorza; salen Kristensen, Emefile, Hong, Johannesen): tres delanteros y carrileros. Cho, Billing y Maxsø siguen fuera del once. Sin ausentes listados.
+Efecto sobre las patas del combo anterior (córners Midtjylland Menos 8,5 + goles Midtjylland Menos 3,5 + tarjetas Lincoln Menos 3,5, 2,60):
+1. **Córners Midtjylland Menos 8,5: en contra.** 3-4-3 con carrileros contra un 5-3-2 replegado empuja el juego por fuera y los centros; Midtjylland solo superó 8 una vez en 10 con otros dibujos, y esa serie ya no representa este once. Se pasa a la línea de córners TOTALES Menos 11,5 (esperado 9,8, +1,7; 7 y 9 de 10; Lincoln casi no saca córners en Europa: 0, 0 y 1) que absorbe 2–3 córners más de Midtjylland.
+2. **Goles Midtjylland Menos 3,5: en contra.** Tres delanteros contra un portero y una línea de cinco nuevos: sube la cola de goleada. Se pasa a goles TOTALES Menos 4,5 (un 4-0 pasa); sigue rompiéndose con 5 goles o más.
+3. **Tarjetas Lincoln Menos 3,5: en contra (leve).** Cinco defensores y un bloque bajo que defiende todo el partido cometen más faltas (en Europa ya hacía 10, 20 y 8); sigue siendo la pata más frágil. Se mantiene por falta de mejor opción con precio real (tarjetas totales Menos 5,5 tiene 7 y 7 de 10 y árbitro de 4,40).
+**Trío de reemplazo (precio real 2,55): goles totales Menos 4,5 @1,32 + córners totales Menos 11,5 @1,40 + tarjetas Lincoln Menos 3,5 @1,35.** X de 10 conjunto: Lincoln 5 de 10 · Midtjylland 6 de 10 (verificado). p del modelo 0,375 contra 0,392 exigido (96 %); calidad **media** (conjunto bajó de 8 y 9 a 5 y 6 porque se pide menos de Midtjylland y más de la defensa). Es honesto decir que el combo es más tolerante al nuevo guion pero con menos regularidad conjunta. Alternativa con precio real 2,57: goles totales Menos 4,5 + córners Midtjylland Menos 8,5 + tarjetas Lincoln Menos 3,5 (conjunto 6 y 6). Lo que ya no vale: el trío anterior con las dos patas de Midtjylland Menos.
+
+
 Fuentes y hora: precio real del cupón (`mc-leg`) leído en Betano a las 11:13 Bogotá; cuotas de catálogo, fichas y notas de la noche del 9-dic (≈ 22:00–22:40); once PROBABLE de Sofascore (leído 9-dic ≈ 22:00, `confirmada: false`), sin once oficial. Criterios de tipsters sin resultados verificados; el «X de 10 conjunto» y la p del modelo no son una probabilidad real ni una ventaja demostrada. Tarjetas: la serie solo trae amarillas y Betano cuenta puntos (roja = 2).
 
 ## Combo elegido (principal)

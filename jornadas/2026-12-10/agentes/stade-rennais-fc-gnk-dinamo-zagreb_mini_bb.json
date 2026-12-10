@@ -1,12 +1,39 @@
-{"clave":"stade-rennais-fc-gnk-dinamo-zagreb",
- "principal":{"ids":["10985185038","10995251859","10985165836"],"calidad":"media",
-  "breve":["Tiros al arco Dinamo Más 2.5 @1,47: 10/10 y 10/10, colchón +3,3 (≥3 también en sus 3 partidos de Europa League), pero p 0,64 y cifras infladas por la liga croata.",
-           "Remates Rennes Menos 18.5 @1,35: 8/10 y 10/10, colchón +6,2, la más sólida (p 0,72); solo 2 de 10 con 19+ remates.",
-           "Tarjetas total Más 2.5 @1,40: 8/10 y 9/10, 4,45 esperados, línea baja; sin árbitro confiable y serie solo de amarillas."],
-  "respaldo":["ambos","regularidad","ambos"],
-  "efecto_once":["a favor: Rennes sin Samba (entra Belazzoug) ni Merlin, defensa remendada","sin efecto: ataque completo de Rennes (Dia, Mayenda, Lepaul, Szymański); lo protege que Dinamo concede 8,8 remates","a favor leve: lateral y portero de reemplazo en Rennes y partido abierto"],
-  "contexto_breve":"Rennes 22º y Dinamo 17º en zona de playoff; modelo Rennes 57 %, 3,9 goles; previa BTTS Sí; el árbitro guardado en ValueStats (Frida Nielsen) no es el del partido (Yigal Frid).",
-  "rompe_breve":"Rennes se adelanta pronto, domina y deja a Dinamo en 2 tiros al arco, o Rennes dispara 19+ remates, o el árbitro deja la tarjeta total en 2 puntos.",
-  "por_que":"Es el trío con precio real de mayor p conjunta del modelo sin caer en precio bajo (0,319 = 89 % de 1/2,80) y con las 3 patas modeladas; el de faltas tiene mejor conjunto (7 y 8 de 10) pero sin p del modelo; los que llevan córners de Rennes o goles de Dinamo salen en precio bajo."},
- "alternativa":{"ids":["10985185038","10995251859","11000831341"],"texto":"Mismo precio real 2,80: tiros al arco Dinamo Más 2.5 + remates Rennes Menos 18.5 + faltas total Más 21.5 @1,42; conjunto 7/10 y 8/10, faltas 9/10 y 8/10 (esperado 24,4 vs 21,5); sin p del modelo para faltas y sin árbitro fiable."},
- "no_arma":null}
+{
+ "clave": "stade-rennais-fc-gnk-dinamo-zagreb",
+ "principal": {
+  "ids": [
+   "10985185038",
+   "10995251859",
+   "10985165836"
+  ],
+  "calidad": "media",
+  "breve": [
+   "Tiros al arco Dinamo Más 2.5 @1,47: 10/10 y 10/10, colchón +3,3 (≥3 también en sus 3 partidos de Europa League), pero p 0,64 y cifras infladas por la liga croata.",
+   "Remates Rennes Menos 18.5 @1,35: 8/10 y 10/10, colchón +6,2, la más sólida (p 0,72); solo 2 de 10 con 19+ remates.",
+   "Tarjetas total Más 2.5 @1,40: 8/10 y 9/10, 4,45 esperados, línea baja; sin árbitro confiable y serie solo de amarillas."
+  ],
+  "respaldo": [
+   "ambos",
+   "regularidad",
+   "ambos"
+  ],
+  "efecto_once": [
+   "en contra leve: Dinamo cambia 5 (sin Oršić, 2,2 tiros al arco por 90 en su historial, ni Mišić, Lisica, Domínguez, Goda; entran Galešić, Vinlöf, Kravtsov, D. Rodríguez y Hoxha, sin historial guardado); Beljo (1,8 por 90) y Stojković (1,3) siguen; Rennes sigue sin Samba y Merlin, y sin Rouault",
+   "en contra leve: sale Mayenda (0,9 tiros al arco por 90) y entra Nordin; Dia y Lepaul (2,7 por 90) siguen, y un Dinamo rotado puede dejar más pelota a Rennes: más remates posibles; 18.5 sigue lejos del promedio",
+   "sin efecto: Dinamo rota defensas y medios (Domínguez, Goda, Mišić) y Rennes cambia a Rouault; sin árbitro confiable"
+  ],
+  "contexto_breve": "Rennes 22º y Dinamo 17º en zona de playoff; modelo Rennes 57 %, 3,9 goles; previa BTTS Sí; el árbitro guardado en ValueStats (Frida Nielsen) no es el del partido (Yigal Frid).",
+  "rompe_breve": "Rennes se adelanta pronto, domina y deja a Dinamo en 2 tiros al arco, o Rennes dispara 19+ remates, o el árbitro deja la tarjeta total en 2 puntos.",
+  "por_que": "Es el trío con precio real de mayor p conjunta del modelo sin caer en precio bajo (0,319 = 89 % de 1/2,80) y con las 3 patas modeladas; el de faltas tiene mejor conjunto (7 y 8 de 10) pero sin p del modelo; los que llevan córners de Rennes o goles de Dinamo salen en precio bajo."
+ },
+ "alternativa": {
+  "ids": [
+   "10985185038",
+   "10995251859",
+   "11000831341"
+  ],
+  "texto": "Mismo precio real 2,80: tiros al arco Dinamo Más 2.5 + remates Rennes Menos 18.5 + faltas total Más 21.5 @1,42; conjunto 7/10 y 8/10, faltas 9/10 y 8/10 (esperado 24,4 vs 21,5); sin p del modelo para faltas y sin árbitro fiable."
+ },
+ "no_arma": null,
+ "once_oficial": "se mantiene (pata 1 más débil)"
+}

@@ -136,7 +136,7 @@ def main():
             for i, p in enumerate(f['patas']):
                 M.append(f"| {nombre_pata(p, f['loc'], f['vis'])} | {pr(p['precio'])} | {p['x_local'][0]}/{p['x_local'][1]} · {p['x_visit'][0]}/{p['x_visit'][1]} | {p['directos'][0]}/{p['directos'][1]} | {str(p.get('esperado')).replace('.', ',')} | {str(p.get('colchon')).replace('.', ',')} | {pct(p.get('p_modelo')) if p.get('p_modelo') not in (None,'None','') else 'sin modelo'} | {(pp.get('respaldo') or ['']*3)[i]} | {(pp.get('efecto_once') or ['']*3)[i]} |")
             M += ['', f"- **Por pata:** " + ' · '.join(f"({i+1}) {x}" for i, x in enumerate(pp.get('breve') or [])),
-                  f"- **Contexto:** {pp.get('contexto_breve','')}", f"- **Lo que lo rompe:** {pp.get('rompe_breve','')}", f"- **Por qué este:** {pp.get('por_que','')}"]
+                  f"- **Contexto:** {pp.get('contexto_breve','')}", f"- **Lo que lo rompe:** {pp.get('rompe_breve','')}", f"- **Por qué este:** {pp.get('por_que','')}", f"- **Once oficial (≈11:48):** {ag.get('once_oficial') or 'no revisado'}"]
             alt = ag.get('alternativa') or {}
             if alt.get('ids'):
                 tx = ''
@@ -146,6 +146,9 @@ def main():
             M.append('')
         if f['md']:
             M += ['<details><summary>Análisis completo del partido</summary>', '', f['md'], '', '</details>', '']
+    onc = open(f'{J}/onces_oficiales_1150.md', encoding='utf8').read() if os.path.exists(f'{J}/onces_oficiales_1150.md') else ''
+    if onc:
+        M += ['## Onces oficiales frente a los probables', '', onc, '']
     if a.avisos:
         M += ['## Avisos de datos', '', a.avisos, '']
     M += ['---', '', '**Límites:** una sola lectura de cuotas (' + a.leido + '); onces probables, no oficiales; los criterios (cumple, X de 10, colchón) son de tipsters y medios sin resultados verificados; la serie de tarjetas solo trae amarillas (Betano cuenta puntos); '
@@ -188,7 +191,7 @@ def main():
                 pm = pct(p.get('p_modelo')) if p.get('p_modelo') not in (None, 'None', '') else 'sin modelo'
                 H.append(f"<tr><td><b>{html.escape(nombre_pata(p, f['loc'], f['vis']))}</b><br><span class='note'>{html.escape((pp.get('breve') or ['']*3)[i])}</span></td><td>{pr(p['precio'])}</td><td>{p['x_local'][0]}/{p['x_local'][1]} · {p['x_visit'][0]}/{p['x_visit'][1]}</td><td>{p['directos'][0]}/{p['directos'][1]}</td><td>{str(p.get('esperado')).replace('.', ',')}</td><td>{str(p.get('colchon')).replace('.', ',')}</td><td>{pm}</td><td>{html.escape((pp.get('respaldo') or ['']*3)[i])}</td><td>{html.escape((pp.get('efecto_once') or ['']*3)[i])}</td></tr>")
             H.append('</table></div>')
-            H.append(f"<ul class='rel'><li><b>Contexto:</b> {html.escape(pp.get('contexto_breve',''))}</li><li><b>Lo que lo rompe:</b> {html.escape(pp.get('rompe_breve',''))}</li><li><b>Por qué este y no otro:</b> {html.escape(pp.get('por_que',''))}</li>")
+            H.append(f"<ul class='rel'><li><b>Contexto:</b> {html.escape(pp.get('contexto_breve',''))}</li><li><b>Lo que lo rompe:</b> {html.escape(pp.get('rompe_breve',''))}</li><li><b>Por qué este y no otro:</b> {html.escape(pp.get('por_que',''))}</li><li><b>Once oficial (≈11:48):</b> {html.escape(str(ag.get('once_oficial') or 'no revisado'))}</li>")
             alt = ag.get('alternativa') or {}
             if alt.get('ids'):
                 tx = ''
@@ -199,6 +202,8 @@ def main():
         if f['md']:
             H.append(f"<details><summary>Análisis completo del partido</summary><div class='ag'>{md_html(f['md'])}</div></details>")
         H.append('</section>')
+    if onc:
+        H.append('<details class="box"><summary>Onces oficiales frente a los probables (todos los partidos)</summary><div class="ag">' + md_html(onc) + '</div></details>')
     if a.avisos:
         H.append('<div class="box"><b>Avisos de datos.</b> ' + html.escape(a.avisos) + '</div>')
     H.append(f"<p class='note'><b>Límites.</b> Una sola lectura de cuotas ({html.escape(a.leido)}); onces probables, no oficiales; criterios de tipsters y medios sin resultados verificados; la serie de tarjetas solo trae amarillas (Betano cuenta puntos); p del modelo ausente en algunas patas (faltas, jugador); solo se preciaron los 20 mejores tríos por partido; «X de 10 conjunto» mide facilidad, no probabilidad.</p></main>")
