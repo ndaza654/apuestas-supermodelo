@@ -1,36 +1,32 @@
-# Selección — jueves 10-dic-2026 (hora Bogotá) · PRELIMINAR
+# Selección — jueves 10-dic-2026 (hora Bogotá) · FINAL de la etapa 1
 
-Hecha el 9-dic ≈ 21:50 con el calendario de Betano del 10-dic (124 partidos; `/api/sports/upcoming/calendar/FOOT/?day=1796878800000`) y la lectura de mercados de los 40 con más de 300 mercados o de Europa/Conference League (`mercados_dia.js`, una sola lectura, 0 errores). Chrome del usuario (ventana propia de Claude).
+Hecha el 9-dic 22:35 con **todo recolectado** (Betano 40 partidos, Sofascore 40, previas de Flashscore 36, árbitros 36, tablas UEL/UECL). Puntos 0–10 según el criterio del 25-nov: regularidad 0–4 (familias con «cumple» a cuota ≥ 1,40: `seleccion_base.json`) + contexto 0–3 (mi lectura de la tabla de la fase de liga y la previa) + liga 0–2 (Europa League +1; Conference, Liga MX y Arabia 0) + precio 0–1 (**0 para todos: una sola lectura de cuotas, sin CLV**). Los puntos de contexto son lectura mía de la posición en la tabla (cortes: top 8 directo, 9–24 playoff, 25+ fuera) y de la previa; no son datos de la fuente.
 
-**Estado: solo se hizo la lectura de mercados y esta selección.** No se recolectó Sofascore, Flashscore, árbitros, tablas ni alineaciones: este chat no está vinculado al computador del usuario y sin el puente de archivos no se pueden bajar los datos del navegador al repo (los volúmenes no caben por el chat). Todo lo de abajo es lectura de Betano; el 10-dic no se debe analizar hasta completar la etapa 1.
+Jornada 6 de 8 en Europa League y 5 de 6 en Conference League: todo se juega en los cortes del 8º/9º y del 24º/25º.
 
-## Qué ofrece Betano (los 36 de Europa/Conference + 4)
-Todos los partidos de Europa League y Conference League traen goles, córners, tarjetas, tiros al arco, remates y **mercados de jugador de estadística** (remates, tiros al arco, faltas; asistencias; entradas solo en Anderlecht–Hoffenheim, Jagiellonia–Crystal Palace, Celje–Olympiacos, Leverkusen–Besiktas, Milan–Sunderland, Bournemouth–Plzen y Benfica–OFI Creta). Sin faltas de jugador: Kuopio–CSKA Sofia y Egnatia–Zalgiris. Los de Arabia (Pro League) traen goles, córners, tarjetas y remates/tiros al arco de jugador (sin faltas). Cruz Azul–Chivas: goles, córners, tarjetas, remates y tiros al arco de jugador, sin faltas ni entradas.
+## Nivel A — a fondo (16 partidos, historial por jugador guardado)
+| Hora | Partido | Torneo | Reg | Ctx | Liga | Total | Qué se juega |
+|---|---|---|---|---|---|---|---|
+| 12:45 | AC Omonia – Celtic | UEL | 4 | 3 | 1 | 8 | 26º vs 25º: los dos pegados al corte del 24º |
+| 15:00 | SL Benfica – OFI Creta | UEL | 4 | 2 | 1 | 7 | Benfica 5º defiende el top 8; OFI 21º |
+| 15:00 | Bournemouth – Viktoria Plzeň | UEL | 4 | 2 | 1 | 7 | Líder (15 pts) contra 19º; previa pide goles |
+| 12:45 | Hapoel Be'er Sheva – Juventus | UEL | 4 | 2 | 1 | 7 | Juve 2º (el mejor ataque) contra el 35º |
+| 12:45 | Ararat-Armenia – NEC | UEL | 4 | 2 | 1 | 7 | Último (0 pts, 4-16) contra NEC 8º en el corte |
+| 12:45 | Lincoln Red Imps – Midtjylland | UECL | 4 | 3 | 0 | 7 | 29º vs 25º, ambos peleando el corte del 24º |
+| 12:45 | RSC Anderlecht – Hoffenheim | UEL | 4 | 2 | 1 | 7 | 11º vs 15º, playoff cómodo; Hoffenheim viene en racha |
+| 15:00 | Real Sociedad – Torreense | UEL | 3 | 3 | 1 | 7 | 27º vs 23º: ambos al borde del corte del 24º |
+| 12:45 | NK Celje – Olympiacos | UEL | 3 | 3 | 1 | 7 | Olympiacos 9º (corte del 8º) contra 28º |
+| 12:45 | Trabzonspor – Jablonec | UECL | 3 | 3 | 0 | 6 | Trabzon 8º, justo en el corte del top 8 |
+| 12:45 | Friburgo – Panathinaikos | UECL | 3 | 3 | 0 | 6 | 9º vs 5º, ambos con 9 pts y a un paso del top 8 |
+| 15:00 | Brighton – AS Mónaco | UECL | 3 | 3 | 0 | 6 | 2º vs 1º: duelo por el primer puesto |
+| 15:00 | Lyon – Union SG | UEL | 3 | 2 | 1 | 6 | 14º vs 6º; Lyon necesita subir |
+| 12:45 | Jagiellonia – Crystal Palace | UEL | 3 | 2 | 1 | 6 | 30º (4 pts) contra Palace 12º |
+| 15:00 | AC Milan – Sunderland | UEL | 2 | 3 | 1 | 6 | 20º vs 13º; Milan sin Rabiot ni Gila ni Chukwueze |
+| 12:45 | Olympique Marseille – Celta | UEL | 2 | 3 | 1 | 6 | 24º vs 32º: Marseille en el corte, Celta casi fuera |
 
-## Nivel A propuesto — a fondo (14): historial por jugador obligatorio (regla del 14-nov)
-| Hora | Partido | Competición | Mercados Betano leídos |
-|---|---|---|---|
-| 12:45 | Olympique Marseille – Celta de Vigo | Europa League | 518 |
-| 12:45 | RSC Anderlecht – Hoffenheim | Europa League | 545 |
-| 12:45 | Jagiellonia Bialystok – Crystal Palace | Europa League | 536 |
-| 12:45 | Hapoel Beer Sheva – Juventus | Europa League | 483 |
-| 12:45 | NK Celje – Olympiacos | Europa League | 533 |
-| 12:45 | AC Omonia – Celtic | Europa League | 496 |
-| 15:00 | Bayer Leverkusen – Besiktas | Europa League | 547 |
-| 15:00 | Olympique Lyon – Union Saint-Gilloise | Europa League | 518 |
-| 15:00 | AC Milan – Sunderland | Europa League | 565 |
-| 15:00 | AFC Bournemouth – Viktoria Plzen | Europa League | 532 |
-| 15:00 | SL Benfica – OFI Creta | Europa League | 571 |
-| 15:00 | Real Sociedad – Uniao Torreense | Europa League | 493 |
-| 15:00 | Brighton – AS Mónaco | Europa League | 480 |
-| 15:00 | Red Bull Salzburg – Sparta Praga | Europa League | 529 |
-Criterio provisional (solo Betano): clubes de ligas grandes o con mercados de entradas, y los 15:00 por tener más mercados. **Falta lo que de verdad decide** (tabla de la fase de liga, qué se juega, estadísticas de 10 partidos con ≥ 8 por equipo, árbitro, onces): la lista se confirma o se cambia al recolectar.
+## Nivel B — reserva, solo si el usuario los pide (15 partidos, datos completos pero menos puntos)
+Rennes–Dinamo Zagreb (6), AZ Alkmaar–Sturm Graz (6), Getafe–Inter Club d'Escaldes (5), Leverkusen–Besiktas, Lech Poznań–Ferencváros, Thun–Gent, Hajduk–Nordsjælland, Salzburg–Sparta, Hearts–Borac, Copenhague–Lugano, Riga–Atalanta, Egnatia–Zalgiris, Aarhus–Twente, Iberia 1999–Estrella Roja, Kuopio–CSKA Sofía.
 
-## Nivel B — mercados de equipo y jugador, para ver si la recolección alcanza
-Conference League 12:45: Trabzonspor–Jablonec, Kuopio–CSKA Sofia, FC Copenhague–Lugano, Riga–Atalanta, Brann–Braga, Getafe–Inter Club d'Escaldes, Iberia 1999–Estrella Roja, Friburgo–Panathinaikos, Lincoln Red Imps–Midtjylland, Ararat-Armenia–NEC (Europa), Rennes–Dinamo Zagreb (Europa), AZ Alkmaar–Sturm Graz (Europa). 15:00: Lech Poznan–Ferencvaros, Levski Sofia–Lillestrom, Thun–Gent, Egnatia–Zalgiris, Mjällby–Pafos, Sint-Truiden–Ajax, Aarhus–Twente, Hajduk Split–Nordsjælland, Hearts–Borac. Otros: Kairat–Universitatea Craiova (Conference, 10:30), Cruz Azul–Chivas (Liga MX, 21:00), Pro League de Arabia (Abha–Al Riyadh 07:30, Al Faisaly–Al Khaleej 09:45, Diriyah–Al Fayha 12:30).
-
-## Fuera de la selección
-Los otros 84 partidos del día (Egipto, Arabia 2.ª, Uganda, Túnez, Israel, Escocia, etc.) traen 24–140 mercados, sin mercados de jugador de estadística; no se recolectan.
-
-## Límites
-Una sola lectura de Betano (≈ 21:45 del 9-dic): sin CLV ni precio real de Bet Builder. Selección sin leer Sofascore/Flashscore. Los mercados «leídos» son los distintos que entrega la API por partido (unión de varias pestañas), no el total anunciado.
+## No se analizan a fondo (9)
+Sint-Truiden–Ajax (pocas familias con «cumple»: 2), Levski–Lillestrøm (0), Kairat–Craiova (0), Mjällby–Pafos (0), Brann–Braga (0), Cruz Azul–Chivas (Liga MX, 21:00: **no leí tabla ni qué se juega**), y los tres de Arabia (Abha–Al Riyadh, Al Faisaly–Al Khaleej, Diriyah–Al Fayha: sin tabla, sin previa, sin árbitro anunciado; en Diriyah–Al Fayha Sofascore no publicó el once y el historial por jugador salió con 32 de 50).
+Nada se descarta en silencio: sus fichas, líneas y `ranking.md` están en el repo y el usuario puede pedirlos.

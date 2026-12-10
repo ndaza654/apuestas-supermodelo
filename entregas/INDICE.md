@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-09 | 22:45 | Recolección etapa 1 y selección del 10-dic (16 a fondo, 40 con Betano) | 40 de Europa/Conference, Liga MX y Arabia | entregas/2026-12-09/2245_recoleccion_10dic_seleccion.md |
 | 2026-12-09 | 21:55 | Balance del 9-dic (40 partidos, todo calificado con Sofascore+Flashscore): BB Boost 0 de 4, mini BB Champions 7 de 8 partidos, filtro v1 11 de 21; boletos del usuario sin leer (sin sesión en Betano) | Champions, Youth League, ACL Two, Colombia, Intercontinental | entregas/2026-12-09/2155_balance_9dic.md |
 | 2026-12-09 | 17:50 | BB Boost Mejora Diaria: a qué partido va | Nacional – Once Caldas · Santa Fe – Medellín | entregas/2026-12-09/1750_bb_boost_nacional_caldas_vs_santafe_medellin.md |
 | 2026-12-09 | 14:15 | BB Boost FINAL con once oficial | Arsenal – Real Madrid | entregas/2026-12-09/1415_bb_boost_arsenal_real_madrid.md |

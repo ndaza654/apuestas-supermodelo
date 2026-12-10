@@ -1,0 +1,49 @@
+{
+ "se_juega": "Conference League fase de liga, jornada 5 de 6: Brighton & Hove Albion zona de octavos (1–8), AS Monaco zona de octavos (1–8). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera",
+ "tabla": "Brighton & Hove Albion 2º (10 pts, 9-0) · AS Monaco 1º (12 pts, 10-3)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "2º con 10 pts en 4 partidos (3G 1E 0P, 9-0); zona de octavos (1–8)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "1º con 12 pts en 4 partidos (4G 0E 0P, 10-3); zona de octavos (1–8)"
+ },
+ "arbitro": "Berke B. (ValueStats: 110 partidos; muestra de 20: 4.29 amarillas y 0.05 rojas por partido en total)",
+ "onces": "once probable de Sofascore leído ≈ 21:20–22:30 Bogotá del 9-dic; sin oficial",
+ "flags": "necesita_ganar sale por regla de posición (≤3,5 puestos de un corte: 8º/9º o 24º/25º, o ya en zona de eliminación); es mi lectura de la tabla, no un dato de la fuente. Sin previa de prensa leída.",
+ "fuentes": [
+  "Betano 9-dic ≈ 21:55 Bogotá",
+  "Flashscore previa humana, 9-dic ≈ 22:20 Bogotá",
+  "Sofascore standings/total UEL/UECL, leído 9-dic ≈ 22:30 Bogotá",
+  "ValueStats árbitros, 9-dic ≈ 22:21 Bogotá"
+ ],
+ "previa": "Previa de Flashscore (John Pennington): sugiere «Empate». Poca diferencia entre los dos y Brighton viene de dos empates.",
+ "bajas_clave": "Brighton & Hove Albion: Lewis Dunk, Malick Yalcouyé, Matt O'Riley; AS Monaco: Ansu Fati, Paris Brunner",
+ "guion": {
+  "resumen": "Conference League fase de liga, jornada 5 de 6: Brighton & Hove Albion zona de octavos (1–8), AS Monaco zona de octavos (1–8). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Brighton & Hove Albion 2º (10 pts, 9-0) · AS Monaco 1º (12 pts, 10-3) · Modelo: local 67% · empate 20% · visitante 13%; goles esperados ≈ 2.2 · Árbitro: Berke B. (ValueStats: 110 partidos; muestra de 20: 4.29 amarillas y 0.05 rojas por partido en total)",
+  "domina": "local",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 10.5,
+    "cuota": 1.47
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.55
+   }
+  ],
+  "escrito": "22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

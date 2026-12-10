@@ -1,0 +1,48 @@
+{
+ "se_juega": "Conference League fase de liga, jornada 5 de 6: FC Iberia 1999 zona de playoff (9–24), FK Crvena zvezda zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera",
+ "tabla": "FC Iberia 1999 24º (4 pts, 3-5) · FK Crvena zvezda 19º (5 pts, 7-7)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "24º con 4 pts en 4 partidos (1G 1E 2P, 3-5); zona de playoff (9–24)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "19º con 5 pts en 4 partidos (1G 2E 1P, 7-7); zona de playoff (9–24)"
+ },
+ "arbitro": "Radina M. (ValueStats: 106 partidos; muestra de 20: 4.38 amarillas y 0.2 rojas por partido en total)",
+ "onces": "once probable de Sofascore leído ≈ 21:20–22:30 Bogotá del 9-dic; sin oficial",
+ "flags": "necesita_ganar sale por regla de posición (≤3,5 puestos de un corte: 8º/9º o 24º/25º, o ya en zona de eliminación); es mi lectura de la tabla, no un dato de la fuente. Sin previa de prensa leída.",
+ "fuentes": [
+  "Betano 9-dic ≈ 21:55 Bogotá",
+  "Flashscore previa humana, 9-dic ≈ 22:20 Bogotá",
+  "Sofascore standings/total UEL/UECL, leído 9-dic ≈ 22:30 Bogotá",
+  "ValueStats árbitros, 9-dic ≈ 22:21 Bogotá"
+ ],
+ "previa": "Previa de Flashscore (Ryan Fisher): sugiere «Gana Estrella Roja sin recibir gol». Iberia no marca desde la jornada 4 y Estrella Roja tiene mucha más experiencia europea.",
+ "bajas_clave": "FK Crvena zvezda: Adem Avdić",
+ "guion": {
+  "resumen": "Conference League fase de liga, jornada 5 de 6: FC Iberia 1999 zona de playoff (9–24), FK Crvena zvezda zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · FC Iberia 1999 24º (4 pts, 3-5) · FK Crvena zvezda 19º (5 pts, 7-7) · Modelo: local 14% · empate 20% · visitante 67%; goles esperados ≈ 2.6 · Árbitro: Radina M. (ValueStats: 106 partidos; muestra de 20: 4.38 amarillas y 0.2 rojas por partido en total)",
+  "domina": "visitante",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 10.5,
+    "cuota": 1.44
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.53
+   }
+  ],
+  "escrito": "22:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}
