@@ -1,0 +1,60 @@
+{
+ "clave": "sl-benfica-ofi-creta",
+ "principal": {
+  "ids": [
+   "10350892950",
+   "10996030697"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10350892950",
+    "texto": "SL Benfica · Goles Menos 4.5 @1.32",
+    "esperado": "1.8 goles de Benfica (colchón +2.7; partido total ≈2,9)",
+    "p": 0.7898,
+    "ev": 0.043,
+    "respaldo": "regularidad",
+    "regularidad": "10/10 y 10/10, directos 0/0",
+    "contexto": "Partido decisivo para ambos (Benfica 5º, OFI 21º): los primeros tiempos suelen ser más cerrados que el promedio; los datos esperan 2,9 goles, por debajo de la línea principal de 3,5; la previa de Flashscore pide victoria local con 3,5+ goles totales, compatible con ≤4 de Benfica.",
+    "once": "a favor leve: Benfica sin Durán (su delantero suplente) con Pavlidis de punta; OFI con 3 centrales y Dickmann ausente",
+    "riesgo": "Goleada local 5+ (Benfica es 89 % favorito); el contexto no suma factores a favor del Menos, solo la regularidad."
+   },
+   {
+    "id": "10996030697",
+    "texto": "SL Benfica · Tiros al arco Menos 10.5 @1.37",
+    "esperado": "5.6 tiros al arco de Benfica (colchón +4.9)",
+    "p": 0.6988,
+    "ev": -0.043,
+    "respaldo": "regularidad",
+    "regularidad": "9/10 y 10/10, directos 0/0",
+    "contexto": "Remates totales esperados 26,9 contra una línea principal de 33,5: los datos no apuntan a un aluvión; en contra, Benfica necesita ganar y OFI llega con 3 centrales, lo que puede darle volumen.",
+    "once": "a favor leve: sin Durán ni Barrenechea y Barreiro, Benfica pierde un rematador y circulación; Pavlidis solo arriba",
+    "riesgo": "Si OFI se encierra y Benfica remata en volumen (líneas de Menos de equipo caen junto con el goles Menos cuando el guion se invierte); es la única pata de «tiros al arco Menos de un equipo»."
+   }
+  ],
+  "contexto_breve": "Europa League, jornada 6 de 8: Benfica 5º (12 pts, ganó 9 de sus últimos 10; modelo 89 %) y OFI Crete 21º (6 pts) en zona de playoff, los dos necesitan ganar. Once oficial leído ≈14:05: Benfica sin Barrenechea, Durán ni Barreiro y OFI sin Dickmann; árbitro Petrescu sin historial leído en ValueStats.",
+  "rompe_breve": "Goleada de Benfica (4+ goles propios o 11+ tiros al arco) que hace caer las dos patas juntas; un gol temprano de Benfica que abre el partido.",
+  "por_que": "Son dos patas del mismo equipo con 9–10/10 en ambos lados y los mayores colchones del pool; el simulador da p conjunta 0,62 (stress 0,576), la mejor de las parejas ≥1,80 de este partido y con EV positivo (+0,12 sobre producto 1,81). Se renuncia a tarjetas como principal porque el árbitro Petrescu no tiene historial leído (la ficha de tarjetas pide el árbitro primero), aunque el contexto las respalda. Calidad media: la regularidad manda y el contexto solo no contradice."
+ },
+ "alternativa": {
+  "ids": [
+   "10985853940",
+   "10350892950"
+  ],
+  "texto": "Tarjetas total Más 2.5 @1.47 + Benfica goles Menos 4.5 @1.32 (producto 1.94): tarjetas 7/10 y 9/10, esperado 5.1 (colchón +2.6), p 0,692, EV +0,018, con contexto muy a favor (decisivo, 27,5 faltas esperadas); p conjunta ≈0,55 (producto, sin p_joint). Falla de calidad: árbitro sin historial y tarjetas de Benfica bajando (3,7 en los últimos 3 contra 5,0)."
+ },
+ "orden_precio": [
+  [
+   "10350892950",
+   "10996030697"
+  ],
+  [
+   "10985853940",
+   "10350892950"
+  ],
+  [
+   "10350892950",
+   "10985860931"
+  ]
+ ]
+}

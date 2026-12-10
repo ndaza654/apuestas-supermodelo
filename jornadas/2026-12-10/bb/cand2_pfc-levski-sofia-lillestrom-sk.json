@@ -1,0 +1,793 @@
+{
+ "partido": "PFC Levski Sofia - Lillestrom SK",
+ "hora": 1796932800000,
+ "leida": "2026-12-10T18:29:30.535Z",
+ "pool": [
+  {
+   "id": "10985829698",
+   "mercado": "tarjetas",
+   "ambito": "total",
+   "linea": 5.5,
+   "lado": "Menos",
+   "precio": 1.31,
+   "x_local": [
+    7,
+    10
+   ],
+   "x_visit": [
+    9,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "3.85",
+   "colchon": "1.65",
+   "p": 0.7364,
+   "p_fuente": "modelo",
+   "ev": -0.035,
+   "alerta": "",
+   "nombre": "Menos 5.5"
+  },
+  {
+   "id": "10350898533",
+   "mercado": "goles",
+   "ambito": "local",
+   "linea": 2.5,
+   "lado": "Menos",
+   "precio": 1.27,
+   "x_local": [
+    9,
+    10
+   ],
+   "x_visit": [
+    8,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "1.4",
+   "colchon": "1.1",
+   "p": 0.7479,
+   "p_fuente": "modelo",
+   "ev": -0.05,
+   "alerta": "",
+   "nombre": "Menos 2.5"
+  },
+  {
+   "id": "10996029190",
+   "mercado": "al_arco",
+   "ambito": "total",
+   "linea": 10.5,
+   "lado": "Menos",
+   "precio": 1.24,
+   "x_local": [
+    7,
+    10
+   ],
+   "x_visit": [
+    7,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "9.05",
+   "colchon": "1.45",
+   "p": 0.7792,
+   "p_fuente": "modelo",
+   "ev": -0.034,
+   "alerta": "",
+   "nombre": "Menos 10.5"
+  },
+  {
+   "id": "10985829712",
+   "mercado": "tarjetas",
+   "ambito": "local",
+   "linea": 2.5,
+   "lado": "Menos",
+   "precio": 1.39,
+   "x_local": [
+    8,
+    10
+   ],
+   "x_visit": [
+    9,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "1.55",
+   "colchon": "0.95",
+   "p": 0.6926,
+   "p_fuente": "modelo",
+   "ev": -0.037,
+   "alerta": "",
+   "nombre": "Menos 2.5"
+  },
+  {
+   "id": "10996029234",
+   "mercado": "remates",
+   "ambito": "local",
+   "linea": 17.5,
+   "lado": "Menos",
+   "precio": 1.22,
+   "x_local": [
+    7,
+    9
+   ],
+   "x_visit": [
+    7,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "14.97",
+   "colchon": "2.53",
+   "p": 0.7805,
+   "p_fuente": "modelo",
+   "ev": -0.048,
+   "alerta": "",
+   "nombre": "Menos 17.5"
+  },
+  {
+   "id": "10996029244",
+   "mercado": "fueras",
+   "ambito": "total",
+   "linea": 3.5,
+   "lado": "Menos",
+   "precio": 1.35,
+   "x_local": [
+    8,
+    10
+   ],
+   "x_visit": [
+    7,
+    8
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "1.86",
+   "colchon": "1.64",
+   "p": 0.7007,
+   "p_fuente": "modelo",
+   "ev": -0.054,
+   "alerta": "",
+   "nombre": "Menos 3.5"
+  }
+ ],
+ "pares": [
+  {
+   "patas": [
+    {
+     "id": "10350898533",
+     "mercado": "goles",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.27,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.4",
+     "colchon": "1.1",
+     "p": 0.7479,
+     "p_fuente": "modelo",
+     "ev": -0.05,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    },
+    {
+     "id": "10985829712",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.39,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.55",
+     "colchon": "0.95",
+     "p": 0.6926,
+     "p_fuente": "modelo",
+     "ev": -0.037,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    }
+   ],
+   "producto": 1.77,
+   "conjunto": {
+    "local": [
+     7,
+     10
+    ],
+    "visitante": [
+     7,
+     10
+    ]
+   },
+   "suma": 14,
+   "minimo": 7,
+   "p_prod": 0.518,
+   "ev_prod": -0.086,
+   "p_joint": 0.498,
+   "p_stress": 0.462
+  },
+  {
+   "patas": [
+    {
+     "id": "10985829698",
+     "mercado": "tarjetas",
+     "ambito": "total",
+     "linea": 5.5,
+     "lado": "Menos",
+     "precio": 1.31,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "3.85",
+     "colchon": "1.65",
+     "p": 0.7364,
+     "p_fuente": "modelo",
+     "ev": -0.035,
+     "alerta": "",
+     "nombre": "Menos 5.5"
+    },
+    {
+     "id": "10350898533",
+     "mercado": "goles",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.27,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.4",
+     "colchon": "1.1",
+     "p": 0.7479,
+     "p_fuente": "modelo",
+     "ev": -0.05,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    }
+   ],
+   "producto": 1.66,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     7,
+     10
+    ]
+   },
+   "suma": 13,
+   "minimo": 6,
+   "p_prod": 0.551,
+   "ev_prod": -0.084,
+   "p_joint": 0.534,
+   "p_stress": 0.498
+  },
+  {
+   "patas": [
+    {
+     "id": "10996029190",
+     "mercado": "al_arco",
+     "ambito": "total",
+     "linea": 10.5,
+     "lado": "Menos",
+     "precio": 1.24,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.05",
+     "colchon": "1.45",
+     "p": 0.7792,
+     "p_fuente": "modelo",
+     "ev": -0.034,
+     "alerta": "",
+     "nombre": "Menos 10.5"
+    },
+    {
+     "id": "10985829712",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.39,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.55",
+     "colchon": "0.95",
+     "p": 0.6926,
+     "p_fuente": "modelo",
+     "ev": -0.037,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    }
+   ],
+   "producto": 1.72,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     7,
+     10
+    ]
+   },
+   "suma": 13,
+   "minimo": 6,
+   "p_prod": 0.54,
+   "ev_prod": -0.07,
+   "p_joint": 0.534,
+   "p_stress": 0.496
+  },
+  {
+   "patas": [
+    {
+     "id": "10985829712",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.39,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.55",
+     "colchon": "0.95",
+     "p": 0.6926,
+     "p_fuente": "modelo",
+     "ev": -0.037,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    },
+    {
+     "id": "10996029244",
+     "mercado": "fueras",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.86",
+     "colchon": "1.64",
+     "p": 0.7007,
+     "p_fuente": "modelo",
+     "ev": -0.054,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    }
+   ],
+   "producto": 1.88,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     7,
+     8
+    ]
+   },
+   "suma": 13,
+   "minimo": 6,
+   "p_prod": 0.485,
+   "ev_prod": -0.089,
+   "p_joint": 0.485,
+   "p_stress": 0.45
+  },
+  {
+   "patas": [
+    {
+     "id": "10350898533",
+     "mercado": "goles",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.27,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.4",
+     "colchon": "1.1",
+     "p": 0.7479,
+     "p_fuente": "modelo",
+     "ev": -0.05,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    },
+    {
+     "id": "10996029244",
+     "mercado": "fueras",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.86",
+     "colchon": "1.64",
+     "p": 0.7007,
+     "p_fuente": "modelo",
+     "ev": -0.054,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    }
+   ],
+   "producto": 1.71,
+   "conjunto": {
+    "local": [
+     8,
+     10
+    ],
+    "visitante": [
+     5,
+     8
+    ]
+   },
+   "suma": 13,
+   "minimo": 5,
+   "p_prod": 0.524,
+   "ev_prod": -0.102,
+   "p_joint": 0.528,
+   "p_stress": 0.49
+  },
+  {
+   "patas": [
+    {
+     "id": "10996029190",
+     "mercado": "al_arco",
+     "ambito": "total",
+     "linea": 10.5,
+     "lado": "Menos",
+     "precio": 1.24,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.05",
+     "colchon": "1.45",
+     "p": 0.7792,
+     "p_fuente": "modelo",
+     "ev": -0.034,
+     "alerta": "",
+     "nombre": "Menos 10.5"
+    },
+    {
+     "id": "10996029244",
+     "mercado": "fueras",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.86",
+     "colchon": "1.64",
+     "p": 0.7007,
+     "p_fuente": "modelo",
+     "ev": -0.054,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    }
+   ],
+   "producto": 1.67,
+   "conjunto": {
+    "local": [
+     7,
+     10
+    ],
+    "visitante": [
+     5,
+     8
+    ]
+   },
+   "suma": 12,
+   "minimo": 5,
+   "p_prod": 0.546,
+   "ev_prod": -0.086,
+   "p_joint": 0.548,
+   "p_stress": 0.509
+  },
+  {
+   "patas": [
+    {
+     "id": "10985829698",
+     "mercado": "tarjetas",
+     "ambito": "total",
+     "linea": 5.5,
+     "lado": "Menos",
+     "precio": 1.31,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "3.85",
+     "colchon": "1.65",
+     "p": 0.7364,
+     "p_fuente": "modelo",
+     "ev": -0.035,
+     "alerta": "",
+     "nombre": "Menos 5.5"
+    },
+    {
+     "id": "10996029244",
+     "mercado": "fueras",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      8
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.86",
+     "colchon": "1.64",
+     "p": 0.7007,
+     "p_fuente": "modelo",
+     "ev": -0.054,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    }
+   ],
+   "producto": 1.77,
+   "conjunto": {
+    "local": [
+     5,
+     10
+    ],
+    "visitante": [
+     7,
+     8
+    ]
+   },
+   "suma": 12,
+   "minimo": 5,
+   "p_prod": 0.516,
+   "ev_prod": -0.087,
+   "p_joint": 0.514,
+   "p_stress": 0.477
+  },
+  {
+   "patas": [
+    {
+     "id": "10985829712",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Menos",
+     "precio": 1.39,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "1.55",
+     "colchon": "0.95",
+     "p": 0.6926,
+     "p_fuente": "modelo",
+     "ev": -0.037,
+     "alerta": "",
+     "nombre": "Menos 2.5"
+    },
+    {
+     "id": "10996029234",
+     "mercado": "remates",
+     "ambito": "local",
+     "linea": 17.5,
+     "lado": "Menos",
+     "precio": 1.22,
+     "x_local": [
+      7,
+      9
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "14.97",
+     "colchon": "2.53",
+     "p": 0.7805,
+     "p_fuente": "modelo",
+     "ev": -0.048,
+     "alerta": "",
+     "nombre": "Menos 17.5"
+    }
+   ],
+   "producto": 1.7,
+   "conjunto": {
+    "local": [
+     5,
+     9
+    ],
+    "visitante": [
+     6,
+     10
+    ]
+   },
+   "suma": 11,
+   "minimo": 5,
+   "p_prod": 0.541,
+   "ev_prod": -0.083,
+   "p_joint": 0.534,
+   "p_stress": 0.495
+  }
+ ]
+}

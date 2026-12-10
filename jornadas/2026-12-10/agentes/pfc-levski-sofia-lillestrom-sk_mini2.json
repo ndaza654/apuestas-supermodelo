@@ -1,0 +1,60 @@
+{
+ "clave": "pfc-levski-sofia-lillestrom-sk",
+ "principal": {
+  "ids": [
+   "10350898533",
+   "10985829698"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10350898533",
+    "texto": "Levski · Goles Menos 2.5 @1.27",
+    "esperado": "1.4 goles del Levski (colchón 1.1)",
+    "p": 0.7479,
+    "ev": -0.05,
+    "respaldo": "ambos",
+    "regularidad": "Levski 9/10 y Lillestrøm concede ≤2 en 8/10; directos sin datos (0/0)",
+    "contexto": "Guion cerrado, la previa de Flashscore sugiere Menos de 2,5 goles y el Levski baja a 1,3 goles en sus últimos 3; Lillestrøm (33º, 2-10 en goles) necesita ganar pero marca poco (2 puntos en 5).",
+    "once": "en contra leve: Lillestrøm sin su portero titular Garnås (juega Dahlberg); por lo demás once oficial sin cambios de guion",
+    "riesgo": "Un Levski local y favorito (56 % del modelo) que marque 3 contra un portero suplente."
+   },
+   {
+    "id": "10985829698",
+    "texto": "Total · Tarjetas Menos 5.5 @1.31",
+    "esperado": "3.85 tarjetas (colchón 1.65)",
+    "p": 0.7364,
+    "ev": -0.035,
+    "respaldo": "regularidad",
+    "regularidad": "Levski 7/10 y Lillestrøm 9/10; directos sin datos (0/0)",
+    "contexto": "Árbitro Očenáš: 4,2 puntos Betano en sus últimos 20 y solo 25 % de partidos sobre 5,5 en esa muestra (promedio de 110 partidos: 4,8 amarillas, por eso el colchón es corto). Contra: Lillestrøm necesita ganar y el Levski cortará con faltas tácticas.",
+    "once": "sin efecto: onces oficiales; Lillestrøm 4-1-4-1 y Levski 4-2-3-1 sin ausencias que cambien el nivel de contacto",
+    "riesgo": "Partido caliente por la necesidad del visitante que cruce 6 puntos; es la pata más débil (7/10 local, colchón 1,65)."
+   }
+  ],
+  "contexto_breve": "Europa League, jornada 6 de 8: Levski (16º, favorito 56 % del modelo) recibe a Lillestrøm (33º, necesita ganar). Guion cerrado, previa de Flashscore a favor de Menos de 2,5 goles; árbitro Očenáš con 5 penales en 20 partidos.",
+  "rompe_breve": "Lillestrøm obligado a abrirse y el Levski marcando 3, o un partido con roja que dispare las tarjetas a 6+ puntos.",
+  "por_que": "Es el par con mayor regularidad individual (goles local Menos 2.5: 9/10 y 8/10; tarjetas Menos 5.5: 7/10 y 9/10) y respaldo de contexto distinto en cada pata (guion cerrado y previa para goles; árbitro para tarjetas). Se descartaron los pares con tarjetas del Levski Menos 2.5 (colchón 0,95 y el contexto empuja a faltas) y los de tiros al arco/remates porque Lillestrøm necesita ganar y los datos esperan 9,1 tiros al arco. El precio por producto es 1.66 (piso); p_joint 0.534, p_stress 0.498 del cand2, conjunto 6/10 y 7/10."
+ },
+ "alternativa": {
+  "ids": [
+   "10350898533",
+   "10996029244"
+  ],
+  "texto": "Levski goles Menos 2.5 @1.27 + Total fueras de juego Menos 3.5 @1.35 (producto 1.71, p_joint 0.528; fueras 8/10 y 7/8, esperado 1.86 colchón 1.64): no depende del árbitro, pero el conjunto visitante es 5/8 y Lillestrøm necesita ganar (+ fueras)."
+ },
+ "orden_precio": [
+  [
+   "10350898533",
+   "10985829698"
+  ],
+  [
+   "10350898533",
+   "10996029244"
+  ],
+  [
+   "10350898533",
+   "10985829712"
+  ]
+ ]
+}

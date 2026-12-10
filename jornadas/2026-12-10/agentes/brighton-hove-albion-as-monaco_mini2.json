@@ -1,0 +1,60 @@
+{
+ "clave": "brighton-hove-albion-as-monaco",
+ "principal": {
+  "ids": [
+   "10357046932",
+   "10987097810"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10357046932",
+    "texto": "Brighton · Goles Menos 2,5 @1,39",
+    "esperado": "1,05 goles de Brighton por la ficha (colchón 1,45); el modelo es más alto (p 0,633)",
+    "p": 0.6334,
+    "ev": -0.12,
+    "respaldo": "regularidad",
+    "regularidad": "9/10 y 9/10, directos 0/0 (sin directos)",
+    "contexto": "Duelo de los dos primeros de la fase de liga sin necesidad de ganar, guion cerrado; Brighton viene marcando poco (0,3 goles totales en sus últimos 3 partidos según la ficha), aunque Mónaco subió a 4,0.",
+    "once": "sin efecto: once probable con Dunk, Yalcouyé y O'Riley fuera; ataque Gómez, Kostoulas, Osman sin cambios de peso respecto a lo esperado",
+    "riesgo": "El modelo no ve tan bajo a Brighton como la ficha (67 % local); si Brighton se adelanta y Mónaco abre el juego (Mónaco marca en 7 de 10 de sus partidos), 3 goles locales rompen la pata."
+   },
+   {
+    "id": "10987097810",
+    "texto": "Total · Tiros al arco Menos 10,5 @1,55",
+    "esperado": "8,2 tiros al arco (colchón 2,3; línea principal 9,5)",
+    "p": 0.6138,
+    "ev": -0.049,
+    "respaldo": "ambos",
+    "regularidad": "8/10 y 8/10, directos 0/0 (sin directos)",
+    "contexto": "Los datos esperan 8,2 tiros al arco contra línea principal 9,5 y 26,1 remates contra 28,5: guion cerrado entre dos equipos que no se juegan nada.",
+    "once": "a favor leve: Mónaco 3-4-2-1 con tres centrales y sin Fati ni Brunner, Brighton sin Dunk pero con Svoboda y Struijk; once probable, sin confirmar",
+    "riesgo": "Un gol temprano que abra el partido; es la única pata de tiros al arco Menos del combo y cae junto con la de goles si el guion se invierte."
+   }
+  ],
+  "contexto_breve": "Conference League, jornada 5: Brighton (2º) y Mónaco (1º) ya están en zona de octavos y ninguno necesita ganar; la previa de Flashscore sugiere empate y el guion es cerrado (goles esperados 2,2, córners 8,7). Árbitro Berke: solo 3,9 tarjetas por partido en sus últimos 20.",
+  "rompe_breve": "Gol temprano que abra el partido (Mónaco marca en 7 de 10; Brighton es local favorito 67 %) o un equipo que salga a ganar con goles y remates.",
+  "por_que": "Da el precio más alto (2,15) con buena regularidad en las dos patas (9/10 y 9/10; 8/10 y 8/10; conjunto 8/10 y 8/10) y la mejor p conjunta con EV de producto ≈ −1 %, lo mejor de este partido (los demás pares quedan entre −8 % y −17 %). Solo una pata de tiros al arco Menos y es total, no de un equipo. Es «media» porque el once es probable, la pata de goles tiene el desacuerdo ficha-modelo y el árbitro no empuja a favor de tarjetas."
+ },
+ "alternativa": {
+  "ids": [
+   "10961388230",
+   "10987096740"
+  ],
+  "texto": "Total · Córners Menos 10,5 @1,47 (10/10 y 7/10, esperado 8,65, colchón 1,85, p 0,64, EV −0,06) + Total · Tarjetas Más 2,5 @1,29 (9/10 y 8/9, esperado 4,78, colchón 2,28, p 0,75, EV −0,03). Producto 1,90, conjunto 9/10 y 6/9, sin p conjunta del modelo; mismo guion cerrado (coincide con la predicción del guion de córners Menos 10,5) pero el árbitro Berke es de pocas tarjetas (3,9 por partido) y los once son probables."
+ },
+ "orden_precio": [
+  [
+   "10357046932",
+   "10987097810"
+  ],
+  [
+   "10961388230",
+   "10987096740"
+  ],
+  [
+   "10961388234",
+   "10357046932"
+  ]
+ ]
+}

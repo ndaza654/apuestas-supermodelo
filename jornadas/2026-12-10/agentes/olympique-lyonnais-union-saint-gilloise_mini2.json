@@ -1,0 +1,60 @@
+{
+ "clave": "olympique-lyonnais-union-saint-gilloise",
+ "principal": {
+  "ids": [
+   "10961407751",
+   "10996032518"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10961407751",
+    "texto": "Total · Córners Más 7.5 @1.29",
+    "esperado": "10.65 córners (colchón 3.15; línea principal Betano 9.5)",
+    "p": 0.7444,
+    "ev": -0.04,
+    "respaldo": "ambos",
+    "regularidad": "Lyon 8/10 y Union 9/10; directos sin datos (0/0)",
+    "contexto": "Union SG (6º, 9 victorias en sus últimos 10) necesita ganar y empuja; el Lyon (14º) también busca subir: los datos esperan 10,7 córners contra la principal de 9,5 y la previa de Flashscore va a favor de un partido abierto (Más de 2,5 goles).",
+    "once": "a favor: Union con 3-4-2-1 y carrileros (Patris, Smith) que centran; Lyon sin 5 ausentes pero igual con dos laterales ofensivos (Athekame, Tagliafico)",
+    "riesgo": "Union adelantándose temprano y bajando el ritmo; el colchón de 3 córners lo amortigua."
+   },
+   {
+    "id": "10996032518",
+    "texto": "Lyon · Remates Menos 15.5 @1.40",
+    "esperado": "10.7 remates del Lyon (colchón 4.8)",
+    "p": 0.6776,
+    "ev": -0.051,
+    "respaldo": "ambos",
+    "regularidad": "Lyon 8/10 y Union concede ≤15 en 9/10; directos sin datos (0/0)",
+    "contexto": "El Lyon llega con 4 victorias en 10 y sin Openda, Šulc, Morton, Ouédraogo ni A. G. Rodríguez; el Union concede solo 9,3 remates por partido. Es la única pata de «Menos de un equipo» del combo.",
+    "once": "a favor: ataque Lyon con Boudache, Himbert y Abner (sin los 5 ausentes ofensivos/medios); Union con 11 oficiales y solo Mac Allister/Chambaere fuera",
+    "riesgo": "Lyon persiguiendo el marcador en casa e inflando remates desde lejos; se compensa con los córners de la otra pata (si el Lyon ataca, suben los córners)."
+   }
+  ],
+  "contexto_breve": "Europa League, jornada 6 de 8: Lyon (14º) recibe al Union SG (6º, 12-4 en goles, 9 de 10 ganados) con 5 bajas importantes. Esperado de goles 2,9, previa a favor de Más de 2,5 y árbitro Matoša (4,45 amarillas últimos 20) que desaconseja usar tarjetas Menos.",
+  "rompe_breve": "Que el Lyon domine y remate mucho en casa (>15 remates) o que el Union marque pronto y el partido se enfríe por debajo de 8 córners.",
+  "por_que": "Córners Más 7.5 tiene el mayor colchón del partido (3,15) y es de las líneas que dependen poco del once; remates del Lyon Menos 15.5 sale de la ventaja del Union y de las bajas del Lyon, y se cubre parcialmente con la pata de córners (si el Lyon persigue, suben los córners). Descarté tarjetas Menos 5.5 (árbitro 4,85 puntos en sus últimos 20, esperado de 3,75 con colchón corto) y goles Menos. El cand2 no calculó p_joint para este par: producto simple de p ≈ 0.50 contra 1/1.81 = 0.55 de equilibrio (EV del producto ≈ -0.09), por eso solo calidad media."
+ },
+ "alternativa": {
+  "ids": [
+   "10961407751",
+   "10986390654"
+  ],
+  "texto": "Córners total Más 7.5 @1.29 + Union tiros al arco Más 3.5 @1.47 (producto 1.90; esperado 6.15 del Union, 8/10 y 9/10): guion de dominio del Union; ojo, tiros al arco Más en 1,50–3,00 está vigilado en el registro y esta pata paga 1,47."
+ },
+ "orden_precio": [
+  [
+   "10961407751",
+   "10996032518"
+  ],
+  [
+   "10961407751",
+   "10986390654"
+  ],
+  [
+   "10350894438",
+   "10996032518"
+  ]
+ ]
+}

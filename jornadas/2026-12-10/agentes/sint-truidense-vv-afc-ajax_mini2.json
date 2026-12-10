@@ -1,0 +1,60 @@
+{
+ "clave": "sint-truidense-vv-afc-ajax",
+ "principal": {
+  "ids": [
+   "10960614195",
+   "10987044955"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10960614195",
+    "texto": "Total · Córners Más 7.5 @1.28",
+    "esperado": "11.0 córners (colchón +3.5)",
+    "p": 0.7492,
+    "ev": -0.041,
+    "respaldo": "ambos",
+    "regularidad": "9/10 y 10/10, directos 0/0 (sin cruces en la muestra)",
+    "contexto": "Ajax (visitante, modelo 49 %) hace 6,1 córners por partido y STVV es local con ritmo abierto (goles esperados ≈3,6); remates esperados 29,6: los córners suelen acompañar.",
+    "once": "sin efecto: las bajas de Ajax (Dolberg, Marcos Leonardo, Mokio, Wijndal, ter Stegen) tocan más el gol que los córners; once de STVV y Ajax solo PROBABLE",
+    "riesgo": "Si Ajax se adelanta pronto y baja el ritmo; línea muy baja (7,5), el riesgo real es mínimo."
+   },
+   {
+    "id": "10987044955",
+    "texto": "Total · Tarjetas Más 2.5 @1.40",
+    "esperado": "4.1 tarjetas (colchón +1.6)",
+    "p": 0.6936,
+    "ev": -0.029,
+    "respaldo": "ambos",
+    "regularidad": "9/10 y 7/10 (visitante en el mínimo), directos 0/0",
+    "contexto": "Árbitro Usman Aslam (ValueStats, 100 partidos): 3,75 amarillas por partido en sus últimos 20 y 80 % de partidos con 3+ tarjetas; los dos pelean puestos de octavos de final de la Conference League; sin derbi ni partido decisivo.",
+    "once": "sin efecto: el once (probable) no cambia el guion de tarjetas",
+    "riesgo": "Las tarjetas de Ajax vienen bajando (1,3 en sus últimos 3 contra 3,5 de media) y el contexto del partido es solo «normal»; cae con un partido limpio de 0–2 tarjetas (20 % en el árbitro)."
+   }
+  ],
+  "contexto_breve": "Conference League, jornada 5 de 6: STVV 3º (10 pts, 6-1) y Ajax 4º (9 pts, 13-3), ambos en zona de octavos; ritmo abierto con ≈3,6 goles esperados y Ajax algo favorito (49 % contra 26 %). Once de Sofascore todavía PROBABLE; Ajax sin cinco bajas, entre ellas Dolberg y Marcos Leonardo.",
+  "rompe_breve": "Un Ajax que se adelanta pronto y gestiona, y un árbitro de partido limpio (≤2 tarjetas); el hándicap −1 de Ajax que sugiere la previa implicaría goleada y menos fricción.",
+  "por_que": "Par de familias distintas (córners y tarjetas) con ambas «cumple» y un árbitro leído que respalda las tarjetas; las dos dependen del partido y no de los 11. Descarté goles Más 2.5 como principal por regularidad de 7/10 y 7/10 y por las bajas ofensivas de Ajax, y los tiros al arco del local por depender del once probable. p conjunta 0,515 (simulador; stress 0,478), EV ≈ −0,08 con producto 1,79 (el precio real puede quedar por debajo de 1,79)."
+ },
+ "alternativa": {
+  "ids": [
+   "10960614195",
+   "10987062037"
+  ],
+  "texto": "Córners Más 7.5 @1.28 + Tiros al arco total Más 8.5 @1.44 (producto 1.84): SoT 8/10 y 7/10, esperado 10.55 (colchón +2.05), p 0,662, EV −0,047; p conjunta 0,513. Más precio pero la pata de tiros al arco pierde con la baja de Dolberg/Leonardo en Ajax (once probable: en contra leve) y regularidad de 7/10 en el visitante."
+ },
+ "orden_precio": [
+  [
+   "10960614195",
+   "10987044955"
+  ],
+  [
+   "10960614195",
+   "10987062037"
+  ],
+  [
+   "10960614195",
+   "10357050674"
+  ]
+ ]
+}

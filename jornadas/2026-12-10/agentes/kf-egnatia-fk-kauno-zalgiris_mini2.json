@@ -1,0 +1,60 @@
+{
+ "clave": "kf-egnatia-fk-kauno-zalgiris",
+ "principal": {
+  "ids": [
+   "10357076877",
+   "10987033513"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10357076877",
+    "texto": "Total · Goles Más 1.5 @1.26",
+    "esperado": "2.75 goles",
+    "p": 0.756,
+    "ev": -0.047,
+    "respaldo": "ambos",
+    "regularidad": "7/10 Egnatia y 8/10 Zalgiris, directos 0/0; colchón +1.25",
+    "contexto": "Los dos necesitan ganar (Egnatia 21º, Zalgiris 31º en zona de eliminación): si nadie se adelanta, el partido se abre en el segundo tiempo; Egnatia favorito (55 %) con ataque completo y la previa de Flashscore lo da ganador. En contra: Egnatia viene bajando (2.0 goles en 3 últimos) y los primeros tiempos decisivos son cerrados.",
+    "once": "a favor: Egnatia sale con 4-3-3 completo (Gruda, Adjessa, Albanese; solo falta Bakayoko) frente a un Zalgiris 4-1-4-1 con un solo punta.",
+    "riesgo": "Un 1-0 o 0-0 cerrado; la línea paga poco y 2 goles exigen que el favorito marque."
+   },
+   {
+    "id": "10987033513",
+    "texto": "Total · Tarjetas Menos 6.5 @1.42",
+    "esperado": "4.95 puntos",
+    "p": 0.723,
+    "ev": 0.027,
+    "respaldo": "regularidad",
+    "regularidad": "8/10 Egnatia y 9/10 Zalgiris, directos 0/0; colchón +1.55",
+    "contexto": "Contra: partido decisivo (más tensión y faltas tácticas); a favor: árbitro D'hondt con 4.25 tarjetas por partido en 20 y solo 25 % de partidos con más de 5.5, así que 7+ puntos exige un partido muy roto.",
+    "once": "sin efecto: once completos de ambos, sin ausentes defensivos que cambien el ritmo de faltas.",
+    "riesgo": "Un partido encendido con roja (cuenta 2 puntos): D'hondt pitó 9 penales en 20, que añaden tarjetas."
+   }
+  ],
+  "contexto_breve": "Conference League, 5 de 6: Egnatia 21º (necesita ganar) y Zalgiris 31º en zona de eliminación (necesita ganar); el local es favorito 55 % con ≈2.8 goles esperados. El contexto empuja a goles y tensión; el árbitro es de tarjetas medias (4.25).",
+  "rompe_breve": "Un 1-0 trabado, o una roja/penales que disparen las tarjetas a 7+.",
+  "por_que": "Goles Más 1.5 sigue el guion de dos equipos que necesitan ganar y con Egnatia fuerte; tarjetas Menos 6.5 deja 1.55 de colchón aun contando la tensión, con un árbitro que supera 5.5 solo en 25 %. Es el par con mejor EV del pool (pj 0.527, -0.022 sobre el producto) y de familias distintas; los pares de tarjetas Más 3.5 quedan en 1.60 al juntarse con goles."
+ },
+ "alternativa": {
+  "ids": [
+   "10987033514",
+   "10357076907"
+  ],
+  "texto": "Total · Tarjetas Más 3.5 @1.27 + Zalgiris · Goles Más 0.5 @1.52 (prod 1.93, pj 0.465; tarjetas Más sigue mejor el contexto de partido decisivo, pero marcar el Zalgiris no está respaldado: esperado 1.15 y perdió por 3 goles fuera dos veces)"
+ },
+ "orden_precio": [
+  [
+   "10357076877",
+   "10987033513"
+  ],
+  [
+   "10987033514",
+   "10357076907"
+  ],
+  [
+   "10357076877",
+   "10987033533"
+  ]
+ ]
+}

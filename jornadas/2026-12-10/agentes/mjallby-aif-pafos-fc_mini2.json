@@ -1,0 +1,60 @@
+{
+ "clave": "mjallby-aif-pafos-fc",
+ "principal": {
+  "ids": [
+   "10357089786",
+   "10961061624"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10357089786",
+    "texto": "Total · Goles Menos 3.5 @1.35",
+    "esperado": "2.0 goles (ficha/modelo; colchón 1.5)",
+    "p": 0.7467,
+    "ev": 0.008,
+    "respaldo": "ambos",
+    "regularidad": "Mjällby 10/10 y Pafos 7/10; directos sin datos (0/0)",
+    "contexto": "Partido de necesidad (Mjällby 11º, Pafos 35º) pero el guion base es cerrado, la previa de Flashscore habla de empate al descanso (local arranca lento) y Pafos viene bajando a 1,0 goles en sus últimos 3.",
+    "once": "sin efecto: onces oficiales completos y sin ausencias listadas; no cambia el guion cerrado",
+    "riesgo": "Que necesiten ganar abre el 2T y caigan 4+ goles (línea muy holgada: colchón 1.5)."
+   },
+   {
+    "id": "10961061624",
+    "texto": "Total · Córners Más 7.5 @1.30",
+    "esperado": "10.01 córners (colchón 2.51)",
+    "p": 0.7329,
+    "ev": -0.047,
+    "respaldo": "ambos",
+    "regularidad": "Mjällby 9/10 y Pafos 7/9; directos sin datos (0/0)",
+    "contexto": "Ambos necesitan ganar y se esperan ≈28,6 remates: el contexto de las notas empuja córners a favor; Pafos concede 17,2 remates por partido.",
+    "once": "a favor leve: dos 4-3-3 oficiales con extremos (Granath/Kjaer; Correia/A. Silva) que abren por bandas; sin ausencias",
+    "riesgo": "Partido trabado con pocos ataques (guion cerrado) que se quede en 7 córners o menos; es la tensión con la pata de goles."
+   }
+  ],
+  "contexto_breve": "Conference League, jornada 5 de 6: Mjällby (11º, zona playoff) recibe a Pafos (35º, eliminación); ambos necesitan ganar pero el guion base es cerrado y la previa humana de Flashscore sugiere empate al descanso. Árbitro Sariyev sin ValueStats (por eso no se usan tarjetas).",
+  "rompe_breve": "Un partido abierto de 4+ goles, o uno muy cerrado con menos de 8 córners (poco probable: esperado 10,0).",
+  "por_que": "Goles Menos 3.5 es la pata más sólida (10/10 y 7/10, único EV positivo del pool, +0,008) y córners Más 7.5 tiene el mayor colchón (2,51) con contexto de necesidad de ambos. Descarté tarjetas Menos 6.5 porque el árbitro no tiene datos y el contexto (necesidad + decisivo) empuja las tarjetas hacia arriba; córners local Más 3.5 tiene colchón de solo 1,21. Precio por producto 1.76; p_joint 0.573 y p_stress 0.534 del cand2, conjunto 9/10 local y 4/9 visitante (el punto débil)."
+ },
+ "alternativa": {
+  "ids": [
+   "10357089786",
+   "10989718779"
+  ],
+  "texto": "Goles Menos 3.5 @1.35 + Mjällby córners Más 3.5 @1.24 (producto 1.67, p_joint 0.561; local 7/10, Pafos concede 7/9, esperado 4.71): depende de que Mjällby domine a un Pafos 35º; precio bajito."
+ },
+ "orden_precio": [
+  [
+   "10357089786",
+   "10961061624"
+  ],
+  [
+   "10357089786",
+   "10989718779"
+  ],
+  [
+   "10357089786",
+   "10987233519"
+  ]
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "clave": "real-sociedad-sc-uniao-torreense",
+ "principal": {
+  "ids": [
+   "10985633970",
+   "10960869578"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10985633970",
+    "texto": "Total · Tarjetas Más 3.5 @1.57",
+    "esperado": "6.05 tarjetas (colchón +2.55; ficha de equipos)",
+    "p": 0.6341,
+    "ev": -0.004,
+    "respaldo": "ambos",
+    "regularidad": "8/10 y 9/10, directos 0/0 (sin cruces en la muestra)",
+    "contexto": "Jornada 6 de 8 de Europa League: Sociedad 27º (zona de eliminación) y Torreense 23º, los dos necesitan ganar; partido decisivo = más tensión y faltas tácticas (contexto a favor, ~5 factores +).",
+    "once": "sin efecto: el once oficial no cambia el guion de tarjetas (las bajas de Barrenetxea y Herrera no tocan el ritmo de faltas)",
+    "riesgo": "Árbitro Aghayev con muestra de 1 partido en ValueStats (11 amarillas en uno): no es dato fiable; los últimos 3 partidos de Sociedad bajan a 3,7 tarjetas; si Sociedad se adelanta pronto y manda, el partido se enfría."
+   },
+   {
+    "id": "10960869578",
+    "texto": "Total · Córners Más 7.5 @1.22",
+    "esperado": "10.5 córners (colchón +3.0; Sociedad ≈5.9 propios)",
+    "p": 0.7813,
+    "ev": -0.047,
+    "respaldo": "ambos",
+    "regularidad": "7/10 y 7/10 (justo el mínimo), directos 0/0",
+    "contexto": "Dos equipos que necesitan ganar, Sociedad dominador (modelo 89 %) y Torreense en alza (12,7 córners en sus últimos 3 contra 9,7 de media); remates esperados 28,9: los córners acompañan.",
+    "once": "a favor leve: 4-4-2 con Kubo y Guedes por banda aporta centros; Barrenetxea y Herrera no cambian el guion",
+    "riesgo": "Regularidad justa (7/10) y la lección del 4-nov: córners TOTALES con un dominador claro pueden fallar; aquí el colchón de 3,0 sobre una línea baja lo amortigua (Sociedad sola ya promedia ≈5,9)."
+   }
+  ],
+  "contexto_breve": "Europa League, jornada 6 de 8: Sociedad (27º, 5 pts) necesita ganar para salir de la zona de eliminación y Torreense (23º) pelea el playoff; el modelo da 89 % al local con ≈3,4 goles esperados y ritmo abierto. Once oficial leído ≈14:05: Sociedad sin Barrenetxea ni Herrera, Torreense sin Jatta.",
+  "rompe_breve": "Gol temprano de Sociedad que enfría el partido (menos tarjetas, y menos córners si Torreense se encierra sin salir); un árbitro permisivo con pocas amarillas.",
+  "por_que": "Elegidos porque son las dos líneas con más factores de contexto a favor (necesidad de ganar de ambos, partido decisivo) y dependen del partido, no de los 11; tarjetas ≥7/10 en ambos y córners con colchón 3,0. Descarté las patas de «Menos» de Sociedad (remates/tiros al arco), que van contra el guion de un local dominador que necesita ganar, aunque tengan 9–10/10. p conjunta ≈0,50 (producto de patas, sin p_joint del simulador; EV ≈ −0,05 con producto 1,92)."
+ },
+ "alternativa": {
+  "ids": [
+   "10985633970",
+   "10350895355"
+  ],
+  "texto": "Tarjetas Más 3.5 @1.57 + Real Sociedad goles Menos 4.5 @1.22 (producto 1.92): tarjetas 8/10 y 9/10, goles del local 9/10 y 10/10; p≈0,51 (producto; la pata de goles p 0,805, EV −0,018, esperado 1,75, colchón 2,75). Más regular pero sin contexto que respalde la pata de goles (neutra) y se pierde si Sociedad hace 5+."
+ },
+ "orden_precio": [
+  [
+   "10985633970",
+   "10960869578"
+  ],
+  [
+   "10985633970",
+   "10350895355"
+  ],
+  [
+   "10985633970",
+   "10994619551"
+  ]
+ ]
+}

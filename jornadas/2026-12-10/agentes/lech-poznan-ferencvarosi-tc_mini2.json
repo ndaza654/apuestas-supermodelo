@@ -1,0 +1,60 @@
+{
+ "clave": "lech-poznan-ferencvarosi-tc",
+ "principal": {
+  "ids": [
+   "10985669518",
+   "10985670727"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10985669518",
+    "texto": "Ferencváros · Córners Más 3.5 @1.40",
+    "esperado": "6.65 córners",
+    "p": 0.664,
+    "ev": -0.071,
+    "respaldo": "ambos",
+    "regularidad": "7/10 Lech (concede) y 10/10 Ferencváros, directos 0/0; colchón +3.15",
+    "contexto": "Ferencváros 3º (11-3 en goles, 8 victorias en 10) visita a un Lech 34º con seis ausentes; Lech necesita ganar y se abre, pero el visitante suele hacer 8.4 córners y Lech concede 4.9: el visitante junta córners aunque domine el rival.",
+    "once": "a favor: Lech sin Moutinho, Gholizadeh y Mońka (Jagiełło duda) pierde pausa y salida; Ferencváros sale con 4-3-3 completo y atacará por bandas.",
+    "riesgo": "Un gol temprano de Lech y Ferencváros se repliega con pocas llegadas; EV bajo por precio de 1.40 frente a la p."
+   },
+   {
+    "id": "10985670727",
+    "texto": "Total · Tarjetas Menos 5.5 @1.27",
+    "esperado": "3.12 puntos",
+    "p": 0.815,
+    "ev": 0.035,
+    "respaldo": "regularidad",
+    "regularidad": "9/9 Lech y 10/10 Ferencváros, directos 0/0; colchón +2.38",
+    "contexto": "Contra: Lech necesita ganar (faltas tácticas del visitante), Ferencváros sube a 4.0 tarjetas en sus últimos 3 y el árbitro Treimanis promedia 4.95 amarillas en 151 partidos; a favor: 3.85 amarillas y solo 25 % de partidos con más de 5.5 en sus últimos 20.",
+    "once": "sin efecto: las bajas de Lech no son defensivas; el ritmo de faltas lo manda el guion, no el once.",
+    "riesgo": "Partido caliente con penal/roja: el historial largo del árbitro (4.95) queda por encima de la muestra de 20 (4.0)."
+   }
+  ],
+  "contexto_breve": "Europa League, 6 de 8: Lech 34º (2 pts, 4-14, necesita ganar, 6 ausentes) recibe al Ferencváros 3º (13 pts, 4G 1E 0P); modelo visitante 39 %, goles ≈2.8. La previa de Flashscore da ganador al visitante.",
+  "rompe_breve": "Gol tempranero de Lech que encierre al visitante, o un partido caliente con 6+ puntos de tarjeta.",
+  "por_que": "Ferencváros con mayor volumen de ataque y Lech mermado sostienen córners del visitante (colchón 3.15, 10 de 10); tarjetas Menos 5.5 tiene el mejor p (0.815) y EV positivo del pool, con las dos series casi perfectas. Es el par con más p conjunta (0.538) en el rango 1.70–1.80; el contexto de tarjetas es el punto flojo, por eso queda en media."
+ },
+ "alternativa": {
+  "ids": [
+   "10961695973",
+   "10985670727"
+  ],
+  "texto": "Total · Córners Más 8.5 @1.52 + Total · Tarjetas Menos 5.5 @1.27 (prod 1.93; sigue el guion de córners Más con 10.2 esperados y Lech empujando, colchón 1.7; p estimada ≈0.50, EV ≈ -0.03)"
+ },
+ "orden_precio": [
+  [
+   "10985669518",
+   "10985670727"
+  ],
+  [
+   "10961695973",
+   "10985670727"
+  ],
+  [
+   "10985669518",
+   "10996031811"
+  ]
+ ]
+}

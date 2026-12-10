@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-10 | 14:10 | Mini BB de 2 patas (precio real, esperado y EV por línea) de la tarde: 15 partidos de Europa y Conference 15:00, sin Milan ni Leverkusen; onces oficiales en 12 de 15 | 15 partidos 15:00 | entregas/2026-12-10/1405_mini_bb2_documento.html (+ .md) |
 | 2026-12-10 | 12:50 | Lectura de las 2 apuestas del usuario (combinada de 15 y combinada de 6) | patas de los partidos de las 12:45 | entregas/2026-12-10/1250_lectura_apuestas_usuario_1245.md |
 | 2026-12-10 | 11:35 | Mini BB (cuota27) de los 18 partidos de las 12:45, UN solo documento (precio real, p, X de 10, contexto, once por pata) | 18 de Europa League y Conference League | entregas/2026-12-10/1135_mini_bb_documento.html (+ .md; versión final con onces OFICIALES ≈11:58) |
 | 2026-12-10 | 10:30 | Mini BB (cuota27) Kairat–Craiova | FC Kairat - Universitatea Craiova | entregas/2026-12-10/1030_mini_bb_kairat_craiova.md |

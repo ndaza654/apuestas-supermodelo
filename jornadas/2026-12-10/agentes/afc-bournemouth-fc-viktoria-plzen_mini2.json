@@ -1,0 +1,60 @@
+{
+ "clave": "afc-bournemouth-fc-viktoria-plzen",
+ "principal": {
+  "ids": [
+   "10350882970",
+   "10985900947"
+  ],
+  "calidad": "media",
+  "patas": [
+   {
+    "id": "10350882970",
+    "texto": "Bournemouth · Goles Menos 3,5 @1,26",
+    "esperado": "1,45 goles de Bournemouth (colchón 2,05)",
+    "p": 0.7176,
+    "ev": -0.096,
+    "respaldo": "ambos",
+    "regularidad": "10/10 y 10/10, directos 0/0 (sin directos)",
+    "contexto": "Plzeň concede poco fuera de su liga (el rival solo marca 1,0 contra Bournemouth en la ficha), los goles de Bournemouth vienen bajando (1,7 en los últimos 3 contra 2,5) y el total esperado es 2,9 contra línea principal 3,5.",
+    "once": "sin efecto: 4-4-2 con Kroupi y Á. Rodríguez arriba, sin ausencias ofensivas grandes (faltan Tóth, J. Sánchez, Araujo)",
+    "riesgo": "Bournemouth es 1º y el modelo lo da 79 %: una goleada 4-0 rompe la pata (la previa de Flashscore pide Bournemouth y Más 2,5 goles, compatible con 3 pero no con 4)."
+   },
+   {
+    "id": "10985900947",
+    "texto": "Bournemouth · Tiros al arco Menos 8,5 @1,57",
+    "esperado": "4,25 tiros al arco de Bournemouth (colchón 4,25; su media propia es 6,0)",
+    "p": 0.6099,
+    "ev": -0.042,
+    "respaldo": "regularidad",
+    "regularidad": "9/10 y 10/10, directos 0/0 (sin directos)",
+    "contexto": "Los tiros al arco totales esperados (9,4) quedan por debajo de la línea principal 10,5 y Plzeň viene bajando (7,7 en los últimos 3 contra 9,7); el contexto no la contradice pero tampoco la sube: el local domina el partido.",
+    "once": "sin efecto: once completo de ataque en 4-4-2 frente a un Plzeň 4-4-2 sin cambios que alteren el volumen de remates",
+    "riesgo": "Única pata «tiros al arco Menos de un equipo» del combo; el local dominador puede pasar de 8 tiros al arco si el partido se rompe pronto, y cae junto con la de goles (misma historia)."
+   }
+  ],
+  "contexto_breve": "Europa League, jornada 6: Bournemouth líder (15 pts, 13-3) recibe al 19º Plzeň (6 pts); modelo 79 % local y 2,9 goles esperados. Árbitro Papapetrou: 5,45 tarjetas por partido en sus últimos 20 y 8 penales en 20 partidos.",
+  "rompe_breve": "Bournemouth se adelanta pronto y golea con volumen (≥ 4 goles o ≥ 9 tiros al arco), o un penal (el árbitro pitó 8 en 20) abre el marcador.",
+  "por_que": "Es el par con mayor regularidad conjunta de la lista de precio alto (9/10 y 10/10), p conjunta 0,515 contra 0,505 que exige el producto 1,98 (EV ≈ +2 %) y las dos patas tienen colchón grande (2,05 y 4,25). Calidad «media» porque ambas hablan del mismo equipo (misma historia: Bournemouth contenido) y el contexto de dominio local las contradice un poco; los pares de un solo equipo con cuota ≈ 1,66–1,70 quedan en el piso."
+ },
+ "alternativa": {
+  "ids": [
+   "10996030084",
+   "10983278675"
+  ],
+  "texto": "Bournemouth · Tiros al arco Menos 9,5 @1,32 (10/10 y 10/10, esperado 4,25, colchón 5,25, p 0,72, EV −0,045) + Plzeň · Córners Más 2,5 @1,39 (7/10 y 10/10, esperado 4,75, colchón 2,25, p 0,67, EV −0,07). Producto 1,83; sin p conjunta del modelo; dos historias distintas (local contenido al arco / visitante busca córners si va perdiendo)."
+ },
+ "orden_precio": [
+  [
+   "10350882970",
+   "10985900947"
+  ],
+  [
+   "10996030084",
+   "10983278675"
+  ],
+  [
+   "10350882952",
+   "10985900947"
+  ]
+ ]
+}

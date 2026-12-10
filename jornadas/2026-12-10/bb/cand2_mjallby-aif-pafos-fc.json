@@ -1,0 +1,352 @@
+{
+ "partido": "Mjallby AIF - Pafos FC",
+ "hora": 1796932800000,
+ "leida": "2026-12-10T18:29:29.664Z",
+ "pool": [
+  {
+   "id": "10357089786",
+   "mercado": "goles",
+   "ambito": "total",
+   "linea": 3.5,
+   "lado": "Menos",
+   "precio": 1.35,
+   "x_local": [
+    10,
+    10
+   ],
+   "x_visit": [
+    7,
+    10
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "2.0",
+   "colchon": "1.5",
+   "p": 0.7467,
+   "p_fuente": "modelo",
+   "ev": 0.008,
+   "alerta": "",
+   "nombre": "Menos 3.5"
+  },
+  {
+   "id": "10961061624",
+   "mercado": "corners",
+   "ambito": "total",
+   "linea": 7.5,
+   "lado": "Más",
+   "precio": 1.3,
+   "x_local": [
+    9,
+    10
+   ],
+   "x_visit": [
+    7,
+    9
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "10.01",
+   "colchon": "2.51",
+   "p": 0.7329,
+   "p_fuente": "modelo",
+   "ev": -0.047,
+   "alerta": "",
+   "nombre": "Más de 7.5"
+  },
+  {
+   "id": "10989718779",
+   "mercado": "corners",
+   "ambito": "local",
+   "linea": 3.5,
+   "lado": "Más",
+   "precio": 1.24,
+   "x_local": [
+    7,
+    10
+   ],
+   "x_visit": [
+    7,
+    9
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "4.71",
+   "colchon": "1.21",
+   "p": 0.7553,
+   "p_fuente": "modelo",
+   "ev": -0.063,
+   "alerta": "",
+   "nombre": "Más de 3.5"
+  },
+  {
+   "id": "10987233519",
+   "mercado": "tarjetas",
+   "ambito": "total",
+   "linea": 6.5,
+   "lado": "Menos",
+   "precio": 1.25,
+   "x_local": [
+    8,
+    10
+   ],
+   "x_visit": [
+    7,
+    9
+   ],
+   "cumple": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "4.76",
+   "colchon": "1.74",
+   "p": 0.7547,
+   "p_fuente": "modelo",
+   "ev": -0.057,
+   "alerta": "",
+   "nombre": "Menos 6.5"
+  }
+ ],
+ "pares": [
+  {
+   "patas": [
+    {
+     "id": "10357089786",
+     "mercado": "goles",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      10,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.0",
+     "colchon": "1.5",
+     "p": 0.7467,
+     "p_fuente": "modelo",
+     "ev": 0.008,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    },
+    {
+     "id": "10987233519",
+     "mercado": "tarjetas",
+     "ambito": "total",
+     "linea": 6.5,
+     "lado": "Menos",
+     "precio": 1.25,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      9
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.76",
+     "colchon": "1.74",
+     "p": 0.7547,
+     "p_fuente": "modelo",
+     "ev": -0.057,
+     "alerta": "",
+     "nombre": "Menos 6.5"
+    }
+   ],
+   "producto": 1.69,
+   "conjunto": {
+    "local": [
+     8,
+     10
+    ],
+    "visitante": [
+     5,
+     9
+    ]
+   },
+   "suma": 13,
+   "minimo": 5,
+   "p_prod": 0.564,
+   "ev_prod": -0.049,
+   "p_joint": 0.59,
+   "p_stress": 0.55
+  },
+  {
+   "patas": [
+    {
+     "id": "10357089786",
+     "mercado": "goles",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      10,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.0",
+     "colchon": "1.5",
+     "p": 0.7467,
+     "p_fuente": "modelo",
+     "ev": 0.008,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    },
+    {
+     "id": "10989718779",
+     "mercado": "corners",
+     "ambito": "local",
+     "linea": 3.5,
+     "lado": "Más",
+     "precio": 1.24,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      7,
+      9
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.71",
+     "colchon": "1.21",
+     "p": 0.7553,
+     "p_fuente": "modelo",
+     "ev": -0.063,
+     "alerta": "",
+     "nombre": "Más de 3.5"
+    }
+   ],
+   "producto": 1.67,
+   "conjunto": {
+    "local": [
+     7,
+     10
+    ],
+    "visitante": [
+     5,
+     9
+    ]
+   },
+   "suma": 12,
+   "minimo": 5,
+   "p_prod": 0.564,
+   "ev_prod": -0.056,
+   "p_joint": 0.561,
+   "p_stress": 0.524
+  },
+  {
+   "patas": [
+    {
+     "id": "10357089786",
+     "mercado": "goles",
+     "ambito": "total",
+     "linea": 3.5,
+     "lado": "Menos",
+     "precio": 1.35,
+     "x_local": [
+      10,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.0",
+     "colchon": "1.5",
+     "p": 0.7467,
+     "p_fuente": "modelo",
+     "ev": 0.008,
+     "alerta": "",
+     "nombre": "Menos 3.5"
+    },
+    {
+     "id": "10961061624",
+     "mercado": "corners",
+     "ambito": "total",
+     "linea": 7.5,
+     "lado": "Más",
+     "precio": 1.3,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      7,
+      9
+     ],
+     "cumple": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "10.01",
+     "colchon": "2.51",
+     "p": 0.7329,
+     "p_fuente": "modelo",
+     "ev": -0.047,
+     "alerta": "",
+     "nombre": "Más de 7.5"
+    }
+   ],
+   "producto": 1.76,
+   "conjunto": {
+    "local": [
+     9,
+     10
+    ],
+    "visitante": [
+     4,
+     9
+    ]
+   },
+   "suma": 13,
+   "minimo": 4,
+   "p_prod": 0.547,
+   "ev_prod": -0.04,
+   "p_joint": 0.573,
+   "p_stress": 0.534
+  }
+ ]
+}
