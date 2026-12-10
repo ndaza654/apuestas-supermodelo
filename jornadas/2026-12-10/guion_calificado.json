@@ -4,8 +4,18 @@
   "aarhus-gf-fc-twente-enschede": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: AGF zona de playoff (9–24), FC Twente zona de octavos (1–8). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · AGF 17º (5 pts, 5-3) · FC Twente 7º (9 pts, 9-4) · Modelo: local 29% · empate 24% · visitante 47%; goles esperados ≈ 3.3 · Árbitro: Nikolic D. (ValueStats: 73 partidos; muestra de 20: 4.21 amarillas y 0.15 rojas por partido en total)",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "8-19",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "abha-club-al-riyadh": {
    "resumen": "Arabia Saudita · Professional League: no se leyó tabla ni situación (liga sin tabla recolectada hoy) · Modelo: local 41% · empate 28% · visitante 31%; goles esperados ≈ 2.4",
@@ -38,11 +48,16 @@
      "tipo": "corners_menos",
      "linea": 10.5,
      "cuota": 1.35,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "14-8",
+    "resultado": "cumplió"
+   },
    "ritmo": null
   },
   "ac-omonia-nicosia-celtic-fc": {
@@ -76,11 +91,16 @@
      "tipo": "goles_menos",
      "linea": 4.5,
      "cuota": 1.36,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "5"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "20-9",
+    "resultado": "cumplió"
+   },
    "ritmo": null
   },
   "al-faisaly-al-khaleej-fc": {
@@ -122,12 +142,22 @@
      "tipo": "goles_menos",
      "linea": 4.5,
      "cuota": 1.35,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "22-15",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
   },
   "brighton-hove-albion-as-monaco": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: Brighton & Hove Albion zona de octavos (1–8), AS Monaco zona de octavos (1–8). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Brighton & Hove Albion 2º (10 pts, 9-0) · AS Monaco 1º (12 pts, 10-3) · Modelo: local 67% · empate 20% · visitante 13%; goles esperados ≈ 2.2 · Árbitro: Berke B. (ValueStats: 110 partidos; muestra de 20: 4.29 amarillas y 0.05 rojas por partido en total)",
@@ -136,19 +166,29 @@
      "tipo": "corners_menos",
      "linea": 10.5,
      "cuota": 1.47,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "7"
     },
     {
      "tipo": "goles_menos",
      "linea": 3.5,
      "cuota": 1.55,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "4"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "18-6",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "falló"
+   }
   },
   "cruz-azul-guadalajara-chivas": {
    "resumen": "México · Liga MX: no se leyó tabla ni situación (liga sin tabla recolectada hoy) · Modelo: local 43% · empate 30% · visitante 28%; goles esperados ≈ 2.9",
@@ -281,8 +321,18 @@
   "fc-red-bull-salzburg-ac-sparta-praha": {
    "resumen": "Europa League fase de liga, jornada 6 de 8: Red Bull Salzburg zona de playoff (9–24), AC Sparta Praha zona de eliminación (25–36). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Red Bull Salzburg 18º (7 pts, 5-8) · AC Sparta Praha 29º (4 pts, 8-10) · Modelo: local 48% · empate 24% · visitante 28%; goles esperados ≈ 3.6 · Árbitro: Edgars Malcevs (Latvia; Sofascore; ValueStats pendiente)",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "15-14",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "fc-thun-kaa-gent": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: FC Thun zona de eliminación (25–36), KAA Gent zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · FC Thun 30º (3 pts, 3-7) · KAA Gent 22º (5 pts, 2-3) · Modelo: local 26% · empate 24% · visitante 51%; goles esperados ≈ 3.5 · Árbitro: Abdulkadir Artan O. (ValueStats: 13 partidos; muestra de 9: 2.85 amarillas y 0.08 rojas por partido en total)",
@@ -291,12 +341,22 @@
      "tipo": "corners_mas",
      "linea": 8.5,
      "cuota": 1.47,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "visitante",
+    "remates": "14-21",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 5,
+    "resultado": "cumplió"
+   }
   },
   "getafe-cf-inter-club-de-escaldes": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: Getafe zona de eliminación (25–36), Inter Club d'Escaldes zona de eliminación (25–36). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Getafe 34º (1 pts, 3-8) · Inter Club d'Escaldes 28º (3 pts, 4-7) · Modelo: local 83% · empate 12% · visitante 5%; goles esperados ≈ 2.7 · Árbitro: Karlsen J. (ValueStats: 79 partidos; muestra de 20: 3.32 amarillas y 0.08 rojas por partido en total)",
@@ -362,12 +422,22 @@
      "tipo": "corners_mas",
      "linea": 8.5,
      "cuota": 1.55,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "10"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "19-15",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "falló"
+   }
   },
   "hnk-hajduk-split-nordsjelland": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: HNK Hajduk Split zona de playoff (9–24), FC Nordsjælland zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · HNK Hajduk Split 16º (6 pts, 3-4) · FC Nordsjælland 20º (5 pts, 6-7) · Modelo: local 41% · empate 28% · visitante 32%; goles esperados ≈ 3.0 · Árbitro: Dickinson D. (ValueStats: 109 partidos; muestra de 20: 4.45 amarillas y 0.15 rojas por partido en total)",
@@ -376,19 +446,29 @@
      "tipo": "corners_mas",
      "linea": 7.5,
      "cuota": 1.45,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "4"
     },
     {
      "tipo": "tarjetas_menos_que",
      "linea": 5.5,
      "cuota": 1.52,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "5-11",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 4,
+    "resultado": "cumplió"
+   }
   },
   "jagiellonia-bialystok-crystal-palace-fc": {
    "resumen": "Europa League fase de liga, jornada 6 de 8: Jagiellonia Białystok zona de eliminación (25–36), Crystal Palace zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Jagiellonia Białystok 30º (4 pts, 5-8) · Crystal Palace 12º (8 pts, 11-7) · Modelo: local 20% · empate 21% · visitante 59%; goles esperados ≈ 3.0 · Árbitro: Vergoote J. (ValueStats: 137 partidos; muestra de 20: 3.8 amarillas y 0.14 rojas por partido en total)",
@@ -421,11 +501,16 @@
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
      "cuota": 1.42,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "7"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "15-7",
+    "resultado": "cumplió"
+   },
    "ritmo": null
   },
   "kuopio-ps-pfc-cska-sofia": {
@@ -461,11 +546,16 @@
      "tipo": "corners_mas",
      "linea": 8.5,
      "cuota": 1.52,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "9"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "10-17",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "lincoln-red-imps-fc-fc-midtjylland": {
@@ -495,8 +585,18 @@
   "mjallby-aif-pafos-fc": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: Mjällby AIF zona de playoff (9–24), Pafos FC zona de eliminación (25–36). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Mjällby AIF 11º (7 pts, 5-2) · Pafos FC 35º (1 pts, 3-9) · Modelo: local 41% · empate 26% · visitante 33%; goles esperados ≈ 2.0 · Árbitro: Bulat Sariyev (Kazakhstan; Sofascore; ValueStats pendiente)",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "parejo",
+    "real": "local",
+    "remates": "17-15",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "cerrado",
+    "goles": 1,
+    "resultado": "cumplió"
+   }
   },
   "nk-celje-olympiacos-piraeus": {
    "resumen": "Europa League fase de liga, jornada 6 de 8: NK Celje zona de eliminación (25–36), Olympiacos FC zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · NK Celje 28º (5 pts, 5-9) · Olympiacos FC 9º (10 pts, 6-5) · Modelo: local 15% · empate 20% · visitante 65%; goles esperados ≈ 3.2 · Árbitro: De Burgos Bengoetxea R. (ValueStats: 141 partidos; muestra de 20: 4.03 amarillas y 0.18 rojas por partido en total)",
@@ -536,18 +636,23 @@
      "tipo": "tarjetas_menos_que",
      "linea": 5.5,
      "cuota": 1.36,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7"
     },
     {
      "tipo": "corners_mas",
      "linea": 8.5,
      "cuota": 1.52,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "11"
     }
    ],
-   "domina": null,
+   "domina": {
+    "pedido": "parejo",
+    "real": "visitante",
+    "remates": "13-16",
+    "resultado": "falló"
+   },
    "ritmo": null
   },
   "olympique-marseille-rc-celta-de-vigo": {
@@ -572,8 +677,18 @@
   "pfc-levski-sofia-lillestrom-sk": {
    "resumen": "Europa League fase de liga, jornada 6 de 8: Levski Sofia zona de playoff (9–24), Lillestrøm SK zona de eliminación (25–36). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Levski Sofia 16º (7 pts, 4-4) · Lillestrøm SK 33º (2 pts, 2-10) · Modelo: local 56% · empate 25% · visitante 19%; goles esperados ≈ 2.5 · Árbitro: Očenáš M. (ValueStats: 110 partidos; muestra de 20: 4.8 amarillas y 0.06 rojas por partido en total)",
    "predicciones": [],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "20-9",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "cerrado",
+    "real": "abierto",
+    "goles": 6,
+    "resultado": "falló"
+   }
   },
   "real-sociedad-sc-uniao-torreense": {
    "resumen": "Europa League fase de liga, jornada 6 de 8: Real Sociedad zona de eliminación (25–36), Torreense zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Real Sociedad 27º (5 pts, 10-6) · Torreense 23º (6 pts, 8-11) · Modelo: local 89% · empate 8% · visitante 3%; goles esperados ≈ 3.4 · Árbitro: Aliyar Aghayev (Azerbaijan; Sofascore; ValueStats pendiente)",
@@ -582,12 +697,22 @@
      "tipo": "tarjetas_mas_que",
      "linea": 3.5,
      "cuota": 1.57,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "5"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "27-9",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 5,
+    "resultado": "cumplió"
+   }
   },
   "riga-fc-atalanta": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: Riga FC zona de eliminación (25–36), Atalanta zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Riga FC 27º (3 pts, 3-5) · Atalanta 14º (7 pts, 7-6) · Modelo: local 16% · empate 21% · visitante 64%; goles esperados ≈ 3.1 · Árbitro: Xhaja J. (ValueStats: 34 partidos; muestra de 20: 4.94 amarillas y 0.15 rojas por partido en total)",
@@ -649,19 +774,29 @@
      "tipo": "tarjetas_mas_que",
      "linea": 2.5,
      "cuota": 1.4,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "cumplió",
+     "valor_real": "6"
     },
     {
      "tipo": "goles_mas",
      "linea": 2.5,
      "cuota": 1.55,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "2"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "visitante",
+    "real": "parejo",
+    "remates": "15-15",
+    "resultado": "falló"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "cerrado",
+    "goles": 2,
+    "resultado": "falló"
+   }
   },
   "sk-brann-sc-braga": {
    "resumen": "Conference League fase de liga, jornada 5 de 6: SK Brann zona de playoff (9–24), Sporting Braga zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · SK Brann 13º (7 pts, 8-7) · Sporting Braga 10º (7 pts, 6-3) · Modelo: local 21% · empate 23% · visitante 56%; goles esperados ≈ 3.3 · Árbitro: Marton Rusz (Hungary; Sofascore; ValueStats pendiente)",
@@ -686,19 +821,29 @@
      "tipo": "tarjetas_mas_que",
      "linea": 2.5,
      "cuota": 1.47,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "2"
     },
     {
      "tipo": "goles_menos",
      "linea": 4.5,
      "cuota": 1.55,
-     "resultado": "sin resultado",
-     "valor_real": ""
+     "resultado": "falló",
+     "valor_real": "7"
     }
    ],
-   "domina": null,
-   "ritmo": null
+   "domina": {
+    "pedido": "local",
+    "real": "local",
+    "remates": "25-4",
+    "resultado": "cumplió"
+   },
+   "ritmo": {
+    "pedido": "abierto",
+    "real": "abierto",
+    "goles": 7,
+    "resultado": "cumplió"
+   }
   },
   "stade-rennais-fc-gnk-dinamo-zagreb": {
    "resumen": "Europa League fase de liga, jornada 6 de 8: Stade Rennais zona de playoff (9–24), GNK Dinamo Zagreb zona de playoff (9–24). Cortes: top 8 directo a octavos, 9–24 playoff, 25+ fuera · Stade Rennais 22º (6 pts, 5-6) · GNK Dinamo Zagreb 17º (7 pts, 5-6) · Modelo: local 57% · empate 23% · visitante 20%; goles esperados ≈ 3.9 · Árbitro: Frid Y. (ValueStats: 29 partidos; muestra de 20: 4.07 amarillas y 0.07 rojas por partido en total)",
@@ -757,8 +902,8 @@
   }
  },
  "resumen": {
-  "cumplió": 40,
-  "falló": 22,
-  "sin resultado": 18
+  "cumplió": 67,
+  "falló": 42,
+  "sin resultado": 0
  }
 }

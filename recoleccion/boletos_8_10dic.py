@@ -21,8 +21,8 @@ for d in ('2026-12-10',):
             blq[cur].append(ln.split('|'))
     JUG[d] = blq
 
-NM = {'c': 'córners', 'y': 'tarjetas', 'g': 'goles', 'sot': 'tiros al arco', 'sh': 'remates', 'gk': 'saques de meta', 'off': 'fueras de juego'}
-MER = {'c': 'corners', 'y': 'tarjetas', 'g': 'goles', 'sot': 'al_arco', 'sh': 'remates', 'gk': 'saques_meta', 'off': 'fueras'}
+NM = {'c': 'córners', 'y': 'tarjetas', 'g': 'goles', 'sot': 'tiros al arco', 'sh': 'remates', 'gk': 'saques de meta', 'off': 'fueras de juego', 'f': 'faltas'}
+MER = {'c': 'corners', 'y': 'tarjetas', 'g': 'goles', 'sot': 'al_arco', 'sh': 'remates', 'gk': 'saques_meta', 'off': 'fueras', 'f': 'faltas'}
 
 
 def fmt(x):
@@ -79,6 +79,10 @@ P = {  # claves de resultados
     'arar': 'FC Ararat-Armenia - NEC Nijmegen', 'celje': 'NK Celje - Olympiacos Piraeus', 'renn': 'Stade Rennais FC - GNK Dinamo Zagreb',
     'frib': 'SC Friburgo - Panathinaikos', 'iber': 'FC Iberia 1999 Tbilisi - Red Star de Belgrado', 'omo': 'AC Omonia Nicosia - Celtic FC',
     'hap': 'Hapoel Beer Sheva - Juventus FC', 'ander': 'RSC Anderlecht - TSG 1899 Hoffenheim',
+    'mil': 'AC Milan - Sunderland', 'lev': 'Bayer 04 Leverkusen - Besiktas JK', 'rsoc': 'Real Sociedad - SC Uniao Torreense', 'stv': 'Sint-Truidense VV - AFC Ajax',
+    'mjal': 'Mjallby AIF - Pafos FC', 'egn': 'KF Egnatia - FK Kauno Zalgiris', 'bri': 'Brighton & Hove Albion - AS Mónaco', 'hea': 'Heart of Midlothian FC - Borac Banja Luka',
+    'lyon': 'Olympique Lyonnais - Union Saint-Gilloise', 'lech': 'Lech Poznan - Ferencvarosi TC', 'salz': 'FC Red Bull Salzburg - AC Sparta Praha', 'aar': 'Aarhus GF - FC Twente Enschede',
+    'haj': 'HNK Hajduk Split - Nordsjælland', 'ben': 'SL Benfica - OFI Creta', 'thun': 'FC Thun - KAA Gent',
 }
 
 
@@ -162,6 +166,26 @@ def tickets():
            L(D10, 'get', 'Getafe–Escaldes', 'g', 't', 'm', 3.5), L(D10, 'get', 'Getafe–Escaldes', 'y', 't', 'M', 3.5)]
     T.append(dict(d=D10, n=304, tipo='Combinada de 15 $5.000: AZ gana @1,53 · BB Ararat–NEC @2,05 · BB Celje–Olympiacos @1,72 · Dinamo tiros al arco Más 2,5 @1,47 · Panathinaikos tarjetas Menos 3,5 @1,35 · CSKA tarjetas Más 1,5 @1,42 · BB Iberia–Estrella Roja @1,88 · BB Omonia–Celtic @1,75 · BB Hapoel–Juventus @1,88 · BB Jagiellonia–Palace @1,75 · BB Marseille–Celta @1,90 · BB Anderlecht–Hoffenheim @1,47 · BB Trabzonspor–Jablonec @1,62 · Riga córners Más 3,5 @1,52 · BB Getafe–Escaldes @2,45',
                   stake=5000, cuota=None, cobrado=0, partidos='12:45 (15 partidos)', legs=c15, nota='Cayó por muchas patas (Omonia, Hapoel, Jagiellonia, Celta, Anderlecht, Salah, Riga, Getafe).'))
+    # ---------------- 10-dic, partidos de las 15:00 (leídos de Betano «Mis apuestas» a las 17:25; estaban «Abiertas» a las 14:55) ----------------
+    T.append(dict(d=D10, n=305, tipo='Simple Bet Builder Leverkusen–Besiktas @5,80: tiros al arco Más 9,5 + Besiktas remates Más 10,5 + Besiktas faltas Más 10,5 + córners Más 9,5', stake=30000, cuota=5.8, cobrado=0, partidos='Leverkusen–Besiktas (4-0)',
+                  legs=[L(D10, 'lev', 'Leverkusen–Besiktas', 'sot', 't', 'M', 9.5), L(D10, 'lev', 'Leverkusen–Besiktas', 'sh', 'a', 'M', 10.5, 'Besiktas'),
+                        L(D10, 'lev', 'Leverkusen–Besiktas', 'f', 'a', 'M', 10.5, 'Besiktas'), L(D10, 'lev', 'Leverkusen–Besiktas', 'c', 't', 'M', 9.5)], nota='Cayó por UNA pata (Besiktas faltas: 10 contra Más 10,5).'))
+    T.append(dict(d=D10, n=306, tipo='Simple Bet Builder Milan–Sunderland @6,20: Milan córners Menos 5,5 + Milan tiros al arco Menos 5,5 + Sunderland saques de meta Menos 9,5 + tarjetas Más 3,5', stake=32500, cuota=6.2, cobrado=0, partidos='Milan–Sunderland (3-0)',
+                  legs=[L(D10, 'mil', 'Milan–Sunderland', 'c', 'h', 'm', 5.5, 'Milan'), L(D10, 'mil', 'Milan–Sunderland', 'sot', 'h', 'm', 5.5, 'Milan'),
+                        L(D10, 'mil', 'Milan–Sunderland', 'gk', 'a', 'm', 9.5, 'Sunderland'), L(D10, 'mil', 'Milan–Sunderland', 'y', 't', 'M', 3.5)], nota='Cayó por DOS patas: Milan tiros al arco (8 con el 3-0) y tarjetas (1 punto).'))
+    T.append(dict(d=D10, n=307, tipo='Combinada de 13 $7.500: córners Más 7,5 en 7 partidos + goles Más 1,5 (Egnatia, Aarhus) + Brighton goles Menos 2,5 + Ferencváros córners Más 3,5 + BB Real Sociedad @1,55 + Salzburg tiros al arco Más 7,5 + Benfica tarjetas Más 2,5',
+                  stake=7500, cuota=51.25, cobrado=0, partidos='13 partidos de las 15:00',
+                  legs=[L(D10, 'mjal', 'Mjällby–Pafos', 'c', 't', 'M', 7.5), L(D10, 'egn', 'Egnatia–Kauno', 'g', 't', 'M', 1.5), L(D10, 'bri', 'Brighton–Mónaco', 'g', 'h', 'm', 2.5, 'Brighton'),
+                        L(D10, 'hea', 'Hearts–Borac', 'c', 't', 'M', 7.5), L(D10, 'lyon', 'Lyon–Union', 'c', 't', 'M', 7.5), L(D10, 'lech', 'Lech–Ferencváros', 'c', 'a', 'M', 3.5, 'Ferencváros'),
+                        L(D10, 'rsoc', 'Real Sociedad–Torreense', 'c', 't', 'M', 7.5), L(D10, 'rsoc', 'Real Sociedad–Torreense', 'y', 't', 'M', 2.5),
+                        L(D10, 'salz', 'Salzburg–Sparta', 'sot', 't', 'M', 7.5), L(D10, 'aar', 'Aarhus–Twente', 'g', 't', 'M', 1.5), L(D10, 'stv', 'Sint-Truidense–Ajax', 'c', 't', 'M', 7.5),
+                        L(D10, 'haj', 'Hajduk–Nordsjælland', 'c', 't', 'M', 7.5), L(D10, 'ben', 'Benfica–OFI', 'y', 't', 'M', 2.5), L(D10, 'thun', 'Thun–Gent', 'c', 't', 'M', 7.5)],
+                  nota='Los 13 partidos eran de las 15:00; en Betano estaba «Abierta» a las 14:55 (cuota leída 51,25).'))
+    T.append(dict(d=D10, n=308, tipo='Combinada de 4 $17.500 @≈7,7: Leverkusen–Besiktas tarjetas Más 2,5 @1,57 · BB Real Sociedad @1,98 (córners Más 9,5 + goles Más 2,5) · Milan–Sunderland tarjetas Más 1,5 @1,32 · BB Sint-Truidense–Ajax @1,88 (córners Más 4,5 + Ajax goles Más 0,5)',
+                  stake=17500, cuota=7.71, cobrado=0, partidos='Leverkusen–Besiktas (4-0), Real Sociedad–Torreense (3-2), Milan–Sunderland (3-0), Sint-Truidense–Ajax (2-0)',
+                  legs=[L(D10, 'lev', 'Leverkusen–Besiktas', 'y', 't', 'M', 2.5), L(D10, 'rsoc', 'Real Sociedad–Torreense', 'c', 'h', 'M', 9.5, 'Real Sociedad'), L(D10, 'rsoc', 'Real Sociedad–Torreense', 'g', 't', 'M', 2.5),
+                        L(D10, 'mil', 'Milan–Sunderland', 'y', 't', 'M', 1.5), L(D10, 'stv', 'Sint-Truidense–Ajax', 'c', 't', 'M', 4.5), L(D10, 'stv', 'Sint-Truidense–Ajax', 'g', 'a', 'M', 0.5, 'Ajax')],
+                  nota='Cuota total estimada por el producto de las 4 cuotas (Betano no la mostró en la tarjeta). Boleto nuevo: no estaba a las 14:55.'))
     return T
 
 

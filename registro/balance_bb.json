@@ -20,28 +20,16 @@
    "slug": "cruz-azul-deportivo-toluca-fc",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "falló"
-  },
-  {
-   "j": "2026-12-10",
-   "slug": "ac-milan-sunderland",
-   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
-   "res": "pendiente"
-  },
-  {
-   "j": "2026-12-10",
-   "slug": "bayer-04-leverkusen-besiktas-jk",
-   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
-   "res": "pendiente"
   }
  ],
  "agregados": {
   "todos": {
-   "partidos": 73,
+   "partidos": 75,
    "ganados": 15,
-   "acierto": 0.205,
-   "con_precio": 69,
-   "retorno_por_unidad": 1.342,
-   "roi": 0.342
+   "acierto": 0.2,
+   "con_precio": 71,
+   "retorno_por_unidad": 1.305,
+   "roi": 0.305
   },
   "por_dia": {
    "2026-11-19": {
@@ -235,34 +223,42 @@
     "con_precio": 4,
     "retorno_por_unidad": 0.0,
     "roi": -1.0
+   },
+   "2026-12-10": {
+    "partidos": 2,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 2,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
    }
   },
   "por_patas": {
    "3": {
-    "partidos": 49,
+    "partidos": 50,
     "ganados": 11,
-    "acierto": 0.224,
-    "con_precio": 46,
-    "retorno_por_unidad": 1.435,
-    "roi": 0.435
+    "acierto": 0.22,
+    "con_precio": 47,
+    "retorno_por_unidad": 1.404,
+    "roi": 0.404
    },
    "4": {
-    "partidos": 24,
+    "partidos": 25,
     "ganados": 4,
-    "acierto": 0.167,
-    "con_precio": 23,
-    "retorno_por_unidad": 1.158,
-    "roi": 0.158
+    "acierto": 0.16,
+    "con_precio": 24,
+    "retorno_por_unidad": 1.109,
+    "roi": 0.109
    }
   },
   "por_precio": {
    "5,0–5,4": {
-    "partidos": 31,
+    "partidos": 33,
     "ganados": 8,
-    "acierto": 0.258,
-    "con_precio": 31,
-    "retorno_por_unidad": 1.589,
-    "roi": 0.589
+    "acierto": 0.242,
+    "con_precio": 33,
+    "retorno_por_unidad": 1.492,
+    "roi": 0.492
    },
    "5,5–5,9": {
     "partidos": 22,
@@ -283,9 +279,9 @@
   },
   "patas": {
    "Córners": {
-    "ok": 24,
-    "n": 55,
-    "acierto": 0.436
+    "ok": 25,
+    "n": 56,
+    "acierto": 0.446
    },
    "Goles": {
     "ok": 22,
@@ -294,8 +290,8 @@
    },
    "Tarjetas": {
     "ok": 26,
-    "n": 38,
-    "acierto": 0.684
+    "n": 39,
+    "acierto": 0.667
    },
    "Córners · Más": {
     "ok": 18,
@@ -303,24 +299,24 @@
     "acierto": 0.545
    },
    "Remates": {
-    "ok": 21,
-    "n": 31,
-    "acierto": 0.677
+    "ok": 22,
+    "n": 32,
+    "acierto": 0.688
    },
    "Tiros al arco": {
-    "ok": 16,
-    "n": 28,
-    "acierto": 0.571
+    "ok": 17,
+    "n": 30,
+    "acierto": 0.567
    },
    "Tarjetas · Más": {
     "ok": 15,
-    "n": 27,
-    "acierto": 0.556
+    "n": 28,
+    "acierto": 0.536
    },
    "Córners · Menos": {
-    "ok": 6,
-    "n": 22,
-    "acierto": 0.273
+    "ok": 7,
+    "n": 23,
+    "acierto": 0.304
    },
    "Goles · Menos": {
     "ok": 8,
@@ -328,14 +324,14 @@
     "acierto": 0.381
    },
    "Tiros al arco · Más": {
-    "ok": 10,
-    "n": 17,
-    "acierto": 0.588
+    "ok": 11,
+    "n": 18,
+    "acierto": 0.611
    },
    "Remates · Más": {
-    "ok": 12,
-    "n": 16,
-    "acierto": 0.75
+    "ok": 13,
+    "n": 17,
+    "acierto": 0.765
    },
    "Goles · Más": {
     "ok": 13,
@@ -347,20 +343,20 @@
     "n": 15,
     "acierto": 0.6
    },
+   "Tiros al arco · Menos": {
+    "ok": 6,
+    "n": 12,
+    "acierto": 0.5
+   },
    "Fueras de juego": {
     "ok": 10,
     "n": 12,
     "acierto": 0.833
    },
-   "Tiros al arco · Menos": {
-    "ok": 6,
-    "n": 11,
-    "acierto": 0.545
-   },
    "Faltas": {
     "ok": 8,
-    "n": 11,
-    "acierto": 0.727
+    "n": 12,
+    "acierto": 0.667
    },
    "Tarjetas · Menos": {
     "ok": 11,
@@ -377,6 +373,16 @@
     "n": 10,
     "acierto": 0.7
    },
+   "Saques de meta · Menos": {
+    "ok": 6,
+    "n": 7,
+    "acierto": 0.857
+   },
+   "Saques de meta": {
+    "ok": 6,
+    "n": 7,
+    "acierto": 0.857
+   },
    "Resultado / doble op. · Otro": {
     "ok": 3,
     "n": 7,
@@ -386,16 +392,6 @@
     "ok": 3,
     "n": 7,
     "acierto": 0.429
-   },
-   "Saques de meta · Menos": {
-    "ok": 5,
-    "n": 6,
-    "acierto": 0.833
-   },
-   "Saques de meta": {
-    "ok": 5,
-    "n": 6,
-    "acierto": 0.833
    },
    "Fueras de juego · Menos": {
     "ok": 6,
@@ -422,6 +418,11 @@
     "n": 3,
     "acierto": 0.333
    },
+   "Faltas · Más": {
+    "ok": 1,
+    "n": 2,
+    "acierto": 0.5
+   },
    "Ambos marcan · Otro": {
     "ok": 0,
     "n": 2,
@@ -431,25 +432,20 @@
     "ok": 0,
     "n": 2,
     "acierto": 0.0
-   },
-   "Faltas · Más": {
-    "ok": 1,
-    "n": 1,
-    "acierto": 1.0
    }
   },
   "patas_total": {
-   "ok": 139,
-   "n": 240
+   "ok": 143,
+   "n": 247
   },
   "perdidos": {
-   "n": 58,
-   "una_pata": 26,
-   "dos_patas": 22,
+   "n": 60,
+   "una_pata": 27,
+   "dos_patas": 23,
    "tres_mas": 10,
    "familia_de_la_unica_pata": {
     "Córners": 9,
-    "Tiros al arco": 6,
+    "Tiros al arco": 7,
     "Tarjetas": 3,
     "Goles": 2,
     "Faltas": 2,
@@ -458,19 +454,19 @@
    }
   },
   "calibracion": {
-   "n": 68,
+   "n": 70,
    "p_prudente_media": 0.158,
    "ganados": 12,
-   "acierto": 0.176,
-   "p_equilibrio_media": 0.148
+   "acierto": 0.171,
+   "p_equilibrio_media": 0.149
   },
   "recomendados": {
-   "partidos": 62,
+   "partidos": 64,
    "ganados": 13,
-   "acierto": 0.21,
-   "con_precio": 61,
-   "retorno_por_unidad": 1.393,
-   "roi": 0.393
+   "acierto": 0.203,
+   "con_precio": 63,
+   "retorno_por_unidad": 1.349,
+   "roi": 0.349
   },
   "no_recomendados": {
    "partidos": 11,
@@ -5233,7 +5229,7 @@
    "como": "tipo principal",
    "n_combos": 2,
    "precio": 5.0,
-   "res": "pendiente",
+   "res": "falló",
    "jugada": false,
    "patas": [
     {
@@ -5241,8 +5237,8 @@
      "fam": "Córners",
      "lado": "Menos",
      "amb": "equipo",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "2 córners (local)",
      "cuota": 1.65
     },
     {
@@ -5250,8 +5246,8 @@
      "fam": "Tiros al arco",
      "lado": "Menos",
      "amb": "equipo",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": false,
+     "real": "8 tiros al arco (local)",
      "cuota": 1.67
     },
     {
@@ -5259,14 +5255,14 @@
      "fam": "Saques de meta",
      "lado": "Menos",
      "amb": "total",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "5 saques de meta (visitante)",
      "cuota": 1.91
     }
    ],
    "n": 3,
-   "ok": 0,
-   "fal": 0,
+   "ok": 2,
+   "fal": 1,
    "p_prud": 0.179,
    "p_mod": 0.179,
    "eq": 0.1667,
@@ -5276,7 +5272,7 @@
    "alt": [
     {
      "tag": "alternativa",
-     "res": "pendiente",
+     "res": "falló",
      "precio": 5.0
     }
    ]
@@ -5288,7 +5284,7 @@
    "como": "tipo principal",
    "n_combos": 2,
    "precio": 5.0,
-   "res": "pendiente",
+   "res": "falló",
    "jugada": false,
    "patas": [
     {
@@ -5296,8 +5292,8 @@
      "fam": "Tarjetas",
      "lado": "Más",
      "amb": "total",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": false,
+     "real": "3 puntos de tarjetas",
      "cuota": 1.55
     },
     {
@@ -5305,8 +5301,8 @@
      "fam": "Tiros al arco",
      "lado": "Más",
      "amb": "total",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "12 tiros al arco",
      "cuota": 1.67
     },
     {
@@ -5314,8 +5310,8 @@
      "fam": "Remates",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": true,
+     "real": "15 remates (visitante)",
      "cuota": 1.65
     },
     {
@@ -5323,14 +5319,14 @@
      "fam": "Faltas",
      "lado": "Más",
      "amb": "equipo",
-     "ok": null,
-     "real": "sin resultado",
+     "ok": false,
+     "real": "10 faltas (visitante)",
      "cuota": 1.5
     }
    ],
    "n": 4,
-   "ok": 0,
-   "fal": 0,
+   "ok": 2,
+   "fal": 2,
    "p_prud": 0.142,
    "p_mod": 0.142,
    "eq": 0.1667,
@@ -5340,7 +5336,7 @@
    "alt": [
     {
      "tag": "alternativa",
-     "res": "pendiente",
+     "res": "falló",
      "precio": 5.8
     }
    ]
