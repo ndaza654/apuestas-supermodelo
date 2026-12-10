@@ -58,7 +58,23 @@
     ],
     "contexto_breve": "Ambos en zona de playoff, Kairat 23.º necesita puntos; sin derbi.",
     "rompe_breve": "Un 0-0 o 1-0 cerrado, o un Kairat con 2+ goles.",
-    "alternativa": "Dos patas (goles Más 1,5 + Kairat Menos 1,5) dan 3/10 y 2/10 juntos; con Craiova Más 0,5 en vez de tarjetas el precio real es 2,25."
+    "alternativa": "Dos patas (goles Más 1,5 + Kairat Menos 1,5) dan 3/10 y 2/10 juntos; con Craiova Más 0,5 en vez de tarjetas el precio real es 2,25.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "3 goles"
+     ],
+     [
+      true,
+      "0 goles (local)"
+     ],
+     [
+      false,
+      "1 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -130,7 +146,23 @@
      "regularidad"
     ],
     "alternativa": "Tarjetas total Más 2,5 @1,47 + Remates totales Menos 31,5 @1,34 + Faltas Omonia Más 8,5 @1,44: precio real 2,67 (producto 2,84), conjunto Omonia 6/10 y Celtic 6/9; la tarjeta se apoya en 9/10 y 7/9 pero el árbitro Al-Hakim solo supera 2,5 tarjetas en 43 % de 7 partidos de Suecia y el 31,5 de remates choca con el ritmo abierto; calidad media.",
-    "sin_modelo": "el modelo no calcula alguna pata (p. ej. faltas): p_modelo ausente o producto de las p disponibles"
+    "sin_modelo": "el modelo no calcula alguna pata (p. ej. faltas): p_modelo ausente o producto de las p disponibles",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "6 córners (local)"
+     ],
+     [
+      false,
+      "20 remates (local)"
+     ],
+     [
+      false,
+      "4 faltas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -203,7 +235,23 @@
      "ambos"
     ],
     "alternativa": "Córners AZ Menos 7,5 @1,33 + Tiros al arco Sturm Más 2,5 @1,45 + Remates Sturm Más 8,5 @1,31: precio real 2,20 (producto 2,53, por debajo del rango), conjunto AZ 6/10 y Sturm 9/10, p producto 0,341 (75 % de lo que exige el precio); sin remates Menos pero dos patas de volumen de Sturm que se mueven juntas.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "10 córners (local)"
+     ],
+     [
+      true,
+      "4 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "20 remates (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -276,7 +324,23 @@
      "ambos"
     ],
     "alternativa": "Córners Ararat Más 2,5 @1,50 + Tarjetas totales Más 2,5 @1,33 + Remates NEC Menos 20,5 @1,30 (NEC 7/10 y Ararat concede 9/10, esp. 14,15, p 0,716): precio real 2,60 (producto 2,59), conjunto Ararat 6/10 y NEC 6/10, p producto 0,312 (83 % de lo que exige el precio); remates Menos bajo 1,50 está vigilado en el repo.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "3 córners (local)"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas"
+     ],
+     [
+      true,
+      "7 tiros al arco (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -349,7 +413,23 @@
      "ambos"
     ],
     "alternativa": "Córners de Copenhague Menos 6,5 (@1,52) + tarjetas total Más 3,5 (@1,47) + goles de Copenhague Menos 2,5 (@1,30): precio real 3,10, conjunto 6/6, p modelo 0,337 contra 0,323 que exige el precio; sube el precio pero su pata de córners tiene colchón +1,1 y Lugano concede 6,2 córners por partido. Con el once oficial es peor (Copenhague más dominante y con delantero natural: córners propios más altos).",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "7 córners"
+     ],
+     [
+      false,
+      "1 puntos de tarjetas"
+     ],
+     [
+      true,
+      "1 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -422,7 +502,23 @@
      "ambos"
     ],
     "alternativa": "Goles total Menos 3,5 + córners de Estrella Roja Menos 6,5 (@1,44) + remates de Iberia Menos 12,5: precio real 3,10, conjunto 5/9 y 5/8, p 0,274 contra 0,323; mejor p frente al precio pero esa pata de córners queda más expuesta con Bukari y Arnautović.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "1 goles"
+     ],
+     [
+      true,
+      "1 córners (local)"
+     ],
+     [
+      true,
+      "6 remates (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -495,7 +591,23 @@
      "ambos"
     ],
     "alternativa": "Córners de Escaldes Más 1,5 + tarjetas total Más 3,5 + tiros al arco de Getafe Menos 8,5: precio real 2,75, conjunto 8/8, p 0,376 contra 0,364; con el 5-4-1 oficial la pata de córners de Escaldes queda en contra.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 goles"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas"
+     ],
+     [
+      false,
+      "17 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -568,7 +680,23 @@
      "ambos"
     ],
     "alternativa": "Tarjetas total Más 2.5 + Juve goles Menos 3.5 + Juve tiros al arco Menos 8.5 @2,30 (conjunto 7/10 y 6/9, p modelo 0,355, la más probable de las del partido pero paga menos de 2,5 y apuesta a que Juve, el mejor ataque del torneo, se quede corto: va contra la previa y el 'mejor ataque'; goles 3.5 de Juve cayó 3 de sus últimos 10).",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "6 goles"
+     ],
+     [
+      true,
+      "6 córners (local)"
+     ],
+     [
+      false,
+      "1 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -641,7 +769,23 @@
      "ambos"
     ],
     "alternativa": "Córners total Más 7.5 + Palace goles Menos 2.5 + tiros al arco total Más 7.5 @2,67 (conjunto 7/10 y 7/10, p modelo 0,354: la mejor relación p/precio de la lista, pero la tercera pata depende de los dos equipos y el colchón es menor, +2,75).",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "5 córners"
+     ],
+     [
+      true,
+      "2 goles (visitante)"
+     ],
+     [
+      false,
+      "2 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -714,7 +858,23 @@
      "ambos"
     ],
     "alternativa": "Goles total Menos 3.5 + córners total Más 8.5 + CSKA tarjetas Más 1.5 @3,15 (p modelo 0,324, algo por encima de lo que exige el precio, 0,317; conjunto 4/10 y 5/10: floja por historial conjunto, y la pata de goles 1,44 tiene colchón de solo +0,9).",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 córners"
+     ],
+     [
+      true,
+      "1 goles (visitante)"
+     ],
+     [
+      true,
+      "5 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -787,7 +947,23 @@
      "ambos"
     ],
     "alternativa": "Goles totales Menos 4,5 @1,32 + córners Midtjylland Menos 8,5 @1,39 + tarjetas Lincoln Menos 3,5 @1,35: precio real 2,57, conjunto 6 y 6, p 0,381 contra 0,389; mantiene la pata de córners de Midtjylland, que con el 3-4-3 pierde respaldo.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "4 goles"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "0 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -860,7 +1036,23 @@
      "ambos"
     ],
     "alternativa": "Tiros al arco Olympiacos Menos 6,5 @1,45 + fueras Olympiacos Más 0,5 @1,34 + saques de meta totales Más 11,5 @1,38: precio real 2,65, conjunto 6 y 5, p 0,324 contra 0,377; conserva la pata más contestada del once nuevo.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "8 córners"
+     ],
+     [
+      true,
+      "2 fueras de juego (visitante)"
+     ],
+     [
+      true,
+      "28 saques de meta"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -932,7 +1124,23 @@
      "ambos"
     ],
     "alternativa": "Goles totales Menos 3,5 @1,35 + córners Marseille Menos 5,5 @1,42 + remates Celta Más 9,5 @1,32: precio real 2,67 (por encima del producto 2,53), conjunto Marseille 4 de 10 y Celta 7 de 10 (calidad floja), p modelo 0,332 contra 0,375 exigido; la respalda la previa y el guion de goles Menos, no la regularidad conjunta.",
-    "sin_modelo": "el modelo no calcula alguna pata (p. ej. faltas): p_modelo ausente o producto de las p disponibles"
+    "sin_modelo": "el modelo no calcula alguna pata (p. ej. faltas): p_modelo ausente o producto de las p disponibles",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "3 córners (local)"
+     ],
+     [
+      false,
+      "9 remates (visitante)"
+     ],
+     [
+      true,
+      "22 faltas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1005,7 +1213,23 @@
      "regularidad"
     ],
     "alternativa": "Córners Riga Más 3,5 + Tarjetas totales Más 2,5 + Remates Riga Más 10,5: precio real 2,75, conjunto 8/9 y 8/9, p modelo 29,1 % (exige 36,4 %, 80 %); la pata de remates tiene la p más baja (61,4 %) por el nivel del rival.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "3 córners (local)"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas"
+     ],
+     [
+      true,
+      "6 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1078,7 +1302,23 @@
      "regularidad"
     ],
     "alternativa": "Córners Hoffenheim Más 3,5 + Tiros al arco totales Menos 11,5 + Tarjetas Anderlecht Más 1,5 (@1,31): precio real 2,60, conjunto 6/10 y 6/10, p modelo 37,9 % (exige 38,5 %); casi idéntica al principal, solo cambia el respaldo de la pata de tarjetas.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "6 córners (visitante)"
+     ],
+     [
+      false,
+      "1 puntos de tarjetas"
+     ],
+     [
+      false,
+      "17 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1151,7 +1391,23 @@
      "ambos"
     ],
     "alternativa": "Goles totales Menos 3,5 (@1,50) + Tiros al arco totales Menos 10,5 + Tarjetas Panathinaikos Menos 3,5: precio real 2,55, conjunto 6/10 y 6/10, p modelo 31,2 % (exige 39,2 %, 80 %); la pata de goles totales tiene solo 0,7 goles de colchón.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "2 goles (local)"
+     ],
+     [
+      true,
+      "5 tiros al arco"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1224,7 +1480,23 @@
      "ambos"
     ],
     "alternativa": "Mismo precio real 2,80: tiros al arco Dinamo Más 2.5 + remates Rennes Menos 18.5 + faltas total Más 21.5 @1,42; conjunto 7/10 y 8/10, faltas 9/10 y 8/10 (esperado 24,4 vs 21,5); sin p del modelo para faltas y sin árbitro fiable.",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "6 tiros al arco (visitante)"
+     ],
+     [
+      false,
+      "21 remates (local)"
+     ],
+     [
+      true,
+      "7 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1297,7 +1569,23 @@
      "regularidad"
     ],
     "alternativa": "Precio real 2,60: córners total Menos 11.5 @1,32 + tarjetas Jablonec Menos 3.5 @1,30 + remates Jablonec Más 9.5 @1,45; conjunto 6/10 y 7/9, p modelo 0,341 (89 % de lo que exige el precio).",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "10 córners (local)"
+     ],
+     [
+      false,
+      "10 tiros al arco (local)"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1363,7 +1651,23 @@
     "p_prudente": 0.179,
     "ev_sin_boost": -0.105,
     "ev_con_boost": 0.074,
-    "cumple": true
+    "cumple": true,
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1414,7 +1718,23 @@
     "p_prudente": 0.176,
     "ev_sin_boost": -0.12,
     "ev_con_boost": 0.056,
-    "cumple": true
+    "cumple": true,
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1487,7 +1807,27 @@
     "sin_modelo": "faltas de Besiktas Más 10,5 no está en el modelo: p de esa pata 0,65 (rango 0,62–0,68 del agente partido) multiplicada a la conjunta de las otras tres (sin correlación con ellas)",
     "p_prudente": 0.142,
     "ev_sin_boost": -0.29,
-    "ev_con_boost": -0.148
+    "ev_con_boost": -0.148,
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1545,7 +1885,27 @@
     "sin_modelo": "faltas de Besiktas Más 10,5 no está en el modelo: p de esa pata 0,65 (rango 0,62–0,68 del agente partido) multiplicada a la conjunta de las otras tres (sin correlación con ellas)",
     "p_prudente": 0.127,
     "ev_sin_boost": -0.263,
-    "ev_con_boost": -0.111
+    "ev_con_boost": -0.111,
+    "resultado": "pendiente",
+    "patas_real": [
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ],
+     [
+      null,
+      "sin resultado"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

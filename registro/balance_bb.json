@@ -20,6 +20,18 @@
    "slug": "cruz-azul-deportivo-toluca-fc",
    "motivo": "no cumplía el precio (< 5,00) o sin resultado",
    "res": "falló"
+  },
+  {
+   "j": "2026-12-10",
+   "slug": "ac-milan-sunderland",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": "pendiente"
+  },
+  {
+   "j": "2026-12-10",
+   "slug": "bayer-04-leverkusen-besiktas-jk",
+   "motivo": "no cumplía el precio (< 5,00) o sin resultado",
+   "res": "pendiente"
   }
  ],
  "agregados": {
@@ -477,7 +489,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 223,
+   "combos": 227,
    "ganados": 39
   }
  },
@@ -5211,6 +5223,125 @@
      "tag": "alternativa",
      "res": "falló",
      "precio": 6.5
+    }
+   ]
+  },
+  {
+   "j": "2026-12-10",
+   "slug": "ac-milan-sunderland",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.0,
+   "res": "pendiente",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "córners AC Milan 5.5 Menos",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.65
+    },
+    {
+     "t": "tiros al arco AC Milan 5.5 Menos",
+     "fam": "Tiros al arco",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.67
+    },
+    {
+     "t": "saques de meta Sunderland 8.5 Menos",
+     "fam": "Saques de meta",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.91
+    }
+   ],
+   "n": 3,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.179,
+   "p_mod": 0.179,
+   "eq": 0.1667,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple, pero el precio queda pegado al mínimo (5,00): reconfirmar e",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "pendiente",
+     "precio": 5.0
+    }
+   ]
+  },
+  {
+   "j": "2026-12-10",
+   "slug": "bayer-04-leverkusen-besiktas-jk",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.0,
+   "res": "pendiente",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "tarjetas total 3.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.55
+    },
+    {
+     "t": "tiros al arco total 9.5 Más",
+     "fam": "Tiros al arco",
+     "lado": "Más",
+     "amb": "total",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.67
+    },
+    {
+     "t": "remates Besiktas 10.5 Más",
+     "fam": "Remates",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.65
+    },
+    {
+     "t": "faltas Besiktas 10.5 Más",
+     "fam": "Faltas",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": null,
+     "real": "sin resultado",
+     "cuota": 1.5
+    }
+   ],
+   "n": 4,
+   "ok": 0,
+   "fal": 0,
+   "p_prud": 0.142,
+   "p_mod": 0.142,
+   "eq": 0.1667,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost: SÍ cumple (precio real ≥ 5,00 y cada pata ≥ 1,50); la pata de faltas d",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "pendiente",
+     "precio": 5.8
     }
    ]
   }

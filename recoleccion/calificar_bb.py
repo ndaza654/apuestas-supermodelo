@@ -33,7 +33,9 @@ def evaluar(pata, partido, R, kw, prefijo=False):
     t = n(re.sub(r'@[\d,\.]+', '', pata)).strip()
     t = re.sub(r'^(.*?)\s+([\d.]+)\s+(mas|menos)\s*$', r'\1 \3 \2', t)   # «Equipo córners 7.5 Menos» (formato de los mini BB del 5-dic) → «… menos 7.5»
     # formato de registro «<ámbito> <mercado> <línea> <lado>» (mini BB cuota27 del 6-dic: «local corners 5.5 Menos», «total al_arco 7.5 Más»)
-    ms = re.match(r'(total|local|visitante)\s+(goles|corners|tarjetas|remates|al_arco|faltas|fueras|saques_meta|saques_banda)\s+(mas|menos)\s+([\d.]+)\s*$', t)
+    # 10-dic: los mini BB de 12:45 escribieron «visitante al arco 2.5 Más» / «total saques meta 11.5 Más» (con espacio) y quedaban «sin dato»
+    t_ms = t.replace('al arco', 'al_arco').replace('saques meta', 'saques_meta').replace('saques banda', 'saques_banda')
+    ms = re.match(r'(total|local|visitante)\s+(goles|corners|tarjetas|remates|al_arco|faltas|fueras|saques_meta|saques_banda)\s+(mas|menos)\s+([\d.]+)\s*$', t_ms)
     if ms and partido in R:
         amb, mer, lado, linea = ms.group(1), ms.group(2), ms.group(3), float(ms.group(4))
         kk = {'goles': 'g', 'corners': 'c', 'tarjetas': 'y', 'remates': 'sh', 'al_arco': 'sot', 'faltas': 'f', 'fueras': 'off', 'saques_meta': 'gk', 'saques_banda': 'ti'}[mer]

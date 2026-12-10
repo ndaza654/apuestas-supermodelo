@@ -51,6 +51,8 @@ def evaluar(p, r):
         return (None, f'{h}-{a} (empata el hándicap: devolución)') if v == 0 else (v > 0, f'{h}-{a}')
     if m == 'goles' and p.get('linea') is not None:
         t = {'local': h, 'visitante': a, 'total': h + a}.get(p.get('ambito') or 'total')
+        if t is None:   # ámbito que no es del partido completo (1T/2T…): sin serie, no se califica
+            return None, None
         return (t > p['linea']) if lado == 'Más' else (t < p['linea']), f'{t} goles ({h}-{a})'
     if m == 'goles' and p.get('rango'):
         v = {'local': h, 'visitante': a, 'total': h + a}.get(p.get('ambito') or 'total')

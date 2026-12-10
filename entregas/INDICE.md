@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-10 | 15:30 | Balance 8–10 dic (boletos Betano + 22 partidos terminados del 10) | todos | entregas/2026-12-10/1530_balance_8-10dic.html |
 | 2026-12-10 | 14:35 | Lectura del cupón propio Combinada de 13 @50,59 | 13 partidos 15:00 | entregas/2026-12-10/1435_lectura_cupon_combinada13.md |
 | 2026-12-10 | 14:20 | BB Boost (uno por partido, onces oficiales) | AC Milan–Sunderland, Leverkusen–Besiktas | entregas/2026-12-10/1420_bb_boost_milan_leverkusen.md |
 | 2026-12-10 | 14:10 | Mini BB de 2 patas (precio real, esperado y EV por línea) de la tarde: 15 partidos de Europa y Conference 15:00, sin Milan ni Leverkusen; onces oficiales en 12 de 15 | 15 partidos 15:00 | entregas/2026-12-10/1405_mini_bb2_documento.html (+ .md) |
