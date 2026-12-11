@@ -1,6 +1,6 @@
-# BB Boost · Cruz Azul – Chivas (final de ida Liga MX, 21:00 Bogotá) · entregado 10-dic-2026 19:45
+# BB Boost · Cruz Azul – Chivas (final de ida Liga MX, 21:00 Bogotá) · entregado 10-dic-2026 19:33
 
-**Fuentes y hora:** Betano catálogo 19:22 y precio real `mc-leg` 19:40; Sofascore (once PROBABLE, `confirmed=false` 19:25; oficial ≈20:00 sin leer); árbitro Víctor Alfonso Cáceres (designado, prensa mexicana; Sofascore: 130 partidos, 505 amarillas, 28 rojas). Ficha de 10 partidos leída el 9-dic (cuotas de la ficha viejas; los precios de abajo son los de hoy).
+**Fuentes y hora:** Betano catálogo 19:22 y precio real `mc-leg` ≈19:30; Sofascore (once PROBABLE, `confirmed=false` 19:25; oficial ≈20:00 sin leer); árbitro Víctor Alfonso Cáceres (designado, prensa mexicana; Sofascore: 130 partidos, 505 amarillas, 28 rojas). Ficha de 10 partidos leída el 9-dic (cuotas de la ficha viejas; los precios de abajo son los de hoy).
 **Límites:** once oficial sin leer; la cuota de cada pata en el cupón se tomó del catálogo (Betano no devuelve el desglose); sin faltas/fueras/saques de meta en el Bet Builder de este partido; tabla y noticias de prensa no recolectadas; criterios de tipsters sin verificar.
 
 **Enfoque de mercados:** final de ida (vuelta el 13-dic en Chivas): Cruz Azul local y favorito (Betano 2,30 / 3,20 / 3,20), Chivas líder de la fase regular con 14,9 remates y 5,4 tiros al arco por partido, 3-4-2-1 contra 3-4-2-1. Pesan tarjetas (final, la cuota de «Más 4,5» bajó de 1,75 a 1,50), remates y tiros al arco de Chivas, y córners. Pesan menos goles (Chivas empató 0-0 y 1-1 con Monterrey) y resultado.
