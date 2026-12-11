@@ -25,3 +25,6 @@ Tarjetas total Más 4,5 @1,50 · córners total Más 8,5 @1,60 · ambos anotan S
 - Qué lo rompe: Chivas se encierra y tira poco, Cáceres pita poco (< 5 puntos) o se cierra el marcador.
 
 Registrado en `jornadas/2026-12-10/bb/bb_boost_resumen.json` (catálogo `bb/catalogo_1925.json`). Releer once oficial y precio ≈20:05.
+
+## Actualización 20:45 (once oficial de Flashscore + precio releído)
+Ver `jornadas/2026-12-10/onces_oficiales_2045.md`. Precios reales: principal 5,10 (pago con boost 6,12; p modelo 13,3 % contra 16,3 % de equilibrio; EV con boost −19 %); alternativa 5,90 (pago 7,12; 13,4 % contra 14,0 %; EV con boost −5 %). Ambos siguen cumpliendo (≥ 5,00, cada pata ≥ 1,50). El modelo no usa el once: la p no cambia. X de 10 conjunto sigue 0 y 0 de 10.
