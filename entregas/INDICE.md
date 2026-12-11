@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-11 | 01:05 | Selección y recolección (etapa 1) | 15 partidos del 11-dic | entregas/2026-12-11/0105_seleccion_y_recoleccion_11dic.md |
 | 2026-12-10 | 20:45 | Actualización BB Boost: once oficial + precio releído | Cruz Azul–Chivas | entregas/2026-12-10/1933_bb_boost_cruz_azul_chivas.md |
 | 2026-12-10 | 19:33 | BB Boost (principal + alternativa, once probable) | Cruz Azul–Chivas (final de ida) | entregas/2026-12-10/1933_bb_boost_cruz_azul_chivas.md |
 | 2026-12-10 | 17:45 | Balance de los partidos de las 15:00 y de los boletos 8–10 dic | 17 partidos (+22 de la mañana) | entregas/2026-12-10/1745_balance_partidos_15h.html |
