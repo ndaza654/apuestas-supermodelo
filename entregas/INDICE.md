@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-11 | 18:05 | Balance del 11-dic (14 de 15 partidos; boletos de Betano sin leer) | 14 partidos terminados; Auckland–Sydney pendiente | entregas/2026-12-11/1805_balance_11dic.html (+ _conclusiones.html) |
 | 2026-12-11 | 14:00 | BB Boost final (onces oficiales + ValueStats) | Elche–Sevilla · Udinese–Frosinone | entregas/2026-12-11/1400_bb_boost_final_elche_udinese.md |
 | 2026-12-11 | 12:35 | Mini BB (cuota27) de la tarde | Cluj–CFR · Hamburgo–Schalke · Auxerre–Toulouse · Genk–OH Leuven · Udinese–Frosinone · Bolton–Wrexham · Elche–Sevilla · Viseu–Arouca | entregas/2026-12-11/1235_mini_bb_tarde_11dic.md |
 | 2026-12-11 | 12:00 | BB Boost (principal + alternativa) | Elche–Sevilla · Udinese–Frosinone | entregas/2026-12-11/1200_bb_boost_elche_sevilla_udinese_frosinone.md |
