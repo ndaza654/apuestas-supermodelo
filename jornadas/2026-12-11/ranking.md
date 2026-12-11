@@ -8,7 +8,7 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 2 | Al-Qadsiah FC - Al-Fateh SC | 61 | apto | apto (100 · 2) | apto (80 · 24) | apto (96 · 6) |  |
 | 3 | Hamburger SV - FC Schalke 04 | 59 | apto | apto (100 · 5) | apto (88 · 11) | apto (87 · 8) |  |
 | 4 | Elche CF - Sevilla FC | 54 | apto | apto (100 · 1) | apto (89 · 13) | apto (90 · 9) |  |
-| 5 | Udinese Calcio - Frosinone | 57 | apto | apto (100 · 2) | apto (90 · 4) | apto (91 · 15) |  |
+| 5 | Udinese Calcio - Frosinone | 62 | apto | apto (100 · 2) | apto (90 · 5) | apto (91 · 15) |  |
 | 6 | Adelaide United - Macarthur FC | 56 | apto | apto (100 · 1) | apto (80 · 12) | no apto (50 · 2) | jugadores: datos 50 < 60 |
 | 7 | Universitatea Cluj - CFR Cluj | 64 | apto | apto (100 · 2) | apto (80 · 12) | no apto (36 · 1) | jugadores: datos 36 < 60 |
 | 8 | Al-Kholood Club - Al-Hilal SFC | sin leer | reserva | reserva (100 · 5) | reserva (80 · 16) | reserva (96 · 9) | situación sin leer |
@@ -42,18 +42,18 @@ Datos 100 · Situación 59 · por mercado: {'Córners': 5, 'Faltas': 1, 'Fueras 
 **Situación:** +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## Elche CF - Sevilla FC (España LaLiga)
-Datos 100 · Situación 54 · por mercado: {'Córners': 1, 'Fueras de juego': 1, 'Remates': 3, 'Tiros al arco': 2, 'Goles': 2, 'Tarjetas': 5}
+Datos 100 · Situación 54 · por mercado: {'Córners': 1, 'Fueras de juego': 1, 'Remates': 4, 'Tiros al arco': 1, 'Goles': 2, 'Tarjetas': 5}
 
 **Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 21 con línea, 81% con ≥7 partidos de historial, 100% titulares probables → 90 | Árbitro con promedio: +5; directos con estadística: 5 (+5)
 
 **Situación:** +10 un equipo necesita ganar; -6 2 duda(s) abierta(s) en la ficha
 
 ## Udinese Calcio - Frosinone (Italia Serie A)
-Datos 99 · Situación 57 · por mercado: {'Córners': 2, 'Fueras de juego': 2, 'Remates': 1, 'Tarjetas': 1}
+Datos 99 · Situación 62 · por mercado: {'Córners': 2, 'Fueras de juego': 2, 'Remates': 1, 'Goles': 1, 'Tarjetas': 1}
 
-**Datos:** Córners: 42 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 100% → 90 | Jugadores: 22 con línea, 82% con ≥7 partidos de historial, 100% titulares probables → 91 | Árbitro con promedio: +5; directos con estadística: 2 (0)
+**Datos:** Córners: 41 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 100% → 90 | Jugadores: 22 con línea, 82% con ≥7 partidos de historial, 100% titulares probables → 91 | Árbitro con promedio: +5; directos con estadística: 2 (0)
 
-**Situación:** +10 un equipo necesita ganar; -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -3 1 duda(s) abierta(s) en la ficha
 
 ## Adelaide United - Macarthur FC (Australia A-League)
 Datos 82 · Situación 56 · por mercado: {'Córners': 1, 'Remates': 3, 'Tiros al arco': 2, 'Goles': 4, 'Tarjetas': 3}

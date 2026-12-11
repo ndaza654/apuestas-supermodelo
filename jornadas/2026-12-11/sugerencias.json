@@ -8,8 +8,8 @@
    "nombre": "Tarjetas Menos 5.5",
    "partidos": "Udinese Calcio - Frosinone",
    "cuota": 1.23,
-   "p": 0.8167,
-   "p_modelo": 0.8167,
+   "p": 0.8191,
+   "p_modelo": 0.8191,
    "patas": [
     {
      "partido": "Udinese Calcio - Frosinone",
@@ -166,29 +166,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Goles visitante Más 0.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.21,
-   "p": 0.803,
-   "p_modelo": 0.8103,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Goles visitante Más 0.5",
-     "cuota": 1.21,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "goles",
-      "visitante",
-      "0.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Goles local Menos 4.5",
    "partidos": "Al-Qadsiah FC - Al-Fateh SC",
    "cuota": 1.22,
@@ -235,11 +212,34 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Goles visitante Más 0.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.21,
+   "p": 0.7991,
+   "p_modelo": 0.8064,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Goles visitante Más 0.5",
+     "cuota": 1.21,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "goles",
+      "visitante",
+      "0.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tarjetas Menos 7.5",
    "partidos": "Elche CF - Sevilla FC",
    "cuota": 1.24,
-   "p": 0.8014,
-   "p_modelo": 0.8014,
+   "p": 0.7991,
+   "p_modelo": 0.7991,
    "patas": [
     {
      "partido": "Elche CF - Sevilla FC",
@@ -281,22 +281,22 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tiros al arco local Menos 5.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.2,
-   "p": 0.7964,
-   "p_modelo": 0.8088,
+   "nombre": "Goles Más 1.5",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.21,
+   "p": 0.7969,
+   "p_modelo": 0.8041,
    "patas": [
     {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Tiros al arco local Menos 5.5",
-     "cuota": 1.2,
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Goles Más 1.5",
+     "cuota": 1.21,
      "clave": [
-      "Elche CF - Sevilla FC",
-      "al_arco",
-      "local",
-      "5.5",
-      "Menos"
+      "Udinese Calcio - Frosinone",
+      "goles",
+      "total",
+      "1.5",
+      "Más"
      ]
     }
    ]
@@ -534,6 +534,52 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Fueras de juego visitante Menos 4.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.21,
+   "p": 0.7874,
+   "p_modelo": 0.7874,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Fueras de juego visitante Menos 4.5",
+     "cuota": 1.21,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "fueras",
+      "visitante",
+      "4.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates local Más 8.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.2,
+   "p": 0.787,
+   "p_modelo": 0.787,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Remates local Más 8.5",
+     "cuota": 1.2,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "remates",
+      "local",
+      "8.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tiros al arco Más 7.5",
    "partidos": "Al-Qadsiah FC - Al-Fateh SC",
    "cuota": 1.22,
@@ -629,8 +675,8 @@
    "nombre": "Córners Más 6.5",
    "partidos": "Elche CF - Sevilla FC",
    "cuota": 1.22,
-   "p": 0.7817,
-   "p_modelo": 0.7846,
+   "p": 0.7811,
+   "p_modelo": 0.784,
    "patas": [
     {
      "partido": "Elche CF - Sevilla FC",
@@ -665,6 +711,52 @@
       "local",
       "6.5",
       "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners visitante Más 3.5",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.21,
+   "p": 0.7799,
+   "p_modelo": 0.7828,
+   "patas": [
+    {
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Córners visitante Más 3.5",
+     "cuota": 1.21,
+     "clave": [
+      "Udinese Calcio - Frosinone",
+      "corners",
+      "visitante",
+      "3.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates local Más 12.5",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.21,
+   "p": 0.779,
+   "p_modelo": 0.779,
+   "patas": [
+    {
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Remates local Más 12.5",
+     "cuota": 1.21,
+     "clave": [
+      "Udinese Calcio - Frosinone",
+      "remates",
+      "local",
+      "12.5",
+      "Más"
      ]
     }
    ]
@@ -879,29 +971,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Fueras de juego visitante Más 1.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.22,
-   "p": 0.7741,
-   "p_modelo": 0.7841,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Fueras de juego visitante Más 1.5",
-     "cuota": 1.22,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "fueras",
-      "visitante",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Córners Menos 12.5",
    "partidos": "Al-Kholood Club - Al-Hilal SFC",
    "cuota": 1.22,
@@ -986,29 +1055,6 @@
       "corners",
       "total",
       "7.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners visitante Más 3.5",
-   "partidos": "Udinese Calcio - Frosinone",
-   "cuota": 1.21,
-   "p": 0.7711,
-   "p_modelo": 0.774,
-   "patas": [
-    {
-     "partido": "Udinese Calcio - Frosinone",
-     "texto": "Córners visitante Más 3.5",
-     "cuota": 1.21,
-     "clave": [
-      "Udinese Calcio - Frosinone",
-      "corners",
-      "visitante",
-      "3.5",
       "Más"
      ]
     }
@@ -1224,6 +1270,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Fueras de juego visitante Más 1.5",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.23,
+   "p": 0.7673,
+   "p_modelo": 0.7772,
+   "patas": [
+    {
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Fueras de juego visitante Más 1.5",
+     "cuota": 1.23,
+     "clave": [
+      "Udinese Calcio - Frosinone",
+      "fueras",
+      "visitante",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Córners Menos 11.5",
    "partidos": "Academico Viseu - FC Arouca",
    "cuota": 1.23,
@@ -1293,29 +1362,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Fueras de juego visitante Más 1.5",
-   "partidos": "Udinese Calcio - Frosinone",
-   "cuota": 1.23,
-   "p": 0.7621,
-   "p_modelo": 0.772,
-   "patas": [
-    {
-     "partido": "Udinese Calcio - Frosinone",
-     "texto": "Fueras de juego visitante Más 1.5",
-     "cuota": 1.23,
-     "clave": [
-      "Udinese Calcio - Frosinone",
-      "fueras",
-      "visitante",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Remates Más 23.5",
    "partidos": "Universitatea Cluj - CFR Cluj",
    "cuota": 1.25,
@@ -1377,29 +1423,6 @@
       "al_arco",
       "total",
       "11.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Remates local Menos 19.5",
-   "partidos": "Udinese Calcio - Frosinone",
-   "cuota": 1.22,
-   "p": 0.7595,
-   "p_modelo": 0.7708,
-   "patas": [
-    {
-     "partido": "Udinese Calcio - Frosinone",
-     "texto": "Remates local Menos 19.5",
-     "cuota": 1.22,
-     "clave": [
-      "Udinese Calcio - Frosinone",
-      "remates",
-      "local",
-      "19.5",
       "Menos"
      ]
     }
@@ -1500,6 +1523,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Tarjetas local Más 1.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.27,
+   "p": 0.7571,
+   "p_modelo": 0.7571,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Tarjetas local Más 1.5",
+     "cuota": 1.27,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "tarjetas",
+      "local",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Resultado: gana alguno (sin empate)",
    "partidos": "Adelaide United - Macarthur FC",
    "cuota": 1.25,
@@ -1592,43 +1638,20 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Resultado: gana alguno (sin empate)",
-   "partidos": "Udinese Calcio - Frosinone",
-   "cuota": 1.27,
-   "p": 0.7547,
-   "p_modelo": 0.7547,
-   "patas": [
-    {
-     "partido": "Udinese Calcio - Frosinone",
-     "texto": "Resultado: gana alguno (sin empate)",
-     "cuota": 1.27,
-     "clave": [
-      "Udinese Calcio - Frosinone",
-      "resultado",
-      "total",
-      "",
-      "12"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tarjetas local Más 1.5",
+   "nombre": "Tarjetas visitante Más 1.5",
    "partidos": "Elche CF - Sevilla FC",
    "cuota": 1.27,
-   "p": 0.7544,
-   "p_modelo": 0.7544,
+   "p": 0.7539,
+   "p_modelo": 0.7539,
    "patas": [
     {
      "partido": "Elche CF - Sevilla FC",
-     "texto": "Tarjetas local Más 1.5",
+     "texto": "Tarjetas visitante Más 1.5",
      "cuota": 1.27,
      "clave": [
       "Elche CF - Sevilla FC",
       "tarjetas",
-      "local",
+      "visitante",
       "1.5",
       "Más"
      ]
@@ -1673,6 +1696,29 @@
      "cuota": 1.25,
      "clave": [
       "Al-Ittihad Club - Al-Ahli SFC",
+      "resultado",
+      "total",
+      "",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Resultado: gana alguno (sin empate)",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.27,
+   "p": 0.7534,
+   "p_modelo": 0.7534,
+   "patas": [
+    {
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Resultado: gana alguno (sin empate)",
+     "cuota": 1.27,
+     "clave": [
+      "Udinese Calcio - Frosinone",
       "resultado",
       "total",
       "",
@@ -1799,29 +1845,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Tarjetas visitante Más 1.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.27,
-   "p": 0.7519,
-   "p_modelo": 0.7519,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Tarjetas visitante Más 1.5",
-     "cuota": 1.27,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "tarjetas",
-      "visitante",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tiros al arco Más 7.5",
    "partidos": "Adelaide United - Macarthur FC",
    "cuota": 1.27,
@@ -1937,6 +1960,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Tarjetas Más 3.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.27,
+   "p": 0.7504,
+   "p_modelo": 0.7504,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Tarjetas Más 3.5",
+     "cuota": 1.27,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "tarjetas",
+      "total",
+      "3.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tiros al arco local Menos 7.5",
    "partidos": "KRC Genk - Oud-Heverlee Leuven",
    "cuota": 1.26,
@@ -1976,6 +2022,29 @@
       "total",
       "",
       "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Fueras de juego local Más 0.5",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.26,
+   "p": 0.7487,
+   "p_modelo": 0.7584,
+   "patas": [
+    {
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Fueras de juego local Más 0.5",
+     "cuota": 1.26,
+     "clave": [
+      "Udinese Calcio - Frosinone",
+      "fueras",
+      "local",
+      "0.5",
+      "Más"
      ]
     }
    ]
@@ -2098,75 +2167,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Fueras de juego local Más 0.5",
-   "partidos": "Udinese Calcio - Frosinone",
-   "cuota": 1.26,
-   "p": 0.7451,
-   "p_modelo": 0.7548,
-   "patas": [
-    {
-     "partido": "Udinese Calcio - Frosinone",
-     "texto": "Fueras de juego local Más 0.5",
-     "cuota": 1.26,
-     "clave": [
-      "Udinese Calcio - Frosinone",
-      "fueras",
-      "local",
-      "0.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tarjetas Más 3.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.27,
-   "p": 0.7451,
-   "p_modelo": 0.7451,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Tarjetas Más 3.5",
-     "cuota": 1.27,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "tarjetas",
-      "total",
-      "3.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tiros al arco Más 6.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.3,
-   "p": 0.7435,
-   "p_modelo": 0.7435,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Tiros al arco Más 6.5",
-     "cuota": 1.3,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "al_arco",
-      "total",
-      "6.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Tiros al arco local Menos 5.5",
    "partidos": "Academico Viseu - FC Arouca",
    "cuota": 1.27,
@@ -2213,29 +2213,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Goles Más 1.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.31,
-   "p": 0.7422,
-   "p_modelo": 0.7489,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Goles Más 1.5",
-     "cuota": 1.31,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "goles",
-      "total",
-      "1.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Resultado: Toulouse FC o empate",
    "partidos": "Auxerre AJ - Toulouse FC",
    "cuota": 1.27,
@@ -2252,6 +2229,52 @@
       "total",
       "",
       "X2"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Córners Más 8.5",
+   "partidos": "Udinese Calcio - Frosinone",
+   "cuota": 1.28,
+   "p": 0.7407,
+   "p_modelo": 0.7435,
+   "patas": [
+    {
+     "partido": "Udinese Calcio - Frosinone",
+     "texto": "Córners Más 8.5",
+     "cuota": 1.28,
+     "clave": [
+      "Udinese Calcio - Frosinone",
+      "corners",
+      "total",
+      "8.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Remates Más 22.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.29,
+   "p": 0.7404,
+   "p_modelo": 0.7404,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Remates Más 22.5",
+     "cuota": 1.29,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "remates",
+      "total",
+      "22.5",
+      "Más"
      ]
     }
    ]
@@ -2305,29 +2328,6 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
-   "nombre": "Remates Más 22.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.29,
-   "p": 0.738,
-   "p_modelo": 0.738,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Remates Más 22.5",
-     "cuota": 1.29,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "remates",
-      "total",
-      "22.5",
-      "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
    "nombre": "Remates local Menos 24.5",
    "partidos": "Al-Qadsiah FC - Al-Fateh SC",
    "cuota": 1.27,
@@ -2344,6 +2344,52 @@
       "local",
       "24.5",
       "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tiros al arco local Menos 5.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.28,
+   "p": 0.7352,
+   "p_modelo": 0.7466,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Tiros al arco local Menos 5.5",
+     "cuota": 1.28,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "al_arco",
+      "local",
+      "5.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Resultado: Sevilla FC o empate",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.26,
+   "p": 0.7349,
+   "p_modelo": 0.7651,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Resultado: Sevilla FC o empate",
+     "cuota": 1.26,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "resultado",
+      "total",
+      "",
+      "X2"
      ]
     }
    ]
@@ -2390,29 +2436,6 @@
       "total",
       "1.5",
       "Más"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Resultado: Sevilla FC o empate",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.27,
-   "p": 0.7339,
-   "p_modelo": 0.7641,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Resultado: Sevilla FC o empate",
-     "cuota": 1.27,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "resultado",
-      "total",
-      "",
-      "X2"
      ]
     }
    ]
@@ -2489,6 +2512,29 @@
   {
    "tipo": "sencilla",
    "etiqueta": "protección",
+   "nombre": "Goles Más 1.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.32,
+   "p": 0.7315,
+   "p_modelo": 0.7381,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Goles Más 1.5",
+     "cuota": 1.32,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "goles",
+      "total",
+      "1.5",
+      "Más"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
    "nombre": "Tarjetas Menos 5.5",
    "partidos": "Auckland FC - Sydney FC",
    "cuota": 1.32,
@@ -2504,29 +2550,6 @@
       "tarjetas",
       "total",
       "5.5",
-      "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Tarjetas local Menos 3.5",
-   "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.37,
-   "p": 0.7293,
-   "p_modelo": 0.7293,
-   "patas": [
-    {
-     "partido": "Elche CF - Sevilla FC",
-     "texto": "Tarjetas local Menos 3.5",
-     "cuota": 1.37,
-     "clave": [
-      "Elche CF - Sevilla FC",
-      "tarjetas",
-      "local",
-      "3.5",
       "Menos"
      ]
     }
@@ -2597,29 +2620,6 @@
       "total",
       "33.5",
       "Menos"
-     ]
-    }
-   ]
-  },
-  {
-   "tipo": "sencilla",
-   "etiqueta": "protección",
-   "nombre": "Córners Más 8.5",
-   "partidos": "Udinese Calcio - Frosinone",
-   "cuota": 1.3,
-   "p": 0.7263,
-   "p_modelo": 0.729,
-   "patas": [
-    {
-     "partido": "Udinese Calcio - Frosinone",
-     "texto": "Córners Más 8.5",
-     "cuota": 1.3,
-     "clave": [
-      "Udinese Calcio - Frosinone",
-      "corners",
-      "total",
-      "8.5",
-      "Más"
      ]
     }
    ]
@@ -3033,6 +3033,29 @@
       "al_arco",
       "local",
       "6.5",
+      "Menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sencilla",
+   "etiqueta": "protección",
+   "nombre": "Tarjetas local Menos 3.5",
+   "partidos": "Elche CF - Sevilla FC",
+   "cuota": 1.37,
+   "p": 0.716,
+   "p_modelo": 0.716,
+   "patas": [
+    {
+     "partido": "Elche CF - Sevilla FC",
+     "texto": "Tarjetas local Menos 3.5",
+     "cuota": 1.37,
+     "clave": [
+      "Elche CF - Sevilla FC",
+      "tarjetas",
+      "local",
+      "3.5",
       "Menos"
      ]
     }
@@ -4032,9 +4055,9 @@
    "etiqueta": "combinada de 2 patas",
    "nombre": "Goles visitante Más 0.5 + Resultado: Sevilla FC o empate",
    "partidos": "Elche CF - Sevilla FC",
-   "cuota": 1.54,
-   "p": 0.552,
-   "p_modelo": 0.69,
+   "cuota": 1.52,
+   "p": 0.5516,
+   "p_modelo": 0.6895,
    "patas": [
     {
      "partido": "Elche CF - Sevilla FC",
@@ -4051,7 +4074,7 @@
     {
      "partido": "Elche CF - Sevilla FC",
      "texto": "Resultado: Sevilla FC o empate",
-     "cuota": 1.27,
+     "cuota": 1.26,
      "clave": [
       "Elche CF - Sevilla FC",
       "resultado",
@@ -4208,8 +4231,8 @@
    "nombre": "Tarjetas Menos 5.5 + Resultado: gana alguno (sin empate)",
    "partidos": "Udinese Calcio - Frosinone",
    "cuota": 1.56,
-   "p": 0.4976,
-   "p_modelo": 0.622,
+   "p": 0.4966,
+   "p_modelo": 0.6208,
    "patas": [
     {
      "partido": "Udinese Calcio - Frosinone",
