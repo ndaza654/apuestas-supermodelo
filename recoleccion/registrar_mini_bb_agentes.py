@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Registra en bb/bb_boost_resumen.json los combos cuota27 elegidos por los agentes (agentes/<clave>_mini_bb.json) con los datos de bb/cand3_<clave>.json.
-Uso: python3 recoleccion/registrar_mini_bb_agentes.py jornadas/AAAA-MM-DD "11:13" "oficiales|probables (texto)" """
+Uso: python3 recoleccion/registrar_mini_bb_agentes.py jornadas/AAAA-MM-DD "11:13" "oficiales|probables (texto)" ["texto del pedido"]
+Si el partido ya tiene un BB Boost registrado, el mini BB se guarda como «<clave>__minibb». """
 import sys, os, json, glob, re, datetime
 J = sys.argv[1].rstrip('/'); LEIDO = sys.argv[2]; ONCES = sys.argv[3]
+MODO = sys.argv[4] if len(sys.argv) > 4 else 'mini BB cuota27'
 R = json.load(open(f'{J}/bb/bb_boost_resumen.json'))
 dia = os.path.basename(J)
 for pth in sorted(glob.glob(f'{J}/agentes/*_mini_bb.json')):
@@ -28,7 +30,7 @@ for pth in sorted(glob.glob(f'{J}/agentes/*_mini_bb.json')):
              precio_bb=trio['precio_real'], precio_producto=trio['producto'],
              conjunto=f"{loc} {cj['local'][0]} de {cj['local'][1]} · {vis} {cj['visitante'][0]} de {cj['visitante'][1]} juntos",
              x_de_10='; '.join(f"{nom(p)}: {p['x_local'][0]}/{p['x_local'][1]} y {p['x_visit'][0]}/{p['x_visit'][1]}" for p in patas),
-             cumple=False, tipo='principal', tag='principal', monto_sugerido_u=0.25, modo='pedido 10-dic 11:10 (mini BB 12:45)', formato='cuota27',
+             cumple=False, tipo='principal', tag='principal', monto_sugerido_u=0.25, modo=MODO, formato='cuota27',
              p_modelo=trio.get('p_modelo'), p_patas=[x for x in ps if x is not None], calidad=pp.get('calidad'),
              breve=pp.get('breve'), contexto_breve=pp.get('contexto_breve'), rompe_breve=pp.get('rompe_breve'),
              efecto_once=pp.get('efecto_once'), respaldo=pp.get('respaldo'), alternativa=(ag.get('alternativa') or {}).get('texto', ''))
@@ -36,7 +38,8 @@ for pth in sorted(glob.glob(f'{J}/agentes/*_mini_bb.json')):
         c['sin_modelo'] = 'el modelo no calcula alguna pata (p. ej. faltas): p_modelo ausente o producto de las p disponibles'
     else:
         c['sin_modelo'] = 'p_modelo = producto de las p por pata (sin correlación); no es la simulación'
-    R[clave] = dict(partido=cand['partido'], cortos=[loc, vis], hora_bogota=hora, formato='cuota27',
+    destino = clave if (clave not in R or R[clave].get('formato') == 'cuota27') else clave + '__minibb'   # si el partido ya tiene un BB Boost registrado, el mini BB va en un segundo registro
+    R[destino] = dict(partido=cand['partido'], cortos=[loc, vis], hora_bogota=hora, formato='cuota27',
                     leido_hora=f'{dia} {LEIDO} (Bogotá): catálogo y precio real mc-leg; onces {ONCES}', onces=ONCES,
                     veredicto=f"Mini BB {str(trio['precio_real']).replace('.', ',')} real (cuota27 sin boost); calidad {str(pp.get('calidad','')).upper()}; conjunto {cj['local'][0]}/{cj['local'][1]} y {cj['visitante'][0]}/{cj['visitante'][1]}",
                     nota=pp.get('contexto_breve', ''), combos=[c])
