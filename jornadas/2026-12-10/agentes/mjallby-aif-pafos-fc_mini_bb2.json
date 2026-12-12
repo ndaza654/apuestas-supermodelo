@@ -1,0 +1,61 @@
+{
+ "clave": "mjallby-aif-pafos-fc",
+ "partido": "Mjällby AIF - Pafos FC",
+ "calidad": "media",
+ "principal": {
+  "ids": [
+   "10357089786",
+   "10961061624"
+  ],
+  "precio_real": 1.78,
+  "conjunto": "Mjällby 9 de 10 · Pafos 4 de 9 (todas las patas a la vez, últimos 10; Pafos solo 9 partidos con córners)",
+  "patas": [
+   {
+    "id": "10357089786",
+    "texto": "Goles total Menos 3,5 @1,35",
+    "x_local": "10/10",
+    "x_visit": "7/10",
+    "directos": "sin directos con estadística (0 partidos)",
+    "esperado": 2.0,
+    "colchon": 1.5,
+    "p_modelo": 0.733,
+    "ev": -0.01,
+    "respaldo": "ambos",
+    "por_que": "Esperado 2,0 goles; Pafos viene bajando (1,0 en los últimos 3) y la previa de Flashscore ve ritmo lento (empate al descanso).",
+    "debil": "Los dos necesitan ganar y el partido puede abrirse en el 2T; un 4-0 o 3-1 la rompe."
+   },
+   {
+    "id": "10961061624",
+    "texto": "Córners total Más 7,5 @1,30",
+    "x_local": "9/10",
+    "x_visit": "7/9",
+    "directos": "sin directos con estadística (0 partidos)",
+    "esperado": 10.01,
+    "colchon": 2.51,
+    "p_modelo": 0.729,
+    "ev": -0.052,
+    "respaldo": "ambos",
+    "por_que": "Esperado 10,0 córners y mucho remate esperado (28,6); los dos necesitan ganar, así que empujan por bandas y centran.",
+    "debil": "Pafos solo 7 de 9 y un partido cerrado con poco ritmo puede quedarse en 7 córners."
+   }
+  ],
+  "contexto": "Conference League, jornada 5 de 6: Mjällby 11º (zona de playoff) y Pafos 35º (eliminación); ambos «necesitan ganar» por posición (lectura de tabla). Guion: parejo y de ritmo cerrado, goles moderados pero córners por empuje. Árbitro Sariyev sin historial leído (ValueStats sin página). Once probable sin cambios de guion.",
+  "p_modelo_par": 0.56,
+  "ev_par": -0.017,
+  "mas_solida": "Goles total Menos 3,5",
+  "mas_debil": "Córners total Más 7,5",
+  "rompe": "Un partido muy cerrado (menos de 8 córners) o una goleada que supere 3 goles.",
+  "prediccion": "Total de córners de 8 o más y 3 goles o menos en el partido."
+ },
+ "alternativa": {
+  "ids": [
+   "10357089786",
+   "10987233519"
+  ],
+  "precio_real": 1.7,
+  "texto": "Goles Menos 3,5 + tarjetas total Menos 6,5 (conjunto 8/10 · 5/9)",
+  "por_que": "Mismo guion cerrado, pero sin árbitro leído y con tarjetas esperadas (4,8) cerca de la línea de Betano 4,5; precio 1,70 y conjunto del visitante 5 de 9."
+ },
+ "no_arma": null,
+ "limites": "Árbitro sin historial; sin directos; Pafos con 9 partidos de córners; previa de Flashscore va por «empate al descanso», no por estas patas; conjunto de Pafos 4 de 9 es bajo; once solo probable."
+}

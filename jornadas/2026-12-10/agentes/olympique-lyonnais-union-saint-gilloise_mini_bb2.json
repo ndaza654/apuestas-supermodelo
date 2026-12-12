@@ -1,0 +1,61 @@
+{
+ "clave": "olympique-lyonnais-union-saint-gilloise",
+ "partido": "Olympique Lyonnais - Union Saint-Gilloise",
+ "calidad": "media",
+ "principal": {
+  "ids": [
+   "10350894455",
+   "10986401514"
+  ],
+  "precio_real": 1.83,
+  "conjunto": "Lyon 8 de 10 · Union SG 9 de 10 (todas las patas a la vez, últimos 10)",
+  "patas": [
+   {
+    "id": "10350894455",
+    "texto": "Goles Lyon (local) Menos 2,5 @1,19",
+    "x_local": "10/10",
+    "x_visit": "10/10",
+    "directos": "sin directos con estadística (0 partidos)",
+    "esperado": 0.9,
+    "colchon": 1.6,
+    "p_modelo": 0.831,
+    "ev": -0.011,
+    "respaldo": "ambos",
+    "por_que": "Lyon y su rival cumplen 10 de 10; esperado 0,9 goles de Lyon y llega con 5 bajas (Openda, Šulc, Morton y otros).",
+    "debil": "Si Union SG se adelanta pronto y Lyon se abre, o un penal (árbitro con 7 en 20 partidos), Lyon puede llegar a 3."
+   },
+   {
+    "id": "10986401514",
+    "texto": "Remates Lyon (local) Menos 14,5 @1,62",
+    "x_local": "8/10",
+    "x_visit": "9/10",
+    "directos": "sin directos con estadística (0 partidos)",
+    "esperado": 10.7,
+    "colchon": 3.8,
+    "p_modelo": 0.584,
+    "ev": -0.054,
+    "respaldo": "ambos",
+    "por_que": "Esperado 10,7 remates de Lyon, colchón de 3,8; sin Openda ni Šulc su volumen ofensivo baja.",
+    "debil": "Lyon local y con necesidad de subir en la tabla puede volcarse y pasar de 14; es la pata de menor colchón en probabilidad (p 0,58)."
+   }
+  ],
+  "contexto": "Europa League, jornada 6 de 8: Lyon 14º (playoff), Union SG 6º (octavos) y necesita ganar. Lyon con 5 bajas ofensivas/medias; Union llega anotando (2,6 por partido). Guion: Union sostiene el partido y Lyon rinde poco en ataque. Árbitro Matoša: 4,65 tarjetas por partido en su muestra, 7 penales en 20. Previa de Flashscore va por Más de 2,5 goles totales, lo que no choca porque aquí solo se limita a Lyon.",
+  "p_modelo_par": 0.509,
+  "ev_par": -0.019,
+  "mas_solida": "Goles Lyon Menos 2,5",
+  "mas_debil": "Remates Lyon Menos 14,5",
+  "rompe": "Lyon marca temprano o se adelanta el Union y Lyon vuelca con volumen (15 o más remates).",
+  "prediccion": "Lyon con 2 goles o menos y 14 remates o menos."
+ },
+ "alternativa": {
+  "ids": [
+   "10986390661",
+   "10996032529"
+  ],
+  "precio_real": 1.91,
+  "texto": "Tiros al arco Lyon Menos 5,5 @1,57 + fueras de juego total Más 1,5 @1,21 (conjunto 8/10 · 10/10)",
+  "por_que": "Familias distintas y regularidad alta (fueras 9/10 y 10/10, esperado 3,3); p del par 0,48 y precio más alto, pero fueras depende del VAR y del bloque del Union."
+ },
+ "no_arma": null,
+ "limites": "Sin once oficial (solo contexto); sin directos; ficha de tarjetas solo amarillas; la previa de Flashscore sugiere Más 2,5 goles (no incluido); EV del par negativo con la p del modelo."
+}

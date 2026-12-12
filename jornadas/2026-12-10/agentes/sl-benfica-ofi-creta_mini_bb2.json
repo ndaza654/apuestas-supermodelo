@@ -1,0 +1,64 @@
+{
+ "clave": "sl-benfica-ofi-creta",
+ "partido": "SL Benfica - OFI Creta",
+ "calidad": "media",
+ "principal": {
+  "ids": [
+   "10350892950",
+   "10985860946"
+  ],
+  "precio_real": 1.75,
+  "conjunto": "Benfica 9 de 10 · OFI Creta 9 de 10 (todas las patas a la vez, últimos 10)",
+  "patas": [
+   {
+    "id": "10350892950",
+    "texto": "Goles Benfica Menos 4,5 @1,32",
+    "x_local": "10/10",
+    "x_visit": "10/10",
+    "directos": "sin directos en la muestra (0 partidos)",
+    "esperado": 1.8,
+    "colchon": 2.7,
+    "p_modelo": 0.763,
+    "ev": 0.007,
+    "respaldo": "regularidad",
+    "por_que": "10/10 y 10/10; esperado 1,8 goles del local (colchón +2,7); OFI Creta concede 0,8 en contra de lo que Benfica suele marcar.",
+    "debil": "Un 5+ goles de Benfica contra un rival encerrado es raro, pero la previa de Flashscore apunta a mucho gol de Benfica (gana y más de 3,5)."
+   },
+   {
+    "id": "10985860946",
+    "texto": "Remates total Menos 35,5 @1,42",
+    "x_local": "9/10",
+    "x_visit": "9/10",
+    "directos": "sin directos en la muestra (0 partidos)",
+    "esperado": 26.95,
+    "colchon": 8.55,
+    "p_modelo": 0.667,
+    "ev": -0.053,
+    "respaldo": "regularidad",
+    "por_que": "9/10 y 9/10 bajo 35,5; esperado 26,95 remates (colchón +8,55), por debajo hasta de la línea principal 33,5.",
+    "debil": "Si Benfica atosiga y OFI se encierra, los remates de Benfica (media 19,8) pueden empujar el total; es una pata de «Menos» que cae junto con la otra si el guion se invierte."
+   }
+  ],
+  "contexto": "Europa League J6/8: Benfica 5º (12 pts, necesita ganar para quedar en octavos) vs OFI Creta 21º (6 pts, zona de playoff, también necesita ganar). Gran diferencia de calidad (previa: gana Benfica y más de 3,5 goles). Guion «Benfica manda sin desbordarse». Bajas: Benfica Barrenechea, Durán, Barreiro; OFI Chnaris, Dickmann. Árbitro Petrescu sin historial leído. Once sin publicar (solo contexto).",
+  "p_modelo_par": 0.537,
+  "ev_par": 0.007,
+  "mas_solida": "Goles Benfica Menos 4,5",
+  "mas_debil": "Remates total Menos 35,5",
+  "rompe": "Goleada de Benfica (5+) o partido de remates altos (36+).",
+  "prediccion": "Benfica marca 4 goles o menos y el partido queda en 35 remates o menos."
+ },
+ "alternativa": {
+  "ids": [
+   "10350892950",
+   "10985860948"
+  ],
+  "texto": "Goles Benfica Menos 4,5 + Remates Benfica Menos 26,5",
+  "por_que": "Precio 1,72 (por bajito), 9/10 y 10/10 en conjunto; las dos patas son del mismo equipo, mismo guion; casi equivalente al principal.",
+  "precio_real": 1.72,
+  "p_modelo_par": 0.537,
+  "ev_par": 0.007,
+  "conjunto": "Benfica 9 de 10 · OFI Creta 10 de 10 (todas las patas a la vez, últimos 10)"
+ },
+ "no_arma": null,
+ "limites": "Sin directos (0). Árbitro sin historial (ValueStats pendiente). Sin once. Precio 1,75 está en la franja «por bajito» (1,70–1,79), no llega al objetivo 1,80; EV del par apenas +0,007 con p del modelo bajo la evidencia 10/10 (cifra del modelo, no criterio). La previa de Flashscore (gana y +3,5 goles) apunta a un partido con más goles que el esperado de los datos (2,9)."
+}
