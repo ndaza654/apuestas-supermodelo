@@ -1,0 +1,103 @@
+{
+ "clave": "1-fc-koln-rb-leipzig",
+ "partido": "1. FC Köln - RB Leipzig",
+ "calidad": "media",
+ "principal": {
+  "trio": 0,
+  "patas": [
+   {
+    "nombre": "fueras visitante Más 0.5",
+    "cuota": 1.36,
+    "x_local": [
+     7,
+     10
+    ],
+    "x_visit": [
+     8,
+     10
+    ],
+    "directos": [
+     6,
+     6
+    ],
+    "esperado": 1.5,
+    "colchon": 1.0,
+    "p_modelo": 0.6955,
+    "ev": -0.0541,
+    "respaldo": "regularidad",
+    "por_que": "Leipzig 8/10 y Köln 7/10, 6 de 6 directos; Leipzig ataca y adelanta línea (concede 3,3 por partido).",
+    "debil": "Esperado 1,5 contra línea 0,5 (colchón solo 1,0): con una pata de fuera de juego basta un partido sin ellos."
+   },
+   {
+    "nombre": "remates local Menos 15.5",
+    "cuota": 1.47,
+    "x_local": [
+     8,
+     10
+    ],
+    "x_visit": [
+     8,
+     10
+    ],
+    "directos": [
+     6,
+     6
+    ],
+    "esperado": 12.55,
+    "colchon": 2.95,
+    "p_modelo": 0.6401,
+    "ev": -0.0591,
+    "respaldo": "ambos",
+    "por_que": "Köln 8/10 y 8/10, 6 de 6 directos; Leipzig domina (53 %) y Köln tiene seis bajas (Skhiri, Castro-Montes, Hübers, Schmied, Dallinga, Rondić); esperado 12,6 contra 15,5.",
+    "debil": "Köln viene de 4,7 goles por partido en los últimos 3: si el partido se abre pronto, Köln sube de remates."
+   },
+   {
+    "nombre": "tarjetas total Más 2.5",
+    "cuota": 1.4,
+    "x_local": [
+     9,
+     10
+    ],
+    "x_visit": [
+     8,
+     10
+    ],
+    "directos": [
+     5,
+     6
+    ],
+    "esperado": 4.95,
+    "colchon": 2.45,
+    "p_modelo": 0.6599,
+    "ev": -0.0762,
+    "respaldo": "ambos",
+    "por_que": "9/10 y 8/10, 5 de 6 directos; árbitro 3,6 amarillas por partido y 5,5 de promedio en directos; esperado 4,95.",
+    "debil": "Köln viene bajando (3,3 en los últimos 3) y pocas faltas darían un partido limpio con 2 puntos."
+   }
+  ],
+  "producto": 2.8,
+  "conjunto": {
+   "local": [
+    6,
+    10
+   ],
+   "visitante": [
+    6,
+    10
+   ]
+  },
+  "p_modelo_trio": 0.297,
+  "ev_trio_producto": -0.168,
+  "contexto": "Bundesliga j13: Köln 13º (13 pts) vs Leipzig 5º (22 pts), sin necesidad extrema. Guion de Sofascore: Leipzig domina, ritmo abierto (3,6 goles). Previa de Flashscore: Leipzig con hándicap -1. Árbitro Hartmann: 3,65 amarillas por partido en sus últimos 20, 4 penales. Muchas bajas de ambos (Köln: Skhiri, Castro-Montes, Hübers, Schmied, Dallinga, Rondić; Leipzig: Lukeba, Seiwald, Estève, Guiu, Ouédraogo).",
+  "mas_solida": "tarjetas total Más 2,5",
+  "mas_debil": "fueras de juego visitante Más 0,5",
+  "rompe": "Que Köln lleve la iniciativa y pase de 15 remates, o un Leipzig sin fueras de juego (solo exige uno).",
+  "prediccion": "Leipzig con más remates, Köln con menos de 16 remates, al menos 3 tarjetas totales y un fuera de juego de Leipzig."
+ },
+ "alternativa": {
+  "trio": 2,
+  "por_que": "Remates Köln Menos 15,5 + tiros al arco totales Menos 12,5 + tarjetas totales Más 2,5: p modelo 0,347, conjunto 7/5; dos patas de tiros Menos y guion de partido cerrado frente a un contexto abierto (3,6 goles esperados)."
+ },
+ "no_arma": null,
+ "limites": "Sin precio real (producto 2,80 estimado). Conjunto 6/6; pm 0,297 (de las más bajas del bloque). Fuera de juego con colchón 1,0. Once probable con bajas de ambos lados; leer el oficial."
+}

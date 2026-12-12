@@ -1,0 +1,13 @@
+# Mini BB 3 patas · Kilmarnock FC - Dundee FC · calidad media
+Producto de cuotas 2.71 (estimado, sin precio real); conjunto: local 7/10 · visitante 6/10; p modelo del trío 0.364; p producto 0.34.
+
+- **remates Más 24.5 @1.36** · X de 10 local 10, visitante 8 · directos 3/5 · esperado 29.35 · colchón 4.85 · p modelo 0.6995 · EV -0.049 · respaldo: ambos. Local 10/10 y visitante 8/10, esperado 29,35 contra línea 24,5 (colchón 4,85); guion abierto con 3,5 goles esperados y Kilmarnock (12º) que necesita ganar y empuja. Débil: Directos 3 de 5 y Kilmarnock viene de partidos con menos juego (córners bajando); un 1-0 cerrado baja el volumen.
+- **goles visitante Más 0.5 @1.31** · X de 10 local 9, visitante 8 · directos 4/5 · esperado 1.65 · colchón 1.15 · p modelo 0.7272 · EV -0.047 · respaldo: ambos. Local 9/10 y visitante 8/10, directos 4 de 5; Dundee (7º) hace 1,2 por partido y Kilmarnock concede 2,1; esperado 1,65 contra 0,5. Débil: Dundee llega con cinco bajas (Murray, Halliday, Wales...), así que puede quedarse sin gol si Kilmarnock domina.
+- **tarjetas Menos 4.5 @1.52** · X de 10 local 7, visitante 9 · directos 1/5 · esperado 3.45 · colchón 1.05 · p modelo 0.6679 · EV +0.015 · respaldo: regularidad. Local 7/10 y visitante 9/10, esperado 3,45 contra 4,5 (colchón 1,05); árbitro Lee R. 3,25 amarillas por partido (3,75 puntos) en sus últimos 20 y supera 4,5 en 40 %. Débil: Directos 1 de 5 (promedio 5,6 en los 5 recientes) y Kilmarnock necesita ganar: un partido abierto con faltas tácticas lo pasa de 4,5; la serie solo cuenta amarillas.
+
+Contexto: Scottish Premiership J18: Kilmarnock 12º (15 pts, 21-36) necesita ganar contra Dundee 7º (20 pts, 21-30). Guion del repo: domina el local, ritmo abierto, 3,5 goles esperados; modelo 52-24-24. Árbitro Lee R. (3,64 amarillas por partido en 33 partidos, 9 penales en sus últimos 20). Once probable sin oficial; Dundee con 5 bajas (Murray, Halliday, Wales, Bevan, Robertson), lo que respalda más remates de Kilmarnock.
+Más sólida: Remates totales Más 24,5 · más débil: Tarjetas totales Menos 4,5.
+Rompe: Un partido abierto y trabado con faltas (tarjetas 5 o más) o un gol temprano de Kilmarnock que cierra el partido y Dundee sin marcar.
+Predicción: Más de 24,5 remates totales, Dundee marca al menos un gol y 4 o menos puntos de tarjetas.
+Alternativa (trío 3): Remates Más 25,5 + tiros al arco Más 7,5 + Dundee marca: conjunto 8 y 5 de 10, p modelo 0,439, producto 2,59; pero las tres patas son el mismo guion (partido abierto) y caen juntas si el partido se cierra.
+Límites: Sin precio real de Betano (producto 2,71 es techo; el real suele ser 2-10 % menor). Once oficial no leído; sin previa de Flashscore. Tarjetas: serie de amarillas, Betano cuenta puntos.

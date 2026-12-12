@@ -1,0 +1,11 @@
+# Mini BB 3 patas · SK Artis Brno - FC Banik Ostrava (2026-12-12T14:00:00.000Z UTC) · calidad media
+Precio: producto de cuotas 2.61 (estimado, sin precio real de Betano) · conjunto: SK Artis Brno 5 de 10 · FC Banik Ostrava 5 de 10 (en cuántos de sus últimos 10 se dieron las 3 patas a la vez) · p modelo del trío 0.29 · EV con producto -0.243
+- corners total Más 7.5 @1.34 · X de 10 8/8 · directos 0/1 · esp 10.2 · colchón 2.7 · p 0.7053 · EV -0.055 · ambos: Ostrava (14º) necesita ganar; 8/10 y 8/10, esperado 10,2 contra línea 7,5 (colchón 2,7). Débil: Solo 1 directo (sin dato) y, si Brno se encierra, el partido puede quedar partido en pocos centros.
+- remates local Menos 15.5 @1.39 · X de 10 7/7 · directos 0/1 · esp 11.7 · colchón 3.8 · p 0.6814 · EV -0.0529 · regularidad: Brno 7/10 y Ostrava 7/10 en menos de 15,5 remates del local; esperado 11,7 (colchón 3,8). Débil: Brno viene de 4,0 goles por partido en los últimos 3 (subiendo): si lleva la iniciativa se cae la pata.
+- al_arco total Más 7.5 @1.4 · X de 10 9/7 · directos 0/1 · esp 9.6 · colchón 2.1 · p 0.6854 · EV -0.0404 · ambos: 9/10 y 7/10; esperado 9,6 contra 7,5 y Ostrava necesita ganar, 5,3 al arco por partido. Débil: Un partido cerrado de 20 remates deja los tiros al arco en 6-7.
+Contexto: Liga checa j18: Brno 13º (16 pts) vs Ostrava 14º (14 pts), el visitante necesita ganar; guion parejo y abierto (goles esperados 3,0). Árbitro Pechanec: 5,0 amarillas y 0,25 rojas por partido, es el partido de más tarjetas del bloque (no usado). Sin previa de Flashscore. Baja Ostrava: Gning.
+Más sólida: corners total Más 7,5 · Más débil: remates local Menos 15,5
+Rompe: Que Brno domine territorialmente y pase de 15 remates (cae la pata de Menos), o que el partido salga cerrado y bajen córners y tiros al arco juntos.
+Predicción: Menos de 16 remates de Brno, 8 o más córners totales y 8 o más tiros al arco totales.
+Alternativa (trío 2): Corners Más 8,5 + remates totales Más 23,5 + tiros al arco totales Más 7,5: p modelo 0,366 pero remates con colchón 0,45 y las tres patas del mismo guion abierto; conjunto 5/5.
+Límites: Sin precio real (producto 2,61 estimado). Solo 1 enfrentamiento directo; conjunto 5/10 en ambos. Sin previa. Once probable, sin oficial. La pata de remates Menos del local cruza con el guion abierto del contexto.

@@ -1,0 +1,36 @@
+{
+ "clave": "manchester-city-chelsea-fc",
+ "partido": "Manchester City - Chelsea FC",
+ "calidad": "media",
+ "principal": {
+  "trio": 9,
+  "patas": [
+   {
+    "respaldo": "regularidad",
+    "por_que": "Chelsea ≤9 saques de meta: 9 y 8 de 10, directos 5 de 6, esperado 6,25 (+3,25); City domina la pelota y Chelsea ataca poco.",
+    "debil": "Si City falla muchos remates, Chelsea tiene más saques de meta; y si Chelsea gana, hay más juego largo."
+   },
+   {
+    "respaldo": "ambos",
+    "por_que": "City ≤18 remates: 9 de 10 y 9 de 10, directos 6 de 6, esperado 12,6 (+5,9); City viene bajando (2,3 goles en los últimos 3) y Chelsea cierra bien.",
+    "debil": "Un City de goleada y ritmo alto supera 19 remates: es la única pata de Menos de equipo en el combo."
+   },
+   {
+    "respaldo": "ambos",
+    "por_que": "Chelsea ≥3 tiros al arco: 9 y 10 de 10, directos 5 de 6, esperado 5,2 (+2,7); partido abierto con ≈3,1 goles y Chelsea es máximo goleador de la liga.",
+    "debil": "Sin João Pedro, James y Hato, Chelsea pierde punch; si City controla, Chelsea llega a 2 tiros al arco."
+   }
+  ],
+  "contexto": "Premier League j15: City 2º (27 pts) contra Chelsea 7º (22 pts), ambos máximos anotadores (27 goles). Guion: City domina, ritmo abierto, ≈3,1 goles; City sin ganar en 90 minutos en 9 de los últimos 11. Árbitro Barrott: 3,4 tarjetas por partido (pocas), así que no se usa tarjetas. Bajas de Chelsea: Hato, João Pedro, James, Anselmino; City: Kovačić dudoso. Once solo probable; previa Flashscore: ambos marcan y más de 3,5.",
+  "mas_solida": "Remates Manchester City Menos 18,5",
+  "mas_debil": "Saques de meta Chelsea FC Menos 9,5",
+  "rompe": "Un City arrollador (19+ remates) o un Chelsea que no pisa el área: rompe la combinación de remates City y tiros al arco Chelsea.",
+  "prediccion": "City hace 18 remates o menos, Chelsea al menos 3 tiros al arco y Chelsea tiene 9 saques de meta o menos."
+ },
+ "alternativa": {
+  "trio": 5,
+  "por_que": "Cambia saques de meta por Chelsea marca (goles Chelsea Más 0,5, 9 y 8 de 10 pero directos 2 de 6): p modelo 0,381 y 2,59, conjunto 8/7; la pata de gol de Chelsea tiene directos pobres (no marcó en 4 de 6)."
+ },
+ "no_arma": null,
+ "limites": "Sin precio real (producto 2,70); once solo probable; Chelsea sin delantero titular (João Pedro) sin ver once oficial; remates City Menos cumple pero va contra la tendencia de City al control."
+}

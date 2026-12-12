@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-12 | 08:30 | Mini BB (cuota27) de 9:00–15:00 en 2 documentos (8 am–12 m: 20 partidos; 12 m–4 pm: 16, Palmeiras «no se arma»); solo datos del Dash de la 1 a.m., precio = producto de cuotas, esperado/colchón/p/EV en cada pata, sin «efecto del once» | 36 partidos del sábado | entregas/2026-12-12/0830_mini_bb_doc1.html/.md y 0830_mini_bb_doc2.html/.md |
 | 2026-12-12 | 01:50 | Relevo de la 1 a.m.: cuotas releídas, 47/47 con once (1 oficial), 45/47 árbitros, mini BB con precio releído, dashboard al día | 47 partidos del sábado | entregas/2026-12-12/0150_relevo_1am_cuotas_onces_arbitros_12dic.md; jornadas/2026-12-12/ |
 | 2026-12-11 | 21:05 | Lectura de la combinada de 8 del usuario (cuota 12,41) con patas del turno madrugada | 8 partidos | entregas/2026-12-11/2105_lectura_combinada8_madrugada.md |
 | 2026-12-11 | 19:55 | Mini BB (cuota27) del turno hasta las 8 am del 12-dic: 9 partidos con análisis por pata, precio real mc-leg 19:45, conjunto y alternativas | Auckland–Sydney, Central Coast–Brisbane, Melbourne–Newcastle, Erzurum–Kasımpaşa, Csíkszereda–Farul, Preston–Middlesbrough, QPR–Watford, Stoke–West Brom, Neom–Al-Taawoun | entregas/2026-12-11/1955_mini_bb_turno_madrugada_12dic.md (+ .html); jornadas/2026-12-12/bb/bb_boost_resumen.json |

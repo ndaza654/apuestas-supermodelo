@@ -1,0 +1,13 @@
+# Mini BB 3 patas · Portsmouth FC - Birmingham · calidad media
+Producto de cuotas 2.62 (estimado, sin precio real); conjunto: local 6/10 · visitante 4/10; p modelo del trío 0.346; p producto 0.347.
+
+- **corners Menos 11.5 @1.3** · X de 10 local 9, visitante 8 · directos 0/2 · esperado 8.8 · colchón 2.7 · p modelo 0.7365 · EV -0.043 · respaldo: regularidad. Local 9/10 y visitante 8/10, esperado 8,8 contra 11,5 (colchón 2,7); Birmingham viene bajando en córners (6,7 en los últimos 3). Débil: Directos 0 de 2 (13,0 córners de promedio, solo 2 partidos) y Portsmouth concede 4,7 córners por partido.
+- **goles visitante Más 0.5 @1.3** · X de 10 local 7, visitante 8 · directos 2/2 · esperado 1.4 · colchón 0.9 · p modelo 0.744 · EV -0.033 · respaldo: ambos. Local 7/10 y visitante 8/10, directos 2 de 2; Birmingham 5º hace 1,9 y viene subiendo (5,0 goles en los últimos 3), con solo dos bajas (Laird, Leonard). Débil: Portsmouth concede apenas 0,9 por partido; un 0-0 o 1-0 local lo rompe.
+- **tarjetas local Más 1.5 @1.55** · X de 10 local 8, visitante 7 · directos 2/2 · esperado 2.8 · colchón 1.3 · p modelo 0.6336 · EV -0.018 · respaldo: ambos. Local 8/10 y visitante 7/10, directos 2 de 2; esperado 2,8 contra 1,5 y árbitro Smith J. (4,01 amarillas por partido en 147 partidos); Portsmouth subiendo (6,0 en los últimos 3). Débil: La serie solo cuenta amarillas; si Portsmouth domina la posesión comete menos faltas y la línea 1,5 es de solo 2 tarjetas.
+
+Contexto: Championship J21: Portsmouth 12º (29 pts) contra Birmingham 5º (33 pts), partido parejo sin urgencia; modelo 31-29-39 y 2,5 goles esperados. Portsmouth con seis bajas (Bishop, Shaughnessy, Bielica, Meghoma, Murphy, Anderson), lo que apoya que Birmingham sea quien marque. Árbitro Smith J. 4,01 amarillas por partido. Guion del repo: parejo con córners Menos 10,5.
+Más sólida: Birmingham marca (visitante Más 0,5 goles) · más débil: Córners totales Menos 11,5.
+Rompe: Un partido abierto con muchos córners de Birmingham (directos recientes 13,0) o un Portsmouth que domina y no comete faltas.
+Predicción: Menos de 11,5 córners, Birmingham marca y Portsmouth suma al menos 2 puntos de tarjetas.
+Alternativa (trío 3): Córners Menos 11,5 + menos de 3,5 goles + tarjetas de Portsmouth Más 1,5: conjunto 6 y 3 de 10, p modelo 0,348, producto 2,60; guion más cerrado y coherente, pero el conjunto del visitante es bajo.
+Límites: Sin precio real (producto 2,62 es techo). Solo 2 directos con estadística, así que esa columna casi no pesa. Conjunto del visitante 4 de 10 (bajo). Once oficial no leído; sin previa de Flashscore. Serie de tarjetas solo amarillas.
