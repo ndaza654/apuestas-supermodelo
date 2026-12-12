@@ -12,7 +12,8 @@ Enfoque: mirar primero Goles del partido (Más), Ambos marcan.
 | Ambos marcan | ✅ favorece | los dos tienen producción para marcar |
 | Resultado / hándicap | ➖ neutro | Brisbane Roar FC favorito leve: el precio ya lo recoge |
 | Córners totales | ➖ neutro | ni a favor ni en contra |
-| Tarjetas y faltas | ❔ sin señal | árbitro sin dato |
+| Tarjetas y faltas | ➖ neutro | árbitro sin dato |
+| Líneas de jugador | ➖ neutro | se pueden mirar con la alineación de la ficha |
 
 Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades. Si el número dice otra cosa, manda el número.
 
@@ -27,7 +28,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Expulsión antes del 70′ | 9 % |
 
 ## Lo que cambió el contexto
-- Árbitro sin promedio: tarjetas en neutro (confianza baja en tarjetas).
+- Árbitro con promedio pero sin media de la liga (ni en la ficha ni en el prior): tarjetas en neutro.
 - Cada efecto se aplica solo en la parte que se supone que Betano todavía no puso en el precio (config.FUERZA_CONTEXTO). Hechos frescos que van completos: ninguno.
 
 ## Medias esperadas (con contexto)

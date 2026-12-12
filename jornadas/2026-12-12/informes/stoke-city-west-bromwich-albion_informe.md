@@ -65,7 +65,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Tarjetas | Ambos 1+ tarjetas: Sí | 1.25 | 80 % | 78 % | Expulsión antes del 70′ (89 %) | Favorito golpea temprano y gana (76 %) | Alta probabilidad |
 | Remates | Remates West Bromwich Albion Más 9.5 | 1.31 | 72 % | 66 % | Partido abierto (ambos marcan y 3+ goles) (82 %) | Expulsión antes del 70′ (66 %) | Alta probabilidad · cuota por debajo de la justa |
 | Tiros al arco | Tiros al arco Stoke City Más 2.5 | 1.31 | 73 % | 64 % | Sorpresa: gana el no favorito (89 %) | Favorito gana en partido trabado (47 %) | Alta probabilidad |
-| Jugadores | Million Manhoef anota o asiste | 2.77 | 34 % | 23 % | Sorpresa: gana el no favorito (55 %) | Favorito golpea temprano y gana (0 %) | Cara |
+| Jugadores | Ethan Galbraith anota o asiste | 2.70 | 35 % | 24 % | Sorpresa: gana el no favorito (57 %) | Favorito golpea temprano y gana (0 %) | Justa |
 
 Si el guion que la mata es justo el que tu lectura del partido ve probable, esa línea no va, aunque el número sea alto.
 
@@ -101,21 +101,18 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 ## Con valor según el modelo
 | Selección | Cuota | Prob. | Mercado | Sin contexto | Movimiento | EV | Robustez | Colchón | Cuota mínima | Peor guion | Etiqueta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Nathaniel Harry Phillips anota o asiste | 10.75 | 13 % | 8 % | 12 % | +1 pts | +36 % | 6 % | — | 9.35 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
-| Bosun Lawal anota o asiste | 11.25 | 11 % | 8 % | 11 % | -0 pts | +27 % | 7 % | — | 10.77 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Chris Mepham anota o asiste | 8.50 | 14 % | 10 % | 14 % | +1 pts | +23 % | 7 % | — | 8.01 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
-| George Campbell anota o asiste | 8.50 | 14 % | 10 % | 14 % | +0 pts | +23 % | 7 % | — | 8.04 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
-| Luke Graham anota o asiste | 9.00 | 14 % | 10 % | 13 % | +0 pts | +23 % | 8 % | — | 8.60 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Laurence Giani anota o asiste | 7.70 | 16 % | 11 % | 16 % | +0 pts | +23 % | 9 % | — | 7.18 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Maksym Taloverov anota o asiste | 9.75 | 12 % | 9 % | 12 % | -0 pts | +21 % | 7 % | — | 9.62 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Ben Gibson anota o asiste | 8.75 | 13 % | 10 % | 13 % | +0 pts | +18 % | 8 % | — | 8.73 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Nathaniel Harry Phillips anota o asiste | 10.75 | 13 % | 8 % | 12 % | +1 pts | +34 % | 6 % | — | 9.51 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
+| George Campbell anota o asiste | 8.50 | 15 % | 10 % | 14 % | +1 pts | +26 % | 7 % | — | 7.78 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
+| Bosun Lawal anota o asiste | 11.00 | 11 % | 8 % | 12 % | -0 pts | +24 % | 7 % | — | 10.76 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Maksym Taloverov anota o asiste | 9.75 | 13 % | 9 % | 12 % | +0 pts | +23 % | 7 % | — | 9.46 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Chris Mepham anota o asiste | 8.50 | 14 % | 10 % | 14 % | +0 pts | +21 % | 7 % | — | 8.17 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
+| Luke Graham anota o asiste | 9.00 | 13 % | 10 % | 13 % | -0 pts | +19 % | 8 % | — | 8.92 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 5.0 | 2.12 | 55 % | 52 % | 54 % | +0 pts | +16 % | 45 % | +0.1 | 1.90 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 17 % |
 | Córners 1.er tiempo Menos 4.0 | 3.30 | 35 % | 33 % | 35 % | +0 pts | +15 % | 28 % | -0.3 | 3.04 | Partido abierto (ambos marcan y 3+ goles) | Valor frágil (depende de un guion) · asiática: devuelve 18 % |
-| Alfie Maughan anota o asiste | 6.30 | 18 % | 14 % | 18 % | +1 pts | +14 % | 9 % | — | 6.19 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
-| Ben Pearson anota o asiste | 6.10 | 19 % | 14 % | 18 % | +1 pts | +14 % | 11 % | — | 6.00 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Conor Townsend anota o asiste | 5.90 | 19 % | 15 % | 18 % | +1 pts | +13 % | 10 % | — | 5.85 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
-| Rabby Nzingoula anota o asiste | 5.40 | 21 % | 16 % | 20 % | +1 pts | +12 % | 10 % | — | 5.35 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
+| Ben Johnson anota o asiste | 6.30 | 18 % | 14 % | 18 % | +1 pts | +15 % | 11 % | — | 6.14 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Conor Townsend anota o asiste | 5.90 | 19 % | 15 % | 18 % | +1 pts | +13 % | 9 % | — | 5.82 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 6.0 | 1.55 | 72 % | 69 % | 72 % | +0 pts | +12 % | 62 % | +0.6 | 1.43 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 13 % |
+| Rabby Nzingoula anota o asiste | 5.40 | 21 % | 16 % | 20 % | +1 pts | +11 % | 10 % | — | 5.38 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
 | Córners Menos 10.0 | 2.35 | 46 % | 45 % | 45 % | +1 pts | +7 % | 36 % | -0.2 | 2.30 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 12 % |
 | Córners Menos 11.0 | 1.82 | 58 % | 58 % | 57 % | +1 pts | +6 % | 48 % | +0.1 | 1.78 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 11 % |
 | Córners 1.er tiempo Menos 7.0 | 1.26 | 84 % | 81 % | 84 % | +0 pts | +6 % | 75 % | +1.0 | 1.23 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 9 % |
@@ -124,7 +121,7 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 | Córners Menos 12.0 | 1.50 | 69 % | 69 % | 69 % | +1 pts | +4 % | 59 % | +0.4 | 1.49 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 10 % |
 | Córners Más 8.0 | 1.33 | 78 % | 77 % | 78 % | -0 pts | +3 % | 69 % | +0.7 | 1.33 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 10 % |
 
-Kelly ¼ (dato informativo, no una orden de stake): Nathaniel Harry Phillips anota o asiste 0.9 % de la banca; Bosun Lawal anota o asiste 0.7 % de la banca; Chris Mepham anota o asiste 0.8 % de la banca; George Campbell anota o asiste 0.8 % de la banca; Luke Graham anota o asiste 0.7 % de la banca; Laurence Giani anota o asiste 0.9 % de la banca; Maksym Taloverov anota o asiste 0.6 % de la banca; Ben Gibson anota o asiste 0.6 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
+Kelly ¼ (dato informativo, no una orden de stake): Nathaniel Harry Phillips anota o asiste 0.9 % de la banca; George Campbell anota o asiste 0.9 % de la banca; Bosun Lawal anota o asiste 0.6 % de la banca; Maksym Taloverov anota o asiste 0.6 % de la banca; Chris Mepham anota o asiste 0.7 % de la banca; Luke Graham anota o asiste 0.6 % de la banca; Córners 1.er tiempo Menos 5.0 3.5 % de la banca; Córners 1.er tiempo Menos 4.0 1.7 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
 
 ## Sistemas de tipsters que este partido cumple (solo para medir, no para decidir)
 | Sistema | Regla | Selección que propone | Historial con cuotas reales |

@@ -77,7 +77,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Tarjetas | Ambos 2+ tarjetas: Sí | 1.67 | 62 % | 52 % | Expulsión antes del 70′ (79 %) | Favorito golpea temprano y gana (52 %) | Justa |
 | Remates | Remates Más 23.5 | 1.25 | 77 % | 70 % | Partido abierto (ambos marcan y 3+ goles) (86 %) | Empate (70 %) | Alta probabilidad |
 | Tiros al arco | Tiros al arco Queens Park Rangers Menos 7.5 | 1.32 | 72 % | 61 % | Sorpresa: gana el no favorito (88 %) | Partido abierto (ambos marcan y 3+ goles) (61 %) | Alta probabilidad · cuota por debajo de la justa |
-| Jugadores | Boy Kemper anota o asiste | 2.57 | 37 % | 16 % | Partido abierto (ambos marcan y 3+ goles) (50 %) | Empate (16 %) | Justa |
+| Jugadores | Boy Kemper anota o asiste | 2.57 | 37 % | 16 % | Partido abierto (ambos marcan y 3+ goles) (50 %) | Sorpresa: gana el no favorito (16 %) | Justa |
 | Quién saca más | Más tarjetas: Watford | 1.88 | 52 % | 48 % | Expulsión antes del 70′ (56 %) | Favorito golpea temprano y gana (48 %) | Justa |
 
 Si el guion que la mata es justo el que tu lectura del partido ve probable, esa línea no va, aunque el número sea alto.
@@ -126,17 +126,17 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 | Córners Watford Más 6.5 | 8.00 | 18 % | 12 % | 19 % | -0 pts | +47 % | 14 % | -0.6 | 6.11 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
 | Más corners: Watford | 5.00 | 29 % | 15 % | 30 % | -1 pts | +47 % | 22 % | — | 3.65 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) · ⚠ Revisar: la simulación sin contexto se aleja 31 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) |
 | Córners Watford Más 5.5 | 5.10 | 28 % | 18 % | 28 % | -0 pts | +43 % | 23 % | -0.2 | 3.84 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) · ⚠ Revisar: la simulación sin contexto se aleja 19 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
-| Leo Ramirez-Espain anota o asiste | 11.25 | 12 % | 8 % | 12 % | +0 pts | +37 % | 0 % | — | 9.80 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Jeremy Ngakia anota o asiste | 8.50 | 15 % | 10 % | 14 % | +1 pts | +29 % | 0 % | — | 7.57 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Omar Traore anota o asiste | 8.50 | 15 % | 10 % | 15 % | +1 pts | +29 % | 0 % | — | 7.60 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Leo Ramirez-Espain anota o asiste | 11.25 | 12 % | 8 % | 12 % | +0 pts | +37 % | 0 % | — | 9.81 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners Watford Más 4.5 | 3.05 | 42 % | 31 % | 42 % | +0 pts | +28 % | 36 % | +0.2 | 2.50 | Sorpresa: gana el no favorito | Valor · ⚠ Revisar: la simulación sin contexto se aleja 22 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
+| Omar Traore anota o asiste | 8.50 | 15 % | 10 % | 15 % | -0 pts | +24 % | 0 % | — | 7.91 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Jeremy Ngakia anota o asiste | 8.50 | 15 % | 10 % | 14 % | +0 pts | +23 % | 0 % | — | 7.98 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Mattie Pollock anota o asiste | 6.50 | 19 % | 13 % | 18 % | +1 pts | +22 % | 0 % | — | 5.97 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 4.0 | 3.10 | 39 % | 36 % | 38 % | +1 pts | +21 % | 32 % | -0.2 | 2.70 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 19 % |
-| Mattie Pollock anota o asiste | 6.50 | 18 % | 13 % | 18 % | +1 pts | +18 % | 0 % | — | 6.20 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 5.0 | 1.98 | 59 % | 55 % | 59 % | +1 pts | +17 % | 50 % | +0.2 | 1.75 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 16 % |
-| Hector Kyprianou anota o asiste | 6.70 | 17 % | 13 % | 17 % | +1 pts | +16 % | 0 % | — | 6.54 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Ronnie Edwards anota o asiste | 6.00 | 19 % | 14 % | 19 % | +1 pts | +16 % | 8 % | — | 5.79 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) |
+| Hector Kyprianou anota o asiste | 6.70 | 17 % | 13 % | 17 % | +1 pts | +16 % | 0 % | — | 6.56 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners Watford Más 3.5 | 1.98 | 58 % | 47 % | 58 % | +0 pts | +15 % | 53 % | +0.6 | 1.78 | Sorpresa: gana el no favorito | Valor · ⚠ Revisar: la simulación sin contexto se aleja 22 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
-| Ronnie Edwards anota o asiste | 6.00 | 19 % | 14 % | 19 % | +0 pts | +14 % | 8 % | — | 5.87 | Empate | Valor frágil (depende de un guion) |
-| Martin Payero anota o asiste | 5.90 | 19 % | 15 % | 19 % | +0 pts | +12 % | 0 % | — | 5.89 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Edoardo Bove anota o asiste | 5.90 | 19 % | 15 % | 18 % | +1 pts | +13 % | 0 % | — | 5.83 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 3.0 | 5.40 | 21 % | 20 % | 21 % | +0 pts | +12 % | 16 % | -0.7 | 5.36 | Partido abierto (ambos marcan y 3+ goles) | Valor frágil (depende de un guion) · asiática: devuelve 17 % |
 | Córners 1.er tiempo Menos 6.0 | 1.47 | 76 % | 72 % | 75 % | +1 pts | +12 % | 67 % | +0.7 | 1.36 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 12 % |
 | Córners Menos 10.0 | 2.02 | 52 % | 52 % | 52 % | -0 pts | +6 % | 44 % | +0.0 | 1.98 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 12 % |
@@ -149,7 +149,7 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 | Córners Más 8.0 | 1.44 | 72 % | 72 % | 72 % | +0 pts | +4 % | 61 % | +0.6 | 1.42 | Favorito golpea temprano y gana | Alta probabilidad · Valor · asiática: devuelve 11 % |
 | Córners Menos 11.0 | 1.60 | 65 % | 65 % | 65 % | -0 pts | +4 % | 56 % | +0.3 | 1.59 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 11 % |
 
-Kelly ¼ (dato informativo, no una orden de stake): Córners Watford Más 6.5 1.7 % de la banca; Más corners: Watford 2.9 % de la banca; Córners Watford Más 5.5 2.6 % de la banca; Leo Ramirez-Espain anota o asiste 0.9 % de la banca; Jeremy Ngakia anota o asiste 1.0 % de la banca; Omar Traore anota o asiste 1.0 % de la banca; Córners Watford Más 4.5 3.4 % de la banca; Córners 1.er tiempo Menos 4.0 2.5 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
+Kelly ¼ (dato informativo, no una orden de stake): Córners Watford Más 6.5 1.7 % de la banca; Más corners: Watford 2.9 % de la banca; Córners Watford Más 5.5 2.6 % de la banca; Leo Ramirez-Espain anota o asiste 0.9 % de la banca; Córners Watford Más 4.5 3.4 % de la banca; Omar Traore anota o asiste 0.8 % de la banca; Jeremy Ngakia anota o asiste 0.8 % de la banca; Mattie Pollock anota o asiste 1.0 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
 
 ## Sistemas de tipsters que este partido cumple (solo para medir, no para decidir)
 | Sistema | Regla | Selección que propone | Historial con cuotas reales |

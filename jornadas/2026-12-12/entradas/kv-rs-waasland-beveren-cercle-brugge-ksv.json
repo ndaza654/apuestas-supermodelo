@@ -10,7 +10,7 @@
 "ambito": "total",
 "linea": 0.5,
 "mas": 1.05,
-"menos": 10.0
+"menos": 10.25
 },
 {
 "mercado": "goles",
@@ -72,7 +72,7 @@
 "mercado": "goles",
 "ambito": "total",
 "linea": 4.5,
-"mas": 4.9,
+"mas": 4.85,
 "menos": 1.18
 },
 {
@@ -310,7 +310,7 @@
 "mercado": "corners",
 "ambito": "visitante",
 "linea": 3.5,
-"mas": 1.4,
+"mas": 1.42,
 "menos": null
 },
 {
@@ -387,8 +387,8 @@
 "mercado": "goles",
 "ambito": "1T",
 "linea": 0.75,
-"mas": 1.52,
-"menos": 2.57
+"mas": 1.5,
+"menos": 2.6
 },
 {
 "mercado": "goles",
@@ -548,8 +548,8 @@
 "mercado": "goles",
 "ambito": "local",
 "linea": 2.5,
-"mas": 4.2,
-"menos": 1.2
+"mas": 4.15,
+"menos": 1.21
 },
 {
 "mercado": "goles",
@@ -562,8 +562,8 @@
 "mercado": "goles",
 "ambito": "visitante",
 "linea": 0.5,
-"mas": 1.27,
-"menos": 3.55
+"mas": 1.26,
+"menos": 3.6
 },
 {
 "mercado": "goles",
@@ -576,7 +576,7 @@
 "mercado": "goles",
 "ambito": "visitante",
 "linea": 2.5,
-"mas": 4.8,
+"mas": 4.85,
 "menos": 1.16
 },
 {
@@ -842,7 +842,7 @@
 "mercado": "corners",
 "ambito": "2T",
 "linea": 3.5,
-"mas": 1.26,
+"mas": 1.27,
 "menos": 3.6
 },
 {
@@ -1016,7 +1016,7 @@
 {
 "mercado": "resultado_2t",
 "opciones": {
-"1": 2.67,
+"1": 2.7,
 "X": 2.6,
 "2": 2.92
 }
@@ -1079,9 +1079,9 @@
 "X/1": 5.8,
 "X/X": 5.4,
 "X/2": 6.5,
-"2/1": 27.0,
+"2/1": 28.0,
 "2/X": 14.0,
-"2/2": 4.65
+"2/2": 4.6
 }
 },
 {
@@ -1106,7 +1106,7 @@
 "mercado": "handicap",
 "h": -1.0,
 "opciones": {
-"local": 4.8,
+"local": 4.75,
 "empate": 4.25,
 "visitante": 1.57
 }
@@ -1158,7 +1158,7 @@
 "h": 0.0,
 "opciones": {
 "local": 1.8,
-"visitante": 2.07
+"visitante": 2.05
 }
 },
 {
@@ -1183,13 +1183,13 @@
 "jugador": "Kurt Abrahams",
 "lado": "local",
 "stat": "anota",
-"cuota": 3.3
+"cuota": 3.2
 },
 {
 "jugador": "Kurt Abrahams",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 2.57
+"cuota": 2.5
 },
 {
 "jugador": "Kurt Abrahams",
@@ -1235,7 +1235,7 @@
 "jugador": "Lennart Mertens",
 "lado": "local",
 "stat": "anota",
-"cuota": 2.22
+"cuota": 2.2
 },
 {
 "jugador": "Lennart Mertens",
@@ -1285,16 +1285,69 @@
 }
 },
 {
+"jugador": "Chris Lokesa",
+"lado": "local",
+"stat": "anota",
+"cuota": 2.3
+},
+{
+"jugador": "Chris Lokesa",
+"lado": "local",
+"stat": "anota_o_asiste",
+"cuota": 1.98
+},
+{
+"jugador": "Chris Lokesa",
+"lado": "local",
+"stat": "tarjeta",
+"cuota": 40.0
+},
+{
+"jugador": "Chris Lokesa",
+"lado": "local",
+"stat": "asiste",
+"escalera": {
+"1": 3.75,
+"2": 18.5
+}
+},
+{
+"jugador": "Chris Lokesa",
+"lado": "local",
+"stat": "remates",
+"escalera": {
+"2": 1.21,
+"3": 1.65,
+"4": 2.55,
+"5": 4.35,
+"6": 7.6,
+"7": 12.5,
+"8": 18.0
+}
+},
+{
+"jugador": "Chris Lokesa",
+"lado": "local",
+"stat": "al_arco",
+"escalera": {
+"1": 1.33,
+"2": 2.42,
+"3": 5.3,
+"4": 11.25,
+"5": 19.0
+}
+},
+{
 "jugador": "Steve Ngoura",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 2.37
+"cuota": 2.3
 },
 {
 "jugador": "Steve Ngoura",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 1.83
+"cuota": 1.8
 },
 {
 "jugador": "Steve Ngoura",
@@ -1340,69 +1393,16 @@
 }
 },
 {
-"jugador": "Chris Lokesa",
+"jugador": "Victor Olatunji",
 "lado": "local",
 "stat": "anota",
 "cuota": 2.4
 },
 {
-"jugador": "Chris Lokesa",
-"lado": "local",
-"stat": "anota_o_asiste",
-"cuota": 2.05
-},
-{
-"jugador": "Chris Lokesa",
-"lado": "local",
-"stat": "tarjeta",
-"cuota": 40.0
-},
-{
-"jugador": "Chris Lokesa",
-"lado": "local",
-"stat": "asiste",
-"escalera": {
-"1": 3.75,
-"2": 18.5
-}
-},
-{
-"jugador": "Chris Lokesa",
-"lado": "local",
-"stat": "remates",
-"escalera": {
-"2": 1.21,
-"3": 1.65,
-"4": 2.55,
-"5": 4.35,
-"6": 7.6,
-"7": 12.5,
-"8": 18.0
-}
-},
-{
-"jugador": "Chris Lokesa",
-"lado": "local",
-"stat": "al_arco",
-"escalera": {
-"1": 1.33,
-"2": 2.42,
-"3": 5.3,
-"4": 11.25,
-"5": 19.0
-}
-},
-{
-"jugador": "Victor Olatunji",
-"lado": "local",
-"stat": "anota",
-"cuota": 2.47
-},
-{
 "jugador": "Victor Olatunji",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 2.12
+"cuota": 2.07
 },
 {
 "jugador": "Victor Olatunji",
@@ -1449,13 +1449,13 @@
 "jugador": "Dante Vanzeir",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 2.7
+"cuota": 2.6
 },
 {
 "jugador": "Dante Vanzeir",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 1.83
+"cuota": 1.8
 },
 {
 "jugador": "Dante Vanzeir",
@@ -1478,6 +1478,7 @@
 "lado": "visitante",
 "stat": "remates",
 "escalera": {
+"1": 1.07,
 "2": 1.42,
 "3": 2.12,
 "4": 3.85,
@@ -1502,13 +1503,13 @@
 "jugador": "Jearl Margaritha",
 "lado": "local",
 "stat": "anota",
-"cuota": 2.8
+"cuota": 2.7
 },
 {
 "jugador": "Jearl Margaritha",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 2.05
+"cuota": 2.02
 },
 {
 "jugador": "Jearl Margaritha",
@@ -1556,13 +1557,13 @@
 "jugador": "Elohim Kaboré",
 "lado": "local",
 "stat": "anota",
-"cuota": 2.8
+"cuota": 2.7
 },
 {
 "jugador": "Elohim Kaboré",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 2.35
+"cuota": 2.27
 },
 {
 "jugador": "Elohim Kaboré",
@@ -1609,13 +1610,13 @@
 "jugador": "Ferre Slegers",
 "lado": "local",
 "stat": "anota",
-"cuota": 3.3
+"cuota": 3.2
 },
 {
 "jugador": "Ferre Slegers",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 2.45
+"cuota": 2.37
 },
 {
 "jugador": "Ferre Slegers",
@@ -1637,6 +1638,7 @@
 "lado": "local",
 "stat": "remates",
 "escalera": {
+"1": 1.07,
 "2": 1.4,
 "3": 2.12,
 "4": 3.85,
@@ -1666,7 +1668,7 @@
 "jugador": "Abdoul Kader Ouattara",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 2.75
+"cuota": 2.77
 },
 {
 "jugador": "Abdoul Kader Ouattara",
@@ -1688,6 +1690,7 @@
 "lado": "visitante",
 "stat": "remates",
 "escalera": {
+"1": 1.07,
 "2": 1.42,
 "3": 2.12,
 "4": 3.85,
@@ -1815,7 +1818,7 @@
 "jugador": "Elhadji Kone",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 4.55
+"cuota": 4.5
 },
 {
 "jugador": "Elhadji Kone",
@@ -1843,6 +1846,7 @@
 "lado": "visitante",
 "stat": "remates",
 "escalera": {
+"1": 1.07,
 "2": 1.42,
 "3": 2.12,
 "4": 3.85,
@@ -1867,7 +1871,7 @@
 "jugador": "Prince Zagadou Tizie",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 4.55
+"cuota": 4.5
 },
 {
 "jugador": "Prince Zagadou Tizie",
@@ -1895,6 +1899,7 @@
 "lado": "visitante",
 "stat": "remates",
 "escalera": {
+"1": 1.07,
 "2": 1.42,
 "3": 2.12,
 "4": 3.85,
@@ -2455,13 +2460,13 @@
 "jugador": "Bruno Godeau",
 "lado": "local",
 "stat": "anota",
-"cuota": 9.75
+"cuota": 9.25
 },
 {
 "jugador": "Bruno Godeau",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 8.25
+"cuota": 7.9
 },
 {
 "jugador": "Bruno Godeau",
@@ -3171,7 +3176,7 @@
 "escalera": {
 "2": 1.17,
 "3": 1.57,
-"4": 2.37,
+"4": 2.4,
 "5": 4.1,
 "6": 7.3
 }
@@ -3192,7 +3197,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Laurent Jans",
@@ -3200,7 +3205,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Viktor Boone",
@@ -3208,7 +3213,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Stephane Keller",
@@ -3216,7 +3221,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Christophe Janssens",
@@ -3224,7 +3229,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Christian Bruls",
@@ -3232,7 +3237,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Sieben Dewaele",
@@ -3240,7 +3245,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Kurt Abrahams",
@@ -3248,7 +3253,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Chris Lokesa",
@@ -3256,7 +3261,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Jearl Margaritha",
@@ -3264,7 +3269,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Gaetan Coucke",
@@ -3272,7 +3277,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Gary Magnee",
@@ -3280,7 +3285,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Yago Lincoln",
@@ -3288,7 +3293,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Royer Caicedo",
@@ -3296,7 +3301,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Geoffrey Kondo",
@@ -3304,7 +3309,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Luke Le Roux",
@@ -3312,7 +3317,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Hannes Van Der Bruggen",
@@ -3320,7 +3325,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Tunde Akinsola",
@@ -3328,7 +3333,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Viggo Martens",
@@ -3336,7 +3341,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Dante Vanzeir",
@@ -3344,7 +3349,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Steve Ngoura",
@@ -3352,7 +3357,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 }
 ],
 "ficha": {
@@ -3393,9 +3398,10 @@
 "Alineación probable: sin casar con Betano → Kaboré M."
 ],
 "fuentes": [
-"Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+"Betano (relectura 12-dic ≈ 01:05 Bogotá)",
 "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
 "ValueStats (árbitro)",
+"Alineaciones y árbitro releídos 12-dic ≈ 01:10-01:20 Bogotá",
 "Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
 "Sofascore (estadísticas de jugadores de los últimos 10 partidos de cada equipo; solo jugadores de la alineación probable)",
 "Sofascore (alineaciones probables y bajas)",
@@ -7711,5 +7717,5 @@
 "faltan": []
 },
 "estadio": "Freethielstadion",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-11T23:25:07.440Z · 407 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-12T06:03:36.750Z · 407 mercados"
 }

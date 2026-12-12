@@ -1,4 +1,43 @@
-# ESTADO · jornada 2026-12-12 (sábado) — etapa 1 (recolección) hecha el 11-dic-2026, 18:20–20:30 Bogotá
+# ESTADO · jornada 2026-12-12 (sábado) — relevo de la 1 a.m. (12-dic, 01:00–02:00 Bogotá)
+
+Esto es lo vigente. Más abajo queda el estado de la etapa 1 (11-dic) como historial.
+
+## Qué se releyó
+| Dato | Fuente | Hora (Bogotá) | Cobertura |
+|---|---|---|---|
+| Cuotas y mercados | Betano (API de la página) | 12-dic 01:03 | 46 de 47, 0 errores, 0 avisos. Central Coast–Brisbane no se releyó (empezó 01:00): conserva la lectura del 11-dic 18:24 |
+| Alineaciones | Sofascore `/lineups`; Flashscore «Predicted lineups» | 01:02 y 01:20 | **47 de 47 con once**: 1 oficial (Central Coast), 44 probables de Sofascore, 2 probables de Flashscore (Melbourne Victory–Newcastle, Csíkszereda–Farul). Detalle: `onces_lectura_0102.md` |
+| Árbitros | Flashscore `df_sui` + Sofascore + ValueStats | 01:05–01:15 | **45 de 47** con árbitro e historial (ayer 33). Palmeiras–Sundowns solo lo da Sofascore |
+| Previas | Flashscore | 01:15 | Las 29 sin previa guardada siguen sin previa humana (solo texto de IA o nada); quedan las 18 del 11-dic |
+| Noticias con pronósticos | Flashscore UK | 01:20 | 1: Premier J15 (F. Monkhouse) → `noticias/premier-j15-monkhouse.json`: Liverpool–Leeds X2 y City–Chelsea ambos marcan Sí. Sin verificar, no es recomendación |
+| Precio real de los mini BB | Betano `mc-leg` | 01:29 | 7 de 8 combos registrados (Central Coast ya había empezado) |
+
+## Cuotas que más se movieron (11-dic ≈18:25 → 12-dic 01:03)
+- **Rosario Central–River:** Central 4,15 → **2,85**, River 2,00 → **2,62**; se movió igual en doble oportunidad, empate no válido y tiempos. No se encontró la causa. Es la **final del Clausura en sede neutral** (La Plata): la ficha y el modelo tratan a Central como local.
+- New England–Charlotte, remates Menos 25,5: 2,25 → 2,67. Heerenveen–Go Ahead, remates Go Ahead Más 15,5: 3,80 → 4,80. Málaga–Barcelona, fueras de juego Barça Más 2,5: 2,37 → 3,05. Todas las demás en `cambios_cuotas.json` y en el dashboard.
+
+## Mini BB registrados: precio real releído (01:29)
+Melbourne 2,65 → 2,57 · Erzurum 2,75 → 2,80 · Csíkszereda 2,90 → 2,92 · Preston 2,45 → 2,47 · QPR 2,37 → 2,37 · Stoke 2,47 → 2,47 · Neom 2,75 → 2,77. El precio registrado no se cambió (es el que se envió); la relectura va en el campo `releido`. Se corrigió la fecha de lectura original, que decía 12-dic 19:45 y era **11-dic** 19:45.
+
+## Cambios que conviene saber
+- Al-Nassr–Al-Shabab: ahora **11:00** (antes 12:30).
+- Manchester City–Chelsea: Chelsea sin João Pedro ni Jorrel Hato. Liverpool–Leeds: Nmecha en duda. Lens: entra Baidoo, fuera Chávez. Rosario: el probable de Sofascore pone a Campaz, pero Infobae (11-dic) lo da en duda.
+- Guion de US Lecce–Sassuolo: se quitó «tarjetas menos de 4,5» (la cuota bajó a 1,34, por debajo de 1,35).
+
+## Lo que falta y por qué
+- **Árbitro sin anunciar (2):** Neom–Al-Taawoun y Al-Nassr–Al-Shabab. Se probó Flashscore `df_sui` (sin árbitro), Sofascore `/event` (sin árbitro) y búsqueda web en árabe (nada).
+- **Onces oficiales:** solo Central Coast. Releer ≈ 1 h antes de cada partido.
+- **Jugadores sin historial:** Alexander Meyer (Dortmund) y Dhari Sayyar Al-Anazi (Al-Shabab) no jugaron en los últimos 10: no se recomiendan sus líneas. Samson Baidoo se agregó.
+- Betano recortó plantillas en algunos partidos (30–68 líneas de jugador por partido; Palmeiras pasó de 83 a 51). Sin escaleras rotas.
+- Árbitros con muestra corta: Alpaslan Sen (6 partidos), Kelly S. (12). ValueStats no da faltas sin cuenta.
+- No se releyeron las tablas de posiciones (son las del 11-dic ≈18:30). Sin contraste de estadísticas de equipo Sofascore–Flashscore.
+
+## Pipeline
+`correr_jornada.py` el 12-dic ≈ 01:10–01:30 (más una regeneración de guiones e informe ≈ 01:36): 47 entradas, 47 fichas, 47 modelos, 43.769 líneas en `registro/lineas.csv` (reemplazan las de ayer, que no tenían apuestas ni resultados), 55 predicciones de guion todas ≥ 1,35, `cambios_cuotas.json`, `informe.html`. `registro/sugerencias.csv` no se tocó.
+
+---
+
+# (Historial) Etapa 1 (recolección) hecha el 11-dic-2026, 18:20–20:30 Bogotá
 
 **Selección:** 47 partidos de un pool de 78 (los que Betano anuncia con ≥ 300 mercados de 714 en el día): 8 en franja 00–08, 36 en 08–16 y 3 en 16–24 (hora Bogotá). Niveles: A 38 · B 8 · C 1 (`seleccion.md`, `seleccion_niveles.json`). Los otros 31 del pool quedan archivados en `*_no_seleccionados/` (2. Bundesliga ×4 sin mercado de tarjetas, Serie B, LaLiga 2 y partidos de baja regularidad). Nada se descartó en silencio.
 

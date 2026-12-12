@@ -1,5 +1,5 @@
 # Ficha — Paris Saint-Germain - Paris FC
-Francia Ligue 1 · 2026-12-12 11:15 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:24:31.786Z · 596 mercados
+Francia Ligue 1 · 2026-12-12 11:15 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:08.131Z · 588 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -14,12 +14,12 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Córners | visitante | Más 1.5 | 1.21 | +2.8 | 8 de 10 | 9 de 10 |
 | Córners | visitante | Más 2.5 | 1.62 | +1.8 | 8 de 10 | 9 de 10 |
 | Fueras de juego | visitante | Menos 3.5 | 1.24 | +1.5 | 7 de 10 | 9 de 10 |
-| Goles | local | Menos 3.5 | 1.22 | +1.6 | 7 de 10 | 10 de 10 |
+| Goles | local | Menos 3.5 | 1.23 | +1.6 | 7 de 10 | 10 de 10 |
 | Remates | local | Menos 20.5 | 1.29 | +7.5 | 7 de 10 | 10 de 10 |
 | Remates | local | Menos 19.5 | 1.42 | +6.5 | 7 de 10 | 10 de 10 |
 | Remates | local | Menos 18.5 | 1.62 | +5.5 | 7 de 10 | 10 de 10 |
 | Remates | visitante | Más 7.5 | 1.36 | +5.4 | 8 de 10 | 8 de 10 |
-| Tarjetas | visitante | Menos 3.5 | 1.22 | +1.3 | 9 de 10 | 8 de 10 |
+| Tarjetas | visitante | Menos 3.5 | 1.2 | +1.3 | 9 de 10 | 8 de 10 |
 | Tiros al arco | total | Más 7.5 | 1.27 | +2.7 | 9 de 10 | 7 de 10 |
 | Tiros al arco | visitante | Más 2.5 | 1.45 | +2.5 | 7 de 10 | 9 de 10 |
 
@@ -49,7 +49,7 @@ Muestra: local 10, visitante 10, directos 3. Esperado: local 4.05, visitante 4.2
 | Línea | Más | Menos |
 |---|---|---|
 | 2.5 | @1.04 · col +1.6 · L 9 de 10 · V 5 de 10 · D 3 de 3 | @9.25 · col -1.6 · L 1 de 10 · V 5 de 10 · D 0 de 3 |
-| 3.5 | @1.12 · col +0.6 · L 7 de 10 · V 2 de 10 · D 2 de 3 | @5.7 · col -0.6 · L 3 de 10 · V 8 de 10 · D 1 de 3 |
+| 3.5 | @1.12 · col +0.6 · L 7 de 10 · V 2 de 10 · D 2 de 3 | @5.6 · col -0.6 · L 3 de 10 · V 8 de 10 · D 1 de 3 |
 | 4.5 | @1.28 · col -0.5 · L 7 de 10 · V 1 de 10 · D 2 de 3 | @3.5 · col +0.5 · L 3 de 10 · V 9 de 10 · D 1 de 3 |
 | 5.5 | @1.57 · col -1.4 · L 4 de 10 · V 1 de 10 · D 2 de 3 | @2.32 · col +1.4 · L 6 de 10 · V 9 de 10 · D 1 de 3 |
 | 6.5 | @2.05 · col -2.5 · L 4 de 10 · V 0 de 10 · D 2 de 3 | @1.72 · col +2.5 · L 6 de 10 · V 10 de 10 · D 1 de 3 |
@@ -229,10 +229,10 @@ Muestra: local 10, visitante 10, directos 3. Esperado: local 1.85, visitante 1.1
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.08 · col +1.4 · L 10 de 10 · V 6 de 10 · D 2 de 3 | @7.0 · col -1.4 · L 0 de 10 · V 4 de 10 · D 1 de 3 |
+| 0.5 | @1.08 · col +1.4 · L 10 de 10 · V 6 de 10 · D 2 de 3 | @6.9 · col -1.4 · L 0 de 10 · V 4 de 10 · D 1 de 3 |
 | 1.5 | @1.4 · col +0.3 · L 8 de 10 · V 2 de 10 · D 1 de 3 | @2.8 · col -0.3 · L 2 de 10 · V 8 de 10 · D 2 de 3 |
 | 2.5 | @2.2 · col -0.7 · L 4 de 10 · V 1 de 10 · D 0 de 3 | @1.62 · col +0.7 · L 6 de 10 · V 9 de 10 · D 3 de 3 |
-| 3.5 | @3.95 · col -1.6 · L 3 de 10 · V 0 de 10 · D 0 de 3 | @1.22 · col +1.6 · L 7 de 10 · V 10 de 10 · D 3 de 3 ✓ |
+| 3.5 | @3.95 · col -1.6 · L 3 de 10 · V 0 de 10 · D 0 de 3 | @1.23 · col +1.6 · L 7 de 10 · V 10 de 10 · D 3 de 3 ✓ |
 | 4.5 | @7.1 · col -2.6 · L 2 de 10 · V 0 de 10 · D 0 de 3 | @1.08 · col +2.6 · L 8 de 10 · V 10 de 10 · D 3 de 3 ✓ |
 
 **visitante**
@@ -251,30 +251,29 @@ Muestra: local 10, visitante 10, directos 3. Esperado: local 1.6, visitante 2.2,
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.03 · col +3.3 · L 9 de 10 · V 10 de 10 · D 3 de 3 ✓ | @10.25 · col -3.3 · L 1 de 10 · V 0 de 10 · D 0 de 3 |
-| 1.5 | @1.15 · col +2.3 · L 7 de 10 · V 10 de 10 · D 2 de 3 ✓ | @5.0 · col -2.3 · L 3 de 10 · V 0 de 10 · D 1 de 3 |
-| 2.5 | @1.42 · col +1.3 · L 5 de 10 · V 9 de 10 · D 2 de 3 | @2.75 · col -1.3 · L 5 de 10 · V 1 de 10 · D 1 de 3 |
-| 3.5 | @1.93 · col +0.3 · L 3 de 10 · V 8 de 10 · D 1 de 3 | @1.82 · col -0.3 · L 7 de 10 · V 2 de 10 · D 2 de 3 |
-| 4.5 | @2.82 · col -0.7 · L 1 de 10 · V 6 de 10 · D 1 de 3 | @1.39 · col +0.7 · L 9 de 10 · V 4 de 10 · D 2 de 3 |
-| 5.5 | @4.35 · col -1.7 · L 1 de 10 · V 4 de 10 · D 0 de 3 | @1.19 · col +1.7 · L 9 de 10 · V 6 de 10 · D 3 de 3 |
-| 6.5 | @6.7 · col -2.7 · L 1 de 10 · V 2 de 10 · D 0 de 3 | @1.09 · col +2.7 · L 9 de 10 · V 8 de 10 · D 3 de 3 ✓ |
-| 7.5 | @9.5 · col -3.7 · L 0 de 10 · V 0 de 10 · D 0 de 3 | @1.04 · col +3.7 · L 10 de 10 · V 10 de 10 · D 3 de 3 ✓ |
+| 0.5 | @1.04 · col +3.3 · L 9 de 10 · V 10 de 10 · D 3 de 3 ✓ | @9.5 · col -3.3 · L 1 de 10 · V 0 de 10 · D 0 de 3 |
+| 1.5 | @1.18 · col +2.3 · L 7 de 10 · V 10 de 10 · D 2 de 3 ✓ | @4.45 · col -2.3 · L 3 de 10 · V 0 de 10 · D 1 de 3 |
+| 2.5 | @1.5 · col +1.3 · L 5 de 10 · V 9 de 10 · D 2 de 3 | @2.47 · col -1.3 · L 5 de 10 · V 1 de 10 · D 1 de 3 |
+| 3.5 | @2.12 · col +0.3 · L 3 de 10 · V 8 de 10 · D 1 de 3 | @1.67 · col -0.3 · L 7 de 10 · V 2 de 10 · D 2 de 3 |
+| 4.5 | @3.25 · col -0.7 · L 1 de 10 · V 6 de 10 · D 1 de 3 | @1.31 · col +0.7 · L 9 de 10 · V 4 de 10 · D 2 de 3 |
+| 5.5 | @5.1 · col -1.7 · L 1 de 10 · V 4 de 10 · D 0 de 3 | @1.14 · col +1.7 · L 9 de 10 · V 6 de 10 · D 3 de 3 |
+| 6.5 | @7.7 · col -2.7 · L 1 de 10 · V 2 de 10 · D 0 de 3 | @1.06 · col +2.7 · L 9 de 10 · V 8 de 10 · D 3 de 3 ✓ |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.31 · col +1.1 · L 5 de 10 · V 10 de 10 · D 3 de 3 | @3.25 · col -1.1 · L 5 de 10 · V 0 de 10 · D 0 de 3 |
-| 1.5 | @2.37 · col +0.1 · L 3 de 10 · V 7 de 10 · D 1 de 3 | @1.55 · col -0.1 · L 7 de 10 · V 3 de 10 · D 2 de 3 |
-| 2.5 | @5.1 · col -0.9 · L 1 de 10 · V 3 de 10 · D 0 de 3 | @1.15 · col +0.9 · L 9 de 10 · V 7 de 10 · D 3 de 3 ✓ |
+| 0.5 | @1.4 · col +1.1 · L 5 de 10 · V 10 de 10 · D 3 de 3 | @2.8 · col -1.1 · L 5 de 10 · V 0 de 10 · D 0 de 3 |
+| 1.5 | @2.75 · col +0.1 · L 3 de 10 · V 7 de 10 · D 1 de 3 | @1.42 · col -0.1 · L 7 de 10 · V 3 de 10 · D 2 de 3 |
+| 2.5 | @6.1 · col -0.9 · L 1 de 10 · V 3 de 10 · D 0 de 3 | @1.1 · col +0.9 · L 9 de 10 · V 7 de 10 · D 3 de 3 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 1.5 | @1.42 · col +0.7 · L 6 de 10 · V 8 de 10 · D 2 de 3 | @2.72 · col -0.7 · L 4 de 10 · V 2 de 10 · D 1 de 3 |
-| 2.5 | @2.25 · col -0.3 · L 1 de 10 · V 6 de 10 · D 1 de 3 | @1.6 · col +0.3 · L 9 de 10 · V 4 de 10 · D 2 de 3 |
-| 3.5 | @3.95 · col -1.3 · L 1 de 10 · V 2 de 10 · D 0 de 3 | @1.22 · col +1.3 · L 9 de 10 · V 8 de 10 · D 3 de 3 ✓ |
+| 1.5 | @1.47 · col +0.7 · L 6 de 10 · V 8 de 10 · D 2 de 3 | @2.57 · col -0.7 · L 4 de 10 · V 2 de 10 · D 1 de 3 |
+| 2.5 | @2.35 · col -0.3 · L 1 de 10 · V 6 de 10 · D 1 de 3 | @1.55 · col +0.3 · L 9 de 10 · V 4 de 10 · D 2 de 3 |
+| 3.5 | @4.25 · col -1.3 · L 1 de 10 · V 2 de 10 · D 0 de 3 | @1.2 · col +1.3 · L 9 de 10 · V 8 de 10 · D 3 de 3 ✓ |
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -285,17 +284,17 @@ Muestra: local 10, visitante 10, directos 3.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.6 | 5 de 10 | 4 de 10 | 2 de 3 |  |
-| no | 2.25 | 5 de 10 | 6 de 10 | 1 de 3 |  |
+| si | 1.62 | 5 de 10 | 4 de 10 | 2 de 3 |  |
+| no | 2.22 | 5 de 10 | 6 de 10 | 1 de 3 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
 | 1 | 1.47 | 8 de 10 | 3 de 10 | 1 de 3 |  |
-| X | 4.8 | 2 de 10 | 2 de 10 | 0 de 3 |  |
-| 2 | 6.3 | 0 de 10 | 5 de 10 | 2 de 3 |  |
-| 1X | 1.14 | 10 de 10 | 5 de 10 | 1 de 3 |  |
+| X | 4.85 | 2 de 10 | 2 de 10 | 0 de 3 |  |
+| 2 | 6.2 | 0 de 10 | 5 de 10 | 2 de 3 |  |
+| 1X | 1.15 | 10 de 10 | 5 de 10 | 1 de 3 |  |
 | X2 | 2.77 | 2 de 10 | 7 de 10 | 2 de 3 |  |
 | 12 | 1.18 | 8 de 10 | 8 de 10 | 3 de 3 | ✓ |
 

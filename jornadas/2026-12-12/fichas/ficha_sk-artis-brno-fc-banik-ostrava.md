@@ -1,5 +1,5 @@
 # Ficha — SK Artis Brno - FC Banik Ostrava
-República Checa 1. liga · 2026-12-12 09:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:26:11.205Z · 569 mercados
+República Checa 1. liga · 2026-12-12 09:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:02:34.487Z · 484 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -8,9 +8,9 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 
 | Mercado | Ámbito | Línea | Cuota | Colchón | Local | Visitante |
 |---|---|---|---|---|---|---|
-| Córners | total | Menos 11.5 | 1.27 | +1.3 | 8 de 10 | 7 de 10 |
-| Córners | total | Más 7.5 | 1.32 | +2.7 | 8 de 10 | 8 de 10 |
-| Córners | total | Más 8.5 | 1.57 | +1.7 | 7 de 10 | 8 de 10 |
+| Córners | total | Menos 11.5 | 1.25 | +1.3 | 8 de 10 | 7 de 10 |
+| Córners | total | Más 7.5 | 1.34 | +2.7 | 8 de 10 | 8 de 10 |
+| Córners | total | Más 8.5 | 1.6 | +1.7 | 7 de 10 | 8 de 10 |
 | Faltas | local | Menos 11.5 | 1.8 | +2.0 | 7 de 10 | 9 de 10 |
 | Faltas | total | Menos 25.5 | 1.85 | +3.5 | 7 de 10 | 8 de 10 |
 | Goles | local | Más 0.5 | 1.22 | +1.1 | 7 de 10 | 8 de 10 |
@@ -24,6 +24,7 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Remates | visitante | Menos 15.5 | 1.24 | +3.2 | 7 de 10 | 8 de 10 |
 | Remates | visitante | Menos 14.5 | 1.37 | +2.2 | 7 de 10 | 7 de 10 |
 | Tarjetas | total | Menos 6.5 | 1.28 | +1.6 | 7 de 10 | 9 de 10 |
+| Tarjetas | visitante | Más 1.5 | 1.34 | +1.1 | 7 de 10 | 7 de 10 |
 | Tiros al arco | total | Más 6.5 | 1.21 | +3.1 | 9 de 10 | 9 de 10 |
 | Tiros al arco | total | Menos 11.5 | 1.22 | +1.9 | 7 de 10 | 8 de 10 |
 | Tiros al arco | total | Más 7.5 | 1.4 | +2.1 | 9 de 10 | 7 de 10 |
@@ -40,41 +41,41 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 5.5, visitante 4.7,
 
 | Línea | Más | Menos |
 |---|---|---|
-| 4.5 | @1.03 · col +5.7 · L 10 de 10 · V 10 de 10 · D 1 de 1 ✓ | @10.25 · col -5.7 · L 0 de 10 · V 0 de 10 · D 0 de 1 |
-| 5.5 | @1.08 · col +4.7 · L 10 de 10 · V 10 de 10 · D 1 de 1 ✓ | @7.1 · col -4.7 · L 0 de 10 · V 0 de 10 · D 0 de 1 |
-| 6.5 | @1.16 · col +3.7 · L 9 de 10 · V 10 de 10 · D 0 de 1 ✓ | @4.75 · col -3.7 · L 1 de 10 · V 0 de 10 · D 1 de 1 |
-| 7.5 | @1.32 · col +2.7 · L 8 de 10 · V 8 de 10 · D 0 de 1 ✓ | @3.2 · col -2.7 · L 2 de 10 · V 2 de 10 · D 1 de 1 |
-| 8.5 | @1.57 · col +1.7 · L 7 de 10 · V 8 de 10 · D 0 de 1 ✓ | @2.3 · col -1.7 · L 3 de 10 · V 2 de 10 · D 1 de 1 |
-| 9.5 | @1.95 · col +0.7 · L 4 de 10 · V 7 de 10 · D 0 de 1 | @1.78 · col -0.7 · L 6 de 10 · V 3 de 10 · D 1 de 1 |
-| 10.5 | @2.6 · col -0.3 · L 4 de 10 · V 4 de 10 · D 0 de 1 | @1.45 · col +0.3 · L 6 de 10 · V 6 de 10 · D 1 de 1 |
-| 11.5 | @3.55 · col -1.3 · L 2 de 10 · V 3 de 10 · D 0 de 1 | @1.27 · col +1.3 · L 8 de 10 · V 7 de 10 · D 1 de 1 ✓ |
-| 12.5 | @4.9 · col -2.3 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.16 · col +2.3 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
-| 13.5 | @6.6 · col -3.3 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.09 · col +3.3 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
-| 14.5 | @8.75 · col -4.3 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.05 · col +4.3 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
+| 4.5 | @1.03 · col +5.7 · L 10 de 10 · V 10 de 10 · D 1 de 1 ✓ | @10.0 · col -5.7 · L 0 de 10 · V 0 de 10 · D 0 de 1 |
+| 5.5 | @1.08 · col +4.7 · L 10 de 10 · V 10 de 10 · D 1 de 1 ✓ | @6.9 · col -4.7 · L 0 de 10 · V 0 de 10 · D 0 de 1 |
+| 6.5 | @1.18 · col +3.7 · L 9 de 10 · V 10 de 10 · D 0 de 1 ✓ | @4.55 · col -3.7 · L 1 de 10 · V 0 de 10 · D 1 de 1 |
+| 7.5 | @1.34 · col +2.7 · L 8 de 10 · V 8 de 10 · D 0 de 1 ✓ | @3.1 · col -2.7 · L 2 de 10 · V 2 de 10 · D 1 de 1 |
+| 8.5 | @1.6 · col +1.7 · L 7 de 10 · V 8 de 10 · D 0 de 1 ✓ | @2.25 · col -1.7 · L 3 de 10 · V 2 de 10 · D 1 de 1 |
+| 9.5 | @2.05 · col +0.7 · L 4 de 10 · V 7 de 10 · D 0 de 1 | @1.72 · col -0.7 · L 6 de 10 · V 3 de 10 · D 1 de 1 |
+| 10.5 | @2.67 · col -0.3 · L 4 de 10 · V 4 de 10 · D 0 de 1 | @1.44 · col +0.3 · L 6 de 10 · V 6 de 10 · D 1 de 1 |
+| 11.5 | @3.7 · col -1.3 · L 2 de 10 · V 3 de 10 · D 0 de 1 | @1.25 · col +1.3 · L 8 de 10 · V 7 de 10 · D 1 de 1 ✓ |
+| 12.5 | @5.1 · col -2.3 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.14 · col +2.3 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
+| 13.5 | @6.9 · col -3.3 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.08 · col +3.3 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
+| 14.5 | @9.25 · col -4.3 · L 0 de 10 · V 2 de 10 · D 0 de 1 | @1.04 · col +4.3 · L 10 de 10 · V 8 de 10 · D 1 de 1 ✓ |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 2.5 | @1.15 · col +3.0 · L 8 de 10 · V 9 de 10 · D 1 de 1 ✓ | — |
-| 3.5 | @1.39 · col +2.0 · L 6 de 10 · V 7 de 10 · D 1 de 1 | — |
-| 4.5 | @1.83 · col +1.0 · L 6 de 10 · V 7 de 10 · D 0 de 1 | — |
-| 5.5 | @2.67 · col +0.0 · L 3 de 10 · V 4 de 10 · D 0 de 1 | — |
-| 6.5 | @4.0 · col -1.0 · L 1 de 10 · V 3 de 10 · D 0 de 1 | — |
-| 7.5 | @6.1 · col -2.0 · L 0 de 10 · V 2 de 10 · D 0 de 1 | — |
+| 2.5 | @1.16 · col +3.0 · L 8 de 10 · V 9 de 10 · D 1 de 1 ✓ | — |
+| 3.5 | @1.4 · col +2.0 · L 6 de 10 · V 7 de 10 · D 1 de 1 | — |
+| 4.5 | @1.87 · col +1.0 · L 6 de 10 · V 7 de 10 · D 0 de 1 | — |
+| 5.5 | @2.7 · col +0.0 · L 3 de 10 · V 4 de 10 · D 0 de 1 | — |
+| 6.5 | @4.1 · col -1.0 · L 1 de 10 · V 3 de 10 · D 0 de 1 | — |
+| 7.5 | @6.2 · col -2.0 · L 0 de 10 · V 2 de 10 · D 0 de 1 | — |
 | 8.5 | @9.0 · col -3.0 · L 0 de 10 · V 2 de 10 · D 0 de 1 | — |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 2.5 | @1.15 · col +2.2 · L 10 de 10 · V 8 de 10 · D 0 de 1 ✓ | — |
-| 3.5 | @1.39 · col +1.2 · L 8 de 10 · V 6 de 10 · D 0 de 1 | — |
-| 4.5 | @1.85 · col +0.2 · L 4 de 10 · V 5 de 10 · D 0 de 1 | — |
-| 5.5 | @2.62 · col -0.8 · L 3 de 10 · V 3 de 10 · D 0 de 1 | — |
-| 6.5 | @4.0 · col -1.8 · L 2 de 10 · V 2 de 10 · D 0 de 1 | — |
-| 7.5 | @6.2 · col -2.8 · L 2 de 10 · V 1 de 10 · D 0 de 1 | — |
-| 8.5 | @9.0 · col -3.8 · L 1 de 10 · V 0 de 10 · D 0 de 1 | — |
+| 1.5 | @1.05 · col +3.2 · L 10 de 10 · V 9 de 10 · D 1 de 1 ✓ | — |
+| 2.5 | @1.16 · col +2.2 · L 10 de 10 · V 8 de 10 · D 0 de 1 ✓ | — |
+| 3.5 | @1.42 · col +1.2 · L 8 de 10 · V 6 de 10 · D 0 de 1 | — |
+| 4.5 | @1.9 · col +0.2 · L 4 de 10 · V 5 de 10 · D 0 de 1 | — |
+| 5.5 | @2.75 · col -0.8 · L 3 de 10 · V 3 de 10 · D 0 de 1 | — |
+| 6.5 | @4.2 · col -1.8 · L 2 de 10 · V 2 de 10 · D 0 de 1 | — |
+| 7.5 | @6.5 · col -2.8 · L 2 de 10 · V 1 de 10 · D 0 de 1 | — |
 
 ## Estadísticas del partido
 
@@ -237,10 +238,10 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 1.65, visitante 1.3
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.22 · col +1.1 · L 7 de 10 · V 8 de 10 · D 0 de 1 ✓ | @4.0 · col -1.1 · L 3 de 10 · V 2 de 10 · D 1 de 1 |
+| 0.5 | @1.22 · col +1.1 · L 7 de 10 · V 8 de 10 · D 0 de 1 ✓ | @3.95 · col -1.1 · L 3 de 10 · V 2 de 10 · D 1 de 1 |
 | 1.5 | @2.0 · col +0.1 · L 5 de 10 · V 4 de 10 · D 0 de 1 | @1.75 · col -0.1 · L 5 de 10 · V 6 de 10 · D 1 de 1 |
 | 2.5 | @4.0 · col -0.8 · L 3 de 10 · V 3 de 10 · D 0 de 1 | @1.22 · col +0.8 · L 7 de 10 · V 7 de 10 · D 1 de 1 ✓ |
-| 3.5 | @8.0 · col -1.9 · L 2 de 10 · V 1 de 10 · D 0 de 1 | @1.06 · col +1.9 · L 8 de 10 · V 9 de 10 · D 1 de 1 ✓ |
+| 3.5 | @7.9 · col -1.9 · L 2 de 10 · V 1 de 10 · D 0 de 1 | @1.06 · col +1.9 · L 8 de 10 · V 9 de 10 · D 1 de 1 ✓ |
 
 **visitante**
 
@@ -248,7 +249,7 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 1.65, visitante 1.3
 |---|---|---|
 | 0.5 | @1.28 · col +0.8 · L 8 de 10 · V 6 de 10 · D 1 de 1 | @3.5 · col -0.8 · L 2 de 10 · V 4 de 10 · D 0 de 1 |
 | 1.5 | @2.27 · col -0.2 · L 5 de 10 · V 3 de 10 · D 0 de 1 | @1.6 · col +0.2 · L 5 de 10 · V 7 de 10 · D 1 de 1 |
-| 2.5 | @4.8 · col -1.2 · L 2 de 10 · V 1 de 10 · D 0 de 1 | @1.16 · col +1.2 · L 8 de 10 · V 9 de 10 · D 1 de 1 ✓ |
+| 2.5 | @4.85 · col -1.2 · L 2 de 10 · V 1 de 10 · D 0 de 1 | @1.16 · col +1.2 · L 8 de 10 · V 9 de 10 · D 1 de 1 ✓ |
 | 3.5 | @9.5 · col -2.2 · L 1 de 10 · V 0 de 10 · D 0 de 1 | @1.04 · col +2.2 · L 9 de 10 · V 10 de 10 · D 1 de 1 ✓ |
 
 ### Tarjetas (solo amarillas)
@@ -269,13 +270,17 @@ Muestra: local 10, visitante 10, directos 1. Esperado: local 2.3, visitante 2.55
 
 | Línea | Más | Menos |
 |---|---|---|
+| 1.5 | @1.4 · col +0.8 · L 8 de 10 · V 5 de 10 · D 1 de 1 | @2.82 · col -0.8 · L 2 de 10 · V 5 de 10 · D 0 de 1 |
 | 2.5 | @2.15 · col -0.2 · L 5 de 10 · V 3 de 10 · D 1 de 1 | @1.65 · col +0.2 · L 5 de 10 · V 7 de 10 · D 0 de 1 |
+| 3.5 | @3.8 · col -1.2 · L 4 de 10 · V 1 de 10 · D 0 de 1 | @1.24 · col +1.2 · L 6 de 10 · V 9 de 10 · D 1 de 1 |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
+| 1.5 | @1.34 · col +1.1 · L 7 de 10 · V 7 de 10 · D 1 de 1 ✓ | @3.1 · col -1.1 · L 3 de 10 · V 3 de 10 · D 0 de 1 |
 | 2.5 | @2.0 · col +0.1 · L 6 de 10 · V 4 de 10 · D 1 de 1 | @1.75 · col -0.1 · L 4 de 10 · V 6 de 10 · D 0 de 1 |
+| 3.5 | @3.4 · col -0.9 · L 4 de 10 · V 2 de 10 · D 1 de 1 | @1.29 · col +0.9 · L 6 de 10 · V 8 de 10 · D 0 de 1 |
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -313,9 +318,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: normal; clima: None
+- Árbitro: Pechanec O.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore']
+- Dudas: []

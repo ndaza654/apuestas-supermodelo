@@ -1,5 +1,5 @@
 # Ficha — Kilmarnock FC - Dundee FC
-Escocia Premiership · 2026-12-12 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:25:12.647Z · 350 mercados
+Escocia Premiership · 2026-12-12 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:02:49.118Z · 350 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -10,11 +10,11 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 |---|---|---|---|---|---|---|
 | Córners | total | Menos 12.5 | 1.27 | +2.1 | 8 de 10 | 9 de 10 |
 | Córners | total | Más 8.5 | 1.36 | +1.9 | 7 de 10 | 8 de 10 |
-| Goles | local | Menos 2.5 | 1.33 | +0.6 | 8 de 10 | 8 de 10 |
+| Goles | local | Menos 2.5 | 1.34 | +0.6 | 8 de 10 | 8 de 10 |
 | Goles | total | Más 1.5 | 1.21 | +2.0 | 8 de 10 | 9 de 10 |
 | Goles | total | Menos 4.5 | 1.23 | +0.9 | 7 de 10 | 9 de 10 |
 | Goles | total | Más 2.5 | 1.62 | +1.1 | 8 de 10 | 8 de 10 |
-| Goles | visitante | Más 0.5 | 1.32 | +1.1 | 9 de 10 | 8 de 10 |
+| Goles | visitante | Más 0.5 | 1.31 | +1.1 | 9 de 10 | 8 de 10 |
 | Remates | local | Más 12.5 | 1.2 | +3.3 | 8 de 10 | 7 de 10 |
 | Remates | local | Menos 18.5 | 1.3 | +2.7 | 8 de 10 | 7 de 10 |
 | Remates | local | Menos 17.5 | 1.45 | +1.7 | 8 de 10 | 7 de 10 |
@@ -44,8 +44,8 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 5.5, visitante 4.85
 | 6.5 | @1.1 · col +3.9 · L 9 de 10 · V 10 de 10 · D 4 de 5 ✓ | @6.3 · col -3.9 · L 1 de 10 · V 0 de 10 · D 1 de 5 |
 | 7.5 | @1.19 · col +2.9 · L 9 de 10 · V 9 de 10 · D 4 de 5 ✓ | @4.3 · col -2.9 · L 1 de 10 · V 1 de 10 · D 1 de 5 |
 | 8.5 | @1.36 · col +1.9 · L 7 de 10 · V 8 de 10 · D 3 de 5 ✓ | @3.0 · col -1.9 · L 3 de 10 · V 2 de 10 · D 2 de 5 |
-| 9.5 | @1.6 · col +0.8 · L 6 de 10 · V 4 de 10 · D 3 de 5 | @2.25 · col -0.8 · L 4 de 10 · V 6 de 10 · D 2 de 5 |
-| 10.5 | @2.0 · col -0.1 · L 5 de 10 · V 4 de 10 · D 2 de 5 | @1.75 · col +0.1 · L 5 de 10 · V 6 de 10 · D 3 de 5 |
+| 9.5 | @1.62 · col +0.8 · L 6 de 10 · V 4 de 10 · D 3 de 5 | @2.22 · col -0.8 · L 4 de 10 · V 6 de 10 · D 2 de 5 |
+| 10.5 | @2.02 · col -0.1 · L 5 de 10 · V 4 de 10 · D 2 de 5 | @1.75 · col +0.1 · L 5 de 10 · V 6 de 10 · D 3 de 5 |
 | 11.5 | @2.65 · col -1.1 · L 4 de 10 · V 4 de 10 · D 2 de 5 | @1.45 · col +1.1 · L 6 de 10 · V 6 de 10 · D 3 de 5 |
 | 12.5 | @3.55 · col -2.1 · L 2 de 10 · V 1 de 10 · D 0 de 5 | @1.27 · col +2.1 · L 8 de 10 · V 9 de 10 · D 5 de 5 ✓ |
 | 13.5 | @4.9 · col -3.1 · L 2 de 10 · V 0 de 10 · D 0 de 5 | @1.16 · col +3.1 · L 8 de 10 · V 10 de 10 · D 5 de 5 ✓ |
@@ -56,25 +56,25 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 5.5, visitante 4.85
 
 | Línea | Más | Menos |
 |---|---|---|
-| 2.5 | @1.08 · col +3.0 · L 9 de 10 · V 9 de 10 · D 5 de 5 ✓ | — |
-| 3.5 | @1.22 · col +2.0 · L 6 de 10 · V 8 de 10 · D 5 de 5 | — |
-| 4.5 | @1.5 · col +1.0 · L 6 de 10 · V 7 de 10 · D 4 de 5 | — |
-| 5.5 | @1.98 · col +0.0 · L 4 de 10 · V 5 de 10 · D 2 de 5 | — |
-| 6.5 | @2.8 · col -1.0 · L 3 de 10 · V 2 de 10 · D 1 de 5 | — |
-| 7.5 | @4.15 · col -2.0 · L 2 de 10 · V 2 de 10 · D 0 de 5 | — |
-| 8.5 | @6.2 · col -3.0 · L 2 de 10 · V 0 de 10 · D 0 de 5 | — |
+| 2.5 | @1.07 · col +3.0 · L 9 de 10 · V 9 de 10 · D 5 de 5 ✓ | — |
+| 3.5 | @1.2 · col +2.0 · L 6 de 10 · V 8 de 10 · D 5 de 5 | — |
+| 4.5 | @1.44 · col +1.0 · L 6 de 10 · V 7 de 10 · D 4 de 5 | — |
+| 5.5 | @1.87 · col +0.0 · L 4 de 10 · V 5 de 10 · D 2 de 5 | — |
+| 6.5 | @2.62 · col -1.0 · L 3 de 10 · V 2 de 10 · D 1 de 5 | — |
+| 7.5 | @3.85 · col -2.0 · L 2 de 10 · V 2 de 10 · D 0 de 5 | — |
+| 8.5 | @5.7 · col -3.0 · L 2 de 10 · V 0 de 10 · D 0 de 5 | — |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 2.5 | @1.14 · col +2.4 · L 7 de 10 · V 8 de 10 · D 3 de 5 ✓ | — |
-| 3.5 | @1.36 · col +1.4 · L 6 de 10 · V 6 de 10 · D 2 de 5 | — |
-| 4.5 | @1.78 · col +0.3 · L 6 de 10 · V 6 de 10 · D 2 de 5 | — |
-| 5.5 | @2.5 · col -0.7 · L 5 de 10 · V 4 de 10 · D 2 de 5 | — |
-| 6.5 | @3.8 · col -1.6 · L 4 de 10 · V 2 de 10 · D 2 de 5 | — |
-| 7.5 | @5.9 · col -2.6 · L 2 de 10 · V 1 de 10 · D 0 de 5 | — |
-| 8.5 | @8.75 · col -3.6 · L 1 de 10 · V 1 de 10 · D 0 de 5 | — |
+| 1.5 | @1.05 · col +3.4 · L 9 de 10 · V 8 de 10 · D 5 de 5 ✓ | — |
+| 2.5 | @1.16 · col +2.4 · L 7 de 10 · V 8 de 10 · D 3 de 5 ✓ | — |
+| 3.5 | @1.4 · col +1.4 · L 6 de 10 · V 6 de 10 · D 2 de 5 | — |
+| 4.5 | @1.87 · col +0.3 · L 6 de 10 · V 6 de 10 · D 2 de 5 | — |
+| 5.5 | @2.7 · col -0.7 · L 5 de 10 · V 4 de 10 · D 2 de 5 | — |
+| 6.5 | @4.2 · col -1.6 · L 4 de 10 · V 2 de 10 · D 2 de 5 | — |
+| 7.5 | @6.5 · col -2.6 · L 2 de 10 · V 1 de 10 · D 0 de 5 | — |
 
 ## Estadísticas del partido
 
@@ -186,8 +186,8 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 1.9, visitante 1.65
 | 1.5 | @1.21 · col +2.0 · L 8 de 10 · V 9 de 10 · D 4 de 5 ✓ | @4.55 · col -2.0 · L 2 de 10 · V 1 de 10 · D 1 de 5 |
 | 2.5 | @1.62 · col +1.1 · L 8 de 10 · V 8 de 10 · D 4 de 5 ✓ | @2.32 · col -1.1 · L 2 de 10 · V 2 de 10 · D 1 de 5 |
 | 3.5 | @2.47 · col +0.1 · L 6 de 10 · V 4 de 10 · D 3 de 5 | @1.55 · col -0.1 · L 4 de 10 · V 6 de 10 · D 2 de 5 |
-| 4.5 | @4.25 · col -0.9 · L 3 de 10 · V 1 de 10 · D 0 de 5 | @1.23 · col +0.9 · L 7 de 10 · V 9 de 10 · D 5 de 5 ✓ |
-| 5.5 | @7.5 · col -1.9 · L 1 de 10 · V 1 de 10 · D 0 de 5 | @1.09 · col +1.9 · L 9 de 10 · V 9 de 10 · D 5 de 5 ✓ |
+| 4.5 | @4.2 · col -0.9 · L 3 de 10 · V 1 de 10 · D 0 de 5 | @1.23 · col +0.9 · L 7 de 10 · V 9 de 10 · D 5 de 5 ✓ |
+| 5.5 | @7.4 · col -1.9 · L 1 de 10 · V 1 de 10 · D 0 de 5 | @1.09 · col +1.9 · L 9 de 10 · V 9 de 10 · D 5 de 5 ✓ |
 | 6.5 | @12.5 · col -3.0 · L 0 de 10 · V 1 de 10 · D 0 de 5 | @1.03 · col +3.0 · L 10 de 10 · V 9 de 10 · D 5 de 5 ✓ |
 
 **local**
@@ -196,15 +196,15 @@ Muestra: local 10, visitante 10, directos 5. Esperado: local 1.9, visitante 1.65
 |---|---|---|
 | 0.5 | @1.16 · col +1.4 · L 8 de 10 · V 9 de 10 · D 4 de 5 ✓ | @4.8 · col -1.4 · L 2 de 10 · V 1 de 10 · D 1 de 5 |
 | 1.5 | @1.72 · col +0.4 · L 4 de 10 · V 7 de 10 · D 2 de 5 | @2.05 · col -0.4 · L 6 de 10 · V 3 de 10 · D 3 de 5 |
-| 2.5 | @3.15 · col -0.6 · L 2 de 10 · V 2 de 10 · D 1 de 5 | @1.33 · col +0.6 · L 8 de 10 · V 8 de 10 · D 4 de 5 ✓ |
-| 3.5 | @6.1 · col -1.6 · L 1 de 10 · V 1 de 10 · D 0 de 5 | @1.1 · col +1.6 · L 9 de 10 · V 9 de 10 · D 5 de 5 ✓ |
+| 2.5 | @3.1 · col -0.6 · L 2 de 10 · V 2 de 10 · D 1 de 5 | @1.34 · col +0.6 · L 8 de 10 · V 8 de 10 · D 4 de 5 ✓ |
+| 3.5 | @6.0 · col -1.6 · L 1 de 10 · V 1 de 10 · D 0 de 5 | @1.11 · col +1.6 · L 9 de 10 · V 9 de 10 · D 5 de 5 ✓ |
 | 4.5 | @10.25 · col -2.6 · L 0 de 10 · V 1 de 10 · D 0 de 5 | @1.03 · col +2.6 · L 10 de 10 · V 9 de 10 · D 5 de 5 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.32 · col +1.1 · L 9 de 10 · V 8 de 10 · D 4 de 5 ✓ | @3.2 · col -1.1 · L 1 de 10 · V 2 de 10 · D 1 de 5 |
+| 0.5 | @1.31 · col +1.1 · L 9 de 10 · V 8 de 10 · D 4 de 5 ✓ | @3.25 · col -1.1 · L 1 de 10 · V 2 de 10 · D 1 de 5 |
 | 1.5 | @2.47 · col +0.1 · L 7 de 10 · V 3 de 10 · D 3 de 5 | @1.5 · col -0.1 · L 3 de 10 · V 7 de 10 · D 2 de 5 |
 | 2.5 | @5.6 · col -0.8 · L 4 de 10 · V 1 de 10 · D 1 de 5 | @1.12 · col +0.8 · L 6 de 10 · V 9 de 10 · D 4 de 5 |
 
@@ -241,17 +241,17 @@ Muestra: local 10, visitante 10, directos 5.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.53 | 7 de 10 | 7 de 10 | 4 de 5 | ✓ |
-| no | 2.4 | 3 de 10 | 3 de 10 | 1 de 5 |  |
+| si | 1.52 | 7 de 10 | 7 de 10 | 4 de 5 | ✓ |
+| no | 2.42 | 3 de 10 | 3 de 10 | 1 de 5 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
 | 1 | 1.95 | 3 de 10 | 6 de 10 | 1 de 5 |  |
-| X | 3.75 | 1 de 10 | 1 de 10 | 2 de 5 |  |
-| 2 | 3.7 | 6 de 10 | 3 de 10 | 2 de 5 |  |
-| 1X | 1.3 | 4 de 10 | 7 de 10 | 3 de 5 |  |
+| X | 3.65 | 1 de 10 | 1 de 10 | 2 de 5 |  |
+| 2 | 3.8 | 6 de 10 | 3 de 10 | 2 de 5 |  |
+| 1X | 1.29 | 4 de 10 | 7 de 10 | 3 de 5 |  |
 | X2 | 1.88 | 7 de 10 | 4 de 10 | 4 de 5 |  |
 | 12 | 1.27 | 9 de 10 | 9 de 10 | 3 de 5 | ✓ |
 
@@ -268,7 +268,7 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: normal; clima: None
+- Árbitro: Lee R.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}

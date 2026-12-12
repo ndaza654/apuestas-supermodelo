@@ -1,5 +1,5 @@
 # Ficha — Stoke City - West Bromwich Albion
-Inglaterra Championship · 2026-12-12 07:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:25:30.453Z · 453 mercados
+Inglaterra Championship · 2026-12-12 07:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:02:21.868Z · 398 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.

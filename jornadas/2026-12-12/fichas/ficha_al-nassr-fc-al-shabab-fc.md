@@ -1,5 +1,5 @@
 # Ficha — Al-Nassr FC - Al-Shabab FC
-Arabia Saudita Professional League · 2026-12-12 12:30 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:24:56.767Z · 372 mercados
+Arabia Saudita Professional League · 2026-12-12 11:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:26.764Z · 372 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -13,9 +13,9 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Córners | total | Más 8.5 | 1.36 | +1.8 | 7 de 10 | 7 de 10 |
 | Córners | visitante | Más 2.5 | 1.44 | +2.5 | 8 de 10 | 9 de 10 |
 | Córners | visitante | Más 3.5 | 2.05 | +1.5 | 8 de 10 | 9 de 10 |
-| Goles | local | Menos 3.5 | 1.27 | +1.8 | 8 de 10 | 10 de 10 |
+| Goles | local | Menos 3.5 | 1.25 | +1.8 | 8 de 10 | 10 de 10 |
 | Goles | total | Menos 4.5 | 1.37 | +1.2 | 8 de 10 | 9 de 10 |
-| Goles | visitante | Más 0.5 | 1.42 | +1.0 | 7 de 10 | 8 de 10 |
+| Goles | visitante | Más 0.5 | 1.4 | +1.0 | 7 de 10 | 8 de 10 |
 | Remates | local | Menos 22.5 | 1.31 | +8.1 | 9 de 10 | 9 de 10 |
 | Remates | local | Menos 21.5 | 1.45 | +7.0 | 9 de 10 | 9 de 10 |
 | Remates | local | Menos 20.5 | 1.65 | +6.0 | 9 de 10 | 9 de 10 |
@@ -51,11 +51,11 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 5.25, visitante 5.0
 | 6.5 | @1.1 · col +3.8 · L 8 de 10 · V 9 de 10 · D 5 de 6 ✓ | @6.3 · col -3.8 · L 2 de 10 · V 1 de 10 · D 1 de 6 |
 | 7.5 | @1.2 · col +2.8 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ | @4.25 · col -2.8 · L 3 de 10 · V 3 de 10 · D 1 de 6 |
 | 8.5 | @1.36 · col +1.8 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ | @3.0 · col -1.8 · L 3 de 10 · V 3 de 10 · D 1 de 6 |
-| 9.5 | @1.62 · col +0.8 · L 6 de 10 · V 5 de 10 · D 5 de 6 | @2.22 · col -0.8 · L 4 de 10 · V 5 de 10 · D 1 de 6 |
-| 10.5 | @2.02 · col -0.2 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @1.75 · col +0.2 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
+| 9.5 | @1.6 · col +0.8 · L 6 de 10 · V 5 de 10 · D 5 de 6 | @2.25 · col -0.8 · L 4 de 10 · V 5 de 10 · D 1 de 6 |
+| 10.5 | @2.0 · col -0.2 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @1.75 · col +0.2 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
 | 11.5 | @2.62 · col -1.2 · L 4 de 10 · V 3 de 10 · D 3 de 6 | @1.45 · col +1.2 · L 6 de 10 · V 7 de 10 · D 3 de 6 |
 | 12.5 | @3.55 · col -2.2 · L 3 de 10 · V 2 de 10 · D 2 de 6 | @1.27 · col +2.2 · L 7 de 10 · V 8 de 10 · D 4 de 6 ✓ |
-| 13.5 | @4.9 · col -3.2 · L 2 de 10 · V 2 de 10 · D 1 de 6 | @1.16 · col +3.2 · L 8 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 13.5 | @4.85 · col -3.2 · L 2 de 10 · V 2 de 10 · D 1 de 6 | @1.16 · col +3.2 · L 8 de 10 · V 8 de 10 · D 5 de 6 ✓ |
 | 14.5 | @6.4 · col -4.2 · L 2 de 10 · V 2 de 10 · D 1 de 6 | @1.09 · col +4.2 · L 8 de 10 · V 8 de 10 · D 5 de 6 ✓ |
 | 15.5 | @8.5 · col -5.2 · L 1 de 10 · V 1 de 10 · D 1 de 6 | @1.05 · col +5.2 · L 9 de 10 · V 9 de 10 · D 5 de 6 ✓ |
 
@@ -66,7 +66,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 5.25, visitante 5.0
 | 4.5 | @1.2 · col +0.8 · L 8 de 10 · V 3 de 10 · D 3 de 6 | — |
 | 5.5 | @1.4 · col -0.2 · L 5 de 10 · V 2 de 10 · D 3 de 6 | — |
 | 6.5 | @1.78 · col -1.2 · L 2 de 10 · V 2 de 10 · D 3 de 6 | — |
-| 7.5 | @2.37 · col -2.2 · L 2 de 10 · V 2 de 10 · D 1 de 6 | — |
+| 7.5 | @2.35 · col -2.2 · L 2 de 10 · V 2 de 10 · D 1 de 6 | — |
 | 8.5 | @3.35 · col -3.2 · L 1 de 10 · V 1 de 10 · D 0 de 6 | — |
 | 9.5 | @4.75 · col -4.2 · L 1 de 10 · V 1 de 10 · D 0 de 6 | — |
 | 10.5 | @6.8 · col -5.2 · L 0 de 10 · V 1 de 10 · D 0 de 6 | — |
@@ -189,7 +189,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.75, visitante 1.5
 |---|---|---|
 | 1.5 | @1.13 · col +1.8 · L 7 de 10 · V 7 de 10 · D 6 de 6 ✓ | @6.2 · col -1.8 · L 3 de 10 · V 3 de 10 · D 0 de 6 |
 | 2.5 | @1.4 · col +0.8 · L 7 de 10 · V 5 de 10 · D 6 de 6 | @3.0 · col -0.8 · L 3 de 10 · V 5 de 10 · D 0 de 6 |
-| 3.5 | @1.95 · col -0.2 · L 6 de 10 · V 3 de 10 · D 5 de 6 | @1.85 · col +0.2 · L 4 de 10 · V 7 de 10 · D 1 de 6 |
+| 3.5 | @1.98 · col -0.2 · L 6 de 10 · V 3 de 10 · D 5 de 6 | @1.85 · col +0.2 · L 4 de 10 · V 7 de 10 · D 1 de 6 |
 | 4.5 | @3.1 · col -1.2 · L 2 de 10 · V 1 de 10 · D 4 de 6 | @1.37 · col +1.2 · L 8 de 10 · V 9 de 10 · D 2 de 6 ✓ |
 | 5.5 | @5.3 · col -2.2 · L 2 de 10 · V 1 de 10 · D 2 de 6 | @1.16 · col +2.2 · L 8 de 10 · V 9 de 10 · D 4 de 6 ✓ |
 | 6.5 | @9.0 · col -3.2 · L 2 de 10 · V 1 de 10 · D 1 de 6 | @1.06 · col +3.2 · L 8 de 10 · V 9 de 10 · D 5 de 6 ✓ |
@@ -198,20 +198,19 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.75, visitante 1.5
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.07 · col +1.2 · L 10 de 10 · V 6 de 10 · D 6 de 6 | @7.4 · col -1.2 · L 0 de 10 · V 4 de 10 · D 0 de 6 |
-| 1.5 | @1.35 · col +0.2 · L 6 de 10 · V 3 de 10 · D 6 de 6 | @3.05 · col -0.2 · L 4 de 10 · V 7 de 10 · D 0 de 6 |
-| 2.5 | @2.05 · col -0.8 · L 5 de 10 · V 0 de 10 · D 4 de 6 | @1.72 · col +0.8 · L 5 de 10 · V 10 de 10 · D 2 de 6 |
-| 3.5 | @3.55 · col -1.8 · L 2 de 10 · V 0 de 10 · D 2 de 6 | @1.27 · col +1.8 · L 8 de 10 · V 10 de 10 · D 4 de 6 ✓ |
-| 4.5 | @6.3 · col -2.8 · L 2 de 10 · V 0 de 10 · D 1 de 6 | @1.1 · col +2.8 · L 8 de 10 · V 10 de 10 · D 5 de 6 ✓ |
-| 5.5 | @10.0 · col -3.8 · L 1 de 10 · V 0 de 10 · D 0 de 6 | @1.03 · col +3.8 · L 9 de 10 · V 10 de 10 · D 6 de 6 ✓ |
+| 0.5 | @1.07 · col +1.2 · L 10 de 10 · V 6 de 10 · D 6 de 6 | @7.2 · col -1.2 · L 0 de 10 · V 4 de 10 · D 0 de 6 |
+| 1.5 | @1.37 · col +0.2 · L 6 de 10 · V 3 de 10 · D 6 de 6 | @2.95 · col -0.2 · L 4 de 10 · V 7 de 10 · D 0 de 6 |
+| 2.5 | @2.07 · col -0.8 · L 5 de 10 · V 0 de 10 · D 4 de 6 | @1.7 · col +0.8 · L 5 de 10 · V 10 de 10 · D 2 de 6 |
+| 3.5 | @3.65 · col -1.8 · L 2 de 10 · V 0 de 10 · D 2 de 6 | @1.25 · col +1.8 · L 8 de 10 · V 10 de 10 · D 4 de 6 ✓ |
+| 4.5 | @6.6 · col -2.8 · L 2 de 10 · V 0 de 10 · D 1 de 6 | @1.09 · col +2.8 · L 8 de 10 · V 10 de 10 · D 5 de 6 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.42 · col +1.0 · L 7 de 10 · V 8 de 10 · D 6 de 6 ✓ | @2.7 · col -1.0 · L 3 de 10 · V 2 de 10 · D 0 de 6 |
-| 1.5 | @2.9 · col +0.0 · L 3 de 10 · V 4 de 10 · D 5 de 6 | @1.38 · col +0.0 · L 7 de 10 · V 6 de 10 · D 1 de 6 |
-| 2.5 | @6.6 · col -1.0 · L 2 de 10 · V 3 de 10 · D 0 de 6 | @1.09 · col +1.0 · L 8 de 10 · V 7 de 10 · D 6 de 6 ✓ |
+| 0.5 | @1.4 · col +1.0 · L 7 de 10 · V 8 de 10 · D 6 de 6 ✓ | @2.82 · col -1.0 · L 3 de 10 · V 2 de 10 · D 0 de 6 |
+| 1.5 | @2.77 · col +0.0 · L 3 de 10 · V 4 de 10 · D 5 de 6 | @1.42 · col +0.0 · L 7 de 10 · V 6 de 10 · D 1 de 6 |
+| 2.5 | @6.2 · col -1.0 · L 2 de 10 · V 3 de 10 · D 0 de 6 | @1.1 · col +1.0 · L 8 de 10 · V 7 de 10 · D 6 de 6 ✓ |
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
@@ -246,19 +245,19 @@ Muestra: local 10, visitante 10, directos 6.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.53 | 7 de 10 | 5 de 10 | 6 de 6 |  |
-| no | 2.4 | 3 de 10 | 5 de 10 | 0 de 6 |  |
+| si | 1.52 | 7 de 10 | 5 de 10 | 6 de 6 |  |
+| no | 2.45 | 3 de 10 | 5 de 10 | 0 de 6 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 1.45 | 9 de 10 | 2 de 10 | 5 de 6 |  |
-| X | 5.1 | 0 de 10 | 3 de 10 | 1 de 6 |  |
-| 2 | 6.2 | 1 de 10 | 5 de 10 | 0 de 6 |  |
-| 1X | 1.14 | 9 de 10 | 5 de 10 | 6 de 6 |  |
-| X2 | 2.85 | 1 de 10 | 8 de 10 | 1 de 6 |  |
-| 12 | 1.17 | 10 de 10 | 7 de 10 | 5 de 6 | ✓ |
+| 1 | 1.5 | 9 de 10 | 2 de 10 | 5 de 6 |  |
+| X | 4.9 | 0 de 10 | 3 de 10 | 1 de 6 |  |
+| 2 | 5.7 | 1 de 10 | 5 de 10 | 0 de 6 |  |
+| 1X | 1.16 | 9 de 10 | 5 de 10 | 6 de 6 |  |
+| X2 | 2.7 | 1 de 10 | 8 de 10 | 1 de 6 |  |
+| 12 | 1.18 | 10 de 10 | 7 de 10 | 5 de 6 | ✓ |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)
 

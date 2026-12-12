@@ -255,7 +255,7 @@
 "ambito": "local",
 "linea": 3.5,
 "mas": 1.12,
-"menos": 5.7
+"menos": 5.6
 },
 {
 "mercado": "corners",
@@ -352,57 +352,50 @@
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 0.5,
-"mas": 1.03,
-"menos": 10.25
+"mas": 1.04,
+"menos": 9.5
 },
 {
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 1.5,
-"mas": 1.15,
-"menos": 5.0
+"mas": 1.18,
+"menos": 4.45
 },
 {
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 2.5,
-"mas": 1.42,
-"menos": 2.75
+"mas": 1.5,
+"menos": 2.47
 },
 {
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 3.5,
-"mas": 1.93,
-"menos": 1.82
+"mas": 2.12,
+"menos": 1.67
 },
 {
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 4.5,
-"mas": 2.82,
-"menos": 1.39
+"mas": 3.25,
+"menos": 1.31
 },
 {
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 5.5,
-"mas": 4.35,
-"menos": 1.19
+"mas": 5.1,
+"menos": 1.14
 },
 {
 "mercado": "tarjetas",
 "ambito": "total",
 "linea": 6.5,
-"mas": 6.7,
-"menos": 1.09
-},
-{
-"mercado": "tarjetas",
-"ambito": "total",
-"linea": 7.5,
-"mas": 9.5,
-"menos": 1.04
+"mas": 7.7,
+"menos": 1.06
 },
 {
 "mercado": "goles",
@@ -583,22 +576,22 @@
 "mercado": "tarjetas",
 "ambito": "1T",
 "linea": 0.5,
-"mas": 1.39,
-"menos": 2.87
+"mas": 1.44,
+"menos": 2.67
 },
 {
 "mercado": "tarjetas",
 "ambito": "1T",
 "linea": 1.5,
-"mas": 2.47,
-"menos": 1.5
+"mas": 2.67,
+"menos": 1.44
 },
 {
 "mercado": "goles",
 "ambito": "local",
 "linea": 0.5,
 "mas": 1.08,
-"menos": 7.0
+"menos": 6.9
 },
 {
 "mercado": "goles",
@@ -619,7 +612,7 @@
 "ambito": "local",
 "linea": 3.5,
 "mas": 3.95,
-"menos": 1.22
+"menos": 1.23
 },
 {
 "mercado": "goles",
@@ -947,43 +940,43 @@
 "mercado": "tarjetas",
 "ambito": "local",
 "linea": 0.5,
-"mas": 1.31,
-"menos": 3.25
+"mas": 1.4,
+"menos": 2.8
 },
 {
 "mercado": "tarjetas",
 "ambito": "local",
 "linea": 1.5,
-"mas": 2.37,
+"mas": 2.75,
+"menos": 1.42
+},
+{
+"mercado": "tarjetas",
+"ambito": "local",
+"linea": 2.5,
+"mas": 6.1,
+"menos": 1.1
+},
+{
+"mercado": "tarjetas",
+"ambito": "visitante",
+"linea": 1.5,
+"mas": 1.47,
+"menos": 2.57
+},
+{
+"mercado": "tarjetas",
+"ambito": "visitante",
+"linea": 2.5,
+"mas": 2.35,
 "menos": 1.55
-},
-{
-"mercado": "tarjetas",
-"ambito": "local",
-"linea": 2.5,
-"mas": 5.1,
-"menos": 1.15
-},
-{
-"mercado": "tarjetas",
-"ambito": "visitante",
-"linea": 1.5,
-"mas": 1.42,
-"menos": 2.72
-},
-{
-"mercado": "tarjetas",
-"ambito": "visitante",
-"linea": 2.5,
-"mas": 2.25,
-"menos": 1.6
 },
 {
 "mercado": "tarjetas",
 "ambito": "visitante",
 "linea": 3.5,
-"mas": 3.95,
-"menos": 1.22
+"mas": 4.25,
+"menos": 1.2
 },
 {
 "mercado": "remates",
@@ -1201,9 +1194,9 @@
 "mercado": "resultado",
 "opciones": {
 "1": 1.47,
-"X": 4.8,
-"2": 6.3,
-"1X": 1.14,
+"X": 4.85,
+"2": 6.2,
+"1X": 1.15,
 "X2": 2.77,
 "12": 1.18
 }
@@ -1219,17 +1212,17 @@
 {
 "mercado": "resultado_2t",
 "opciones": {
-"1": 1.7,
+"1": 1.72,
 "X": 3.1,
-"2": 5.2
+"2": 5.1
 }
 },
 {
 "mercado": "htft_o",
 "opciones": {
 "1": 1.32,
-"X": 2.0,
-"2": 3.6
+"X": 2.02,
+"2": 3.55
 }
 },
 {
@@ -1245,32 +1238,32 @@
 "mercado": "mas_que",
 "stat": "tarjetas",
 "opciones": {
-"local": 4.5,
-"empate": 4.15,
-"visitante": 1.57
+"local": 4.9,
+"empate": 4.1,
+"visitante": 1.52
 }
 },
 {
 "mercado": "ambos",
 "opciones": {
-"si": 1.6,
-"no": 2.25
+"si": 1.62,
+"no": 2.22
 }
 },
 {
 "mercado": "ambos_n_tarjetas",
 "n": 1,
 "opciones": {
-"si": 1.42,
-"no": 2.72
+"si": 1.52,
+"no": 2.42
 }
 },
 {
 "mercado": "ambos_n_tarjetas",
 "n": 2,
 "opciones": {
-"si": 3.0,
-"no": 1.36
+"si": 3.5,
+"no": 1.27
 }
 },
 {
@@ -1280,7 +1273,7 @@
 "1/X": 17.0,
 "1/2": 50.0,
 "X/1": 4.3,
-"X/X": 7.6,
+"X/X": 7.7,
 "X/2": 13.0,
 "2/1": 18.5,
 "2/X": 17.0,
@@ -1291,16 +1284,16 @@
 "mercado": "handicap",
 "h": -4.0,
 "opciones": {
-"local": 14.0,
+"local": 13.5,
 "empate": 9.75,
-"visitante": 1.1
+"visitante": 1.11
 }
 },
 {
 "mercado": "handicap",
 "h": -3.0,
 "opciones": {
-"local": 7.2,
+"local": 7.1,
 "empate": 6.3,
 "visitante": 1.28
 }
@@ -1309,7 +1302,7 @@
 "mercado": "handicap",
 "h": -2.0,
 "opciones": {
-"local": 3.75,
+"local": 3.7,
 "empate": 4.45,
 "visitante": 1.7
 }
@@ -1319,7 +1312,7 @@
 "h": -1.0,
 "opciones": {
 "local": 2.15,
-"empate": 3.9,
+"empate": 3.95,
 "visitante": 2.77
 }
 },
@@ -1327,8 +1320,8 @@
 "mercado": "handicap",
 "h": 1.0,
 "opciones": {
-"local": 1.14,
-"empate": 7.6,
+"local": 1.15,
+"empate": 7.5,
 "visitante": 13.5
 }
 },
@@ -1344,8 +1337,8 @@
 "mercado": "handicap",
 "h": -1.75,
 "opciones": {
-"local": 2.52,
-"visitante": 1.55
+"local": 2.5,
+"visitante": 1.57
 }
 },
 {
@@ -1360,8 +1353,8 @@
 "mercado": "handicap",
 "h": -1.25,
 "opciones": {
-"local": 1.95,
-"visitante": 1.9
+"local": 1.93,
+"visitante": 1.91
 }
 },
 {
@@ -1406,7 +1399,7 @@
 "jugador": "Ousmane Dembélé",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 35.0
+"cuota": 37.0
 },
 {
 "jugador": "Ousmane Dembélé",
@@ -1439,8 +1432,8 @@
 "stat": "al_arco",
 "escalera": {
 "1": 1.13,
-"2": 1.67,
-"3": 3.05,
+"2": 1.7,
+"3": 3.1,
 "4": 6.3,
 "5": 12.5
 }
@@ -1485,7 +1478,7 @@
 "jugador": "Ferran Torres",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 30.0
+"cuota": 35.0
 },
 {
 "jugador": "Ferran Torres",
@@ -1518,8 +1511,8 @@
 "stat": "al_arco",
 "escalera": {
 "1": 1.17,
-"2": 1.83,
-"3": 3.55,
+"2": 1.85,
+"3": 3.6,
 "4": 7.6,
 "5": 14.5
 }
@@ -1564,7 +1557,7 @@
 "jugador": "Mika Godts",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 27.0
+"cuota": 30.0
 },
 {
 "jugador": "Mika Godts",
@@ -1597,7 +1590,7 @@
 "escalera": {
 "1": 1.4,
 "2": 2.75,
-"3": 6.7,
+"3": 6.8,
 "4": 14.5,
 "5": 22.0
 }
@@ -1641,7 +1634,7 @@
 "jugador": "Maghnes Akliouche",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 21.0
+"cuota": 24.0
 },
 {
 "jugador": "Maghnes Akliouche",
@@ -1719,7 +1712,7 @@
 "jugador": "Dro Fernandez",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 16.0
+"cuota": 18.0
 },
 {
 "jugador": "Dro Fernandez",
@@ -1781,22 +1774,98 @@
 }
 },
 {
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "anota",
+"cuota": 3.95
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "anota_o_asiste",
+"cuota": 2.92
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "tarjeta",
+"cuota": 22.0
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "asiste",
+"escalera": {
+"1": 5.9,
+"2": 22.0
+}
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "remates",
+"escalera": {
+"1": 1.21,
+"2": 2.02,
+"3": 4.15,
+"4": 9.0,
+"5": 16.5,
+"6": 22.0
+}
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "al_arco",
+"escalera": {
+"1": 1.9,
+"2": 5.5,
+"3": 14.5,
+"4": 22.0
+}
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "entradas",
+"escalera": {
+"1": 1.53,
+"2": 3.4,
+"3": 8.5,
+"4": 17.0,
+"5": 23.0
+}
+},
+{
+"jugador": "Omar Sissoko",
+"lado": "visitante",
+"stat": "faltas",
+"escalera": {
+"1": 1.28,
+"2": 2.3,
+"3": 5.2,
+"4": 11.5,
+"5": 19.0,
+"6": 23.0
+}
+},
+{
 "jugador": "Lassine Sinayoko",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 3.9
+"cuota": 4.0
 },
 {
 "jugador": "Lassine Sinayoko",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 2.95
+"cuota": 3.0
 },
 {
 "jugador": "Lassine Sinayoko",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 29.0
+"cuota": 30.0
 },
 {
 "jugador": "Lassine Sinayoko",
@@ -1857,82 +1926,6 @@
 }
 },
 {
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "anota",
-"cuota": 3.9
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "anota_o_asiste",
-"cuota": 2.87
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "tarjeta",
-"cuota": 21.0
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "asiste",
-"escalera": {
-"1": 5.9,
-"2": 22.0
-}
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "remates",
-"escalera": {
-"1": 1.21,
-"2": 2.02,
-"3": 4.15,
-"4": 9.0,
-"5": 16.5,
-"6": 22.0
-}
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "al_arco",
-"escalera": {
-"1": 1.9,
-"2": 5.4,
-"3": 14.0,
-"4": 22.0
-}
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "entradas",
-"escalera": {
-"1": 1.53,
-"2": 3.4,
-"3": 8.5,
-"4": 17.0,
-"5": 23.0
-}
-},
-{
-"jugador": "Omar Sissoko",
-"lado": "visitante",
-"stat": "faltas",
-"escalera": {
-"1": 1.28,
-"2": 2.3,
-"3": 5.2,
-"4": 11.5,
-"5": 19.0,
-"6": 23.0
-}
-},
-{
 "jugador": "Vitinha",
 "lado": "local",
 "stat": "anota",
@@ -1948,7 +1941,7 @@
 "jugador": "Vitinha",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 12.0
+"cuota": 13.5
 },
 {
 "jugador": "Vitinha",
@@ -1981,7 +1974,7 @@
 "1": 1.93,
 "2": 5.6,
 "3": 14.5,
-"4": 22.0
+"4": 23.0
 }
 },
 {
@@ -2009,6 +2002,82 @@
 }
 },
 {
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "anota",
+"cuota": 4.3
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "anota_o_asiste",
+"cuota": 2.42
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "tarjeta",
+"cuota": 20.0
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "asiste",
+"escalera": {
+"1": 3.7,
+"2": 15.0,
+"3": 24.0
+}
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "remates",
+"escalera": {
+"1": 1.25,
+"2": 2.18,
+"3": 4.75,
+"4": 10.5,
+"5": 18.0,
+"6": 23.0
+}
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "al_arco",
+"escalera": {
+"1": 2.25,
+"2": 7.5,
+"3": 18.0,
+"4": 24.0
+}
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "entradas",
+"escalera": {
+"1": 1.14,
+"2": 1.7,
+"3": 3.05,
+"4": 6.2,
+"5": 12.0
+}
+},
+{
+"jugador": "Warren Zaïre-Emery",
+"lado": "local",
+"stat": "faltas",
+"escalera": {
+"1": 1.62,
+"2": 3.9,
+"3": 10.25,
+"4": 19.0,
+"5": 24.0
+}
+},
+{
 "jugador": "Lucas Digne",
 "lado": "local",
 "stat": "anota",
@@ -2024,7 +2093,7 @@
 "jugador": "Lucas Digne",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 15.5
+"cuota": 17.5
 },
 {
 "jugador": "Lucas Digne",
@@ -2086,92 +2155,16 @@
 }
 },
 {
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "anota",
-"cuota": 4.35
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "anota_o_asiste",
-"cuota": 2.45
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "tarjeta",
-"cuota": 17.5
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "asiste",
-"escalera": {
-"1": 3.7,
-"2": 15.0,
-"3": 24.0
-}
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "remates",
-"escalera": {
-"1": 1.25,
-"2": 2.18,
-"3": 4.75,
-"4": 10.5,
-"5": 18.0,
-"6": 23.0
-}
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "al_arco",
-"escalera": {
-"1": 2.25,
-"2": 7.5,
-"3": 18.0,
-"4": 24.0
-}
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "entradas",
-"escalera": {
-"1": 1.14,
-"2": 1.7,
-"3": 3.05,
-"4": 6.2,
-"5": 12.0
-}
-},
-{
-"jugador": "Warren Zaïre-Emery",
-"lado": "local",
-"stat": "faltas",
-"escalera": {
-"1": 1.62,
-"2": 3.9,
-"3": 10.25,
-"4": 19.0,
-"5": 24.0
-}
-},
-{
 "jugador": "Pablo Pagis",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 4.65
+"cuota": 4.75
 },
 {
 "jugador": "Pablo Pagis",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 2.75
+"cuota": 2.77
 },
 {
 "jugador": "Pablo Pagis",
@@ -2207,9 +2200,9 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 2.2,
-"2": 7.2,
-"3": 17.5,
+"1": 2.22,
+"2": 7.3,
+"3": 18.0,
 "4": 24.0
 }
 },
@@ -2253,7 +2246,7 @@
 "jugador": "João Neves",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 12.5
+"cuota": 14.0
 },
 {
 "jugador": "João Neves",
@@ -2331,7 +2324,7 @@
 "jugador": "Achraf Hakimi",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 18.0
+"cuota": 20.0
 },
 {
 "jugador": "Achraf Hakimi",
@@ -2364,7 +2357,7 @@
 "escalera": {
 "1": 1.9,
 "2": 5.4,
-"3": 14.0,
+"3": 14.5,
 "4": 22.0
 }
 },
@@ -2408,7 +2401,7 @@
 "jugador": "Nuno Mendes",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 18.0
+"cuota": 20.0
 },
 {
 "jugador": "Nuno Mendes",
@@ -2440,7 +2433,7 @@
 "escalera": {
 "1": 2.02,
 "2": 6.1,
-"3": 15.5,
+"3": 16.0,
 "4": 23.0
 }
 },
@@ -2484,7 +2477,7 @@
 "jugador": "David Boly",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 16.5
+"cuota": 18.5
 },
 {
 "jugador": "David Boly",
@@ -2515,7 +2508,7 @@
 "stat": "al_arco",
 "escalera": {
 "1": 2.12,
-"2": 6.7,
+"2": 6.8,
 "3": 17.0,
 "4": 23.0
 }
@@ -2548,19 +2541,19 @@
 "jugador": "Jonathan Ikoné",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 6.3
+"cuota": 6.4
 },
 {
 "jugador": "Jonathan Ikoné",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 4.0
+"cuota": 4.05
 },
 {
 "jugador": "Jonathan Ikoné",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 19.0
+"cuota": 19.5
 },
 {
 "jugador": "Jonathan Ikoné",
@@ -2588,8 +2581,8 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 2.6,
-"2": 9.5,
+"1": 2.62,
+"2": 9.75,
 "3": 21.0
 }
 },
@@ -2633,7 +2626,7 @@
 "jugador": "Lucas Beraldo",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 12.5
+"cuota": 14.0
 },
 {
 "jugador": "Lucas Beraldo",
@@ -2661,7 +2654,7 @@
 "lado": "local",
 "stat": "al_arco",
 "escalera": {
-"1": 2.72,
+"1": 2.75,
 "2": 10.25,
 "3": 21.0
 }
@@ -2691,79 +2684,6 @@
 }
 },
 {
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "anota",
-"cuota": 6.5
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "anota_o_asiste",
-"cuota": 4.0
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "tarjeta",
-"cuota": 18.0
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "asiste",
-"escalera": {
-"1": 6.1,
-"2": 22.0
-}
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "remates",
-"escalera": {
-"1": 1.32,
-"2": 2.5,
-"3": 5.8,
-"4": 12.5,
-"5": 20.0
-}
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "al_arco",
-"escalera": {
-"1": 2.5,
-"2": 9.0,
-"3": 20.0
-}
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "entradas",
-"escalera": {
-"1": 1.15,
-"2": 1.75,
-"3": 3.25,
-"4": 6.7,
-"5": 13.0
-}
-},
-{
-"jugador": "Ilan Kebbal",
-"lado": "visitante",
-"stat": "faltas",
-"escalera": {
-"1": 1.35,
-"2": 2.57,
-"3": 6.1,
-"4": 13.5,
-"5": 21.0
-}
-},
-{
 "jugador": "Lucas Hernández",
 "lado": "local",
 "stat": "anota",
@@ -2773,13 +2693,13 @@
 "jugador": "Lucas Hernández",
 "lado": "local",
 "stat": "anota_o_asiste",
-"cuota": 3.3
+"cuota": 3.25
 },
 {
 "jugador": "Lucas Hernández",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 14.5
+"cuota": 16.0
 },
 {
 "jugador": "Lucas Hernández",
@@ -2838,22 +2758,95 @@
 }
 },
 {
-"jugador": "Moses Simon",
+"jugador": "Ilan Kebbal",
 "lado": "visitante",
 "stat": "anota",
 "cuota": 6.7
 },
 {
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "anota_o_asiste",
+"cuota": 4.05
+},
+{
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "tarjeta",
+"cuota": 18.5
+},
+{
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "asiste",
+"escalera": {
+"1": 6.1,
+"2": 22.0
+}
+},
+{
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "remates",
+"escalera": {
+"1": 1.32,
+"2": 2.5,
+"3": 5.8,
+"4": 12.5,
+"5": 20.0
+}
+},
+{
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "al_arco",
+"escalera": {
+"1": 2.52,
+"2": 9.0,
+"3": 20.0
+}
+},
+{
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "entradas",
+"escalera": {
+"1": 1.15,
+"2": 1.75,
+"3": 3.25,
+"4": 6.7,
+"5": 13.0
+}
+},
+{
+"jugador": "Ilan Kebbal",
+"lado": "visitante",
+"stat": "faltas",
+"escalera": {
+"1": 1.35,
+"2": 2.57,
+"3": 6.1,
+"4": 13.5,
+"5": 21.0
+}
+},
+{
+"jugador": "Moses Simon",
+"lado": "visitante",
+"stat": "anota",
+"cuota": 6.8
+},
+{
 "jugador": "Moses Simon",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 4.1
+"cuota": 4.15
 },
 {
 "jugador": "Moses Simon",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 20.0
+"cuota": 21.0
 },
 {
 "jugador": "Moses Simon",
@@ -2914,19 +2907,19 @@
 "jugador": "Rudy Matondo",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 7.1
+"cuota": 7.2
 },
 {
 "jugador": "Rudy Matondo",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 4.5
+"cuota": 4.55
 },
 {
 "jugador": "Rudy Matondo",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 10.0
+"cuota": 10.25
 },
 {
 "jugador": "Rudy Matondo",
@@ -2953,8 +2946,8 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 2.87,
-"2": 11.0,
+"1": 2.9,
+"2": 11.25,
 "3": 22.0
 }
 },
@@ -2987,19 +2980,19 @@
 "jugador": "Zabi",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 7.1
+"cuota": 7.3
 },
 {
 "jugador": "Zabi",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 4.65
+"cuota": 4.7
 },
 {
 "jugador": "Zabi",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 12.5
+"cuota": 13.0
 },
 {
 "jugador": "Zabi",
@@ -3027,9 +3020,9 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 2.57,
+"1": 2.6,
 "2": 9.5,
-"3": 20.0
+"3": 21.0
 }
 },
 {
@@ -3061,19 +3054,19 @@
 "jugador": "Luca Koleosho",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 7.6
+"cuota": 7.8
 },
 {
 "jugador": "Luca Koleosho",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 4.6
+"cuota": 4.65
 },
 {
 "jugador": "Luca Koleosho",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 10.0
+"cuota": 10.25
 },
 {
 "jugador": "Luca Koleosho",
@@ -3101,7 +3094,7 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 2.62,
+"1": 2.65,
 "2": 9.75,
 "3": 21.0
 }
@@ -3133,22 +3126,94 @@
 }
 },
 {
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "anota",
+"cuota": 9.25
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "anota_o_asiste",
+"cuota": 5.4
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "tarjeta",
+"cuota": 22.0
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "asiste",
+"escalera": {
+"1": 7.1,
+"2": 23.0
+}
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "remates",
+"escalera": {
+"1": 1.83,
+"2": 5.1,
+"3": 13.5,
+"4": 22.0
+}
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "al_arco",
+"escalera": {
+"1": 3.5,
+"2": 14.5,
+"3": 23.0
+}
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "entradas",
+"escalera": {
+"1": 1.19,
+"2": 1.9,
+"3": 3.7,
+"4": 7.8,
+"5": 14.5
+}
+},
+{
+"jugador": "Marquinhos",
+"lado": "local",
+"stat": "faltas",
+"escalera": {
+"1": 1.62,
+"2": 3.9,
+"3": 10.25,
+"4": 19.5,
+"5": 24.0
+}
+},
+{
 "jugador": "Hamari Traore",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 9.0
+"cuota": 9.25
 },
 {
 "jugador": "Hamari Traore",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 5.2
+"cuota": 5.3
 },
 {
 "jugador": "Hamari Traore",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 9.5
+"cuota": 9.75
 },
 {
 "jugador": "Hamari Traore",
@@ -3209,19 +3274,19 @@
 "jugador": "Adama Camara",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 9.0
+"cuota": 9.25
 },
 {
 "jugador": "Adama Camara",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 5.0
+"cuota": 5.1
 },
 {
 "jugador": "Adama Camara",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 12.5
+"cuota": 13.0
 },
 {
 "jugador": "Adama Camara",
@@ -3279,94 +3344,81 @@
 }
 },
 {
-"jugador": "Marquinhos",
-"lado": "local",
+"jugador": "Vincent Marchetti",
+"lado": "visitante",
 "stat": "anota",
+"cuota": 9.75
+},
+{
+"jugador": "Vincent Marchetti",
+"lado": "visitante",
+"stat": "tarjeta",
 "cuota": 9.25
 },
 {
-"jugador": "Marquinhos",
-"lado": "local",
-"stat": "anota_o_asiste",
-"cuota": 5.4
-},
-{
-"jugador": "Marquinhos",
-"lado": "local",
-"stat": "tarjeta",
-"cuota": 19.5
-},
-{
-"jugador": "Marquinhos",
-"lado": "local",
-"stat": "asiste",
-"escalera": {
-"1": 7.1,
-"2": 23.0
-}
-},
-{
-"jugador": "Marquinhos",
-"lado": "local",
+"jugador": "Vincent Marchetti",
+"lado": "visitante",
 "stat": "remates",
 "escalera": {
-"1": 1.83,
-"2": 5.1,
-"3": 13.5,
-"4": 22.0
+"1": 1.47,
+"2": 3.15,
+"3": 7.8,
+"4": 16.0,
+"5": 23.0
 }
 },
 {
-"jugador": "Marquinhos",
-"lado": "local",
+"jugador": "Vincent Marchetti",
+"lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 3.5,
-"2": 14.5,
+"1": 3.45,
+"2": 14.0,
 "3": 23.0
 }
 },
 {
-"jugador": "Marquinhos",
-"lado": "local",
+"jugador": "Vincent Marchetti",
+"lado": "visitante",
 "stat": "entradas",
 "escalera": {
-"1": 1.19,
-"2": 1.9,
-"3": 3.7,
-"4": 7.8,
-"5": 14.5
+"1": 1.11,
+"2": 1.57,
+"3": 2.72,
+"4": 5.3,
+"5": 10.25
 }
 },
 {
-"jugador": "Marquinhos",
-"lado": "local",
+"jugador": "Vincent Marchetti",
+"lado": "visitante",
 "stat": "faltas",
 "escalera": {
-"1": 1.62,
-"2": 3.9,
-"3": 10.25,
-"4": 19.5,
-"5": 24.0
+"1": 1.28,
+"2": 2.3,
+"3": 5.1,
+"4": 11.25,
+"5": 19.0,
+"6": 23.0
 }
 },
 {
 "jugador": "Otávio",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 9.5
+"cuota": 9.75
 },
 {
 "jugador": "Otávio",
 "lado": "visitante",
 "stat": "anota_o_asiste",
-"cuota": 5.5
+"cuota": 5.6
 },
 {
 "jugador": "Otávio",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 10.5
+"cuota": 10.75
 },
 {
 "jugador": "Otávio",
@@ -3424,75 +3476,16 @@
 }
 },
 {
-"jugador": "Vincent Marchetti",
-"lado": "visitante",
-"stat": "anota",
-"cuota": 9.75
-},
-{
-"jugador": "Vincent Marchetti",
-"lado": "visitante",
-"stat": "tarjeta",
-"cuota": 9.0
-},
-{
-"jugador": "Vincent Marchetti",
-"lado": "visitante",
-"stat": "remates",
-"escalera": {
-"1": 1.47,
-"2": 3.15,
-"3": 7.8,
-"4": 16.0,
-"5": 23.0
-}
-},
-{
-"jugador": "Vincent Marchetti",
-"lado": "visitante",
-"stat": "al_arco",
-"escalera": {
-"1": 3.4,
-"2": 14.0,
-"3": 23.0
-}
-},
-{
-"jugador": "Vincent Marchetti",
-"lado": "visitante",
-"stat": "entradas",
-"escalera": {
-"1": 1.11,
-"2": 1.57,
-"3": 2.72,
-"4": 5.3,
-"5": 10.25
-}
-},
-{
-"jugador": "Vincent Marchetti",
-"lado": "visitante",
-"stat": "faltas",
-"escalera": {
-"1": 1.28,
-"2": 2.3,
-"3": 5.1,
-"4": 11.25,
-"5": 19.0,
-"6": 23.0
-}
-},
-{
 "jugador": "Willian Pacho",
 "lado": "local",
 "stat": "anota",
-"cuota": 10.5
+"cuota": 10.25
 },
 {
 "jugador": "Willian Pacho",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 22.0
+"cuota": 24.0
 },
 {
 "jugador": "Willian Pacho",
@@ -3510,7 +3503,7 @@
 "lado": "local",
 "stat": "al_arco",
 "escalera": {
-"1": 3.5,
+"1": 3.55,
 "2": 14.5,
 "3": 24.0
 }
@@ -3548,7 +3541,7 @@
 "jugador": "Ilya Zabarnyi",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 17.5
+"cuota": 20.0
 },
 {
 "jugador": "Ilya Zabarnyi",
@@ -3598,7 +3591,7 @@
 "jugador": "Maxime López",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 10.75
+"cuota": 11.0
 },
 {
 "jugador": "Maxime López",
@@ -3610,7 +3603,7 @@
 "jugador": "Maxime López",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 8.75
+"cuota": 9.0
 },
 {
 "jugador": "Maxime López",
@@ -3637,8 +3630,8 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 4.05,
-"2": 16.5,
+"1": 4.1,
+"2": 17.0,
 "3": 24.0
 }
 },
@@ -3671,13 +3664,13 @@
 "jugador": "Pierre Lees-Melou",
 "lado": "visitante",
 "stat": "anota",
-"cuota": 13.0
+"cuota": 13.5
 },
 {
 "jugador": "Pierre Lees-Melou",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 8.5
+"cuota": 8.75
 },
 {
 "jugador": "Pierre Lees-Melou",
@@ -3695,7 +3688,7 @@
 "lado": "visitante",
 "stat": "al_arco",
 "escalera": {
-"1": 4.4,
+"1": 4.45,
 "2": 18.0,
 "3": 24.0
 }
@@ -3726,62 +3719,6 @@
 }
 },
 {
-"jugador": "Samir Chergui",
-"lado": "visitante",
-"stat": "anota",
-"cuota": 25.0
-},
-{
-"jugador": "Samir Chergui",
-"lado": "visitante",
-"stat": "tarjeta",
-"cuota": 10.0
-},
-{
-"jugador": "Samir Chergui",
-"lado": "visitante",
-"stat": "remates",
-"escalera": {
-"1": 3.1,
-"2": 12.5,
-"3": 23.0
-}
-},
-{
-"jugador": "Samir Chergui",
-"lado": "visitante",
-"stat": "al_arco",
-"escalera": {
-"1": 6.7,
-"2": 23.0
-}
-},
-{
-"jugador": "Samir Chergui",
-"lado": "visitante",
-"stat": "entradas",
-"escalera": {
-"1": 1.15,
-"2": 1.75,
-"3": 3.2,
-"4": 6.6,
-"5": 12.5
-}
-},
-{
-"jugador": "Samir Chergui",
-"lado": "visitante",
-"stat": "faltas",
-"escalera": {
-"1": 1.27,
-"2": 2.27,
-"3": 5.0,
-"4": 11.25,
-"5": 19.0,
-"6": 23.0
-}
-},
-{
 "jugador": "Diego Coppola",
 "lado": "visitante",
 "stat": "anota",
@@ -3797,7 +3734,7 @@
 "jugador": "Diego Coppola",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 12.0
+"cuota": 12.5
 },
 {
 "jugador": "Diego Coppola",
@@ -3861,7 +3798,7 @@
 "jugador": "Mamadou Mbow",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 13.5
+"cuota": 14.0
 },
 {
 "jugador": "Mamadou Mbow",
@@ -3910,7 +3847,7 @@
 "jugador": "Matvei Safonov",
 "lado": "local",
 "stat": "tarjeta",
-"cuota": 60.0
+"cuota": 70.0
 },
 {
 "jugador": "Matvei Safonov",
@@ -3928,7 +3865,7 @@
 "jugador": "Kevin Trapp",
 "lado": "visitante",
 "stat": "tarjeta",
-"cuota": 27.0
+"cuota": 28.0
 },
 {
 "jugador": "Kevin Trapp",
@@ -3958,7 +3895,7 @@
 "Mika Godts"
 ],
 "stat": "anota",
-"cuota": 1.44
+"cuota": 1.42
 },
 {
 "jugadores": [
@@ -3970,16 +3907,16 @@
 },
 {
 "jugadores": [
-"Ousmane Dembélé",
-"Pablo Pagis"
+"Ferran Torres",
+"Mika Godts"
 ],
 "stat": "anota",
-"cuota": 1.55
+"cuota": 1.53
 },
 {
 "jugadores": [
-"Ferran Torres",
-"Mika Godts"
+"Ousmane Dembélé",
+"Pablo Pagis"
 ],
 "stat": "anota",
 "cuota": 1.55
@@ -4006,7 +3943,7 @@
 "Ferran Torres"
 ],
 "stat": "anota",
-"cuota": 1.7
+"cuota": 1.72
 },
 {
 "jugadores": [
@@ -4026,16 +3963,16 @@
 },
 {
 "jugadores": [
-"Pablo Pagis",
-"Mika Godts"
+"Mika Godts",
+"João Neves"
 ],
 "stat": "anota",
-"cuota": 2.12
+"cuota": 2.15
 },
 {
 "jugadores": [
-"Mika Godts",
-"João Neves"
+"Pablo Pagis",
+"Mika Godts"
 ],
 "stat": "anota",
 "cuota": 2.15
@@ -4047,14 +3984,6 @@
 ],
 "stat": "anota",
 "cuota": 2.42
-},
-{
-"jugadores": [
-"Lassine Sinayoko",
-"Pablo Pagis"
-],
-"stat": "anota",
-"cuota": 2.5
 },
 {
 "jugadores": [
@@ -4074,6 +4003,14 @@
 },
 {
 "jugadores": [
+"Lassine Sinayoko",
+"Pablo Pagis"
+],
+"stat": "anota",
+"cuota": 2.55
+},
+{
+"jugadores": [
 "Mika Godts",
 "Maxime López"
 ],
@@ -4086,7 +4023,7 @@
 "Ilan Kebbal"
 ],
 "stat": "anota",
-"cuota": 2.82
+"cuota": 2.87
 },
 {
 "jugadores": [
@@ -4094,7 +4031,7 @@
 "Vitinha"
 ],
 "stat": "anota",
-"cuota": 2.92
+"cuota": 2.95
 },
 {
 "jugadores": [
@@ -4114,14 +4051,6 @@
 },
 {
 "jugadores": [
-"Pablo Pagis",
-"Ilan Kebbal"
-],
-"stat": "anota",
-"cuota": 3.15
-},
-{
-"jugadores": [
 "Luca Koleosho",
 "Warren Zaïre-Emery"
 ],
@@ -4130,11 +4059,19 @@
 },
 {
 "jugadores": [
+"Pablo Pagis",
+"Ilan Kebbal"
+],
+"stat": "anota",
+"cuota": 3.2
+},
+{
+"jugadores": [
 "Vitinha",
 "Hamari Traore"
 ],
 "stat": "anota",
-"cuota": 3.2
+"cuota": 3.25
 },
 {
 "jugadores": [
@@ -4150,7 +4087,7 @@
 "João Neves"
 ],
 "stat": "anota",
-"cuota": 3.35
+"cuota": 3.4
 },
 {
 "jugadores": [
@@ -4174,7 +4111,7 @@
 "Luca Koleosho"
 ],
 "stat": "anota",
-"cuota": 4.0
+"cuota": 4.1
 },
 {
 "jugadores": [
@@ -4182,7 +4119,7 @@
 "Hamari Traore"
 ],
 "stat": "anota",
-"cuota": 4.3
+"cuota": 4.4
 },
 {
 "jugadores": [
@@ -4190,7 +4127,7 @@
 "Adama Camara"
 ],
 "stat": "anota",
-"cuota": 4.7
+"cuota": 4.8
 },
 {
 "jugadores": [
@@ -4198,7 +4135,7 @@
 "Hamari Traore"
 ],
 "stat": "anota",
-"cuota": 4.7
+"cuota": 4.8
 },
 {
 "jugadores": [
@@ -4206,7 +4143,7 @@
 "Maxime López"
 ],
 "stat": "anota",
-"cuota": 5.1
+"cuota": 5.2
 },
 {
 "jugadores": [
@@ -4214,7 +4151,7 @@
 "Adama Camara"
 ],
 "stat": "anota",
-"cuota": 5.6
+"cuota": 5.8
 },
 {
 "jugadores": [
@@ -4338,15 +4275,15 @@
 },
 {
 "jugadores": [
-"Lassine Sinayoko",
+"João Neves",
 "Warren Zaïre-Emery"
 ],
 "stat": "anota_o_asiste",
-"cuota": 1.67
+"cuota": 1.7
 },
 {
 "jugadores": [
-"João Neves",
+"Lassine Sinayoko",
 "Warren Zaïre-Emery"
 ],
 "stat": "anota_o_asiste",
@@ -4374,19 +4311,11 @@
 "Pablo Pagis"
 ],
 "stat": "anota_o_asiste",
-"cuota": 2.0
+"cuota": 2.02
 },
 {
 "jugadores": [
 "Maxime López",
-"Pierre Lees-Melou"
-],
-"stat": "tarjeta",
-"cuota": 1.6
-},
-{
-"jugadores": [
-"Hamari Traore",
 "Pierre Lees-Melou"
 ],
 "stat": "tarjeta",
@@ -4395,26 +4324,18 @@
 {
 "jugadores": [
 "Hamari Traore",
-"Maxime López"
+"Pierre Lees-Melou"
 ],
 "stat": "tarjeta",
 "cuota": 1.67
 },
 {
 "jugadores": [
-"Vitinha",
-"Pierre Lees-Melou"
-],
-"stat": "tarjeta",
-"cuota": 1.75
-},
-{
-"jugadores": [
 "Hamari Traore",
-"Samir Chergui"
+"Maxime López"
 ],
 "stat": "tarjeta",
-"cuota": 1.75
+"cuota": 1.7
 },
 {
 "jugadores": [
@@ -4422,15 +4343,15 @@
 "Luca Koleosho"
 ],
 "stat": "tarjeta",
-"cuota": 1.75
+"cuota": 1.8
 },
 {
 "jugadores": [
-"Luca Koleosho",
-"Samir Chergui"
+"Vitinha",
+"Pierre Lees-Melou"
 ],
 "stat": "tarjeta",
-"cuota": 1.78
+"cuota": 1.85
 },
 {
 "jugadores": [
@@ -4438,7 +4359,7 @@
 "Pierre Lees-Melou"
 ],
 "stat": "tarjeta",
-"cuota": 1.78
+"cuota": 1.87
 },
 {
 "jugadores": [
@@ -4446,7 +4367,7 @@
 "Maxime López"
 ],
 "stat": "tarjeta",
-"cuota": 1.8
+"cuota": 1.88
 },
 {
 "jugadores": [
@@ -4454,7 +4375,7 @@
 "Maxime López"
 ],
 "stat": "tarjeta",
-"cuota": 1.82
+"cuota": 1.91
 },
 {
 "jugadores": [
@@ -4462,44 +4383,12 @@
 "Vitinha"
 ],
 "stat": "tarjeta",
-"cuota": 1.85
-},
-{
-"jugadores": [
-"Vitinha",
-"João Neves"
-],
-"stat": "tarjeta",
-"cuota": 2.1
+"cuota": 1.95
 },
 {
 "jugadores": [
 "Hamari Traore",
 "Ilya Zabarnyi"
-],
-"stat": "tarjeta",
-"cuota": 2.1
-},
-{
-"jugadores": [
-"Achraf Hakimi",
-"Samir Chergui"
-],
-"stat": "tarjeta",
-"cuota": 2.15
-},
-{
-"jugadores": [
-"Ilya Zabarnyi",
-"Samir Chergui"
-],
-"stat": "tarjeta",
-"cuota": 2.15
-},
-{
-"jugadores": [
-"Achraf Hakimi",
-"Luca Koleosho"
 ],
 "stat": "tarjeta",
 "cuota": 2.18
@@ -4510,7 +4399,23 @@
 "Ilya Zabarnyi"
 ],
 "stat": "tarjeta",
-"cuota": 2.18
+"cuota": 2.27
+},
+{
+"jugadores": [
+"Achraf Hakimi",
+"Luca Koleosho"
+],
+"stat": "tarjeta",
+"cuota": 2.3
+},
+{
+"jugadores": [
+"Vitinha",
+"João Neves"
+],
+"stat": "tarjeta",
+"cuota": 2.3
 },
 {
 "jugadores": [
@@ -4518,7 +4423,7 @@
 "Ilya Zabarnyi"
 ],
 "stat": "tarjeta",
-"cuota": 2.95
+"cuota": 3.3
 },
 {
 "jugadores": [
@@ -4673,7 +4578,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Achraf Hakimi",
@@ -4681,7 +4586,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Marquinhos",
@@ -4689,7 +4594,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Ilya Zabarnyi",
@@ -4697,7 +4602,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Nuno Mendes",
@@ -4705,7 +4610,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Warren Zaïre-Emery",
@@ -4713,7 +4618,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "João Neves",
@@ -4721,7 +4626,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Vitinha",
@@ -4729,7 +4634,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Ousmane Dembélé",
@@ -4737,7 +4642,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Ferran Torres",
@@ -4745,7 +4650,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Mika Godts",
@@ -4753,7 +4658,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Kevin Trapp",
@@ -4761,7 +4666,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Adama Camara",
@@ -4769,7 +4674,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Diego Coppola",
@@ -4777,7 +4682,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Otávio",
@@ -4785,7 +4690,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Hamari Traore",
@@ -4793,7 +4698,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Maxime López",
@@ -4801,7 +4706,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Pierre Lees-Melou",
@@ -4809,7 +4714,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Ilan Kebbal",
@@ -4817,7 +4722,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Pablo Pagis",
@@ -4825,7 +4730,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Luca Koleosho",
@@ -4833,7 +4738,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 },
 {
 "nombre": "Lassine Sinayoko",
@@ -4841,16 +4746,7 @@
 "titular": 0.9,
 "minutos": 80,
 "fuentes_xi": "1/1",
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio"
-},
-{
-"nombre": "Samir Chergui",
-"lado": "visitante",
-"titular": 0.0,
-"minutos": 0,
-"fuera": true,
-"conflicto_xi": false,
-"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída vie 13-nov ~19:15-19:45 Bogotá · XI oficial se publica ~1 h antes del inicio · baja: baja (Sofascore, sin detalle del motivo)"
+"fuente": "Sofascore «Alineaciones probables (Sofascore)» leída 12-12 ~01:02 Bogotá · XI oficial se publica ~1 h antes del inicio"
 }
 ],
 "ficha": {
@@ -4888,10 +4784,11 @@
 "bajas": [],
 "dudas": [],
 "fuentes": [
-"Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+"Betano (relectura 12-dic ≈ 01:05 Bogotá)",
 "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
 "ValueStats (árbitro)",
 "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá",
+"Alineaciones y árbitro releídos 12-dic ≈ 01:10-01:20 Bogotá",
 "Sofascore (últimos partidos, estadísticas y H2H) · Flashscore de respaldo y contraste",
 "Sofascore (estadísticas de jugadores de los últimos 10 partidos de cada equipo; solo jugadores de la alineación probable)",
 "Sofascore (alineaciones probables y bajas)",
@@ -9671,5 +9568,5 @@
 "faltan": []
 },
 "estadio": "Parc des Princes",
-"cuotas_leidas": "Cuotas de Betano leídas 2026-12-11T23:24:31.786Z · 596 mercados"
+"cuotas_leidas": "Cuotas de Betano leídas 2026-12-12T06:03:08.131Z · 588 mercados"
 }

@@ -1,5 +1,5 @@
 # Ficha — SC Heerenveen - Go Ahead Eagles
-Países Bajos Eredivisie · 2026-12-12 12:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:26:01.610Z · 394 mercados
+Países Bajos Eredivisie · 2026-12-12 12:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:26.988Z · 394 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -12,11 +12,12 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Córners | visitante | Más 2.5 | 1.2 | +2.7 | 7 de 10 | 8 de 10 |
 | Córners | visitante | Más 3.5 | 1.5 | +1.7 | 7 de 10 | 8 de 10 |
 | Goles | total | Más 2.5 | 1.42 | +1.2 | 7 de 10 | 8 de 10 |
-| Remates | local | Menos 20.5 | 1.28 | +5.0 | 8 de 10 | 9 de 10 |
-| Remates | local | Menos 19.5 | 1.42 | +4.0 | 8 de 10 | 9 de 10 |
-| Remates | local | Menos 18.5 | 1.6 | +3.0 | 7 de 10 | 8 de 10 |
-| Remates | total | Más 26.5 | 1.27 | +4.5 | 8 de 10 | 7 de 10 |
-| Remates | total | Más 27.5 | 1.38 | +3.5 | 7 de 10 | 7 de 10 |
+| Remates | local | Menos 20.5 | 1.31 | +5.0 | 8 de 10 | 9 de 10 |
+| Remates | local | Menos 19.5 | 1.47 | +4.0 | 8 de 10 | 9 de 10 |
+| Remates | local | Menos 18.5 | 1.67 | +3.0 | 7 de 10 | 8 de 10 |
+| Remates | total | Más 25.5 | 1.23 | +5.5 | 8 de 10 | 7 de 10 |
+| Remates | total | Más 26.5 | 1.32 | +4.5 | 8 de 10 | 7 de 10 |
+| Remates | total | Más 27.5 | 1.44 | +3.5 | 7 de 10 | 7 de 10 |
 | Tarjetas | total | Menos 4.5 | 1.37 | +2.4 | 9 de 10 | 9 de 10 |
 | Tarjetas | total | Menos 3.5 | 1.75 | +1.4 | 7 de 10 | 8 de 10 |
 | Tarjetas | visitante | Menos 1.5 | 2.25 | +0.4 | 7 de 10 | 8 de 10 |
@@ -90,39 +91,39 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 15.55, visitante 15
 
 | Línea | Más | Menos |
 |---|---|---|
-| 26.5 | @1.27 · col +4.5 · L 8 de 10 · V 7 de 10 · D 5 de 6 ✓ | @3.55 · col -4.5 · L 2 de 10 · V 3 de 10 · D 1 de 6 |
-| 27.5 | @1.38 · col +3.5 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ | @2.92 · col -3.5 · L 3 de 10 · V 3 de 10 · D 1 de 6 |
-| 28.5 | @1.52 · col +2.5 · L 6 de 10 · V 6 de 10 · D 5 de 6 | @2.45 · col -2.5 · L 4 de 10 · V 4 de 10 · D 1 de 6 |
-| 29.5 | @1.7 · col +1.4 · L 5 de 10 · V 6 de 10 · D 5 de 6 | @2.07 · col -1.4 · L 5 de 10 · V 4 de 10 · D 1 de 6 |
-| 30.5 | @1.91 · col +0.5 · L 4 de 10 · V 6 de 10 · D 4 de 6 | @1.83 · col -0.5 · L 6 de 10 · V 4 de 10 · D 2 de 6 |
-| 31.5 | @2.2 · col -0.6 · L 4 de 10 · V 5 de 10 · D 4 de 6 | @1.62 · col +0.6 · L 6 de 10 · V 5 de 10 · D 2 de 6 |
-| 32.5 | @2.57 · col -1.6 · L 4 de 10 · V 5 de 10 · D 3 de 6 | @1.47 · col +1.6 · L 6 de 10 · V 5 de 10 · D 3 de 6 |
-| 33.5 | @3.05 · col -2.5 · L 4 de 10 · V 4 de 10 · D 2 de 6 | @1.35 · col +2.5 · L 6 de 10 · V 6 de 10 · D 4 de 6 |
-| 34.5 | @3.65 · col -3.5 · L 4 de 10 · V 4 de 10 · D 1 de 6 | @1.26 · col +3.5 · L 6 de 10 · V 6 de 10 · D 5 de 6 |
+| 25.5 | @1.23 · col +5.5 · L 8 de 10 · V 7 de 10 · D 5 de 6 ✓ | @3.95 · col -5.5 · L 2 de 10 · V 3 de 10 · D 1 de 6 |
+| 26.5 | @1.32 · col +4.5 · L 8 de 10 · V 7 de 10 · D 5 de 6 ✓ | @3.2 · col -4.5 · L 2 de 10 · V 3 de 10 · D 1 de 6 |
+| 27.5 | @1.44 · col +3.5 · L 7 de 10 · V 7 de 10 · D 5 de 6 ✓ | @2.67 · col -3.5 · L 3 de 10 · V 3 de 10 · D 1 de 6 |
+| 28.5 | @1.6 · col +2.5 · L 6 de 10 · V 6 de 10 · D 5 de 6 | @2.27 · col -2.5 · L 4 de 10 · V 4 de 10 · D 1 de 6 |
+| 29.5 | @1.8 · col +1.4 · L 5 de 10 · V 6 de 10 · D 5 de 6 | @1.95 · col -1.4 · L 5 de 10 · V 4 de 10 · D 1 de 6 |
+| 30.5 | @2.05 · col +0.5 · L 4 de 10 · V 6 de 10 · D 4 de 6 | @1.72 · col -0.5 · L 6 de 10 · V 4 de 10 · D 2 de 6 |
+| 31.5 | @2.4 · col -0.6 · L 4 de 10 · V 5 de 10 · D 4 de 6 | @1.53 · col +0.6 · L 6 de 10 · V 5 de 10 · D 2 de 6 |
+| 32.5 | @2.8 · col -1.6 · L 4 de 10 · V 5 de 10 · D 3 de 6 | @1.4 · col +1.6 · L 6 de 10 · V 5 de 10 · D 3 de 6 |
+| 33.5 | @3.35 · col -2.5 · L 4 de 10 · V 4 de 10 · D 2 de 6 | @1.3 · col +2.5 · L 6 de 10 · V 6 de 10 · D 4 de 6 |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 14.5 | @1.26 · col +1.1 · L 5 de 10 · V 5 de 10 · D 4 de 6 | @3.65 · col -1.1 · L 5 de 10 · V 5 de 10 · D 2 de 6 |
-| 15.5 | @1.39 · col +0.1 · L 5 de 10 · V 4 de 10 · D 4 de 6 | @2.85 · col -0.1 · L 5 de 10 · V 6 de 10 · D 2 de 6 |
-| 16.5 | @1.6 · col -0.9 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @2.27 · col +0.9 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
-| 17.5 | @1.85 · col -1.9 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @1.88 · col +1.9 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
-| 18.5 | @2.25 · col -3.0 · L 3 de 10 · V 2 de 10 · D 4 de 6 | @1.6 · col +3.0 · L 7 de 10 · V 8 de 10 · D 2 de 6 ✓ |
-| 19.5 | @2.75 · col -4.0 · L 2 de 10 · V 1 de 10 · D 2 de 6 | @1.42 · col +4.0 · L 8 de 10 · V 9 de 10 · D 4 de 6 ✓ |
-| 20.5 | @3.45 · col -5.0 · L 2 de 10 · V 1 de 10 · D 1 de 6 | @1.28 · col +5.0 · L 8 de 10 · V 9 de 10 · D 5 de 6 ✓ |
+| 14.5 | @1.23 · col +1.1 · L 5 de 10 · V 5 de 10 · D 4 de 6 | @3.9 · col -1.1 · L 5 de 10 · V 5 de 10 · D 2 de 6 |
+| 15.5 | @1.36 · col +0.1 · L 5 de 10 · V 4 de 10 · D 4 de 6 | @3.0 · col -0.1 · L 5 de 10 · V 6 de 10 · D 2 de 6 |
+| 16.5 | @1.53 · col -0.9 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @2.4 · col +0.9 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
+| 17.5 | @1.78 · col -1.9 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @1.95 · col +1.9 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
+| 18.5 | @2.12 · col -3.0 · L 3 de 10 · V 2 de 10 · D 4 de 6 | @1.67 · col +3.0 · L 7 de 10 · V 8 de 10 · D 2 de 6 ✓ |
+| 19.5 | @2.57 · col -4.0 · L 2 de 10 · V 1 de 10 · D 2 de 6 | @1.47 · col +4.0 · L 8 de 10 · V 9 de 10 · D 4 de 6 ✓ |
+| 20.5 | @3.25 · col -5.0 · L 2 de 10 · V 1 de 10 · D 1 de 6 | @1.31 · col +5.0 · L 8 de 10 · V 9 de 10 · D 5 de 6 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 9.5 | @1.19 · col +5.9 · L 6 de 10 · V 9 de 10 · D 6 de 6 | @4.4 · col -5.9 · L 4 de 10 · V 1 de 10 · D 0 de 6 |
-| 10.5 | @1.32 · col +4.9 · L 6 de 10 · V 8 de 10 · D 6 de 6 | @3.2 · col -4.9 · L 4 de 10 · V 2 de 10 · D 0 de 6 |
-| 11.5 | @1.52 · col +3.9 · L 6 de 10 · V 8 de 10 · D 5 de 6 | @2.42 · col -3.9 · L 4 de 10 · V 2 de 10 · D 1 de 6 |
-| 12.5 | @1.82 · col +2.9 · L 6 de 10 · V 8 de 10 · D 5 de 6 | @1.93 · col -2.9 · L 4 de 10 · V 2 de 10 · D 1 de 6 |
-| 13.5 | @2.25 · col +1.9 · L 6 de 10 · V 7 de 10 · D 2 de 6 | @1.6 · col -1.9 · L 4 de 10 · V 3 de 10 · D 4 de 6 |
-| 14.5 | @2.9 · col +0.9 · L 6 de 10 · V 6 de 10 · D 1 de 6 | @1.38 · col -0.9 · L 4 de 10 · V 4 de 10 · D 5 de 6 |
-| 15.5 | @3.8 · col -0.1 · L 5 de 10 · V 6 de 10 · D 1 de 6 | @1.24 · col +0.1 · L 5 de 10 · V 4 de 10 · D 5 de 6 |
+| 9.5 | @1.27 · col +5.9 · L 6 de 10 · V 9 de 10 · D 6 de 6 | @3.55 · col -5.9 · L 4 de 10 · V 1 de 10 · D 0 de 6 |
+| 10.5 | @1.45 · col +4.9 · L 6 de 10 · V 8 de 10 · D 6 de 6 | @2.62 · col -4.9 · L 4 de 10 · V 2 de 10 · D 0 de 6 |
+| 11.5 | @1.72 · col +3.9 · L 6 de 10 · V 8 de 10 · D 5 de 6 | @2.05 · col -3.9 · L 4 de 10 · V 2 de 10 · D 1 de 6 |
+| 12.5 | @2.15 · col +2.9 · L 6 de 10 · V 8 de 10 · D 5 de 6 | @1.65 · col -2.9 · L 4 de 10 · V 2 de 10 · D 1 de 6 |
+| 13.5 | @2.75 · col +1.9 · L 6 de 10 · V 7 de 10 · D 2 de 6 | @1.42 · col -1.9 · L 4 de 10 · V 3 de 10 · D 4 de 6 |
+| 14.5 | @3.6 · col +0.9 · L 6 de 10 · V 6 de 10 · D 1 de 6 | @1.26 · col -0.9 · L 4 de 10 · V 4 de 10 · D 5 de 6 |
+| 15.5 | @4.8 · col -0.1 · L 5 de 10 · V 6 de 10 · D 1 de 6 | @1.16 · col +0.1 · L 5 de 10 · V 4 de 10 · D 5 de 6 |
 
 ### Tiros al arco
 Muestra: local 10, visitante 10, directos 6. Esperado: local 5.75, visitante 4.95, **total 10.7** (local 6.9 a favor / 3.2 en contra; visitante 6.7 / 4.6).
@@ -254,15 +255,15 @@ Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
 - Dylan Vente — al_arco: 1+ @1.28 · col +0.8 · 7 de 10 (titular 0.90)
 - Jacob Trenskow — anota_o_asiste: Sí @1.62 · 7 de 10 (titular 0.90)
-- Jacob Trenskow — remates: 2+ @1.14 · col +1.2 · 8 de 10 (titular 0.90)
-- Jacob Trenskow — remates: 3+ @1.47 · col +0.2 · 7 de 10 (titular 0.90)
+- Jacob Trenskow — remates: 2+ @1.13 · col +1.2 · 8 de 10 (titular 0.90)
+- Jacob Trenskow — remates: 3+ @1.45 · col +0.2 · 7 de 10 (titular 0.90)
 - Jacob Trenskow — al_arco: 1+ @1.34 · col +0.6 · 8 de 10 (titular 0.90)
-- Oliver Braude — remates: 1+ @1.35 · col +0.5 · 8 de 9 (titular 0.90)
-- Mathis Suray — remates: 1+ @1.08 · col +2.3 · 9 de 10 (titular 0.90)
-- Mathis Suray — remates: 2+ @1.45 · col +1.3 · 7 de 10 (titular 0.90)
-- Soren Tengstedt — remates: 2+ @1.19 · col +1.5 · 7 de 10 (titular 0.90)
-- Thibo Baeten — remates: 1+ @1.09 · col +1.4 · 7 de 10 (titular 0.90)
-- Victor Edvardsen — remates: 1+ @1.1 · col +0.8 · 7 de 10 (titular 0.90)
+- Oliver Braude — remates: 1+ @1.34 · col +0.5 · 8 de 9 (titular 0.90)
+- Mathis Suray — remates: 1+ @1.09 · col +2.3 · 9 de 10 (titular 0.90)
+- Mathis Suray — remates: 2+ @1.52 · col +1.3 · 7 de 10 (titular 0.90)
+- Soren Tengstedt — remates: 2+ @1.23 · col +1.5 · 7 de 10 (titular 0.90)
+- Thibo Baeten — remates: 1+ @1.11 · col +1.4 · 7 de 10 (titular 0.90)
+- Victor Edvardsen — remates: 1+ @1.12 · col +0.8 · 7 de 10 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 

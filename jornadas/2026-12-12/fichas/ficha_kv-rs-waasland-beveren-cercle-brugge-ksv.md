@@ -1,5 +1,5 @@
 # Ficha — KV RS Waasland Beveren - Cercle Brugge KSV
-Bélgica 1A Pro League · 2026-12-12 14:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:25:07.440Z · 407 mercados
+Bélgica 1A Pro League · 2026-12-12 14:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:36.750Z · 407 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -12,7 +12,7 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Córners | total | Menos 12.5 | 1.21 | +2.3 | 7 de 10 | 8 de 10 |
 | Córners | total | Más 7.5 | 1.24 | +2.7 | 8 de 10 | 8 de 10 |
 | Córners | total | Menos 11.5 | 1.36 | +1.3 | 7 de 10 | 8 de 10 |
-| Goles | local | Menos 2.5 | 1.2 | +0.9 | 8 de 10 | 7 de 10 |
+| Goles | local | Menos 2.5 | 1.21 | +0.9 | 8 de 10 | 7 de 10 |
 | Goles | local | Más 0.5 | 1.24 | +1.1 | 7 de 10 | 8 de 10 |
 | Goles | total | Más 1.5 | 1.24 | +1.5 | 7 de 10 | 8 de 10 |
 | Goles | total | Menos 3.5 | 1.45 | +0.5 | 8 de 10 | 7 de 10 |
@@ -71,7 +71,7 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 5.45, visitante 4.7
 |---|---|---|
 | 1.5 | @1.05 · col +3.2 · L 9 de 10 · V 9 de 10 ✓ | — |
 | 2.5 | @1.17 · col +2.2 · L 8 de 10 · V 6 de 10 | — |
-| 3.5 | @1.4 · col +1.2 · L 4 de 10 · V 6 de 10 | — |
+| 3.5 | @1.42 · col +1.2 · L 4 de 10 · V 6 de 10 | — |
 | 4.5 | @1.88 · col +0.2 · L 3 de 10 · V 5 de 10 | — |
 | 5.5 | @2.72 · col -0.8 · L 3 de 10 · V 4 de 10 | — |
 | 6.5 | @4.2 · col -1.8 · L 2 de 10 · V 2 de 10 | — |
@@ -183,11 +183,11 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 1.55, visitante 1.4
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.05 · col +2.5 · L 9 de 10 · V 10 de 10 ✓ | @10.0 · col -2.5 · L 1 de 10 · V 0 de 10 |
+| 0.5 | @1.05 · col +2.5 · L 9 de 10 · V 10 de 10 ✓ | @10.25 · col -2.5 · L 1 de 10 · V 0 de 10 |
 | 1.5 | @1.24 · col +1.5 · L 7 de 10 · V 8 de 10 ✓ | @4.05 · col -1.5 · L 3 de 10 · V 2 de 10 |
 | 2.5 | @1.72 · col +0.5 · L 6 de 10 · V 7 de 10 | @2.12 · col -0.5 · L 4 de 10 · V 3 de 10 |
 | 3.5 | @2.75 · col -0.5 · L 2 de 10 · V 3 de 10 | @1.45 · col +0.5 · L 8 de 10 · V 7 de 10 ✓ |
-| 4.5 | @4.9 · col -1.5 · L 1 de 10 · V 2 de 10 | @1.18 · col +1.5 · L 9 de 10 · V 8 de 10 ✓ |
+| 4.5 | @4.85 · col -1.5 · L 1 de 10 · V 2 de 10 | @1.18 · col +1.5 · L 9 de 10 · V 8 de 10 ✓ |
 | 5.5 | @8.75 · col -2.5 · L 1 de 10 · V 1 de 10 | @1.07 · col +2.5 · L 9 de 10 · V 9 de 10 ✓ |
 
 **local**
@@ -196,16 +196,16 @@ Muestra: local 10, visitante 10, directos 0. Esperado: local 1.55, visitante 1.4
 |---|---|---|
 | 0.5 | @1.24 · col +1.1 · L 7 de 10 · V 8 de 10 ✓ | @3.8 · col -1.1 · L 3 de 10 · V 2 de 10 |
 | 1.5 | @2.07 · col +0.1 · L 4 de 10 · V 4 de 10 | @1.7 · col -0.1 · L 6 de 10 · V 6 de 10 |
-| 2.5 | @4.2 · col -0.9 · L 2 de 10 · V 3 de 10 | @1.2 · col +0.9 · L 8 de 10 · V 7 de 10 ✓ |
+| 2.5 | @4.15 · col -0.9 · L 2 de 10 · V 3 de 10 | @1.21 · col +0.9 · L 8 de 10 · V 7 de 10 ✓ |
 | 3.5 | @8.25 · col -1.9 · L 1 de 10 · V 1 de 10 | @1.05 · col +1.9 · L 9 de 10 · V 9 de 10 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.27 · col +0.9 · L 6 de 10 · V 9 de 10 | @3.55 · col -0.9 · L 4 de 10 · V 1 de 10 |
+| 0.5 | @1.26 · col +0.9 · L 6 de 10 · V 9 de 10 | @3.6 · col -0.9 · L 4 de 10 · V 1 de 10 |
 | 1.5 | @2.25 · col -0.1 · L 4 de 10 · V 5 de 10 | @1.6 · col +0.1 · L 6 de 10 · V 5 de 10 |
-| 2.5 | @4.8 · col -1.1 · L 3 de 10 · V 1 de 10 | @1.16 · col +1.1 · L 7 de 10 · V 9 de 10 ✓ |
+| 2.5 | @4.85 · col -1.1 · L 3 de 10 · V 1 de 10 | @1.16 · col +1.1 · L 7 de 10 · V 9 de 10 ✓ |
 | 3.5 | @9.5 · col -2.0 · L 1 de 10 · V 0 de 10 | @1.04 · col +2.0 · L 9 de 10 · V 10 de 10 ✓ |
 
 ### Tarjetas (solo amarillas)
@@ -262,7 +262,7 @@ Muestra: local 10, visitante 10, directos 0.
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
 - Johannes Schenk — atajadas: 2+ @1.22 · col +1.3 · 7 de 9 (titular 0.90)
-- Steve Ngoura — anota_o_asiste: Sí @1.83 · 7 de 10 (titular 0.90)
+- Steve Ngoura — anota_o_asiste: Sí @1.8 · 7 de 10 (titular 0.90)
 - Steve Ngoura — al_arco: 1+ @1.18 · col +1.4 · 9 de 10 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)

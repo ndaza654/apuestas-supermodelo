@@ -1,5 +1,5 @@
 # Ficha — Palmeiras SP - Mamelodi Sundowns FC
-FIFA Clubs Copa Intercontinental de la FIFA · 2026-12-12 12:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:24:42.176Z · 580 mercados
+FIFA Clubs Copa Intercontinental de la FIFA · 2026-12-12 12:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:14.324Z · 438 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -209,9 +209,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: alta; clima: None
+- Árbitro: Makhadmeh A.; derbi: False; importancia: alta; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: visitante: sin estadísticas 2026-10-23 vs Wiliete SC', 'Sofascore: visitante: sin estadísticas 2026-10-18 vs Wiliete SC', 'Historial: sin casar con Betano → Murilo, Gabriel A., López J., Muñiz B.', 'Alineación probable: sin casar con Betano → Murilo, Gabriel A., López J., Muñiz B.']
+- Dudas: ['Sofascore: visitante: sin estadísticas 2026-10-23 vs Wiliete SC', 'Sofascore: visitante: sin estadísticas 2026-10-18 vs Wiliete SC', 'Historial: sin casar con Betano → Murilo, Gabriel A., López J., Muñiz B.', 'Alineación probable: sin casar con Betano → Murilo, Gabriel A., López J., Muñiz B.']

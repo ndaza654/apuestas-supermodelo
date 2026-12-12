@@ -1,5 +1,5 @@
 # Ficha — Eyüpspor - Galatasaray SK
-Turquía Super Lig · 2026-12-12 11:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:26:26.629Z · 442 mercados
+Turquía Super Lig · 2026-12-12 11:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:07.617Z · 438 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -8,8 +8,8 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 
 | Mercado | Ámbito | Línea | Cuota | Colchón | Local | Visitante |
 |---|---|---|---|---|---|---|
+| Goles | visitante | Más 1.5 | 1.2 | +1.0 | 7 de 10 | 8 de 10 |
 | Goles | visitante | Menos 4.5 | 1.2 | +2.0 | 8 de 10 | 10 de 10 |
-| Goles | visitante | Más 1.5 | 1.21 | +1.0 | 7 de 10 | 8 de 10 |
 | Goles | visitante | Menos 3.5 | 1.5 | +1.0 | 7 de 10 | 7 de 10 |
 | Remates | local | Más 5.5 | 1.26 | +4.6 | 8 de 8 | 8 de 10 |
 | Remates | local | Más 6.5 | 1.5 | +3.6 | 7 de 8 | 8 de 10 |
@@ -40,7 +40,7 @@ Muestra: local 8, visitante 10, directos 4. Esperado: local 3.98, visitante 5.89
 |---|---|---|
 | 5.5 | @1.05 · col +4.4 · L 6 de 8 · V 9 de 10 · D 4 de 4 | @8.5 · col -4.4 · L 2 de 8 · V 1 de 10 · D 0 de 4 |
 | 6.5 | @1.11 · col +3.4 · L 6 de 8 · V 7 de 10 · D 4 de 4 | @5.9 · col -3.4 · L 2 de 8 · V 3 de 10 · D 0 de 4 |
-| 7.5 | @1.22 · col +2.4 · L 6 de 8 · V 7 de 10 · D 4 de 4 | @4.05 · col -2.4 · L 2 de 8 · V 3 de 10 · D 0 de 4 |
+| 7.5 | @1.22 · col +2.4 · L 6 de 8 · V 7 de 10 · D 4 de 4 | @4.0 · col -2.4 · L 2 de 8 · V 3 de 10 · D 0 de 4 |
 | 8.5 | @1.4 · col +1.4 · L 6 de 8 · V 7 de 10 · D 3 de 4 | @2.8 · col -1.4 · L 2 de 8 · V 3 de 10 · D 1 de 4 |
 | 9.5 | @1.67 · col +0.4 · L 5 de 8 · V 6 de 10 · D 3 de 4 | @2.1 · col -0.4 · L 3 de 8 · V 4 de 10 · D 1 de 4 |
 | 10.5 | @2.12 · col -0.6 · L 4 de 8 · V 4 de 10 · D 3 de 4 | @1.67 · col +0.6 · L 4 de 8 · V 6 de 10 · D 1 de 4 |
@@ -179,11 +179,11 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 1.0, visitante 2.5,
 
 | Línea | Más | Menos |
 |---|---|---|
-| 1.5 | @1.12 · col +2.0 · L 7 de 10 · V 9 de 10 · D 4 de 4 ✓ | @6.5 · col -2.0 · L 3 de 10 · V 1 de 10 · D 0 de 4 |
-| 2.5 | @1.37 · col +1.0 · L 5 de 10 · V 7 de 10 · D 3 de 4 | @3.15 · col -1.0 · L 5 de 10 · V 3 de 10 · D 1 de 4 |
+| 1.5 | @1.11 · col +2.0 · L 7 de 10 · V 9 de 10 · D 4 de 4 ✓ | @6.6 · col -2.0 · L 3 de 10 · V 1 de 10 · D 0 de 4 |
+| 2.5 | @1.36 · col +1.0 · L 5 de 10 · V 7 de 10 · D 3 de 4 | @3.15 · col -1.0 · L 5 de 10 · V 3 de 10 · D 1 de 4 |
 | 3.5 | @1.9 · col +0.0 · L 4 de 10 · V 5 de 10 · D 3 de 4 | @1.91 · col +0.0 · L 6 de 10 · V 5 de 10 · D 1 de 4 |
 | 4.5 | @2.95 · col -1.0 · L 3 de 10 · V 4 de 10 · D 2 de 4 | @1.4 · col +1.0 · L 7 de 10 · V 6 de 10 · D 2 de 4 |
-| 5.5 | @5.0 · col -2.0 · L 3 de 10 · V 3 de 10 · D 2 de 4 | @1.17 · col +2.0 · L 7 de 10 · V 7 de 10 · D 2 de 4 ✓ |
+| 5.5 | @5.0 · col -2.0 · L 3 de 10 · V 3 de 10 · D 2 de 4 | @1.18 · col +2.0 · L 7 de 10 · V 7 de 10 · D 2 de 4 ✓ |
 | 6.5 | @8.5 · col -3.0 · L 0 de 10 · V 1 de 10 · D 0 de 4 | @1.07 · col +3.0 · L 10 de 10 · V 9 de 10 · D 4 de 4 ✓ |
 
 **local**
@@ -197,9 +197,9 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 1.0, visitante 2.5,
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.04 · col +2.0 · L 9 de 10 · V 10 de 10 · D 4 de 4 ✓ | @9.5 · col -2.0 · L 1 de 10 · V 0 de 10 · D 0 de 4 |
-| 1.5 | @1.21 · col +1.0 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ | @4.15 · col -1.0 · L 3 de 10 · V 2 de 10 · D 0 de 4 |
-| 2.5 | @1.62 · col +0.0 · L 3 de 10 · V 5 de 10 · D 2 de 4 | @2.2 · col +0.0 · L 7 de 10 · V 5 de 10 · D 2 de 4 |
+| 0.5 | @1.03 · col +2.0 · L 9 de 10 · V 10 de 10 · D 4 de 4 ✓ | @9.75 · col -2.0 · L 1 de 10 · V 0 de 10 · D 0 de 4 |
+| 1.5 | @1.2 · col +1.0 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ | @4.25 · col -1.0 · L 3 de 10 · V 2 de 10 · D 0 de 4 |
+| 2.5 | @1.62 · col +0.0 · L 3 de 10 · V 5 de 10 · D 2 de 4 | @2.22 · col +0.0 · L 7 de 10 · V 5 de 10 · D 2 de 4 |
 | 3.5 | @2.5 · col -1.0 · L 3 de 10 · V 3 de 10 · D 2 de 4 | @1.5 · col +1.0 · L 7 de 10 · V 7 de 10 · D 2 de 4 ✓ |
 | 4.5 | @4.25 · col -2.0 · L 2 de 10 · V 0 de 10 · D 2 de 4 | @1.2 · col +2.0 · L 8 de 10 · V 10 de 10 · D 2 de 4 ✓ |
 | 5.5 | @7.2 · col -3.0 · L 0 de 10 · V 0 de 10 · D 0 de 4 | @1.07 · col +3.0 · L 10 de 10 · V 10 de 10 · D 4 de 4 ✓ |
@@ -244,11 +244,11 @@ Muestra: local 10, visitante 10, directos 4.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 14.0 | 1 de 10 | 0 de 10 | 0 de 4 |  |
-| X | 7.3 | 1 de 10 | 2 de 10 | 1 de 4 |  |
-| 2 | 1.16 | 8 de 10 | 8 de 10 | 3 de 4 | ✓ |
-| 1X | 5.5 | 2 de 10 | 2 de 10 | 1 de 4 |  |
-| X2 | 1.04 | 9 de 10 | 10 de 10 | 4 de 4 | ✓ |
+| 1 | 15.5 | 1 de 10 | 0 de 10 | 0 de 4 |  |
+| X | 7.2 | 1 de 10 | 2 de 10 | 1 de 4 |  |
+| 2 | 1.15 | 8 de 10 | 8 de 10 | 3 de 4 | ✓ |
+| 1X | 5.7 | 2 de 10 | 2 de 10 | 1 de 4 |  |
+| X2 | 1.03 | 9 de 10 | 10 de 10 | 4 de 4 | ✓ |
 | 12 | 1.08 | 9 de 10 | 8 de 10 | 3 de 4 | ✓ |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)
@@ -263,9 +263,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: normal; clima: None
+- Árbitro: Tokail F.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': True, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: local: sin estadísticas 2026-12-03 vs Muş Spor Kulübü', 'Sofascore: local: sin estadísticas 2026-11-04 vs Fethiyespor', 'Historial: sin casar con Betano → Yaşar S.', 'Alineación probable: sin casar con Betano → Yaşar S.']
+- Dudas: ['Sofascore: local: sin estadísticas 2026-12-03 vs Muş Spor Kulübü', 'Sofascore: local: sin estadísticas 2026-11-04 vs Fethiyespor', 'Historial: sin casar con Betano → Yaşar S.', 'Alineación probable: sin casar con Betano → Yaşar S.']

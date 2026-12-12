@@ -1,5 +1,5 @@
 # Ficha — OGC Niza - RC Lens
-Francia Ligue 1 · 2026-12-12 14:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:24:36.105Z · 565 mercados
+Francia Ligue 1 · 2026-12-12 14:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:39.716Z · 557 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -343,4 +343,4 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Historial: sin casar con Betano → Mesloub M.', 'Alineación probable: sin casar con Betano → Mesloub M.']
+- Dudas: ['Historial: sin casar con Betano → Todibo J., Mesloub M., Baidoo S.', 'Alineación probable: sin casar con Betano → Todibo J., Baidoo S., Mesloub M.']

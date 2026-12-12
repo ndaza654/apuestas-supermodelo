@@ -68,7 +68,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Remates | Remates Más 21.5 | 1.26 | 77 % | 71 % | Partido abierto (ambos marcan y 3+ goles) (87 %) | Favorito gana en partido trabado (70 %) | Alta probabilidad |
 | Tiros al arco | Tiros al arco Más 6.5 | 1.26 | 76 % | 63 % | Partido abierto (ambos marcan y 3+ goles) (93 %) | Favorito gana en partido trabado (62 %) | Alta probabilidad |
 | Fueras de lugar | Fueras de lugar Más 2.5 | 1.27 | 75 % | 74 % | Partido abierto (ambos marcan y 3+ goles) (76 %) | Empate (74 %) | Alta probabilidad |
-| Jugadores | Djibril Ouziad anota o asiste | 4.35 | 22 % | 13 % | Sorpresa: gana el no favorito (34 %) | Favorito golpea temprano y gana (0 %) | Cara |
+| Jugadores | Djibril Ouziad anota o asiste | 4.35 | 22 % | 13 % | Sorpresa: gana el no favorito (35 %) | Favorito golpea temprano y gana (0 %) | Justa |
 | Quién saca más | Más tarjetas: empate | 3.85 | 25 % | 26 % | Favorito gana en partido trabado (28 %) | Expulsión antes del 70′ (10 %) | Justa |
 
 Si el guion que la mata es justo el que tu lectura del partido ve probable, esa línea no va, aunque el número sea alto.

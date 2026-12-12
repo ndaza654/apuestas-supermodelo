@@ -260,9 +260,9 @@ Muestra: local 10, visitante 10, directos 6.
 
 Formato: jugador — stat: mínimo @cuota · colchón · X de n (titular p)
 
-- Oliver Lavale — remates: 1+ @1.09 · col — · 9 de 10
-- Oliver Lavale — remates: 2+ @1.5 · col — · 7 de 10
-- Oliver Lavale — al_arco: 1+ @1.36 · col — · 7 de 10
+- Oliver Lavale — remates: 1+ @1.09 · col +1.3 · 9 de 10 (titular 0.90)
+- Oliver Lavale — remates: 2+ @1.5 · col +0.3 · 7 de 10 (titular 0.90)
+- Oliver Lavale — al_arco: 1+ @1.36 · col +0.6 · 7 de 10 (titular 0.90)
 
 ## Estilo de juego (posesión, centros, toques en el área…)
 
@@ -270,9 +270,9 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 
 ## Contexto para juzgar los criterios no numéricos
 
-- Árbitro: ; derbi: False; importancia: normal; clima: None
+- Árbitro: Elder D.; derbi: False; importancia: normal; clima: None
 - Tabla (Flashscore, antes de la jornada): sin dato
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Sofascore: árbitro no anunciado en Sofascore', 'Sofascore: Sofascore aún no publica once ni ausentes', "Historial: sin casar con Betano → Mutokoyi S., Gordon J., Mccann N., Becvinovski L., Mckibbin T., Naylor M., Ocarroll O., Steele H., Donachie J., Tapp B., Blair N., Paull N., Di Pizio M., Theoharous C., Ngor S., Bility H., Shaw E., Valkanis D., valkanis l., Salas Y., Lode M., Dench M., Ruhs M., Klein S., Hore H., O'Shea J., Halloran B., McGarry J., Vrakas G., MacNicol Q."]
+- Dudas: ["Historial: sin casar con Betano → Mutokoyi S., Gordon J., Mccann N., Becvinovski L., Mckibbin T., Naylor M., Ocarroll O., Steele H., Donachie J., Tapp B., Blair N., Paull N., Di Pizio M., Theoharous C., Ngor S., Bility H., Shaw E., Valkanis D., valkanis l., Salas Y., Lode M., Dench M., Ruhs M., Klein S., Hore H., O'Shea J., Halloran B., McGarry J., Vrakas G., MacNicol Q.", 'Alineación probable: sin casar con Betano → Mccann N.']

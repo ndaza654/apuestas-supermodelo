@@ -41,7 +41,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 
 ## Lo que cambió el contexto
 - Importancia alta: más tensión (tarjetas ×1,10) y algo menos de gol (×0,95).
-- Árbitro sin promedio: tarjetas en neutro (confianza baja en tarjetas).
+- Árbitro con promedio pero sin media de la liga (ni en la ficha ni en el prior): tarjetas en neutro.
 - Cada efecto se aplica solo en la parte que se supone que Betano todavía no puso en el precio (config.FUERZA_CONTEXTO). Hechos frescos que van completos: ninguno.
 
 ## Medias esperadas (con contexto)
@@ -73,7 +73,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Tarjetas | Ambos 1+ tarjetas: Sí | 1.39 | 71 % | 64 % | Expulsión antes del 70′ (84 %) | Favorito golpea temprano y gana (64 %) | Alta probabilidad |
 | Remates | Remates Mamelodi Sundowns FC Menos 9.5 | 1.47 | 64 % | 56 % | Favorito gana en partido trabado (73 %) | Partido abierto (ambos marcan y 3+ goles) (56 %) | Cara |
 | Tiros al arco | Tiros al arco Mamelodi Sundowns FC Más 1.5 | 1.26 | 76 % | 59 % | Sorpresa: gana el no favorito (95 %) | Favorito gana en partido trabado (59 %) | Alta probabilidad |
-| Jugadores | Khuliso Mudau anota o asiste | 11.75 | 12 % | 0 % | Sorpresa: gana el no favorito (27 %) | Favorito golpea temprano y gana (0 %) | Valor frágil (depende de un guion) |
+| Jugadores | Deano van Rooyen anota o asiste | 11.75 | 12 % | 0 % | Sorpresa: gana el no favorito (28 %) | Favorito golpea temprano y gana (0 %) | Valor frágil (depende de un guion) |
 | Quién saca más | Más corners: Mamelodi Sundowns FC | 5.40 | 29 % | 26 % | Favorito golpea temprano y gana (35 %) | Sorpresa: gana el no favorito (22 %) | Valor frágil (depende de un guion) · ⚠ Revisar: la simulación sin contexto se aleja 31 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) |
 
 Si el guion que la mata es justo el que tu lectura del partido ve probable, esa línea no va, aunque el número sea alto.
@@ -97,35 +97,28 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 | Goles Palmeiras SP Menos 2.5 | 1.37 | 72 % | 70 % | 70 % | +1 pts | -2 % | 72 % | +0.5 | 1.44 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
 | Ambos 1+ tarjetas: Sí | 1.39 | 71 % | 69 % | 70 % | +1 pts | -1 % | 64 % | — | 1.44 | Favorito golpea temprano y gana | Alta probabilidad |
 | Goles Menos 3.25 | 1.40 | 71 % | 70 % | 70 % | +1 pts | -0 % | 71 % | +0.4 | 1.45 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · asiática: devuelve 11 % |
-| Ramón Sosa tiros al arco 1+ | 1.25 | 71 % | 71 % | 71 % | +0 pts | -11 % | 62 % | — | 1.45 | Sorpresa: gana el no favorito | Alta probabilidad · cuota por debajo de la justa |
-| Jhon Arias remates 2+ | 1.25 | 71 % | 71 % | 71 % | +0 pts | -12 % | 68 % | — | 1.46 | Empate | Alta probabilidad · cuota por debajo de la justa |
-| Flaco Lopez tiros al arco 1+ | 1.25 | 70 % | 71 % | 70 % | +0 pts | -12 % | 62 % | — | 1.47 | Sorpresa: gana el no favorito | Alta probabilidad · cuota por debajo de la justa |
-| Jhon Arias tiros al arco 1+ | 1.27 | 70 % | 70 % | 70 % | +0 pts | -11 % | 63 % | — | 1.47 | Sorpresa: gana el no favorito | Alta probabilidad · cuota por debajo de la justa |
-| Luis Benedetti remates 1+ | 1.26 | 70 % | 71 % | 70 % | +0 pts | -12 % | 68 % | — | 1.47 | Empate | Alta probabilidad · cuota por debajo de la justa |
+| Jhon Arias remates 2+ | 1.25 | 71 % | 71 % | 71 % | +1 pts | -11 % | 69 % | — | 1.45 | Empate | Alta probabilidad · cuota por debajo de la justa |
+| Ramón Sosa tiros al arco 1+ | 1.25 | 71 % | 71 % | 71 % | -1 pts | -12 % | 62 % | — | 1.46 | Sorpresa: gana el no favorito | Alta probabilidad · cuota por debajo de la justa |
+| Flaco Lopez tiros al arco 1+ | 1.25 | 71 % | 71 % | 70 % | +0 pts | -12 % | 63 % | — | 1.46 | Sorpresa: gana el no favorito | Alta probabilidad · cuota por debajo de la justa |
+| Jhon Arias tiros al arco 1+ | 1.27 | 70 % | 70 % | 70 % | +0 pts | -11 % | 62 % | — | 1.47 | Empate | Alta probabilidad · cuota por debajo de la justa |
+| Vitor Roque remates 3+ | 1.25 | 70 % | 71 % | 69 % | +1 pts | -12 % | 66 % | — | 1.47 | Empate | Alta probabilidad · cuota por debajo de la justa |
+| Luis Benedetti remates 1+ | 1.26 | 70 % | 71 % | 69 % | +1 pts | -12 % | 67 % | — | 1.47 | Empate | Alta probabilidad · cuota por debajo de la justa |
 | Goles Más 1.75 | 1.39 | 70 % | 70 % | 70 % | -0 pts | -3 % | 70 % | +0.5 | 1.47 | Empate | Alta probabilidad · asiática: devuelve 13 % |
 | Ronwen Williams atajadas 3+ | 1.30 | 70 % | 69 % | 69 % | +1 pts | -9 % | 69 % | +0.6 | 1.47 | Expulsión antes del 70′ | Alta probabilidad · cuota por debajo de la justa |
 | Descanso o final: Palmeiras SP | 1.35 | 70 % | 69 % | 70 % | -1 pts | -6 % | 70 % | — | 1.48 | Sorpresa: gana el no favorito | Alta probabilidad · cuota por debajo de la justa · ★ enfoque a favor |
-| Córners Más 8.0 | 1.52 | 70 % | 69 % | 69 % | +0 pts | +6 % | 61 % | +0.5 | 1.48 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 12 % |
 
 ## Con valor según el modelo
 | Selección | Cuota | Prob. | Mercado | Sin contexto | Movimiento | EV | Robustez | Colchón | Cuota mínima | Peor guion | Etiqueta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Córners Mamelodi Sundowns FC Más 5.5 | 6.00 | 26 % | 16 % | 26 % | +0 pts | +56 % | 22 % | -0.2 | 4.18 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) · ⚠ Revisar: la simulación sin contexto se aleja 20 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
 | Más corners: Mamelodi Sundowns FC | 5.40 | 29 % | 13 % | 29 % | -0 pts | +54 % | 26 % | — | 3.76 | Sorpresa: gana el no favorito | Valor frágil (depende de un guion) · ⚠ Revisar: la simulación sin contexto se aleja 31 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) |
-| Khuliso Mudau anota o asiste | 11.75 | 12 % | 7 % | 12 % | +1 pts | +44 % | 0 % | — | 9.76 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Deano van Rooyen anota o asiste | 11.75 | 12 % | 7 % | 11 % | +1 pts | +41 % | 0 % | — | 9.98 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Divine Lunga anota o asiste | 11.25 | 13 % | 8 % | 12 % | +0 pts | +41 % | 0 % | — | 9.52 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Zuko Mdunyelwa anota o asiste | 11.50 | 12 % | 8 % | 12 % | +0 pts | +39 % | 0 % | — | 9.91 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Asekho Tiwani anota o asiste | 11.50 | 12 % | 8 % | 12 % | +0 pts | +39 % | 0 % | — | 9.94 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Kegan Johannes anota o asiste | 11.75 | 12 % | 7 % | 12 % | -0 pts | +37 % | 0 % | — | 10.34 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Deano van Rooyen anota o asiste | 11.75 | 12 % | 7 % | 12 % | +0 pts | +42 % | 0 % | — | 9.93 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Asekho Tiwani anota o asiste | 11.50 | 12 % | 8 % | 12 % | +0 pts | +40 % | 0 % | — | 9.82 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners Mamelodi Sundowns FC Más 4.5 | 3.55 | 39 % | 26 % | 38 % | +0 pts | +37 % | 35 % | +0.1 | 2.73 | Sorpresa: gana el no favorito | Valor · ⚠ Revisar: la simulación sin contexto se aleja 24 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
-| Gomolemo Kekana anota o asiste | 12.50 | 11 % | 7 % | 11 % | -0 pts | +33 % | 0 % | — | 11.60 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Bathusi Aubaas anota o asiste | 9.75 | 13 % | 9 % | 12 % | +1 pts | +27 % | 0 % | — | 9.04 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Matias Esquivel anota o asiste | 8.75 | 14 % | 10 % | 14 % | +0 pts | +26 % | 0 % | — | 8.08 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Thabo Cele anota o asiste | 8.75 | 14 % | 10 % | 14 % | +0 pts | +24 % | 0 % | — | 8.20 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Aubrey Modiba anota o asiste | 8.75 | 14 % | 10 % | 14 % | +0 pts | +22 % | 0 % | — | 8.36 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Divine Lunga anota o asiste | 11.25 | 12 % | 8 % | 12 % | +0 pts | +37 % | 0 % | — | 9.86 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Fawaaz Basadien anota o asiste | 7.90 | 16 % | 11 % | 15 % | +1 pts | +25 % | 0 % | — | 7.23 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners Mamelodi Sundowns FC Más 3.5 | 2.20 | 54 % | 42 % | 55 % | -0 pts | +20 % | 51 % | +0.5 | 1.91 | Sorpresa: gana el no favorito | Valor · ⚠ Revisar: la simulación sin contexto se aleja 24 pts del mercado (¿línea mal copiada, equipo cambiado o dato viejo?) · Línea contra el guion (Más de un equipo que perdió: 2/11) |
-| Fawaaz Basadien anota o asiste | 7.90 | 15 % | 11 % | 15 % | -0 pts | +18 % | 0 % | — | 7.73 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Thapelo Morena anota o asiste | 7.20 | 16 % | 12 % | 16 % | +1 pts | +18 % | 0 % | — | 6.95 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 4.0 | 2.90 | 40 % | 38 % | 41 % | -1 pts | +16 % | 32 % | -0.2 | 2.62 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 19 % |
 | Córners 1.er tiempo Menos 5.0 | 1.90 | 61 % | 58 % | 61 % | -0 pts | +15 % | 50 % | +0.3 | 1.70 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 17 % |
 | Córners 1.er tiempo Menos 3.0 | 5.10 | 22 % | 21 % | 22 % | -0 pts | +11 % | 17 % | -0.6 | 5.06 | Partido abierto (ambos marcan y 3+ goles) | Valor frágil (depende de un guion) · asiática: devuelve 17 % |
@@ -135,8 +128,13 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 | Córners 1.er tiempo Más 3.0 | 1.38 | 77 % | 78 % | 77 % | +0 pts | +6 % | 62 % | +0.6 | 1.34 | Empate | Alta probabilidad · Valor · asiática: devuelve 17 % |
 | Córners Más 8.0 | 1.52 | 70 % | 69 % | 69 % | +0 pts | +6 % | 61 % | +0.5 | 1.48 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 12 % |
 | Córners 1.er tiempo Más 4.0 | 1.83 | 58 % | 60 % | 57 % | +1 pts | +6 % | 44 % | +0.2 | 1.79 | Empate | Valor · asiática: devuelve 19 % |
+| Córners Más 10.0 | 2.42 | 44 % | 43 % | 43 % | +1 pts | +6 % | 38 % | -0.1 | 2.40 | Expulsión antes del 70′ | Valor · asiática: devuelve 12 % |
+| Córners Menos 10.0 | 1.87 | 56 % | 56 % | 56 % | -1 pts | +4 % | 46 % | +0.1 | 1.86 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 12 % |
+| Córners 1.er tiempo Menos 7.0 | 1.20 | 87 % | 83 % | 87 % | -0 pts | +4 % | 78 % | +1.2 | 1.19 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 8 % |
+| Córners Más 7.0 | 1.28 | 81 % | 80 % | 81 % | +1 pts | +4 % | 72 % | +0.8 | 1.27 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 10 % |
+| Córners Menos 11.0 | 1.52 | 68 % | 68 % | 68 % | -1 pts | +3 % | 58 % | +0.4 | 1.52 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 10 % |
 
-Kelly ¼ (dato informativo, no una orden de stake): Córners Mamelodi Sundowns FC Más 5.5 2.8 % de la banca; Más corners: Mamelodi Sundowns FC 3.1 % de la banca; Khuliso Mudau anota o asiste 1.0 % de la banca; Deano van Rooyen anota o asiste 1.0 % de la banca; Divine Lunga anota o asiste 1.0 % de la banca; Zuko Mdunyelwa anota o asiste 0.9 % de la banca; Asekho Tiwani anota o asiste 0.9 % de la banca; Kegan Johannes anota o asiste 0.9 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
+Kelly ¼ (dato informativo, no una orden de stake): Córners Mamelodi Sundowns FC Más 5.5 2.8 % de la banca; Más corners: Mamelodi Sundowns FC 3.1 % de la banca; Deano van Rooyen anota o asiste 1.0 % de la banca; Asekho Tiwani anota o asiste 0.9 % de la banca; Córners Mamelodi Sundowns FC Más 4.5 3.6 % de la banca; Divine Lunga anota o asiste 0.9 % de la banca; Fawaaz Basadien anota o asiste 0.9 % de la banca; Córners Mamelodi Sundowns FC Más 3.5 4.1 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
 
 ## Sistemas de tipsters que este partido cumple (solo para medir, no para decidir)
 | Sistema | Regla | Selección que propone | Historial con cuotas reales |

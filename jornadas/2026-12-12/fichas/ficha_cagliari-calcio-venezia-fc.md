@@ -1,5 +1,5 @@
 # Ficha — Cagliari Calcio - Venezia FC
-Italia Serie A · 2026-12-12 09:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:24:25.955Z · 624 mercados
+Italia Serie A · 2026-12-12 09:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:02:28.155Z · 624 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -15,7 +15,7 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Fueras de juego | total | Menos 5.5 | 1.24 | +1.2 | 8 de 10 | 8 de 10 |
 | Fueras de juego | total | Más 2.5 | 1.27 | +1.8 | 9 de 10 | 8 de 10 |
 | Fueras de juego | total | Más 3.5 | 1.67 | +0.8 | 7 de 10 | 7 de 10 |
-| Goles | total | Menos 3.5 | 1.29 | +1.1 | 7 de 10 | 8 de 10 |
+| Goles | total | Menos 3.5 | 1.3 | +1.1 | 7 de 10 | 8 de 10 |
 | Remates | local | Menos 16.5 | 1.26 | +4.1 | 9 de 10 | 7 de 10 |
 | Remates | total | Menos 31.5 | 1.24 | +2.2 | 7 de 10 | 7 de 10 |
 | Remates | total | Más 23.5 | 1.25 | +5.8 | 7 de 10 | 10 de 10 |
@@ -231,7 +231,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.1, visitante 1.25
 | 0.5 | @1.08 · col +1.9 · L 10 de 10 · V 9 de 10 · D 4 de 6 ✓ | @7.9 · col -1.9 · L 0 de 10 · V 1 de 10 · D 2 de 6 |
 | 1.5 | @1.36 · col +0.8 · L 7 de 10 · V 6 de 10 · D 4 de 6 | @3.15 · col -0.8 · L 3 de 10 · V 4 de 10 · D 2 de 6 |
 | 2.5 | @2.07 · col -0.1 · L 4 de 10 · V 4 de 10 · D 4 de 6 | @1.75 · col +0.1 · L 6 de 10 · V 6 de 10 · D 2 de 6 |
-| 3.5 | @3.6 · col -1.1 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.29 · col +1.1 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
+| 3.5 | @3.6 · col -1.1 · L 3 de 10 · V 2 de 10 · D 1 de 6 | @1.3 · col +1.1 · L 7 de 10 · V 8 de 10 · D 5 de 6 ✓ |
 | 4.5 | @6.8 · col -2.1 · L 1 de 10 · V 0 de 10 · D 1 de 6 | @1.11 · col +2.1 · L 9 de 10 · V 10 de 10 · D 5 de 6 ✓ |
 | 5.5 | @11.75 · col -3.1 · L 1 de 10 · V 0 de 10 · D 0 de 6 | @1.04 · col +3.1 · L 9 de 10 · V 10 de 10 · D 6 de 6 ✓ |
 
@@ -239,7 +239,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.1, visitante 1.25
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.36 · col +0.6 · L 6 de 10 · V 8 de 10 · D 4 de 6 | @2.95 · col -0.6 · L 4 de 10 · V 2 de 10 · D 2 de 6 |
+| 0.5 | @1.36 · col +0.6 · L 6 de 10 · V 8 de 10 · D 4 de 6 | @3.0 · col -0.6 · L 4 de 10 · V 2 de 10 · D 2 de 6 |
 | 1.5 | @2.62 · col -0.4 · L 1 de 10 · V 4 de 10 · D 2 de 6 | @1.45 · col +0.4 · L 9 de 10 · V 6 de 10 · D 4 de 6 |
 | 2.5 | @5.9 · col -1.4 · L 0 de 10 · V 2 de 10 · D 1 de 6 | @1.11 · col +1.4 · L 10 de 10 · V 8 de 10 · D 5 de 6 ✓ |
 
@@ -275,6 +275,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.95, visitante 1.6
 | 0.5 | @1.26 · col +1.4 · L 8 de 10 · V 7 de 10 · D 5 de 6 ✓ | @3.65 · col -1.4 · L 2 de 10 · V 3 de 10 · D 1 de 6 |
 | 1.5 | @2.12 · col +0.5 · L 7 de 10 · V 4 de 10 · D 4 de 6 | @1.67 · col -0.5 · L 3 de 10 · V 6 de 10 · D 2 de 6 |
 | 2.5 | @4.3 · col -0.6 · L 4 de 10 · V 3 de 10 · D 2 de 6 | @1.19 · col +0.6 · L 6 de 10 · V 7 de 10 · D 4 de 6 |
+| 3.5 | @8.5 · col -1.6 · L 2 de 10 · V 1 de 10 · D 0 de 6 | @1.05 · col +1.6 · L 8 de 10 · V 9 de 10 · D 6 de 6 ✓ |
 
 **visitante**
 
@@ -283,6 +284,7 @@ Muestra: local 10, visitante 10, directos 6. Esperado: local 1.95, visitante 1.6
 | 0.5 | @1.17 · col +1.1 · L 8 de 10 · V 7 de 10 · D 5 de 6 ✓ | @4.6 · col -1.1 · L 2 de 10 · V 3 de 10 · D 1 de 6 |
 | 1.5 | @1.78 · col +0.1 · L 2 de 10 · V 6 de 10 · D 3 de 6 | @1.98 · col -0.1 · L 8 de 10 · V 4 de 10 · D 3 de 6 |
 | 2.5 | @3.25 · col -0.9 · L 1 de 10 · V 3 de 10 · D 1 de 6 | @1.31 · col +0.9 · L 9 de 10 · V 7 de 10 · D 5 de 6 ✓ |
+| 3.5 | @6.4 · col -1.9 · L 0 de 10 · V 2 de 10 · D 1 de 6 | @1.1 · col +1.9 · L 10 de 10 · V 8 de 10 · D 5 de 6 ✓ |
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 
@@ -293,14 +295,14 @@ Muestra: local 10, visitante 10, directos 6.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.78 | 4 de 10 | 3 de 10 | 3 de 6 |  |
-| no | 1.98 | 6 de 10 | 7 de 10 | 3 de 6 |  |
+| si | 1.75 | 4 de 10 | 3 de 10 | 3 de 6 |  |
+| no | 2.0 | 6 de 10 | 7 de 10 | 3 de 6 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 2.9 | 2 de 10 | 6 de 10 | 2 de 6 |  |
+| 1 | 2.92 | 2 de 10 | 6 de 10 | 2 de 6 |  |
 | X | 3.15 | 1 de 10 | 1 de 10 | 2 de 6 |  |
 | 2 | 2.57 | 7 de 10 | 3 de 10 | 2 de 6 |  |
 | 1X | 1.53 | 3 de 10 | 7 de 10 | 4 de 6 |  |

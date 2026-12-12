@@ -1,5 +1,5 @@
 # Ficha — Kalamata - Panaitolikos
-Grecia Super League 1 · 2026-12-12 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:25:24.805Z · 308 mercados
+Grecia Super League 1 · 2026-12-12 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:02:47.388Z · 308 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -17,9 +17,11 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Goles | local | Más 0.5 | 1.21 | +1.6 | 8 de 10 | 9 de 10 |
 | Goles | total | Más 1.5 | 1.33 | +1.6 | 9 de 10 | 8 de 10 |
 | Saques de meta | visitante | Menos 10.5 | 1.27 | +2.3 | 9 de 10 | 7 de 10 |
+| Tarjetas | local | Menos 3.5 | 1.42 | +1.6 | 9 de 10 | 7 de 10 |
 | Tarjetas | total | Menos 8.5 | 1.26 | +4.0 | 10 de 10 | 10 de 10 |
 | Tarjetas | total | Menos 7.5 | 1.44 | +3.0 | 10 de 10 | 9 de 10 |
 | Tarjetas | total | Menos 6.5 | 1.75 | +2.0 | 9 de 10 | 7 de 10 |
+| Tarjetas | visitante | Menos 4.5 | 1.37 | +1.9 | 9 de 10 | 9 de 10 |
 | Tarjetas | visitante | Menos 3.5 | 1.83 | +0.9 | 9 de 10 | 7 de 10 |
 | Tiros al arco | local | Más 3.5 | 1.31 | +1.6 | 7 de 10 | 7 de 10 |
 | Tiros al arco | total | Menos 10.5 | 1.27 | +2.4 | 7 de 10 | 8 de 10 |
@@ -45,7 +47,7 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 4.0, visitante 5.3,
 | 8.5 | @1.82 · col +0.8 · L 8 de 10 · V 5 de 10 · D 1 de 2 | @1.93 · col -0.8 · L 2 de 10 · V 5 de 10 · D 1 de 2 |
 | 9.5 | @2.37 · col -0.2 · L 3 de 10 · V 5 de 10 · D 1 de 2 | @1.55 · col +0.2 · L 7 de 10 · V 5 de 10 · D 1 de 2 |
 | 10.5 | @3.25 · col -1.2 · L 3 de 10 · V 4 de 10 · D 0 de 2 | @1.31 · col +1.2 · L 7 de 10 · V 6 de 10 · D 2 de 2 |
-| 11.5 | @4.5 · col -2.2 · L 1 de 10 · V 3 de 10 · D 0 de 2 | @1.18 · col +2.2 · L 9 de 10 · V 7 de 10 · D 2 de 2 ✓ |
+| 11.5 | @4.55 · col -2.2 · L 1 de 10 · V 3 de 10 · D 0 de 2 | @1.18 · col +2.2 · L 9 de 10 · V 7 de 10 · D 2 de 2 ✓ |
 | 12.5 | @6.2 · col -3.2 · L 0 de 10 · V 0 de 10 · D 0 de 2 | @1.1 · col +3.2 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ |
 | 13.5 | @8.25 · col -4.2 · L 0 de 10 · V 0 de 10 · D 0 de 2 | @1.05 · col +4.2 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ |
 
@@ -69,10 +71,10 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 4.0, visitante 5.3,
 | 1.5 | @1.12 · col +3.8 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ | — |
 | 2.5 | @1.37 · col +2.8 · L 10 de 10 · V 8 de 10 · D 2 de 2 ✓ | — |
 | 3.5 | @1.9 · col +1.8 · L 10 de 10 · V 6 de 10 · D 2 de 2 | — |
-| 4.5 | @2.92 · col +0.8 · L 9 de 10 · V 4 de 10 · D 1 de 2 | — |
-| 5.5 | @4.7 · col -0.2 · L 7 de 10 · V 1 de 10 · D 1 de 2 | — |
+| 4.5 | @2.9 · col +0.8 · L 9 de 10 · V 4 de 10 · D 1 de 2 | — |
+| 5.5 | @4.65 · col -0.2 · L 7 de 10 · V 1 de 10 · D 1 de 2 | — |
 | 6.5 | @7.5 · col -1.2 · L 5 de 10 · V 1 de 10 · D 0 de 2 | — |
-| 7.5 | @10.5 · col -2.2 · L 3 de 10 · V 0 de 10 · D 0 de 2 | — |
+| 7.5 | @10.75 · col -2.2 · L 3 de 10 · V 0 de 10 · D 0 de 2 | — |
 
 ## Estadísticas del partido
 
@@ -243,7 +245,7 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 2.05, visitante 1.0
 |---|---|---|
 | 0.5 | @1.08 · col +2.6 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ | @8.25 · col -2.6 · L 0 de 10 · V 0 de 10 · D 0 de 2 |
 | 1.5 | @1.33 · col +1.6 · L 9 de 10 · V 8 de 10 · D 2 de 2 ✓ | @3.35 · col -1.6 · L 1 de 10 · V 2 de 10 · D 0 de 2 |
-| 2.5 | @1.98 · col +0.6 · L 6 de 10 · V 6 de 10 · D 1 de 2 | @1.85 · col -0.6 · L 4 de 10 · V 4 de 10 · D 1 de 2 |
+| 2.5 | @1.98 · col +0.6 · L 6 de 10 · V 6 de 10 · D 1 de 2 | @1.83 · col -0.6 · L 4 de 10 · V 4 de 10 · D 1 de 2 |
 | 3.5 | @3.3 · col -0.4 · L 6 de 10 · V 2 de 10 · D 1 de 2 | @1.34 · col +0.4 · L 4 de 10 · V 8 de 10 · D 1 de 2 |
 | 4.5 | @6.1 · col -1.4 · L 2 de 10 · V 1 de 10 · D 1 de 2 | @1.13 · col +1.4 · L 8 de 10 · V 9 de 10 · D 1 de 2 ✓ |
 | 5.5 | @10.75 · col -2.4 · L 1 de 10 · V 0 de 10 · D 1 de 2 | @1.04 · col +2.4 · L 9 de 10 · V 10 de 10 · D 1 de 2 ✓ |
@@ -262,8 +264,8 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 2.05, visitante 1.0
 | Línea | Más | Menos |
 |---|---|---|
 | 0.5 | @1.47 · col +0.6 · L 9 de 10 · V 3 de 10 · D 2 de 2 | @2.57 · col -0.6 · L 1 de 10 · V 7 de 10 · D 0 de 2 |
-| 1.5 | @3.2 · col -0.5 · L 4 de 10 · V 1 de 10 · D 2 de 2 | @1.32 · col +0.5 · L 6 de 10 · V 9 de 10 · D 0 de 2 |
-| 2.5 | @7.7 · col -1.4 · L 2 de 10 · V 0 de 10 · D 0 de 2 | @1.06 · col +1.4 · L 8 de 10 · V 10 de 10 · D 2 de 2 ✓ |
+| 1.5 | @3.25 · col -0.5 · L 4 de 10 · V 1 de 10 · D 2 de 2 | @1.31 · col +0.5 · L 6 de 10 · V 9 de 10 · D 0 de 2 |
+| 2.5 | @7.8 · col -1.4 · L 2 de 10 · V 0 de 10 · D 0 de 2 | @1.06 · col +1.4 · L 8 de 10 · V 10 de 10 · D 2 de 2 ✓ |
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
@@ -287,13 +289,21 @@ Muestra: local 10, visitante 10, directos 2. Esperado: local 1.9, visitante 2.55
 
 | Línea | Más | Menos |
 |---|---|---|
+| 1.5 | @1.24 · col +0.4 · L 5 de 10 · V 5 de 10 · D 2 de 2 | @3.8 · col -0.4 · L 5 de 10 · V 5 de 10 · D 0 de 2 |
 | 2.5 | @1.72 · col -0.6 · L 3 de 10 · V 4 de 10 · D 2 de 2 | @2.05 · col +0.6 · L 7 de 10 · V 6 de 10 · D 0 de 2 |
+| 3.5 | @2.72 · col -1.6 · L 1 de 10 · V 3 de 10 · D 1 de 2 | @1.42 · col +1.6 · L 9 de 10 · V 7 de 10 · D 1 de 2 ✓ |
+| 4.5 | @4.7 · col -2.6 · L 0 de 10 · V 0 de 10 · D 1 de 2 | @1.17 · col +2.6 · L 10 de 10 · V 10 de 10 · D 1 de 2 ✓ |
+| 5.5 | @7.9 · col -3.6 · L 0 de 10 · V 0 de 10 · D 0 de 2 | @1.06 · col +3.6 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
+| 1.5 | @1.12 · col +1.1 · L 8 de 10 · V 9 de 10 · D 2 de 2 ✓ | @5.7 · col -1.1 · L 2 de 10 · V 1 de 10 · D 0 de 2 |
+| 2.5 | @1.37 · col +0.1 · L 2 de 10 · V 7 de 10 · D 1 de 2 | @2.95 · col -0.1 · L 8 de 10 · V 3 de 10 · D 1 de 2 |
 | 3.5 | @1.9 · col -0.9 · L 1 de 10 · V 3 de 10 · D 0 de 2 | @1.83 · col +0.9 · L 9 de 10 · V 7 de 10 · D 2 de 2 ✓ |
+| 4.5 | @2.95 · col -1.9 · L 1 de 10 · V 1 de 10 · D 0 de 2 | @1.37 · col +1.9 · L 9 de 10 · V 9 de 10 · D 2 de 2 ✓ |
+| 5.5 | @4.8 · col -3.0 · L 0 de 10 · V 0 de 10 · D 0 de 2 | @1.16 · col +3.0 · L 10 de 10 · V 10 de 10 · D 2 de 2 ✓ |
 
 ## Ambos marcan y resultado (1X2 / doble oportunidad)
 

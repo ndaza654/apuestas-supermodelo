@@ -1,5 +1,5 @@
 # Ficha — Le Havre AC - Le Mans UC 72
-Francia Ligue 1 · 2026-12-12 14:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:24:32.643Z · 573 mercados
+Francia Ligue 1 · 2026-12-12 14:45 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:32.986Z · 565 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.

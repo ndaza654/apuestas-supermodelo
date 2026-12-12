@@ -1,7 +1,7 @@
 # Melbourne Victory - Newcastle Jets
 Australia A-League · 2026-12-12 03:40
 
-**Tipo de partido:** Favorito leve · abierto · normal · **Favorito:** Melbourne Victory · primer gol: local 55 %, visitante 42 %, nadie 3 % · gol del favorito antes del 35′: 38 %
+**Tipo de partido:** Favorito leve · abierto · normal · **Favorito:** Melbourne Victory · primer gol: local 54 %, visitante 42 %, nadie 4 % · gol del favorito antes del 35′: 36 %
 
 ## Enfoque de mercados (qué mercados le quedan bien al contexto)
 Enfoque: mirar primero Goles del partido (Más), Ambos marcan.
@@ -12,105 +12,106 @@ Enfoque: mirar primero Goles del partido (Más), Ambos marcan.
 | Ambos marcan | ✅ favorece | los dos tienen producción para marcar |
 | Resultado / hándicap | ➖ neutro | Melbourne Victory favorito leve: el precio ya lo recoge |
 | Córners totales | ➖ neutro | ni a favor ni en contra |
-| Tarjetas y faltas | ❔ sin señal | árbitro sin dato |
+| Tarjetas y faltas | ➖ neutro | árbitro sin dato |
+| Líneas de jugador | ➖ neutro | se pueden mirar con la alineación de la ficha |
 
 Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades. Si el número dice otra cosa, manda el número.
 
 ## Guiones del partido (solo para medir qué línea aguanta; el enfoque de arriba es lo que orienta)
 | Guion | Probabilidad |
 |---|---|
-| Partido abierto (ambos marcan y 3+ goles) | 36 % |
-| Sorpresa: gana el no favorito | 26 % |
-| Empate | 12 % |
-| Favorito golpea temprano y gana | 9 % |
+| Partido abierto (ambos marcan y 3+ goles) | 34 % |
+| Sorpresa: gana el no favorito | 27 % |
+| Empate | 13 % |
 | Expulsión antes del 70′ | 9 % |
+| Favorito golpea temprano y gana | 9 % |
 | Favorito gana en partido trabado | 8 % |
 
 ## Lo que cambió el contexto
-- Árbitro sin promedio: tarjetas en neutro (confianza baja en tarjetas).
+- Árbitro con promedio pero sin media de la liga (ni en la ficha ni en el prior): tarjetas en neutro.
 - visitante necesita ganar: con empate después del 60′ se vuelca como si perdiera.
 - Cada efecto se aplica solo en la parte que se supone que Betano todavía no puso en el precio (config.FUERZA_CONTEXTO). Hechos frescos que van completos: ninguno.
 
 ## Medias esperadas (con contexto)
 | | Goles | Remates | Al arco | Córners | Faltas | Tarjetas |
 |---|---|---|---|---|---|---|
-| local | 1.87 | 16.3 | 5.7 | 5.3 | 11.8 | 1.9 |
-| visitante | 1.43 | 11.9 | 4.3 | 5.3 | 11.8 | 2.0 |
+| local | 1.82 | 16.1 | 5.7 | 5.2 | 11.8 | 1.9 |
+| visitante | 1.47 | 12.1 | 4.3 | 5.2 | 11.8 | 2.0 |
 
 ## Media esperada por mercado (modelo con contexto; entre paréntesis lo que espera Betano; rango del 80 % de los partidos simulados)
 | Mercado | Total | Local | Visitante | 1.er tiempo | 2.º tiempo |
 |---|---|---|---|---|---|
-| Goles | 3.3 (3.3) · 1–6 | 1.9 (1.9) · 0–4 | 1.4 (1.4) · 0–3 | 1.5 (1.4) · 0–3 | 1.8 (1.9) · 0–4 |
-| Córners | 10.6 (10.7) · 6–15 | 5.3 · 2–9 | 5.3 · 2–9 | 4.7 (5.2) · 2–8 | 5.9 (5.6) · 3–9 |
-| Tarjetas (amarilla 1, roja 2) | 3.9 (3.9) · 1–7 | 1.9 (1.9) · 0–4 | 2.0 (2.0) · 0–4 | 1.3 (1.4) · 0–3 | 2.6 · 1–5 |
-| Remates | 28.3 (28.1) · 21–36 | 16.3 (16.3) · 10–23 | 12.0 (11.9) · 7–17 | 12.6 · 8–18 | 15.7 · 10–21 |
-| Tiros al arco | 10.1 (10.0) · 6–14 | 5.7 (5.7) · 3–9 | 4.3 (4.3) · 2–7 | 4.5 · 2–7 | 5.6 · 3–9 |
-| Faltas | 23.7 · 17–30 | 11.9 · 8–16 | 11.8 · 7–16 | 10.6 · 7–15 | 13.1 · 9–18 |
+| Goles | 3.2 (3.3) · 1–6 | 1.8 (1.8) · 0–3 | 1.4 (1.5) · 0–3 | 1.4 (1.4) · 0–3 | 1.8 (1.9) · 0–4 |
+| Córners | 10.4 (10.5) · 6–15 | 5.2 · 2–9 | 5.2 · 2–9 | 4.6 (5.0) · 2–7 | 5.8 (5.5) · 3–9 |
+| Tarjetas (amarilla 1, roja 2) | 3.9 (3.9) · 1–7 | 1.9 (1.9) · 0–4 | 2.0 (2.0) · 0–4 | 1.3 (1.3) · 0–3 | 2.5 · 1–5 |
+| Remates | 28.1 (27.9) · 21–36 | 16.0 (16.1) · 10–23 | 12.1 (12.1) · 7–18 | 12.5 · 8–17 | 15.6 · 10–21 |
+| Tiros al arco | 10.0 (10.0) · 6–14 | 5.7 (5.7) · 3–9 | 4.3 (4.3) · 2–7 | 4.4 · 2–7 | 5.5 · 3–9 |
+| Faltas | 23.6 · 18–30 | 11.8 · 7–16 | 11.8 · 8–16 | 10.6 · 7–15 | 13.0 · 9–18 |
 | Fueras de lugar | 3.6 · 1–6 | 1.8 · 0–4 | 1.8 · 0–4 | 1.6 · 0–3 | 2.0 · 0–4 |
-| Saques de meta | 16.0 · 10–23 | 8.2 · 4–13 | 7.9 · 4–13 | 7.2 · 3–11 | 8.9 · 5–14 |
-| Saques de banda | 40.1 · 29–52 | 20.0 · 12–28 | 20.1 · 13–28 | 17.9 · 12–25 | 22.2 · 15–30 |
-| Atajadas del portero | — | 2.9 · 1–5 | 3.9 · 1–7 | — | — |
+| Saques de meta | 16.1 · 10–23 | 8.1 · 4–13 | 7.9 · 4–13 | 7.2 · 3–11 | 8.9 · 5–14 |
+| Saques de banda | 40.1 · 29–52 | 20.0 · 12–28 | 20.0 · 12–28 | 17.9 · 11–25 | 22.2 · 15–30 |
+| Atajadas del portero | — | 2.8 · 1–5 | 3.9 · 1–7 | — | — |
 
 ## Lectura por mercado (la línea que mejor encaja con este partido en cada mercado)
 | Mercado | Línea | Cuota | Prob. | Robustez | Brilla si… | La mata si… | Etiqueta |
 |---|---|---|---|---|---|---|---|
-| Goles | Goles Newcastle Jets Más 0.5 | 1.26 | 77 % | (lo define el marcador) | Sorpresa: gana el no favorito (100 %) | Favorito golpea temprano y gana (0 %) | Alta probabilidad · ★ enfoque a favor |
-| Ambos marcan | Ambos marcan: Sí | 1.45 | 67 % | (lo define el marcador) | Partido abierto (ambos marcan y 3+ goles) (100 %) | Favorito golpea temprano y gana (0 %) | Alta probabilidad · ★ enfoque a favor |
-| Resultado y hándicap | No hay empate | 1.25 | 77 % | (lo define el marcador) | Sorpresa: gana el no favorito (100 %) | Empate (0 %) | Alta probabilidad |
-| Córners | Córners 1.er tiempo Menos 7.0 | 1.29 | 83 % | 76 % | Empate (79 %) | Favorito golpea temprano y gana (75 %) | Alta probabilidad · Valor · asiática: devuelve 9 % |
-| Tarjetas | Ambos 1+ tarjetas: Sí | 1.29 | 76 % | 75 % | Expulsión antes del 70′ (86 %) | Favorito golpea temprano y gana (70 %) | Alta probabilidad |
-| Remates | Remates Newcastle Jets Más 9.5 | 1.31 | 72 % | 68 % | Partido abierto (ambos marcan y 3+ goles) (78 %) | Favorito gana en partido trabado (58 %) | Alta probabilidad · cuota por debajo de la justa |
-| Tiros al arco | Tiros al arco Newcastle Jets Menos 5.5 | 1.31 | 73 % | 56 % | Favorito gana en partido trabado (92 %) | Sorpresa: gana el no favorito (56 %) | Alta probabilidad |
-| Quién saca más | Más corners: Newcastle Jets | 2.70 | 39 % | 32 % | Favorito golpea temprano y gana (46 %) | Sorpresa: gana el no favorito (32 %) | Justa |
+| Goles | Goles Menos 4.5 | 1.28 | 78 % | (lo define el marcador) | Empate (100 %) | Partido abierto (ambos marcan y 3+ goles) (61 %) | Alta probabilidad |
+| Ambos marcan | Ambos marcan: Sí | 1.45 | 65 % | (lo define el marcador) | Partido abierto (ambos marcan y 3+ goles) (100 %) | Favorito golpea temprano y gana (0 %) | Alta probabilidad · cuota por debajo de la justa · ★ enfoque a favor |
+| Resultado y hándicap | No hay empate | 1.25 | 76 % | (lo define el marcador) | Sorpresa: gana el no favorito (100 %) | Empate (0 %) | Alta probabilidad |
+| Córners | Córners 1.er tiempo Menos 7.0 | 1.26 | 85 % | 78 % | Favorito golpea temprano y gana (80 %) | Partido abierto (ambos marcan y 3+ goles) (78 %) | Alta probabilidad · Valor · asiática: devuelve 9 % |
+| Tarjetas | Ambos 1+ tarjetas: Sí | 1.29 | 76 % | 74 % | Expulsión antes del 70′ (88 %) | Favorito golpea temprano y gana (70 %) | Alta probabilidad |
+| Remates | Remates Newcastle Jets Más 9.5 | 1.29 | 74 % | 71 % | Partido abierto (ambos marcan y 3+ goles) (79 %) | Favorito gana en partido trabado (60 %) | Alta probabilidad · cuota por debajo de la justa |
+| Tiros al arco | Tiros al arco Newcastle Jets Menos 5.5 | 1.31 | 74 % | 58 % | Favorito gana en partido trabado (94 %) | Sorpresa: gana el no favorito (58 %) | Alta probabilidad |
+| Quién saca más | Más corners: Newcastle Jets | 2.47 | 40 % | 34 % | Favorito golpea temprano y gana (50 %) | Sorpresa: gana el no favorito (34 %) | Justa |
 
 Si el guion que la mata es justo el que tu lectura del partido ve probable, esa línea no va, aunque el número sea alto.
 
 ## Alta probabilidad y robustas (aguantan en los guiones principales)
 | Selección | Cuota | Prob. | Mercado | Sin contexto | Movimiento | EV | Robustez | Colchón | Cuota mínima | Peor guion | Etiqueta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Córners 1.er tiempo Menos 7.0 | 1.29 | 83 % | 80 % | 83 % | +0 pts | +8 % | 76 % | +1.0 | 1.23 | Favorito golpea temprano y gana | Alta probabilidad · Valor · asiática: devuelve 9 % |
-| Córners 1.er tiempo Más 3.0 | 1.28 | 81 % | 82 % | 81 % | -0 pts | +4 % | 67 % | +0.8 | 1.27 | Empate | Alta probabilidad · Valor · asiática: devuelve 16 % |
-| Córners Más 8.0 | 1.31 | 78 % | 78 % | 78 % | +0 pts | +3 % | 71 % | +0.7 | 1.31 | Expulsión antes del 70′ | Alta probabilidad · asiática: devuelve 10 % |
-| Goles Newcastle Jets Más 0.5 | 1.26 | 77 % | 77 % | 77 % | +0 pts | -3 % | 77 % | +0.8 | 1.33 | Favorito golpea temprano y gana | Alta probabilidad · ★ enfoque a favor |
-| Córners Menos 13.0 | 1.31 | 77 % | 77 % | 78 % | -1 pts | +1 % | 68 % | +0.7 | 1.33 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · asiática: devuelve 8 % |
-| Córners 1.er tiempo Menos 6.5 | 1.29 | 77 % | 75 % | 77 % | -0 pts | -1 % | 76 % | +0.8 | 1.34 | Favorito golpea temprano y gana | Alta probabilidad |
-| No hay empate | 1.25 | 77 % | 76 % | 75 % | +1 pts | -4 % | 77 % | — | 1.34 | Empate | Alta probabilidad |
-| Goles 1.er tiempo Más 0.5 | 1.29 | 76 % | 75 % | 76 % | -0 pts | -2 % | 76 % | +0.8 | 1.36 | Favorito gana en partido trabado | Alta probabilidad · ★ enfoque a favor |
-| Goles Menos 4.5 | 1.28 | 76 % | 76 % | 76 % | -1 pts | -3 % | 76 % | +0.7 | 1.36 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
-| Ambos 1+ tarjetas: Sí | 1.29 | 76 % | 75 % | 76 % | -0 pts | -2 % | 75 % | — | 1.36 | Favorito golpea temprano y gana | Alta probabilidad |
-| Hándicap Newcastle Jets +2 | 1.31 | 74 % | 74 % | 75 % | -1 pts | -3 % | 74 % | — | 1.38 | Favorito golpea temprano y gana | Alta probabilidad |
-| Remates Más 24.5 | 1.30 | 73 % | 74 % | 74 % | -0 pts | -4 % | 65 % | +0.6 | 1.40 | Favorito gana en partido trabado | Alta probabilidad |
-| Remates Menos 31.5 | 1.29 | 73 % | 75 % | 73 % | -0 pts | -6 % | 65 % | +0.5 | 1.41 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · cuota por debajo de la justa |
-| Tiros al arco Newcastle Jets Menos 5.5 | 1.31 | 73 % | 74 % | 73 % | -0 pts | -5 % | 56 % | +0.5 | 1.41 | Sorpresa: gana el no favorito | Alta probabilidad |
-| Córners Más 8.5 | 1.31 | 73 % | 74 % | 72 % | +0 pts | -5 % | 73 % | +0.6 | 1.42 | Expulsión antes del 70′ | Alta probabilidad |
-| Remates Newcastle Jets Más 9.5 | 1.31 | 72 % | 74 % | 72 % | -0 pts | -5 % | 68 % | +0.6 | 1.43 | Favorito gana en partido trabado | Alta probabilidad · cuota por debajo de la justa |
-| Córners Menos 12.5 | 1.31 | 72 % | 74 % | 73 % | -1 pts | -6 % | 70 % | +0.5 | 1.43 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · cuota por debajo de la justa |
-| Córners 1.er tiempo Más 3.5 | 1.28 | 72 % | 76 % | 72 % | +0 pts | -8 % | 70 % | +0.5 | 1.43 | Empate | Alta probabilidad · cuota por debajo de la justa |
-| Remates Melbourne Victory Más 13.5 | 1.30 | 72 % | 74 % | 72 % | -0 pts | -7 % | 64 % | +0.6 | 1.43 | Empate | Alta probabilidad · cuota por debajo de la justa |
-| Hándicap Newcastle Jets +1.25 | 1.37 | 72 % | 72 % | 72 % | -0 pts | -2 % | 72 % | — | 1.44 | Favorito golpea temprano y gana | Alta probabilidad · asiática: devuelve 11 % |
-| Goles Melbourne Victory Menos 2.5 | 1.35 | 71 % | 71 % | 71 % | +0 pts | -4 % | 72 % | +0.5 | 1.44 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
-| Goles 2.º tiempo Menos 2.5 | 1.37 | 71 % | 70 % | 71 % | -0 pts | -3 % | 71 % | +0.5 | 1.45 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
-| Goles 1.er tiempo Más 0.75 | 1.39 | 71 % | 70 % | 71 % | -0 pts | -1 % | 71 % | +0.6 | 1.45 | Favorito gana en partido trabado | Alta probabilidad · asiática: devuelve 17 % · ★ enfoque a favor |
-| Córners 1.er tiempo Menos 6.0 | 1.60 | 71 % | 67 % | 71 % | -0 pts | +13 % | 62 % | +0.6 | 1.45 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 13 % |
-| Tarjetas Más 2.5 | 1.37 | 71 % | 70 % | 71 % | +0 pts | -3 % | 68 % | +0.6 | 1.46 | Favorito golpea temprano y gana | Alta probabilidad |
+| Córners 1.er tiempo Menos 7.0 | 1.26 | 85 % | 81 % | 85 % | +1 pts | +7 % | 78 % | +1.1 | 1.21 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 9 % |
+| Córners 1.er tiempo Más 3.0 | 1.30 | 80 % | 81 % | 80 % | -1 pts | +4 % | 66 % | +0.7 | 1.29 | Favorito gana en partido trabado | Alta probabilidad · Valor · asiática: devuelve 16 % |
+| Córners 1.er tiempo Menos 6.5 | 1.26 | 79 % | 77 % | 79 % | +1 pts | +0 % | 79 % | +0.9 | 1.30 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
+| Córners Menos 13.0 | 1.28 | 79 % | 79 % | 79 % | -0 pts | +2 % | 71 % | +0.8 | 1.30 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · asiática: devuelve 8 % |
+| Goles Menos 4.5 | 1.28 | 78 % | 76 % | 76 % | +2 pts | -1 % | 78 % | +0.7 | 1.33 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
+| Goles Newcastle Jets Más 0.5 | 1.25 | 77 % | 78 % | 78 % | -0 pts | -3 % | 77 % | +0.8 | 1.33 | Favorito golpea temprano y gana | Alta probabilidad · ★ enfoque a favor |
+| Córners Más 8.0 | 1.34 | 77 % | 77 % | 77 % | +0 pts | +3 % | 70 % | +0.7 | 1.34 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 10 % |
+| No hay empate | 1.25 | 76 % | 76 % | 75 % | +1 pts | -4 % | 76 % | — | 1.35 | Empate | Alta probabilidad |
+| Hándicap Newcastle Jets +2 | 1.28 | 76 % | 76 % | 77 % | -1 pts | -3 % | 76 % | — | 1.36 | Favorito golpea temprano y gana | Alta probabilidad |
+| Ambos 1+ tarjetas: Sí | 1.29 | 76 % | 75 % | 76 % | +0 pts | -2 % | 74 % | — | 1.36 | Favorito golpea temprano y gana | Alta probabilidad |
+| Goles 1.er tiempo Más 0.5 | 1.29 | 75 % | 75 % | 76 % | -1 pts | -4 % | 75 % | +0.8 | 1.38 | Favorito gana en partido trabado | Alta probabilidad · ★ enfoque a favor |
+| Córners Menos 12.5 | 1.28 | 75 % | 76 % | 75 % | -0 pts | -4 % | 72 % | +0.6 | 1.38 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
+| Remates Menos 31.5 | 1.27 | 74 % | 76 % | 74 % | +0 pts | -6 % | 65 % | +0.6 | 1.39 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · cuota por debajo de la justa |
+| Tiros al arco Newcastle Jets Menos 5.5 | 1.31 | 74 % | 74 % | 73 % | +1 pts | -3 % | 58 % | +0.6 | 1.39 | Sorpresa: gana el no favorito | Alta probabilidad |
+| Remates Newcastle Jets Más 9.5 | 1.29 | 74 % | 75 % | 74 % | -0 pts | -5 % | 71 % | +0.6 | 1.40 | Favorito gana en partido trabado | Alta probabilidad · cuota por debajo de la justa |
+| Córners 1.er tiempo Menos 6.0 | 1.55 | 73 % | 69 % | 73 % | +1 pts | +14 % | 64 % | +0.6 | 1.40 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 13 % |
+| Remates Melbourne Victory Menos 18.5 | 1.29 | 73 % | 75 % | 73 % | +0 pts | -6 % | 67 % | +0.5 | 1.41 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · cuota por debajo de la justa |
+| Goles Melbourne Victory Menos 2.5 | 1.33 | 73 % | 73 % | 73 % | +1 pts | -3 % | 73 % | +0.5 | 1.41 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
+| Goles Menos 4.0 | 1.38 | 73 % | 71 % | 71 % | +1 pts | +0 % | 72 % | +0.4 | 1.42 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · asiática: devuelve 18 % |
+| Remates Más 24.5 | 1.32 | 72 % | 73 % | 73 % | -0 pts | -5 % | 62 % | +0.6 | 1.43 | Favorito golpea temprano y gana | Alta probabilidad |
+| Goles 2.º tiempo Menos 2.5 | 1.37 | 72 % | 70 % | 72 % | +0 pts | -1 % | 72 % | +0.5 | 1.43 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad |
+| Tarjetas Melbourne Victory Menos 2.5 | 1.36 | 71 % | 71 % | 71 % | +0 pts | -3 % | 72 % | +0.4 | 1.45 | Expulsión antes del 70′ | Alta probabilidad |
+| Córners Más 8.5 | 1.34 | 71 % | 72 % | 70 % | +1 pts | -5 % | 71 % | +0.6 | 1.45 | Expulsión antes del 70′ | Alta probabilidad |
+| Tarjetas Más 2.5 | 1.37 | 71 % | 70 % | 71 % | -0 pts | -3 % | 67 % | +0.6 | 1.46 | Favorito golpea temprano y gana | Alta probabilidad |
+| Córners Menos 12.0 | 1.47 | 70 % | 70 % | 71 % | -0 pts | +4 % | 61 % | +0.5 | 1.46 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 10 % |
 
 ## Con valor según el modelo
 | Selección | Cuota | Prob. | Mercado | Sin contexto | Movimiento | EV | Robustez | Colchón | Cuota mínima | Peor guion | Etiqueta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Córners 1.er tiempo Menos 4.0 | 3.50 | 34 % | 31 % | 34 % | +0 pts | +19 % | 28 % | -0.3 | 3.13 | Partido abierto (ambos marcan y 3+ goles) | Valor frágil (depende de un guion) · asiática: devuelve 18 % |
-| Córners 1.er tiempo Menos 5.0 | 2.20 | 54 % | 50 % | 54 % | +0 pts | +18 % | 46 % | +0.1 | 1.94 | Favorito golpea temprano y gana | Valor · asiática: devuelve 17 % |
-| Córners 1.er tiempo Menos 6.0 | 1.60 | 71 % | 67 % | 71 % | -0 pts | +13 % | 62 % | +0.6 | 1.45 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 13 % |
-| Córners 1.er tiempo Menos 7.0 | 1.29 | 83 % | 80 % | 83 % | +0 pts | +8 % | 76 % | +1.0 | 1.23 | Favorito golpea temprano y gana | Alta probabilidad · Valor · asiática: devuelve 9 % |
-| Córners Menos 10.0 | 2.42 | 44 % | 43 % | 44 % | -0 pts | +6 % | 37 % | -0.2 | 2.39 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 11 % |
-| Córners Más 11.0 | 2.42 | 43 % | 43 % | 43 % | +1 pts | +5 % | 38 % | -0.1 | 2.41 | Expulsión antes del 70′ | Valor · asiática: devuelve 11 % |
-| Córners Menos 11.0 | 1.87 | 56 % | 56 % | 57 % | -1 pts | +5 % | 48 % | +0.1 | 1.85 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 11 % |
-| Córners 1.er tiempo Más 4.0 | 1.62 | 64 % | 67 % | 64 % | -0 pts | +4 % | 50 % | +0.3 | 1.60 | Empate | Valor · asiática: devuelve 18 % |
-| Córners Más 10.0 | 1.87 | 56 % | 56 % | 55 % | +0 pts | +4 % | 48 % | +0.2 | 1.87 | Expulsión antes del 70′ | Valor · asiática: devuelve 11 % |
-| Córners 1.er tiempo Más 3.0 | 1.28 | 81 % | 82 % | 81 % | -0 pts | +4 % | 67 % | +0.8 | 1.27 | Empate | Alta probabilidad · Valor · asiática: devuelve 16 % |
-| Córners Más 9.0 | 1.53 | 68 % | 68 % | 68 % | +0 pts | +4 % | 60 % | +0.5 | 1.52 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 11 % |
-| Córners 1.er tiempo Menos 8.0 | 1.14 | 91 % | 88 % | 90 % | +0 pts | +4 % | 85 % | +1.5 | 1.13 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 6 % |
+| Córners 1.er tiempo Menos 4.0 | 3.30 | 36 % | 33 % | 36 % | +1 pts | +20 % | 30 % | -0.3 | 2.92 | Partido abierto (ambos marcan y 3+ goles) | Valor frágil (depende de un guion) · asiática: devuelve 18 % |
+| Córners 1.er tiempo Menos 5.0 | 2.10 | 56 % | 52 % | 55 % | +1 pts | +18 % | 47 % | +0.2 | 1.84 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 17 % |
+| Córners 1.er tiempo Menos 6.0 | 1.55 | 73 % | 69 % | 73 % | +1 pts | +14 % | 64 % | +0.6 | 1.40 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 13 % |
+| Córners 1.er tiempo Menos 3.0 | 5.80 | 19 % | 18 % | 19 % | +1 pts | +12 % | 16 % | -0.7 | 5.77 | Partido abierto (ambos marcan y 3+ goles) | Valor frágil (depende de un guion) · asiática: devuelve 16 % |
+| Córners 1.er tiempo Menos 7.0 | 1.26 | 85 % | 81 % | 85 % | +1 pts | +7 % | 78 % | +1.1 | 1.21 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 9 % |
+| Córners Menos 10.0 | 2.30 | 46 % | 46 % | 46 % | -0 pts | +6 % | 38 % | -0.1 | 2.27 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 12 % |
+| Córners Menos 11.0 | 1.78 | 59 % | 59 % | 59 % | -0 pts | +5 % | 50 % | +0.2 | 1.75 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 11 % |
+| Córners 1.er tiempo Más 3.0 | 1.30 | 80 % | 81 % | 80 % | -1 pts | +4 % | 66 % | +0.7 | 1.29 | Favorito gana en partido trabado | Alta probabilidad · Valor · asiática: devuelve 16 % |
+| Córners Más 9.0 | 1.57 | 66 % | 66 % | 65 % | +1 pts | +4 % | 58 % | +0.4 | 1.56 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 11 % |
+| Córners Menos 12.0 | 1.47 | 70 % | 70 % | 71 % | -0 pts | +4 % | 61 % | +0.5 | 1.46 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 10 % |
+| Córners 1.er tiempo Más 4.0 | 1.67 | 62 % | 65 % | 63 % | -1 pts | +3 % | 50 % | +0.3 | 1.67 | Favorito gana en partido trabado | Valor · asiática: devuelve 18 % |
+| Córners Más 8.0 | 1.34 | 77 % | 77 % | 77 % | +0 pts | +3 % | 70 % | +0.7 | 1.34 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 10 % |
 
-Kelly ¼ (dato informativo, no una orden de stake): Córners 1.er tiempo Menos 4.0 1.9 % de la banca; Córners 1.er tiempo Menos 5.0 3.7 % de la banca; Córners 1.er tiempo Menos 6.0 5.6 % de la banca; Córners 1.er tiempo Menos 7.0 6.6 % de la banca; Córners Menos 10.0 1.1 % de la banca; Córners Más 11.0 0.9 % de la banca; Córners Menos 11.0 1.4 % de la banca; Córners 1.er tiempo Más 4.0 1.7 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
+Kelly ¼ (dato informativo, no una orden de stake): Córners 1.er tiempo Menos 4.0 2.1 % de la banca; Córners 1.er tiempo Menos 5.0 4.1 % de la banca; Córners 1.er tiempo Menos 6.0 6.3 % de la banca; Córners 1.er tiempo Menos 3.0 0.6 % de la banca; Córners 1.er tiempo Menos 7.0 7.0 % de la banca; Córners Menos 10.0 1.2 % de la banca; Córners Menos 11.0 1.6 % de la banca; Córners 1.er tiempo Más 3.0 3.0 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
 
 ## Sistemas de tipsters que este partido cumple (solo para medir, no para decidir)
 | Sistema | Regla | Selección que propone | Historial con cuotas reales |
@@ -120,14 +121,14 @@ Kelly ¼ (dato informativo, no una orden de stake): Córners 1.er tiempo Menos 4
 ## Builders del mismo guion
 | Patas | Prob. ajustada | Prob. simulación | Si una pata está 5 pts peor | Cuota justa | Cuota mínima en Betano | Correlación | Margen acumulado | Guion común | Robustez |
 |---|---|---|---|---|---|---|---|---|---|
-| Hándicap Melbourne Victory +2 + Goles Newcastle Jets Menos 3.5 + Córners Newcastle Jets Más 3.5 | 61 % | 64 % | 57 % | 1.63 | 1.68 | 1.04 | 10 % | Favorito golpea temprano y gana | 38 % |
-| Hándicap Melbourne Victory +2 + Tiros al arco Melbourne Victory Más 2.5 + Ambos 1+ tarjetas: Sí | 62 % | 63 % | 58 % | 1.60 | 1.65 | 1.02 | 7 % | Partido abierto (ambos marcan y 3+ goles) | 40 % |
-| Córners 2.º tiempo Más 4.5 + Tiros al arco Melbourne Victory Más 2.5 | 62 % | 63 % | 58 % | 1.60 | 1.65 | 1.01 | 6 % | Partido abierto (ambos marcan y 3+ goles) | 57 % |
-| Goles Melbourne Victory Menos 4.5 + Tiros al arco Menos 14.5 + Córners Newcastle Jets Más 3.5 | 62 % | 64 % | 58 % | 1.61 | 1.66 | 1.01 | 9 % | Favorito gana en partido trabado | 58 % |
-| Goles Más 0.5 + Córners 2.º tiempo Más 4.5 + Tiros al arco Newcastle Jets Más 1.5 | 61 % | 62 % | 56 % | 1.64 | 1.69 | 1.01 | 7 % | Partido abierto (ambos marcan y 3+ goles) | 49 % |
-| Goles 2.º tiempo Más 0.5 + Tiros al arco Newcastle Jets Más 1.5 + Ambos 1+ tarjetas: Sí | 60 % | 60 % | 56 % | 1.66 | 1.71 | 1.01 | 7 % | Partido abierto (ambos marcan y 3+ goles) | 44 % |
-| Córners 1.er tiempo Menos 5.5 + Goles Melbourne Victory Menos 4.5 | 61 % | 65 % | 56 % | 1.64 | 1.69 | 1.0 | 6 % | Empate | 58 % |
-| Córners 1.er tiempo Menos 5.5 + Goles Más 0.5 | 61 % | 64 % | 56 % | 1.65 | 1.69 | 1.0 | 6 % | Favorito gana en partido trabado | 49 % |
+| Tarjetas Melbourne Victory Más 0.5 + Ambos 1+ tarjetas: Sí + Remates Más 23.5 | 59 % | 59 % | 55 % | 1.71 | 1.76 | 1.16 | 8 % | Expulsión antes del 70′ | 54 % |
+| Tarjetas Newcastle Jets Más 0.5 + Ambos 1+ tarjetas: Sí + Remates Más 23.5 | 59 % | 59 % | 55 % | 1.70 | 1.75 | 1.14 | 8 % | Expulsión antes del 70′ | 54 % |
+| Hándicap Newcastle Jets +3 + Goles 2.º tiempo Menos 2.5 + Córners Más 5.5 | 62 % | 63 % | 58 % | 1.61 | 1.66 | 1.02 | 6 % | Empate | 47 % |
+| Goles 2.º tiempo Menos 2.5 + Tarjetas Newcastle Jets Más 0.5 + Tiros al arco Menos 14.5 | 60 % | 61 % | 56 % | 1.67 | 1.72 | 1.04 | 7 % | Empate | 42 % |
+| Córners 1.er tiempo Menos 5.5 + Goles Newcastle Jets Menos 3.5 | 62 % | 65 % | 58 % | 1.61 | 1.65 | 1.0 | 6 % | Favorito gana en partido trabado | 57 % |
+| Córners 1.er tiempo Menos 5.5 + Goles 1.er tiempo Menos 3.5 | 62 % | 64 % | 57 % | 1.61 | 1.66 | 1.0 | 6 % | Favorito gana en partido trabado | 58 % |
+| Córners 2.º tiempo Más 4.5 + Tiros al arco Melbourne Victory Más 2.5 | 61 % | 62 % | 56 % | 1.65 | 1.70 | 1.01 | 6 % | Partido abierto (ambos marcan y 3+ goles) | 56 % |
+| Córners 2.º tiempo Más 4.5 + Hándicap Newcastle Jets +3 | 60 % | 62 % | 55 % | 1.67 | 1.72 | 1.01 | 6 % | Empate | 61 % |
 
 Prob. ajustada: la conjunta de la simulación llevando cada pata a su probabilidad de decisión y corrigiendo la dependencia entre patas que se midió con 62 000 partidos (p. ej. «gana el favorito + sus córners Más» se estorban más de lo que creía el simulador). Margen acumulado: lo que la casa cobra por pata, multiplicado.
 

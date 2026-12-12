@@ -1,5 +1,5 @@
 # Ficha — Portsmouth FC - Birmingham
-Inglaterra Championship · 2026-12-12 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:25:39.718Z · 398 mercados
+Inglaterra Championship · 2026-12-12 10:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:02:55.404Z · 393 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -257,4 +257,4 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Historial: sin casar con Betano → Beadle J.', 'Alineación probable: sin casar con Betano → Beadle J.']
+- Dudas: []

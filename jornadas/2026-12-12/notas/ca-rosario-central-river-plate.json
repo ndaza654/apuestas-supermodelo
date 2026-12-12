@@ -1,6 +1,6 @@
 {
  "generada": "notas_sofascore",
- "se_juega": "Primera LPF, Clausura Playoffs, jornada 29: Rosario Central 1º (34 pts, 26-12) contra River Plate 4º (26 pts, 21-14) de 15 equipos. Fase de eliminación/playoffs: partido decisivo.",
+ "se_juega": "Primera LPF, FINAL del Torneo Clausura en sede neutral (Estadio Único de La Plata, 17:00 Bogotá); si hay empate, alargue y penales (Betano liquida 90 minutos salvo que el mercado diga otra cosa). Rosario Central 1º de su zona (34 pts) contra River Plate 4º (26 pts).",
  "tabla": "Rosario Central 1º (34 pts, 26-12) · River Plate 4º (26 pts, 21-14)",
  "importancia": "alta",
  "decisivo": true,
@@ -19,16 +19,19 @@
   "animo": "4º con 26 pts en 16 partidos (21-14)"
  },
  "arbitro": "Falcon Perez Y. (ValueStats: 189 partidos; 5.61 amarillas y 0.16 rojas por partido en su historial)",
- "onces": "once probable de Sofascore; sin oficial",
+ "onces": "once probable de Sofascore leído 12-dic ~01:10; sin oficial",
  "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
  "fuentes": [
-  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Betano (relectura 12-dic ≈ 01:05 Bogotá)",
   "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
-  "ValueStats (árbitro)"
+  "ValueStats (árbitro)",
+  "Alineaciones y árbitro releídos 12-dic ≈ 01:10-01:20 Bogotá",
+  "Infobae, 11-dic-2026 (leído 12-dic ≈ 01:40 Bogotá): sede neutral, bajas y dudas",
+  "Diario 0223, 10-dic: cuotas Betano 4,15 / 3,20 / 2,00"
  ],
- "bajas_clave": "Rosario Central: Ignacio Ovando (duda), Jaminton Campaz (duda)",
+ "bajas_clave": "River: Aníbal Moreno fuera (operado). Rosario Central: Jaminton Campaz en duda (Infobae, 11-dic; el probable de Sofascore sí lo pone titular), Di María con molestia en el aductor pero jugaría.",
  "guion": {
-  "resumen": "Primera LPF, Clausura Playoffs, jornada 29: Rosario Central 1º (34 pts, 26-12) contra River Plate 4º (26 pts, 21-14) de 15 equipos. Fase de eliminación/playoffs: partido decisivo. · Rosario Central 1º (34 pts, 26-12) · River Plate 4º (26 pts, 21-14) · Modelo: local 22% · empate 29% · visitante 49%; goles esperados ≈ 2.9 · Árbitro: Falcon Perez Y. (ValueStats: 189 partidos; 5.61 amarillas y 0.16 rojas por partido en su historial)",
+  "resumen": "FINAL del Clausura en sede neutral (La Plata): Rosario Central no juega de local aunque la ficha y el modelo lo traten así. Cuota 1X2 de Betano movida entre el 11-dic y el 12-dic 01:03: Central 4,15 → 2,85, River 2,00 → 2,62 (causa no encontrada). Primera LPF, Clausura Playoffs, jornada 29: Rosario Central 1º (34 pts, 26-12) contra River Plate 4º (26 pts, 21-14) de 15 equipos. Fase de eliminación/playoffs: partido decisivo. · Rosario Central 1º (34 pts, 26-12) · River Plate 4º (26 pts, 21-14) · Modelo: local 22% · empate 29% · visitante 49%; goles esperados ≈ 2.9 · Árbitro: Falcon Perez Y. (ValueStats: 189 partidos; 5.61 amarillas y 0.16 rojas por partido en su historial)",
   "domina": "visitante",
   "ritmo": "abierto",
   "predicciones": [
@@ -38,6 +41,7 @@
     "cuota": 1.37
    }
   ],
-  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales",
+  "actualizado": "12-dic ≈ 01:40 Bogotá: sede neutral, bajas (Infobae) y movimiento de cuotas; predicciones sin cambio"
  }
 }

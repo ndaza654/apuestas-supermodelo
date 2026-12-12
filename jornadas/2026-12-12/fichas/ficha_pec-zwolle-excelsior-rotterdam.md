@@ -1,5 +1,5 @@
 # Ficha — PEC Zwolle - Excelsior Rotterdam
-Países Bajos Eredivisie · 2026-12-12 15:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-11T23:26:01.997Z · 429 mercados
+Países Bajos Eredivisie · 2026-12-12 15:00 · cuotas leídas: Cuotas de Betano leídas 2026-12-12T06:03:45.757Z · 424 mercados
 
 Reglas: muestra = últimos 10 de cada equipo (cualquier sede) + hasta 6 directos; cumple = 7 de 10 (n mínimo 7); colchón = informativo: esperado − línea.
 Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en los últimos partidos del local/visitante; «D» = directos; ✓ = cumple en ambos.
@@ -9,11 +9,11 @@ Lectura: «col» = colchón; «L»/«V» = veces que se cumplió la línea en lo
 | Mercado | Ámbito | Línea | Cuota | Colchón | Local | Visitante |
 |---|---|---|---|---|---|---|
 | Córners | local | Más 3.5 | 1.29 | +2.1 | 8 de 10 | 8 de 10 |
-| Córners | total | Más 7.5 | 1.29 | +3.1 | 10 de 10 | 7 de 10 |
-| Goles | local | Más 0.5 | 1.2 | +1.4 | 7 de 10 | 8 de 10 |
+| Córners | total | Más 7.5 | 1.28 | +3.1 | 10 de 10 | 7 de 10 |
+| Goles | local | Más 0.5 | 1.21 | +1.4 | 7 de 10 | 8 de 10 |
 | Goles | local | Menos 2.5 | 1.24 | +0.7 | 8 de 10 | 7 de 10 |
 | Goles | total | Más 1.5 | 1.24 | +1.4 | 7 de 10 | 7 de 10 |
-| Goles | visitante | Menos 1.5 | 1.53 | +0.4 | 8 de 10 | 7 de 10 |
+| Goles | visitante | Menos 1.5 | 1.55 | +0.4 | 8 de 10 | 7 de 10 |
 | Remates | local | Más 10.5 | 1.21 | +4.2 | 7 de 10 | 7 de 10 |
 | Remates | local | Menos 16.5 | 1.24 | +1.8 | 8 de 10 | 8 de 10 |
 | Remates | local | Más 11.5 | 1.36 | +3.2 | 7 de 10 | 7 de 10 |
@@ -38,14 +38,14 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 5.65, visitante 5.0
 | Línea | Más | Menos |
 |---|---|---|
 | 5.5 | @1.07 · col +5.2 · L 10 de 10 · V 9 de 10 · D 3 de 4 ✓ | @7.5 · col -5.2 · L 0 de 10 · V 1 de 10 · D 1 de 4 |
-| 6.5 | @1.14 · col +4.2 · L 10 de 10 · V 9 de 10 · D 2 de 4 ✓ | @5.1 · col -4.2 · L 0 de 10 · V 1 de 10 · D 2 de 4 |
-| 7.5 | @1.29 · col +3.1 · L 10 de 10 · V 7 de 10 · D 1 de 4 ✓ | @3.4 · col -3.1 · L 0 de 10 · V 3 de 10 · D 3 de 4 |
-| 8.5 | @1.52 · col +2.1 · L 10 de 10 · V 6 de 10 · D 1 de 4 | @2.42 · col -2.1 · L 0 de 10 · V 4 de 10 · D 3 de 4 |
+| 6.5 | @1.15 · col +4.2 · L 10 de 10 · V 9 de 10 · D 2 de 4 ✓ | @5.1 · col -4.2 · L 0 de 10 · V 1 de 10 · D 2 de 4 |
+| 7.5 | @1.28 · col +3.1 · L 10 de 10 · V 7 de 10 · D 1 de 4 ✓ | @3.45 · col -3.1 · L 0 de 10 · V 3 de 10 · D 3 de 4 |
+| 8.5 | @1.52 · col +2.1 · L 10 de 10 · V 6 de 10 · D 1 de 4 | @2.45 · col -2.1 · L 0 de 10 · V 4 de 10 · D 3 de 4 |
 | 9.5 | @1.87 · col +1.1 · L 8 de 10 · V 4 de 10 · D 1 de 4 | @1.87 · col -1.1 · L 2 de 10 · V 6 de 10 · D 3 de 4 |
 | 10.5 | @2.45 · col +0.1 · L 6 de 10 · V 3 de 10 · D 1 de 4 | @1.52 · col -0.1 · L 4 de 10 · V 7 de 10 · D 3 de 4 |
 | 11.5 | @3.3 · col -0.8 · L 4 de 10 · V 2 de 10 · D 1 de 4 | @1.3 · col +0.8 · L 6 de 10 · V 8 de 10 · D 3 de 4 |
 | 12.5 | @4.6 · col -1.9 · L 4 de 10 · V 1 de 10 · D 1 de 4 | @1.17 · col +1.9 · L 6 de 10 · V 9 de 10 · D 3 de 4 |
-| 13.5 | @6.3 · col -2.9 · L 3 de 10 · V 1 de 10 · D 1 de 4 | @1.1 · col +2.9 · L 7 de 10 · V 9 de 10 · D 3 de 4 ✓ |
+| 13.5 | @6.2 · col -2.9 · L 3 de 10 · V 1 de 10 · D 1 de 4 | @1.1 · col +2.9 · L 7 de 10 · V 9 de 10 · D 3 de 4 ✓ |
 | 14.5 | @8.25 · col -3.9 · L 1 de 10 · V 1 de 10 · D 0 de 4 | @1.05 · col +3.9 · L 9 de 10 · V 9 de 10 · D 4 de 4 ✓ |
 
 **local**
@@ -54,11 +54,11 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 5.65, visitante 5.0
 |---|---|---|
 | 2.5 | @1.11 · col +3.1 · L 8 de 10 · V 9 de 10 · D 3 de 4 ✓ | — |
 | 3.5 | @1.29 · col +2.1 · L 8 de 10 · V 8 de 10 · D 3 de 4 ✓ | — |
-| 4.5 | @1.65 · col +1.1 · L 8 de 10 · V 6 de 10 · D 2 de 4 | — |
+| 4.5 | @1.62 · col +1.1 · L 8 de 10 · V 6 de 10 · D 2 de 4 | — |
 | 5.5 | @2.27 · col +0.1 · L 6 de 10 · V 6 de 10 · D 1 de 4 | — |
-| 6.5 | @3.35 · col -0.8 · L 5 de 10 · V 4 de 10 · D 1 de 4 | — |
+| 6.5 | @3.3 · col -0.8 · L 5 de 10 · V 4 de 10 · D 1 de 4 | — |
 | 7.5 | @5.0 · col -1.9 · L 3 de 10 · V 3 de 10 · D 1 de 4 | — |
-| 8.5 | @7.4 · col -2.9 · L 0 de 10 · V 1 de 10 · D 1 de 4 | — |
+| 8.5 | @7.5 · col -2.9 · L 0 de 10 · V 1 de 10 · D 1 de 4 | — |
 
 **visitante**
 
@@ -67,10 +67,10 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 5.65, visitante 5.0
 | 1.5 | @1.05 · col +3.5 · L 10 de 10 · V 6 de 10 · D 4 de 4 | — |
 | 2.5 | @1.18 · col +2.5 · L 8 de 10 · V 6 de 10 · D 2 de 4 | — |
 | 3.5 | @1.45 · col +1.5 · L 8 de 10 · V 5 de 10 · D 1 de 4 | — |
-| 4.5 | @2.0 · col +0.5 · L 8 de 10 · V 3 de 10 · D 1 de 4 | — |
-| 5.5 | @2.9 · col -0.5 · L 6 de 10 · V 3 de 10 · D 0 de 4 | — |
-| 6.5 | @4.5 · col -1.5 · L 3 de 10 · V 3 de 10 · D 0 de 4 | — |
-| 7.5 | @7.0 · col -2.5 · L 2 de 10 · V 1 de 10 · D 0 de 4 | — |
+| 4.5 | @1.98 · col +0.5 · L 8 de 10 · V 3 de 10 · D 1 de 4 | — |
+| 5.5 | @2.87 · col -0.5 · L 6 de 10 · V 3 de 10 · D 0 de 4 | — |
+| 6.5 | @4.45 · col -1.5 · L 3 de 10 · V 3 de 10 · D 0 de 4 | — |
+| 7.5 | @6.9 · col -2.5 · L 2 de 10 · V 1 de 10 · D 0 de 4 | — |
 
 ## Estadísticas del partido
 
@@ -178,30 +178,30 @@ Muestra: local 10, visitante 10, directos 4. Esperado: local 1.85, visitante 1.1
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.05 · col +2.5 · L 9 de 10 · V 10 de 10 · D 4 de 4 ✓ | @10.25 · col -2.5 · L 1 de 10 · V 0 de 10 · D 0 de 4 |
-| 1.5 | @1.24 · col +1.4 · L 7 de 10 · V 7 de 10 · D 4 de 4 ✓ | @4.15 · col -1.4 · L 3 de 10 · V 3 de 10 · D 0 de 4 |
-| 2.5 | @1.7 · col +0.5 · L 4 de 10 · V 6 de 10 · D 4 de 4 | @2.15 · col -0.5 · L 6 de 10 · V 4 de 10 · D 0 de 4 |
-| 3.5 | @2.67 · col -0.6 · L 2 de 10 · V 5 de 10 · D 2 de 4 | @1.47 · col +0.6 · L 8 de 10 · V 5 de 10 · D 2 de 4 |
-| 4.5 | @4.7 · col -1.6 · L 1 de 10 · V 3 de 10 · D 1 de 4 | @1.19 · col +1.6 · L 9 de 10 · V 7 de 10 · D 3 de 4 ✓ |
+| 0.5 | @1.05 · col +2.5 · L 9 de 10 · V 10 de 10 · D 4 de 4 ✓ | @10.0 · col -2.5 · L 1 de 10 · V 0 de 10 · D 0 de 4 |
+| 1.5 | @1.24 · col +1.4 · L 7 de 10 · V 7 de 10 · D 4 de 4 ✓ | @4.1 · col -1.4 · L 3 de 10 · V 3 de 10 · D 0 de 4 |
+| 2.5 | @1.72 · col +0.5 · L 4 de 10 · V 6 de 10 · D 4 de 4 | @2.12 · col -0.5 · L 6 de 10 · V 4 de 10 · D 0 de 4 |
+| 3.5 | @2.72 · col -0.6 · L 2 de 10 · V 5 de 10 · D 2 de 4 | @1.47 · col +0.6 · L 8 de 10 · V 5 de 10 · D 2 de 4 |
+| 4.5 | @4.8 · col -1.6 · L 1 de 10 · V 3 de 10 · D 1 de 4 | @1.19 · col +1.6 · L 9 de 10 · V 7 de 10 · D 3 de 4 ✓ |
 | 5.5 | @8.5 · col -2.5 · L 0 de 10 · V 2 de 10 · D 1 de 4 | @1.07 · col +2.5 · L 10 de 10 · V 8 de 10 · D 3 de 4 ✓ |
 
 **local**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.2 · col +1.4 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ | @4.3 · col -1.4 · L 3 de 10 · V 2 de 10 · D 0 de 4 |
-| 1.5 | @1.91 · col +0.3 · L 2 de 10 · V 5 de 10 · D 3 de 4 | @1.83 · col -0.3 · L 8 de 10 · V 5 de 10 · D 1 de 4 |
-| 2.5 | @3.75 · col -0.7 · L 2 de 10 · V 3 de 10 · D 1 de 4 | @1.24 · col +0.7 · L 8 de 10 · V 7 de 10 · D 3 de 4 ✓ |
+| 0.5 | @1.21 · col +1.4 · L 7 de 10 · V 8 de 10 · D 4 de 4 ✓ | @4.05 · col -1.4 · L 3 de 10 · V 2 de 10 · D 0 de 4 |
+| 1.5 | @1.95 · col +0.3 · L 2 de 10 · V 5 de 10 · D 3 de 4 | @1.8 · col -0.3 · L 8 de 10 · V 5 de 10 · D 1 de 4 |
+| 2.5 | @3.8 · col -0.7 · L 2 de 10 · V 3 de 10 · D 1 de 4 | @1.24 · col +0.7 · L 8 de 10 · V 7 de 10 · D 3 de 4 ✓ |
 | 3.5 | @7.5 · col -1.6 · L 1 de 10 · V 3 de 10 · D 1 de 4 | @1.07 · col +1.6 · L 9 de 10 · V 7 de 10 · D 3 de 4 ✓ |
 
 **visitante**
 
 | Línea | Más | Menos |
 |---|---|---|
-| 0.5 | @1.3 · col +0.6 · L 8 de 10 · V 6 de 10 · D 4 de 4 | @3.35 · col -0.6 · L 2 de 10 · V 4 de 10 · D 0 de 4 |
-| 1.5 | @2.4 · col -0.4 · L 2 de 10 · V 3 de 10 · D 3 de 4 | @1.53 · col +0.4 · L 8 de 10 · V 7 de 10 · D 1 de 4 ✓ |
-| 2.5 | @5.3 · col -1.4 · L 1 de 10 · V 2 de 10 · D 0 de 4 | @1.14 · col +1.4 · L 9 de 10 · V 8 de 10 · D 4 de 4 ✓ |
-| 3.5 | @10.0 · col -2.4 · L 0 de 10 · V 0 de 10 · D 0 de 4 | @1.03 · col +2.4 · L 10 de 10 · V 10 de 10 · D 4 de 4 ✓ |
+| 0.5 | @1.29 · col +0.6 · L 8 de 10 · V 6 de 10 · D 4 de 4 | @3.4 · col -0.6 · L 2 de 10 · V 4 de 10 · D 0 de 4 |
+| 1.5 | @2.37 · col -0.4 · L 2 de 10 · V 3 de 10 · D 3 de 4 | @1.55 · col +0.4 · L 8 de 10 · V 7 de 10 · D 1 de 4 ✓ |
+| 2.5 | @5.3 · col -1.4 · L 1 de 10 · V 2 de 10 · D 0 de 4 | @1.13 · col +1.4 · L 9 de 10 · V 8 de 10 · D 4 de 4 ✓ |
+| 3.5 | @10.25 · col -2.4 · L 0 de 10 · V 0 de 10 · D 0 de 4 | @1.03 · col +2.4 · L 10 de 10 · V 10 de 10 · D 4 de 4 ✓ |
 
 ### Tarjetas (solo amarillas)
 _Betano cuenta en puntos (amarilla 1, roja 2); Flashscore solo trae amarillas, así que la serie queda POR DEBAJO si hubo rojas. Tómalo con cuidado en líneas ajustadas._
@@ -236,18 +236,18 @@ Muestra: local 10, visitante 10, directos 4.
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| si | 1.55 | 6 de 10 | 4 de 10 | 4 de 4 |  |
-| no | 2.37 | 4 de 10 | 6 de 10 | 0 de 4 |  |
+| si | 1.57 | 6 de 10 | 4 de 10 | 4 de 4 |  |
+| no | 2.32 | 4 de 10 | 6 de 10 | 0 de 4 |  |
 
 **Resultado del partido**
 
 | Selección | Cuota | Local | Visitante | Directos | Cumple |
 |---|---|---|---|---|---|
-| 1 | 2.22 | 3 de 10 | 5 de 10 | 2 de 4 |  |
-| X | 3.4 | 4 de 10 | 2 de 10 | 1 de 4 |  |
-| 2 | 3.3 | 3 de 10 | 3 de 10 | 1 de 4 |  |
-| 1X | 1.36 | 7 de 10 | 7 de 10 | 3 de 4 | ✓ |
-| X2 | 1.7 | 7 de 10 | 5 de 10 | 2 de 4 |  |
+| 1 | 2.25 | 3 de 10 | 5 de 10 | 2 de 4 |  |
+| X | 3.45 | 4 de 10 | 2 de 10 | 1 de 4 |  |
+| 2 | 3.15 | 3 de 10 | 3 de 10 | 1 de 4 |  |
+| 1X | 1.38 | 7 de 10 | 7 de 10 | 3 de 4 | ✓ |
+| X2 | 1.67 | 7 de 10 | 5 de 10 | 2 de 4 |  |
 | 12 | 1.3 | 6 de 10 | 8 de 10 | 3 de 4 |  |
 
 ## Jugadores (solo líneas que cumplen la regularidad; el JSON trae todas)
@@ -271,4 +271,4 @@ Sin datos: la recolección de este partido es anterior al 25-nov (el extractor n
 - Local: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Visitante: {'estilo': [], 'motivacion': 'normal', 'rotacion': False, 'necesita_ganar': False, 'perfil_corners': {}}
 - Bajas: ninguna anotada
-- Dudas: ['Historial: sin casar con Betano → Meissen R.', 'Alineación probable: sin casar con Betano → Meissen R.']
+- Dudas: ['Historial: sin casar con Betano → Fichtinger N., Meissen R.', 'Alineación probable: sin casar con Betano → Fichtinger N., Meissen R.']

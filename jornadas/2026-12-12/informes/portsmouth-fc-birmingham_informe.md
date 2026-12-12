@@ -65,7 +65,7 @@ Es una hipótesis para decidir dónde analizar a fondo; no cambia probabilidades
 | Tarjetas | Ambos 1+ tarjetas: Sí | 1.25 | 80 % | 79 % | Expulsión antes del 70′ (90 %) | Favorito golpea temprano y gana (74 %) | Alta probabilidad |
 | Remates | Remates Portsmouth FC Más 10.5 | 1.25 | 75 % | 70 % | Partido abierto (ambos marcan y 3+ goles) (83 %) | Expulsión antes del 70′ (67 %) | Alta probabilidad · cuota por debajo de la justa |
 | Tiros al arco | Tiros al arco Portsmouth FC Menos 5.5 | 1.27 | 76 % | 63 % | Favorito gana en partido trabado (90 %) | Sorpresa: gana el no favorito (63 %) | Alta probabilidad |
-| Jugadores | Ashton Sizer anota o asiste | 11.75 | 11 % | 6 % | Sorpresa: gana el no favorito (19 %) | Favorito golpea temprano y gana (0 %) | Valor frágil (depende de un guion) |
+| Jugadores | Franco Umeh anota o asiste | 3.40 | 28 % | 19 % | Sorpresa: gana el no favorito (46 %) | Favorito golpea temprano y gana (0 %) | Cara |
 | Quién saca más | Más tarjetas: Portsmouth FC | 2.50 | 38 % | 38 % | Expulsión antes del 70′ (46 %) | Favorito golpea temprano y gana (35 %) | Justa |
 
 Si el guion que la mata es justo el que tu lectura del partido ve probable, esa línea no va, aunque el número sea alto.
@@ -102,9 +102,9 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 ## Con valor según el modelo
 | Selección | Cuota | Prob. | Mercado | Sin contexto | Movimiento | EV | Robustez | Colchón | Cuota mínima | Peor guion | Etiqueta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Ashton Sizer anota o asiste | 11.75 | 11 % | 7 % | 11 % | -0 pts | +28 % | 6 % | — | 11.23 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Regan Poole anota o asiste | 11.00 | 11 % | 8 % | 12 % | -0 pts | +25 % | 7 % | — | 10.68 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
-| Madiodio Dia anota o asiste | 9.50 | 13 % | 9 % | 13 % | -0 pts | +22 % | 8 % | — | 9.23 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Regan Poole anota o asiste | 11.00 | 12 % | 8 % | 12 % | -0 pts | +27 % | 7 % | — | 10.44 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Ashton Sizer anota o asiste | 11.75 | 11 % | 7 % | 11 % | -0 pts | +27 % | 6 % | — | 11.38 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
+| Madiodio Dia anota o asiste | 9.50 | 13 % | 9 % | 13 % | -0 pts | +20 % | 7 % | — | 9.38 | Favorito golpea temprano y gana | Valor frágil (depende de un guion) |
 | Córners 1.er tiempo Menos 4.0 | 2.75 | 42 % | 40 % | 43 % | -1 pts | +16 % | 34 % | -0.2 | 2.50 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 19 % |
 | Córners 1.er tiempo Menos 5.0 | 1.82 | 63 % | 60 % | 63 % | -0 pts | +14 % | 52 % | +0.3 | 1.65 | Partido abierto (ambos marcan y 3+ goles) | Valor · asiática: devuelve 16 % |
 | Córners 1.er tiempo Menos 6.0 | 1.39 | 79 % | 76 % | 79 % | -0 pts | +9 % | 69 % | +0.8 | 1.31 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 12 % |
@@ -118,7 +118,7 @@ Si el guion que la mata es justo el que tu lectura del partido ve probable, esa 
 | Córners Más 7.0 | 1.29 | 81 % | 80 % | 80 % | +1 pts | +4 % | 72 % | +0.8 | 1.27 | Expulsión antes del 70′ | Alta probabilidad · Valor · asiática: devuelve 10 % |
 | Córners Menos 11.0 | 1.50 | 69 % | 69 % | 69 % | -0 pts | +4 % | 59 % | +0.4 | 1.49 | Partido abierto (ambos marcan y 3+ goles) | Alta probabilidad · Valor · asiática: devuelve 10 % |
 
-Kelly ¼ (dato informativo, no una orden de stake): Ashton Sizer anota o asiste 0.7 % de la banca; Regan Poole anota o asiste 0.6 % de la banca; Madiodio Dia anota o asiste 0.7 % de la banca; Córners 1.er tiempo Menos 4.0 2.2 % de la banca; Córners 1.er tiempo Menos 5.0 4.3 % de la banca; Córners 1.er tiempo Menos 6.0 6.0 % de la banca; Córners 1.er tiempo Más 3.0 4.4 % de la banca; Córners 1.er tiempo Más 4.0 1.8 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
+Kelly ¼ (dato informativo, no una orden de stake): Regan Poole anota o asiste 0.7 % de la banca; Ashton Sizer anota o asiste 0.6 % de la banca; Madiodio Dia anota o asiste 0.6 % de la banca; Córners 1.er tiempo Menos 4.0 2.2 % de la banca; Córners 1.er tiempo Menos 5.0 4.3 % de la banca; Córners 1.er tiempo Menos 6.0 6.0 % de la banca; Córners 1.er tiempo Más 3.0 4.4 % de la banca; Córners 1.er tiempo Más 4.0 1.8 % de la banca. Con muestra chica y sin hecho fresco, el EV del modelo suele ser optimista: Sharpods e Ingeniero Analista usan 0,5–3 %.
 
 ## Sistemas de tipsters que este partido cumple (solo para medir, no para decidir)
 | Sistema | Regla | Selección que propone | Historial con cuotas reales |
