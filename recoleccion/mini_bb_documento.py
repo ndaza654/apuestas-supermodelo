@@ -103,10 +103,10 @@ def main():
                 f['trio_alt'] = buscar_trio(cand, ag['alternativa']['ids'])
                 f['patas_alt'] = patas_por_ids(cand, ag['alternativa']['ids'])
         filas.append(f)
-    filas.sort(key=lambda x: (x['hora'], x['loc']))
+    filas.sort(key=lambda x: (x['hora'] < '12:00', x['hora'], x['loc']))   # 23:00 (noche) antes que la madrugada
 
     # ---------- Markdown ----------
-    M = [f'# {a.titulo}', '', f'**{a.fecha}** · todos los partidos de las 12:45 (Bogotá). Precios REALES del cupón (`mc-leg` de Betano) leídos a las {a.leido} (Bogotá). Onces: {a.onces}.', '',
+    M = [f'# {a.titulo}', '', f'**{a.fecha}** · partidos del turno indicado (horas Bogotá). Precios REALES del cupón (`mc-leg` de Betano) leídos a las {a.leido} (Bogotá). Onces: {a.onces}.', '',
          'Formato `cuota27`: Bet Builder de un partido, 3 patas de familias distintas, cuota por pata ≈ 1,30–1,55, sin boost. El usuario decide y apuesta.', '',
          '## Resumen', '', '| Partido | Combo | Precio real | X de 10 conjunto | p modelo | 1/precio | Calidad |', '|---|---|---|---|---|---|---|']
     for f in filas:
@@ -158,7 +158,7 @@ def main():
     open(base + '.md', 'w', encoding='utf8').write('\n'.join(M))
 
     # ---------- HTML ----------
-    H = ['<title>Mini BB 12:45</title><style>' + CSS + '</style><main>',
+    H = ['<title>Mini BB</title><style>' + CSS + '</style><main>',
          f'<h1>{html.escape(a.titulo)}</h1><p class="sub">{html.escape(a.fecha)} · precios reales del cupón (<code>mc-leg</code>) leídos a las {html.escape(a.leido)} (Bogotá) · onces: {html.escape(a.onces)} · el usuario decide y apuesta.</p>',
          '<div class="box"><b>Cómo leerlo.</b> Cada partido trae un combo de 3 patas (familias distintas, cuota por pata ≈ 1,30–1,55, sin boost). Por pata: cuota, X de 10 de cada equipo (en cuántos de sus últimos 10 partidos se dio), directos, esperado y colchón, probabilidad del modelo, qué la respalda (regularidad, contexto o ambos) y cómo la afecta el once probable. «X de 10 conjunto» = en cuántos de los últimos 10 de cada equipo se dieron las 3 patas a la vez (facilidad, no probabilidad). «p modelo» conjunta se compara con 1/precio: si es menor, el precio paga menos de lo justo.</div>',
          '<h3>Resumen de los partidos</h3><div class="box tw"><table><tr><th>Hora</th><th>Partido</th><th>Combo</th><th>Precio</th><th>Conjunto</th><th>p modelo</th><th>1/precio</th><th>Calidad</th></tr>']
