@@ -1,0 +1,42 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Championship, jornada 21: Wolverhampton 1º (41 pts, 36-20) contra Millwall 17º (22 pts, 28-34) de 24 equipos.",
+ "tabla": "Wolverhampton 1º (41 pts, 36-20) · Millwall 17º (22 pts, 28-34)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "1º con 41 pts en 20 partidos (36-20)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "17º con 22 pts en 20 partidos (28-34)"
+ },
+ "arbitro": "Finnie W. (ValueStats: 148 partidos; 3.46 amarillas y 0.06 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "Wolverhampton: Ghislain Konan, Jean-Ricner Bellegarde, Jordan James, Raúl Jiménez, Yerson Mosquera; Millwall: Daniel Kelly, Filip Marschall, Jordi Osei-Tutu (duda)",
+ "guion": {
+  "resumen": "Championship, jornada 21: Wolverhampton 1º (41 pts, 36-20) contra Millwall 17º (22 pts, 28-34) de 24 equipos. · Wolverhampton 1º (41 pts, 36-20) · Millwall 17º (22 pts, 28-34) · Modelo: local 66% · empate 21% · visitante 12%; goles esperados ≈ 2.6 · Árbitro: Finnie W. (ValueStats: 148 partidos; 3.46 amarillas y 0.06 rojas por partido en su historial)",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.5
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

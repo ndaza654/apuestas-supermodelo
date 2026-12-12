@@ -1,0 +1,10 @@
+Sábado 12-dic · 47 partidos (38 nivel A, 8 B, 1 C). Cifras de `analisis.json` del 11-dic 19:20 (Bogotá): 454 líneas de equipo con «cumple» (≥ 7 de 10 en ambos), cuota ≥ 1,35, sin alerta del modelo y sin segunda opinión histórica en contra.
+
+- **Remates y tiros al arco pesan más (en equipo):** remates Menos 88 líneas (38 partidos tienen al menos una línea de remates) y Más 45; tiros al arco Menos 54 y Más 31 (39 partidos). Es donde más partidos cumplen, pero el «real hasta hoy» de remates Menos (64 % frente a 65 % dicho, n 1.506) es el más bajo de la tabla: se leen con el contexto del partido, no solo con el conteo.
+- **Goles:** Menos 39 líneas, Más 18 (31 partidos). Con goles Menos ya medido en 87 % real, es el mercado más estable; la cuota casi siempre es baja (1,35–1,50).
+- **Córners:** Más 36 y Menos 31 (34 partidos); sin sesgo de lado, se decide por estilo y contexto (regla del 25-nov).
+- **Tarjetas:** Menos 32 y Más 24 (29 partidos). El árbitro está anunciado en 33 de 47 partidos (ValueStats y Sofascore); en 14 no (ver ESTADO.md), y ahí la tarjeta se lee solo con la ficha y el contexto.
+- **Fueras de juego** (17 partidos), **resultado** (7), **ambos marcan** (4), **saques de meta** (5) y **faltas** (5): pocas líneas con respaldo; entran como cualquier mercado, sin foco.
+- **Jugadores:** historial de 10 partidos del once probable + dudosos en 44 de 47 partidos (en Central Coast, Melbourne Victory y Csíkszereda Sofascore aún no publica once: se guardó toda la plantilla); jugador solo con once publicado u oficial. Sin releer onces oficiales ≈ 1 h antes no se recomienda un jugador que no estaba en el once probable.
+- **Franjas:** 00–08 (8 partidos: A-League, Championship, Neom, Csíkszereda, Erzurum), 08–16 (36: las grandes ligas y Premier), 16–24 (3: Rosario Central–River, New England–Charlotte, Vancouver–St. Louis). Solo 3 partidos con mercados completos después de las 16:00 (Betano ofrece pocos mercados de jugador y equipo en esa franja).
+- **Límites del enfoque:** una sola lectura de cuotas (11-dic ≈ 18:25), sin CLV; el real de cada mercado (tabla «Real hasta hoy») es histórico propio, no garantía.

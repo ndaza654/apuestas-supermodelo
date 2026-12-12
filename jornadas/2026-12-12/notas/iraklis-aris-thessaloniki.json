@@ -1,0 +1,53 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Stoiximan Super League, jornada 14: POT Iraklis 10º (13 pts, 16-22) contra Aris Thessaloniki 6º (22 pts, 17-21) de 14 equipos.",
+ "tabla": "POT Iraklis 10º (13 pts, 16-22) · Aris Thessaloniki 6º (22 pts, 17-21)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "10º con 13 pts en 13 partidos (16-22)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "6º con 22 pts en 13 partidos (17-21)"
+ },
+ "arbitro": "Polychronis F. (ValueStats: 43 partidos; 5.44 amarillas y 0.14 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "Aris Thessaloniki: Noah Fadiga, Omar Richards",
+ "guion": {
+  "resumen": "Stoiximan Super League, jornada 14: POT Iraklis 10º (13 pts, 16-22) contra Aris Thessaloniki 6º (22 pts, 17-21) de 14 equipos. · POT Iraklis 10º (13 pts, 16-22) · Aris Thessaloniki 6º (22 pts, 17-21) · Modelo: local 25% · empate 29% · visitante 46%; goles esperados ≈ 2.9 · Árbitro: Polychronis F. (ValueStats: 43 partidos; 5.44 amarillas y 0.14 rojas por partido en su historial)",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 7.5,
+    "cuota": 1.42
+   },
+   {
+    "tipo": "corners_menos",
+    "linea": 9.5,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 1.5,
+    "cuota": 1.4
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

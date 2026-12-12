@@ -1,0 +1,44 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Serie A, jornada 15: Como 5º (29 pts, 23-12) contra Bologna 8º (22 pts, 18-15) de 20 equipos.",
+ "tabla": "Como 5º (29 pts, 23-12) · Bologna 8º (22 pts, 18-15)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "5º con 29 pts en 14 partidos (23-12)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "8º con 22 pts en 14 partidos (18-15)"
+ },
+ "arbitro": "Guida M. (ValueStats: 102 partidos; 3.84 amarillas y 0.1 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Como: Jesús Rodriguez, Luis Milla, Moise Kean; Bologna: Emil Holm, Martin Vitík, Ukko Happonen",
+ "previa": "Previa de Flashscore (Sridhar Bhamidi): Gana Como por su forma en casa.",
+ "guion": {
+  "resumen": "Serie A, jornada 15: Como 5º (29 pts, 23-12) contra Bologna 8º (22 pts, 18-15) de 20 equipos. · Como 5º (29 pts, 23-12) · Bologna 8º (22 pts, 18-15) · Modelo: local 63% · empate 22% · visitante 15%; goles esperados ≈ 2.6 · Árbitro: Guida M. (ValueStats: 102 partidos; 3.84 amarillas y 0.1 rojas por partido en su historial)",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.44
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

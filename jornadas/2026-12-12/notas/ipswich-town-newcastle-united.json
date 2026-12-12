@@ -1,0 +1,54 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Premier League, jornada 15: Ipswich Town 17º (12 pts, 18-28) contra Newcastle United 12º (19 pts, 18-20) de 20 equipos.",
+ "tabla": "Ipswich Town 17º (12 pts, 18-28) · Newcastle United 12º (19 pts, 18-20)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "17º con 12 pts en 14 partidos (18-28)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "12º con 19 pts en 14 partidos (18-20)"
+ },
+ "arbitro": "Bankes P. (ValueStats: 114 partidos; 4.25 amarillas y 0.05 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Ipswich Town: Darnell Furlong, Exequiel Palacios; Newcastle United: Amar Dedić, Tino Livramento, Ewen Jaouen",
+ "previa": "Previa de Flashscore (John Pennington): Gana Newcastle y ambos marcan.",
+ "guion": {
+  "resumen": "Premier League, jornada 15: Ipswich Town 17º (12 pts, 18-28) contra Newcastle United 12º (19 pts, 18-20) de 20 equipos. · Ipswich Town 17º (12 pts, 18-28) · Newcastle United 12º (19 pts, 18-20) · Modelo: local 27% · empate 25% · visitante 48%; goles esperados ≈ 2.6 · Árbitro: Bankes P. (ValueStats: 114 partidos; 4.25 amarillas y 0.05 rojas por partido en su historial)",
+  "domina": "visitante",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.52
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.47
+   },
+   {
+    "tipo": "corners_menos",
+    "linea": 10.5,
+    "cuota": 1.52
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

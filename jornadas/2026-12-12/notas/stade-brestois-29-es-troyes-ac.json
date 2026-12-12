@@ -1,0 +1,44 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Ligue 1, jornada 14: Stade Brestois 7º (21 pts, 23-16) contra Troyes 16º (11 pts, 12-24) de 18 equipos.",
+ "tabla": "Stade Brestois 7º (21 pts, 23-16) · Troyes 16º (11 pts, 12-24)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "7º con 21 pts en 13 partidos (23-16)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "16º con 11 pts en 13 partidos (12-24)"
+ },
+ "arbitro": "Bollengier M. (ValueStats: 96 partidos; 3.67 amarillas y 0.12 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Stade Brestois: Raphaël Le Guen; Troyes: Alexandre Phliponeau, Ismaël Boura, Jérémy Le Douaron, Paolo Gozzi, Renaud Ripart, Yvann Titi",
+ "previa": "Previa de Flashscore (John Pennington): Gana Brest sin recibir gol.",
+ "guion": {
+  "resumen": "Ligue 1, jornada 14: Stade Brestois 7º (21 pts, 23-16) contra Troyes 16º (11 pts, 12-24) de 18 equipos. · Stade Brestois 7º (21 pts, 23-16) · Troyes 16º (11 pts, 12-24) · Modelo: local 56% · empate 24% · visitante 20%; goles esperados ≈ 2.6 · Árbitro: Bollengier M. (ValueStats: 96 partidos; 3.67 amarillas y 0.12 rojas por partido en su historial)",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.4
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Serie A, jornada 15: Lecce 15º (13 pts, 14-27) contra Sassuolo 18º (9 pts, 17-33) de 20 equipos.",
+ "tabla": "Lecce 15º (13 pts, 14-27) · Sassuolo 18º (9 pts, 17-33)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "15º con 13 pts en 14 partidos (14-27)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "18º con 9 pts en 14 partidos (17-33)"
+ },
+ "arbitro": "Mariani M. (ValueStats: 145 partidos; 4.03 amarillas y 0.14 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Lecce: Kialonda Gaspar, Medon Berisha, Omri Gandelman; Sassuolo: Kieron Bowie, Fedde Leysen, Stefano Turati, Vasilije Adžić",
+ "previa": "Previa de Flashscore (Sridhar Bhamidi): Por los problemas defensivos de ambos, más de 2,5 goles.",
+ "guion": {
+  "resumen": "Serie A, jornada 15: Lecce 15º (13 pts, 14-27) contra Sassuolo 18º (9 pts, 17-33) de 20 equipos. · Lecce 15º (13 pts, 14-27) · Sassuolo 18º (9 pts, 17-33) · Modelo: local 35% · empate 26% · visitante 39%; goles esperados ≈ 3.2 · Árbitro: Mariani M. (ValueStats: 145 partidos; 4.03 amarillas y 0.14 rojas por partido en su historial)",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 4.5,
+    "cuota": 1.35
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.4
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "LaLiga, jornada 16: Málaga CF 20º (5 pts, 13-34) contra FC Barcelona 1º (45 pts, 62-18) de 20 equipos.",
+ "tabla": "Málaga CF 20º (5 pts, 13-34) · FC Barcelona 1º (45 pts, 62-18)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "20º con 5 pts en 15 partidos (13-34)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "1º con 45 pts en 16 partidos (62-18)"
+ },
+ "arbitro": "árbitro no anunciado",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Málaga CF: Carlos Dotor, Diego Murillo, Julen Lobete, Rafa Garrido; FC Barcelona: Jordi Pesquer, Andreas Christensen, Frenkie de Jong, Hamza Abdelkarim, Lamine Yamal, Pedri",
+ "previa": "Previa de Flashscore (Aaron Murphy): Doble resultado descanso/final: Barcelona gana al descanso y al final.",
+ "guion": {
+  "resumen": "LaLiga, jornada 16: Málaga CF 20º (5 pts, 13-34) contra FC Barcelona 1º (45 pts, 62-18) de 20 equipos. · Málaga CF 20º (5 pts, 13-34) · FC Barcelona 1º (45 pts, 62-18) · Modelo: local 3% · empate 8% · visitante 88%; goles esperados ≈ 4.0 · Árbitro: árbitro no anunciado",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_mas",
+    "linea": 8.5,
+    "cuota": 1.45
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 2.5,
+    "cuota": 1.57
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

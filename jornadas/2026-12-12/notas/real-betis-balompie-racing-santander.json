@@ -1,0 +1,49 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "LaLiga, jornada 16: Real Betis 4º (30 pts, 27-22) contra Real Racing Club 10º (20 pts, 24-35) de 20 equipos.",
+ "tabla": "Real Betis 4º (30 pts, 27-22) · Real Racing Club 10º (20 pts, 24-35)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "4º con 30 pts en 15 partidos (27-22)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "10º con 20 pts en 15 partidos (24-35)"
+ },
+ "arbitro": "árbitro no anunciado",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Real Betis: Antony, Dani Ceballos, Giovani Lo Celso, Natan, Pablo Fornals; Real Racing Club: Pablo Ramón, Alvaro Mantilla, Andrés Martín, Maguette Gueye, Pablo García",
+ "previa": "Previa de Flashscore (Tom Penn): Empate en el primer tiempo.",
+ "guion": {
+  "resumen": "LaLiga, jornada 16: Real Betis 4º (30 pts, 27-22) contra Real Racing Club 10º (20 pts, 24-35) de 20 equipos. · Real Betis 4º (30 pts, 27-22) · Real Racing Club 10º (20 pts, 24-35) · Modelo: local 66% · empate 19% · visitante 15%; goles esperados ≈ 3.2 · Árbitro: árbitro no anunciado",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.42
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.5
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

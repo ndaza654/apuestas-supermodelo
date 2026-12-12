@@ -1,0 +1,48 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "VriendenLoterij Eredivisie, jornada 16: SC Heerenveen 4º (30 pts, 31-19) contra Go Ahead Eagles 8º (20 pts, 27-34) de 18 equipos.",
+ "tabla": "SC Heerenveen 4º (30 pts, 31-19) · Go Ahead Eagles 8º (20 pts, 27-34)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "4º con 30 pts en 15 partidos (31-19)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "8º con 20 pts en 15 partidos (27-34)"
+ },
+ "arbitro": "Gozubuyuk S. (ValueStats: 168 partidos; 4.16 amarillas y 0.07 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "SC Heerenveen: Maas Willemsen; Go Ahead Eagles: Nick Marsman",
+ "guion": {
+  "resumen": "VriendenLoterij Eredivisie, jornada 16: SC Heerenveen 4º (30 pts, 31-19) contra Go Ahead Eagles 8º (20 pts, 27-34) de 18 equipos. · SC Heerenveen 4º (30 pts, 31-19) · Go Ahead Eagles 8º (20 pts, 27-34) · Modelo: local 59% · empate 22% · visitante 19%; goles esperados ≈ 3.7 · Árbitro: Gozubuyuk S. (ValueStats: 168 partidos; 4.16 amarillas y 0.07 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.42
+   },
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 4.5,
+    "cuota": 1.37
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

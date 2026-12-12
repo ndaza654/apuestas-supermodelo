@@ -1,0 +1,47 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Saudi Pro League, jornada 15: Neom SC 6º (22 pts, 19-14) contra Al-Taawoun 17º (8 pts, 9-24) de 18 equipos.",
+ "tabla": "Neom SC 6º (22 pts, 19-14) · Al-Taawoun 17º (8 pts, 9-24)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "6º con 22 pts en 14 partidos (19-14)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "17º con 8 pts en 14 partidos (9-24)"
+ },
+ "arbitro": "árbitro no anunciado",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá"
+ ],
+ "bajas_clave": "sin ausentes leídos",
+ "guion": {
+  "resumen": "Saudi Pro League, jornada 15: Neom SC 6º (22 pts, 19-14) contra Al-Taawoun 17º (8 pts, 9-24) de 18 equipos. · Neom SC 6º (22 pts, 19-14) · Al-Taawoun 17º (8 pts, 9-24) · Modelo: local 53% · empate 25% · visitante 22%; goles esperados ≈ 2.5 · Árbitro: árbitro no anunciado",
+  "domina": "local",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.35
+   },
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 4.5,
+    "cuota": 1.45
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

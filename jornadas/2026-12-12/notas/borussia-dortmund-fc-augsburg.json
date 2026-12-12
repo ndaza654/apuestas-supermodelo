@@ -1,0 +1,49 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Bundesliga, jornada 13: Borussia Dortmund 1º (27 pts, 19-9) contra FC Augsburg 8º (18 pts, 29-21) de 18 equipos.",
+ "tabla": "Borussia Dortmund 1º (27 pts, 19-9) · FC Augsburg 8º (18 pts, 29-21)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "1º con 27 pts en 12 partidos (19-9)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "8º con 18 pts en 12 partidos (29-21)"
+ },
+ "arbitro": "Dankert B. (ValueStats: 102 partidos; 3.75 amarillas y 0.07 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Borussia Dortmund: Daniel Svensson, Emre Can, Giannis Konstantelias, Gregor Kobel, Justin Lerma, Konstantinos Karetsas; FC Augsburg: Faik Sakar, Steve Mounié, Calvin Brackelmann (duda)",
+ "previa": "Previa de Flashscore (Ryan Fisher): Gana Dortmund y marcan ambos (Augsburg ya lleva 12 partidos seguidos marcando en la Bundesliga).",
+ "guion": {
+  "resumen": "Bundesliga, jornada 13: Borussia Dortmund 1º (27 pts, 19-9) contra FC Augsburg 8º (18 pts, 29-21) de 18 equipos. · Borussia Dortmund 1º (27 pts, 19-9) · FC Augsburg 8º (18 pts, 29-21) · Modelo: local 63% · empate 20% · visitante 16%; goles esperados ≈ 3.7 · Árbitro: Dankert B. (ValueStats: 102 partidos; 3.75 amarillas y 0.07 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.39
+   },
+   {
+    "tipo": "ambos_si",
+    "cuota": 1.45
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

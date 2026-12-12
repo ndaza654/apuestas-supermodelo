@@ -1,0 +1,43 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Championship, jornada 21: Queens Park Rangers 10º (29 pts, 27-22) contra Watford 21º (17 pts, 17-33) de 24 equipos.",
+ "tabla": "Queens Park Rangers 10º (29 pts, 27-22) · Watford 21º (17 pts, 17-33)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "10º con 29 pts en 20 partidos (27-22)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "21º con 17 pts en 20 partidos (17-33)"
+ },
+ "arbitro": "Backhouse A. (ValueStats: 122 partidos; 4.26 amarillas y 0.05 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "Queens Park Rangers: Alfie Lloyd, Amadou Salif Mbengue, Dennis Cirkin, Jake Clarke-Salter, Kwame Poku; Watford: Jordan Zemura, Krépin Diatta, Marc Bola, Nikoloz Chikovani, Othmane Maamma, Soumaila Coulibaly",
+ "guion": {
+  "resumen": "Championship, jornada 21: Queens Park Rangers 10º (29 pts, 27-22) contra Watford 21º (17 pts, 17-33) de 24 equipos. · Queens Park Rangers 10º (29 pts, 27-22) · Watford 21º (17 pts, 17-33) · Modelo: local 64% · empate 21% · visitante 15%; goles esperados ≈ 2.4 · Árbitro: Backhouse A. (ValueStats: 122 partidos; 4.26 amarillas y 0.05 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

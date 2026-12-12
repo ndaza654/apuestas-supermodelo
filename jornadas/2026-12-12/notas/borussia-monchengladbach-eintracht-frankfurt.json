@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Bundesliga, jornada 13: Borussia M'gladbach 18º (5 pts, 16-32) contra Eintracht Frankfurt 7º (19 pts, 20-23) de 18 equipos.",
+ "tabla": "Borussia M'gladbach 18º (5 pts, 16-32) · Eintracht Frankfurt 7º (19 pts, 20-23)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "18º con 5 pts en 12 partidos (16-32)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "7º con 19 pts en 12 partidos (20-23)"
+ },
+ "arbitro": "Petersen M. (ValueStats: 90 partidos; 4.37 amarillas y 0.16 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Borussia M'gladbach: Enzo Leopold, Fritz Fleck, Jan Leszczyński, Lukas Ullrich; Eintracht Frankfurt: Oscar Højlund, Ritsu Doan, Robin Koch",
+ "previa": "Previa de Flashscore (Matthew Billon): Ambos marcan y más de 2,5 goles.",
+ "guion": {
+  "resumen": "Bundesliga, jornada 13: Borussia M'gladbach 18º (5 pts, 16-32) contra Eintracht Frankfurt 7º (19 pts, 20-23) de 18 equipos. · Borussia M'gladbach 18º (5 pts, 16-32) · Eintracht Frankfurt 7º (19 pts, 20-23) · Modelo: local 33% · empate 23% · visitante 44%; goles esperados ≈ 3.3 · Árbitro: Petersen M. (ValueStats: 90 partidos; 4.37 amarillas y 0.16 rojas por partido en su historial)",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.38
+   },
+   {
+    "tipo": "corners_mas",
+    "linea": 8.5,
+    "cuota": 1.36
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

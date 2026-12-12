@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Ligue 1, jornada 14: Le Havre 18º (5 pts, 12-28) contra Le Mans 13º (15 pts, 17-22) de 18 equipos.",
+ "tabla": "Le Havre 18º (5 pts, 12-28) · Le Mans 13º (15 pts, 17-22)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "18º con 5 pts en 13 partidos (12-28)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "13º con 15 pts en 13 partidos (17-22)"
+ },
+ "arbitro": "Vincent T. (ValueStats: 7 partidos; 4.71 amarillas y 0.0 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Le Havre: Ally Samatta, Felix Mambimbi, Lionel Mpasi Nzau, Timothee Pembele; Le Mans: Adil Bourabaa, Djibril Sidibé, Martin Rossignol, Raúl Torrente, Théo Eyoum",
+ "previa": "Previa de Flashscore (Tom Penn): Le Mans marca primero.",
+ "guion": {
+  "resumen": "Ligue 1, jornada 14: Le Havre 18º (5 pts, 12-28) contra Le Mans 13º (15 pts, 17-22) de 18 equipos. · Le Havre 18º (5 pts, 12-28) · Le Mans 13º (15 pts, 17-22) · Modelo: local 36% · empate 27% · visitante 37%; goles esperados ≈ 3.1 · Árbitro: Vincent T. (ValueStats: 7 partidos; 4.71 amarillas y 0.0 rojas por partido en su historial)",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 10.5,
+    "cuota": 1.44
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.52
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

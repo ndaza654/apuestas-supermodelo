@@ -1,0 +1,44 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Premier League, jornada 15: Fulham 16º (13 pts, 15-18) contra Brentford 6º (22 pts, 26-13) de 20 equipos.",
+ "tabla": "Fulham 16º (13 pts, 15-18) · Brentford 6º (22 pts, 26-13)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": true,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "16º con 13 pts en 14 partidos (15-18)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "6º con 22 pts en 14 partidos (26-13)"
+ },
+ "arbitro": "Kavanagh C. (ValueStats: 158 partidos; 4.25 amarillas y 0.1 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 11-dic ≈ 18:25 Bogotá)",
+  "Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 11-dic ≈ 19:15 Bogotá"
+ ],
+ "bajas_clave": "Fulham: Calvin Bassey, Benjamin Lecomte, Emile Smith Rowe, Hugo Larsson, Josh King, Oscar Bobb; Brentford: Aaron Hickey, Callum Wilson, Nathan Collins, Rico Henry",
+ "previa": "Previa de Flashscore (Chris Wilson): Empate (ninguna liga tiene tantos empates como estos dos, 7 cada uno).",
+ "guion": {
+  "resumen": "Premier League, jornada 15: Fulham 16º (13 pts, 15-18) contra Brentford 6º (22 pts, 26-13) de 20 equipos. · Fulham 16º (13 pts, 15-18) · Brentford 6º (22 pts, 26-13) · Modelo: local 31% · empate 27% · visitante 42%; goles esperados ≈ 2.5 · Árbitro: Kavanagh C. (ValueStats: 158 partidos; 4.25 amarillas y 0.1 rojas por partido en su historial)",
+  "domina": "parejo",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 5.5,
+    "cuota": 1.38
+   }
+  ],
+  "escrito": "18:30 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}
