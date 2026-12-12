@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-12 | 10:30 | BB Boost de Manchester City–Chelsea (12:30) solo con el Dash: principal A = tiros al arco City Menos 6,5 + tiros al arco Chelsea Más 3,5 + goles City Menos 2,5 (producto 5,49 techo, X de 10 conjunto City 5 · Chelsea 8), alternativas B, C y variante D; 5 agentes; precio real sin leer | Manchester City–Chelsea | entregas/2026-12-12/1030_bbboost_city-chelsea.html; entregas/2026-12-12/1030_bbboost_city-chelsea.md |
 | 2026-12-12 | 08:30 | Mini BB (cuota27) de 9:00–15:00 en 2 documentos (8 am–12 m: 20 partidos; 12 m–4 pm: 16, Palmeiras «no se arma»); solo datos del Dash de la 1 a.m., precio = producto de cuotas, esperado/colchón/p/EV en cada pata, sin «efecto del once» | 36 partidos del sábado | entregas/2026-12-12/0830_mini_bb_doc1.html/.md y 0830_mini_bb_doc2.html/.md |
 | 2026-12-12 | 01:50 | Relevo de la 1 a.m.: cuotas releídas, 47/47 con once (1 oficial), 45/47 árbitros, mini BB con precio releído, dashboard al día | 47 partidos del sábado | entregas/2026-12-12/0150_relevo_1am_cuotas_onces_arbitros_12dic.md; jornadas/2026-12-12/ |
 | 2026-12-11 | 21:05 | Lectura de la combinada de 8 del usuario (cuota 12,41) con patas del turno madrugada | 8 partidos | entregas/2026-12-11/2105_lectura_combinada8_madrugada.md |

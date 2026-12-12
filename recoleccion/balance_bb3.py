@@ -61,7 +61,7 @@ def cargar():
                 continue
             if (m.get('veredicto') or '').upper().startswith('NO ELEGIDO'):
                 continue   # partido que Claude descartó a propósito (igual que balance_bb.py)
-            if m.get('formato') == 'mini2':
+            if m.get('formato') in ('mini2', 'bbboost_offline'):
                 continue   # mini BB de 2 patas (10-dic-2026): medida aparte, todavía sin script
             es27 = m.get('formato') == 'cuota27'
             cs = [c for c in m['combos'] if not B.propio(c)]

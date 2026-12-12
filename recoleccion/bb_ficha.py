@@ -31,7 +31,7 @@ def _lista(c, k):
 def problemas(c, fmt):
     """→ lista de textos con lo que falta o no cuadra en un combo."""
     P = []
-    if fmt in ('cuota27', 'mini2'):   # mini2 = mini BB de 2 patas sin boost (10-dic-2026 tarde)
+    if fmt in ('cuota27', 'mini2', 'bbboost_offline'):   # bbboost_offline = BB Boost armado solo con el Dash, sin precio real (producto = techo); mini2 = mini BB de 2 patas sin boost (10-dic-2026 tarde)
         for k in C27:
             if c.get(k) in (None, '', []) and not (k.startswith('p_') and c.get('sin_modelo')):
                 P.append(f'falta {k}' + ' (o declarar `sin_modelo` con el motivo)')
