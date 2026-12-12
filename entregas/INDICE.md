@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-11 | 21:05 | Lectura de la combinada de 8 del usuario (cuota 12,41) con patas del turno madrugada | 8 partidos | entregas/2026-12-11/2105_lectura_combinada8_madrugada.md |
 | 2026-12-11 | 19:55 | Mini BB (cuota27) del turno hasta las 8 am del 12-dic: 9 partidos con análisis por pata, precio real mc-leg 19:45, conjunto y alternativas | Auckland–Sydney, Central Coast–Brisbane, Melbourne–Newcastle, Erzurum–Kasımpaşa, Csíkszereda–Farul, Preston–Middlesbrough, QPR–Watford, Stoke–West Brom, Neom–Al-Taawoun | entregas/2026-12-11/1955_mini_bb_turno_madrugada_12dic.md (+ .html); jornadas/2026-12-12/bb/bb_boost_resumen.json |
 | 2026-12-11 | 20:30 | Selección y recolección del sábado 12-dic (47 partidos: A 38 · B 8 · C 1; franjas 8/36/3) | 47 partidos | entregas/2026-12-11/2030_seleccion_y_recoleccion_12dic.md; jornadas/2026-12-12/ |
 | 2026-12-11 | 18:05 | Balance del 11-dic (14 de 15 partidos; boletos de Betano sin leer) | 14 partidos terminados; Auckland–Sydney pendiente | entregas/2026-12-11/1805_balance_11dic.html (+ _conclusiones.html) |
