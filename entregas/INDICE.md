@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-12 | 21:50 | Tabla explicada de la auditoría de filtros (qué exige cada filtro, antes/después) | todos | entregas/2026-12-12/2150_tabla_filtros_explicada.md |
 | 2026-12-12 | 21:45 | Auditoría de filtros: antes del 8-dic contra 8–12-dic (Prueba v1, ranking, mercados, filtros nuevos, BB Boost) | todos | entregas/2026-12-12/2145_auditoria_filtros_antes_despues.md |
 | 2026-12-12 | 21:45 | Balance del sábado 12-dic: 46 de 47 partidos (Vancouver pendiente), boletos de Betano sin leer; BB Rosario–River 7 de 7 combos, mini BB 19 de 43, filtro v1 40 líneas 24 ganadas (desde el 6-dic −5,9 %) | 46 partidos del sábado | entregas/2026-12-12/2145_balance_12dic.html (+ _conclusiones.html) |
 | 2026-12-12 | 21:20 | Selección y recolección del domingo 13-dic: 48 partidos (A 31 · B 14 · C 3), Betano 48/48 (lectura 19:10), Sofascore 48/48 con 1.147 jugadores, once probable 48/48, árbitros 44/48, 19 previas | 48 partidos del domingo | entregas/2026-12-12/2120_seleccion_y_recoleccion_13dic.md |
