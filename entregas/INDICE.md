@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-12 | 21:45 | Balance del sábado 12-dic: 46 de 47 partidos (Vancouver pendiente), boletos de Betano sin leer; BB Rosario–River 7 de 7 combos, mini BB 19 de 43, filtro v1 40 líneas 24 ganadas (desde el 6-dic −5,9 %) | 46 partidos del sábado | entregas/2026-12-12/2145_balance_12dic.html (+ _conclusiones.html) |
 | 2026-12-12 | 21:20 | Selección y recolección del domingo 13-dic: 48 partidos (A 31 · B 14 · C 3), Betano 48/48 (lectura 19:10), Sofascore 48/48 con 1.147 jugadores, once probable 48/48, árbitros 44/48, 19 previas | 48 partidos del domingo | entregas/2026-12-12/2120_seleccion_y_recoleccion_13dic.md |
 | 2026-12-12 | 15:00 | BB Boost Rosario Central–River (final del Clausura, 17:00): principal tiros al arco Más 7,5 + córners Más 8,5 + tarjetas Menos 7,5 + Central Menos 3,5 a 5,70 real, conjunto 5·4 | Rosario Central–River | entregas/2026-12-12/1500_bb_boost_rosario_central_river.md |
 | 2026-12-12 | 10:30 | BB Boost de Manchester City–Chelsea (12:30) solo con el Dash: principal A = tiros al arco City Menos 6,5 + tiros al arco Chelsea Más 3,5 + goles City Menos 2,5 (producto 5,49 techo, X de 10 conjunto City 5 · Chelsea 8), alternativas B, C y variante D; 5 agentes; precio real sin leer | Manchester City–Chelsea | entregas/2026-12-12/1030_bbboost_city-chelsea.html; entregas/2026-12-12/1030_bbboost_city-chelsea.md |

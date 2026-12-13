@@ -1,77 +1,77 @@
 {
  "min_cuota": 3.0,
  "boost": 0.25,
- "n_combos": 251,
- "n_partidos": 97,
+ "n_combos": 258,
+ "n_partidos": 98,
  "agregados": {
   "combos": {
-   "n": 251,
-   "ganados": 43,
-   "acierto": 0.171,
+   "n": 258,
+   "ganados": 50,
+   "acierto": 0.194,
    "ic95": [
-    0.13,
-    0.223
+    0.15,
+    0.246
    ],
    "acierto_que_dice_el_precio": 0.184,
    "cuota_media": 5.6,
-   "p_media_de_Claude": 0.163,
-   "con_plata": 215,
-   "roi_sin_boost": -0.033,
+   "p_media_de_Claude": 0.162,
+   "con_plata": 222,
+   "roi_sin_boost": 0.117,
    "ic95_roi_sin_boost": [
-    -0.312,
-    0.267
+    -0.174,
+    0.434
    ],
-   "roi_con_boost": 0.078,
+   "roi_con_boost": 0.261,
    "ic95_roi_con_boost": [
-    -0.234,
-    0.414
+    -0.069,
+    0.617
    ]
   },
   "partidos_principal": {
-   "n": 97,
-   "ganados": 21,
-   "acierto": 0.216,
+   "n": 98,
+   "ganados": 22,
+   "acierto": 0.224,
    "ic95": [
-    0.146,
-    0.308
+    0.153,
+    0.317
    ],
    "acierto_que_dice_el_precio": 0.193,
-   "cuota_media": 5.36,
-   "p_media_de_Claude": 0.171,
-   "con_plata": 75,
-   "roi_sin_boost": 0.073,
+   "cuota_media": 5.37,
+   "p_media_de_Claude": 0.17,
+   "con_plata": 76,
+   "roi_sin_boost": 0.134,
    "ic95_roi_sin_boost": [
-    -0.408,
-    0.597
+    -0.347,
+    0.651
    ],
-   "roi_con_boost": 0.191,
+   "roi_con_boost": 0.266,
    "ic95_roi_con_boost": [
-    -0.342,
-    0.767
+    -0.284,
+    0.843
    ]
   },
   "por_fuente_combos": {
    "bb": {
-    "n": 220,
-    "ganados": 38,
-    "acierto": 0.173,
+    "n": 227,
+    "ganados": 45,
+    "acierto": 0.198,
     "ic95": [
-     0.129,
-     0.228
+     0.152,
+     0.255
     ],
     "acierto_que_dice_el_precio": 0.176,
     "cuota_media": 5.76,
-    "p_media_de_Claude": 0.156,
-    "con_plata": 215,
-    "roi_sin_boost": -0.033,
+    "p_media_de_Claude": 0.155,
+    "con_plata": 222,
+    "roi_sin_boost": 0.117,
     "ic95_roi_sin_boost": [
-     -0.312,
-     0.267
+     -0.174,
+     0.434
     ],
-    "roi_con_boost": 0.078,
+    "roi_con_boost": 0.261,
     "ic95_roi_con_boost": [
-     -0.234,
-     0.414
+     -0.069,
+     0.617
     ]
    },
    "manual": {
@@ -111,26 +111,26 @@
   },
   "por_fuente_partidos": {
    "bb": {
-    "n": 78,
-    "ganados": 16,
-    "acierto": 0.205,
+    "n": 79,
+    "ganados": 17,
+    "acierto": 0.215,
     "ic95": [
-     0.13,
-     0.308
+     0.139,
+     0.318
     ],
     "acierto_que_dice_el_precio": 0.181,
     "cuota_media": 5.61,
     "p_media_de_Claude": 0.16,
-    "con_plata": 75,
-    "roi_sin_boost": 0.073,
+    "con_plata": 76,
+    "roi_sin_boost": 0.134,
     "ic95_roi_sin_boost": [
-     -0.408,
-     0.597
+     -0.347,
+     0.651
     ],
-    "roi_con_boost": 0.191,
+    "roi_con_boost": 0.266,
     "ic95_roi_con_boost": [
-     -0.342,
-     0.767
+     -0.284,
+     0.843
     ]
    },
    "manual": {
@@ -169,26 +169,26 @@
    }
   },
   "bb_solo_precio_real": {
-   "n": 75,
-   "ganados": 15,
-   "acierto": 0.2,
+   "n": 76,
+   "ganados": 16,
+   "acierto": 0.211,
    "ic95": [
-    0.125,
-    0.304
+    0.134,
+    0.315
    ],
    "acierto_que_dice_el_precio": 0.181,
    "cuota_media": 5.59,
    "p_media_de_Claude": 0.161,
-   "con_plata": 75,
-   "roi_sin_boost": 0.073,
+   "con_plata": 76,
+   "roi_sin_boost": 0.134,
    "ic95_roi_sin_boost": [
-    -0.408,
-    0.597
+    -0.347,
+    0.651
    ],
-   "roi_con_boost": 0.191,
+   "roi_con_boost": 0.266,
    "ic95_roi_con_boost": [
-    -0.342,
-    0.767
+    -0.284,
+    0.843
    ]
   },
   "por_banda_de_cuota_partidos": {
@@ -216,26 +216,26 @@
     ]
    },
    "5,0–5,9": {
-    "n": 63,
-    "ganados": 13,
-    "acierto": 0.206,
+    "n": 64,
+    "ganados": 14,
+    "acierto": 0.219,
     "ic95": [
-     0.125,
-     0.322
+     0.135,
+     0.334
     ],
-    "acierto_que_dice_el_precio": 0.187,
+    "acierto_que_dice_el_precio": 0.186,
     "cuota_media": 5.38,
     "p_media_de_Claude": 0.164,
-    "con_plata": 57,
-    "roi_sin_boost": 0.119,
+    "con_plata": 58,
+    "roi_sin_boost": 0.198,
     "ic95_roi_sin_boost": [
-     -0.423,
-     0.696
+     -0.347,
+     0.781
     ],
-    "roi_con_boost": 0.249,
+    "roi_con_boost": 0.346,
     "ic95_roi_con_boost": [
-     -0.352,
-     0.894
+     -0.257,
+     1.0
     ]
    },
    "6,0–6,9": {
@@ -310,26 +310,26 @@
     ]
    },
    "4": {
-    "n": 29,
-    "ganados": 5,
-    "acierto": 0.172,
+    "n": 30,
+    "ganados": 6,
+    "acierto": 0.2,
     "ic95": [
-     0.076,
-     0.345
+     0.095,
+     0.373
     ],
     "acierto_que_dice_el_precio": 0.179,
     "cuota_media": 5.73,
     "p_media_de_Claude": 0.148,
-    "con_plata": 25,
-    "roi_sin_boost": -0.116,
+    "con_plata": 26,
+    "roi_sin_boost": 0.069,
     "ic95_roi_sin_boost": [
-     -0.796,
-     0.748
+     -0.758,
+     0.965
     ],
-    "roi_con_boost": -0.075,
+    "roi_con_boost": 0.154,
     "ic95_roi_con_boost": [
-     -0.796,
-     0.85
+     -0.736,
+     1.138
     ]
    }
   },
@@ -398,26 +398,26 @@
     ]
    },
    "1–3 dic": {
-    "n": 35,
-    "ganados": 6,
-    "acierto": 0.171,
+    "n": 36,
+    "ganados": 7,
+    "acierto": 0.194,
     "ic95": [
-     0.081,
-     0.327
+     0.098,
+     0.35
     ],
     "acierto_que_dice_el_precio": 0.182,
-    "cuota_media": 5.56,
-    "p_media_de_Claude": 0.162,
-    "con_plata": 33,
-    "roi_sin_boost": -0.188,
+    "cuota_media": 5.57,
+    "p_media_de_Claude": 0.161,
+    "con_plata": 34,
+    "roi_sin_boost": -0.044,
     "ic95_roi_sin_boost": [
-     -0.821,
-     0.506
+     -0.685,
+     0.735
     ],
-    "roi_con_boost": -0.058,
+    "roi_con_boost": 0.117,
     "ic95_roi_con_boost": [
-     -0.784,
-     0.758
+     -0.636,
+     1.024
     ]
    }
   },
@@ -429,9 +429,9 @@
   },
   "bb_patas": {
    "Córners": {
-    "ok": 25,
-    "n": 54,
-    "acierto": 0.463
+    "ok": 26,
+    "n": 55,
+    "acierto": 0.473
    },
    "Goles": {
     "ok": 25,
@@ -439,9 +439,9 @@
     "acierto": 0.568
    },
    "Tarjetas": {
-    "ok": 28,
-    "n": 41,
-    "acierto": 0.683
+    "ok": 30,
+    "n": 43,
+    "acierto": 0.698
    },
    "Remates": {
     "ok": 22,
@@ -449,9 +449,9 @@
     "acierto": 0.667
    },
    "Córners · Más": {
-    "ok": 18,
-    "n": 32,
-    "acierto": 0.562
+    "ok": 19,
+    "n": 33,
+    "acierto": 0.576
    },
    "Tiros al arco": {
     "ok": 17,
@@ -493,12 +493,17 @@
     "n": 16,
     "acierto": 0.625
    },
-   "Tiros al arco · Menos": {
-    "ok": 6,
-    "n": 13,
-    "acierto": 0.462
+   "Tarjetas · Menos": {
+    "ok": 15,
+    "n": 15,
+    "acierto": 1.0
    },
    "Otro": {
+    "ok": 7,
+    "n": 14,
+    "acierto": 0.5
+   },
+   "Tiros al arco · Menos": {
     "ok": 6,
     "n": 13,
     "acierto": 0.462
@@ -507,11 +512,6 @@
     "ok": 9,
     "n": 13,
     "acierto": 0.692
-   },
-   "Tarjetas · Menos": {
-    "ok": 13,
-    "n": 13,
-    "acierto": 1.0
    },
    "Fueras de juego": {
     "ok": 10,
@@ -524,9 +524,9 @@
     "acierto": 0.7
    },
    "Otro · Más": {
-    "ok": 2,
-    "n": 7,
-    "acierto": 0.286
+    "ok": 3,
+    "n": 8,
+    "acierto": 0.375
    },
    "Saques de meta · Menos": {
     "ok": 6,
@@ -585,9 +585,9 @@
    }
   },
   "bb_patas_total": {
-   "ok": 151,
-   "n": 257,
-   "acierto": 0.588,
+   "ok": 155,
+   "n": 261,
+   "acierto": 0.594,
    "que_dice_el_precio_de_cada_pata": 0.586
   },
   "bb_distribucion_patas_dadas": {
@@ -597,36 +597,36 @@
    "2 de 4": 11,
    "2 de 3": 18,
    "0 de 3": 7,
-   "4 de 4": 4,
+   "4 de 4": 5,
    "0 de 4": 1,
    "1 de 4": 2
   },
   "cuota27": {
    "min_cuota": 2.5,
    "nota": "Formato «cuota ~2,7 sin boost» (desde el 4-dic-2026): precio = producto de cuotas (estimado, el real suele ser menor); todavía sin partidos calificados.",
-   "combos_registrados": 81,
-   "partidos_registrados": 60,
+   "combos_registrados": 122,
+   "partidos_registrados": 101,
    "calificados": {
-    "n": 60,
-    "ganados": 21,
-    "acierto": 0.35,
+    "n": 100,
+    "ganados": 39,
+    "acierto": 0.39,
     "ic95": [
-     0.242,
-     0.476
+     0.3,
+     0.488
     ],
-    "acierto_que_dice_el_precio": 0.364,
-    "cuota_media": 2.76,
-    "p_media_de_Claude": 0.324,
-    "con_plata": 60,
-    "roi_sin_boost": -0.036,
+    "acierto_que_dice_el_precio": 0.369,
+    "cuota_media": 2.72,
+    "p_media_de_Claude": 0.332,
+    "con_plata": 100,
+    "roi_sin_boost": 0.059,
     "ic95_roi_sin_boost": [
-     -0.361,
-     0.305
+     -0.2,
+     0.317
     ],
-    "roi_con_boost": -0.036,
+    "roi_con_boost": 0.059,
     "ic95_roi_con_boost": [
-     -0.361,
-     0.305
+     -0.2,
+     0.317
     ]
    }
   }
@@ -3931,6 +3931,111 @@
    "p": 0.155,
    "ok": 2,
    "fal": 2,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": false,
+   "n": 4,
+   "cuota": 5.8,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.129,
+   "ok": 4,
+   "fal": 0,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": true,
+   "n": 4,
+   "cuota": 5.7,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.135,
+   "ok": 4,
+   "fal": 0,
+   "tag": "principal"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": false,
+   "n": 3,
+   "cuota": 5.6,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.132,
+   "ok": 3,
+   "fal": 0,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": false,
+   "n": 4,
+   "cuota": 5.6,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.144,
+   "ok": 4,
+   "fal": 0,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": false,
+   "n": 4,
+   "cuota": 5.2,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.148,
+   "ok": 4,
+   "fal": 0,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": false,
+   "n": 4,
+   "cuota": 5.5,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.146,
+   "ok": 4,
+   "fal": 0,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-12",
+   "partido": "ca-rosario-central-river-plate",
+   "principal": false,
+   "n": 4,
+   "cuota": 6.6,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "cumplió",
+   "p": 0.11,
+   "ok": 4,
+   "fal": 0,
    "tag": "alternativa"
   },
   {

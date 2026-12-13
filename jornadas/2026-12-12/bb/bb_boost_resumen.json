@@ -68,7 +68,23 @@
      "regularidad"
     ],
     "alternativa": "Versión SIN tarjetas (para si el árbitro sale mal o no se anuncia): córners totales Menos 11,5 @1,32 + tiros al arco de Brisbane Más 3,5 @1,30 + remates totales Menos 29,5 @1,39. Precio real 2,35 (producto 2,39, por debajo del rango 2,5), conjunto Mariners 7/10 y Brisbane 4/10, calidad floja (Brisbane bajo 5 y p modelo 0,355 contra 1/precio 0,426). La pata de córners es la más regular del partido (Mariners 9/10, Brisbane 7/10, directos 5/6, esperado 9,35, colchón +2,15) pero Brisbane tuvo 12, 10 y 10 córners propios en algunos partidos y 15 totales ante Auckland. Otras con precio leído: tarjetas Menos 5,5 + tiros al arco Brisbane Más 3,5 + remates Mariners Menos 13,5 @2,52 (conjunto 5/6, la de remates no cumple 7 de 10); córners Menos 11,5 + tarjetas Menos 5,5 + remates Menos 28,5 @2,47 (conjunto 6/6, un solo guion de partido cerrado, remates 28,5 no cumple); tarjetas Menos 5,5 + tiros al arco Brisbane Más 3,5 + remates Menos 28,5 @2,82 (conjunto 6/5, remates 28,5 no cumple).",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "5 puntos de tarjetas"
+     ],
+     [
+      false,
+      "2 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "21 remates"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -146,7 +162,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.8,
      "antes": 2.75
-    }
+    },
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "0 goles (local)"
+     ],
+     [
+      true,
+      "9 tiros al arco"
+     ],
+     [
+      true,
+      "30 remates"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -224,7 +256,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.92,
      "antes": 2.9
-    }
+    },
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "8 córners"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas"
+     ],
+     [
+      true,
+      "36 remates"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -302,7 +350,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.57,
      "antes": 2.65
-    }
+    },
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "13 córners"
+     ],
+     [
+      true,
+      "6 tiros al arco (local)"
+     ],
+     [
+      false,
+      "4 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -380,7 +444,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.77,
      "antes": 2.75
-    }
+    },
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "0 goles (visitante)"
+     ],
+     [
+      true,
+      "3 tiros al arco"
+     ],
+     [
+      true,
+      "8 remates (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -458,7 +538,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.47,
      "antes": 2.45
-    }
+    },
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "10 córners (local)"
+     ],
+     [
+      false,
+      "3 goles (visitante)"
+     ],
+     [
+      true,
+      "9 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -536,7 +632,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.37,
      "antes": 2.37
-    }
+    },
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "5 córners (visitante)"
+     ],
+     [
+      false,
+      "3 goles (local)"
+     ],
+     [
+      true,
+      "4 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -614,7 +726,23 @@
      "hora_bogota": "2026-12-12 01:29",
      "precio_bb": 2.47,
      "antes": 2.47
-    }
+    },
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "14 córners"
+     ],
+     [
+      true,
+      "3 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "21 remates (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -689,7 +817,23 @@
      "ambos"
     ],
     "alternativa": "Remates Köln Menos 15,5 + tiros al arco totales Menos 12,5 + tarjetas totales Más 2,5: p modelo 0,347, conjunto 7/5; dos patas de tiros Menos y guion de partido cerrado frente a un contexto abierto (3,6 goles esperados).",
-    "p_prudente": 0.297
+    "p_prudente": 0.297,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "0 fueras de juego (visitante)"
+     ],
+     [
+      false,
+      "16 remates (local)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -763,7 +907,23 @@
      "regularidad"
     ],
     "alternativa": "Mayor conjunto (7/10 y 7/10) y p modelo 0,484, pero las tres patas son del mismo guion de «partido de pocos eventos» (remates, tiros al arco y goles Menos) y contradice el ritmo abierto y los 5,0 goles de los directos.",
-    "p_prudente": 0.368
+    "p_prudente": 0.368,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2 córners (visitante)"
+     ],
+     [
+      true,
+      "11 remates (local)"
+     ],
+     [
+      true,
+      "3 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -837,7 +997,23 @@
      "ambos"
     ],
     "alternativa": "Remates Augsburg Más 10,5 + tiros al arco Dortmund Menos 7,5 + gol de Augsburg Más 0,5: conjunto 8/8 (mejor), producto 2,85, p modelo 0,331; dos patas de la familia remates/tiros al arco y precio más alto.",
-    "p_prudente": 0.359
+    "p_prudente": 0.359,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "10 córners (local)"
+     ],
+     [
+      true,
+      "18 remates (visitante)"
+     ],
+     [
+      true,
+      "2 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -911,7 +1087,23 @@
      "ambos"
     ],
     "alternativa": "Cambia tarjetas por tiros al arco Gladbach Menos 6,5 (9 de 10 y 9 de 10, directos 4 de 6, esperado 4,65): paga 2,75 y da conjunto 8/6, pero apuesta a que el local no remata a puerta pese a necesitar ganar.",
-    "p_prudente": 0.348
+    "p_prudente": 0.348,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "12 córners (visitante)"
+     ],
+     [
+      true,
+      "23 remates (visitante)"
+     ],
+     [
+      true,
+      "10 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -985,7 +1177,23 @@
      "regularidad"
     ],
     "alternativa": "Cambia al arco visitante por tiros al arco total Más 6,5 (9/8 de 10, colchón 3,35, 4 de 6 directos) y corners 8,5 (colchón menor): conjunto 7/7, p modelo 0,395, mismo producto 2,73; pierde el hilo de «Venezia empuja».",
-    "p_prudente": 0.348
+    "p_prudente": 0.348,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "12 córners"
+     ],
+     [
+      true,
+      "27 remates"
+     ],
+     [
+      false,
+      "1 tiros al arco (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1059,7 +1267,23 @@
      "ambos"
     ],
     "alternativa": "Mezcla guion (córners visitante Más 2.5 + tiros al arco totales Más 6.5 + tarjetas visitante Menos 2.5): conjunto 5/5 y p modelo 0,353, pero tiros al arco Más tiene directos 1 de 4 y tarjetas Menos solo 1 de 4; menos respaldo que el principal.",
-    "p_prudente": 0.361
+    "p_prudente": 0.361,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "27 remates"
+     ],
+     [
+      true,
+      "5 tiros al arco (local)"
+     ],
+     [
+      true,
+      "2 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1133,7 +1357,23 @@
      "ambos"
     ],
     "alternativa": "Cambia tiros al arco Menos total por tiros al arco Eyüpspor Más 1,5 (4/4 en directos, 7/8 y 8/10): guion «Galatasaray domina pero el local pisa área»; p modelo menor (0,346) y conjunto 4/8 y 5/10.",
-    "p_prudente": 0.373
+    "p_prudente": 0.373,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "32 remates"
+     ],
+     [
+      true,
+      "11 tiros al arco"
+     ],
+     [
+      false,
+      "4 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1207,7 +1447,23 @@
      "ambos"
     ],
     "alternativa": "Cambia «fueras local Menos 2,5» por «córners totales Más 8,5» (9/8, directos 1/3, esperado 11,2 con colchón 2,65): sigue con remates y tiros al arco Más; conjunto 7/6 (peor que el principal 8/7).",
-    "p_prudente": 0.345
+    "p_prudente": 0.345,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "3 fueras de juego (local)"
+     ],
+     [
+      true,
+      "25 remates"
+     ],
+     [
+      false,
+      "5 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1281,7 +1537,23 @@
      "ambos"
     ],
     "alternativa": "Cambia tiros al arco por córners total Más 8,5 @1,36 (8 y 8 de 10, directos 4 de 6, colchón 2,45), con remates y goles de Sittard iguales; conjunto 7 y 5 de 10. Tiene directos mejores que tiros al arco, pero córners y remates Más también son del mismo guion de volumen.",
-    "p_prudente": 0.347
+    "p_prudente": 0.347,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "12 remates"
+     ],
+     [
+      false,
+      "6 tiros al arco"
+     ],
+     [
+      false,
+      "0 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1355,7 +1627,23 @@
      "ambos"
     ],
     "alternativa": "Fulham marca (Más 0.5) + tiros al arco Fulham Más 3.5 + fueras total Menos 4.5: conjunto 5/6 y producto 2,59; más ofensivo, patas de Fulham que dependen del mismo guion y colchón de goles solo 0,6.",
-    "p_prudente": 0.373
+    "p_prudente": 0.373,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "2 córners (visitante)"
+     ],
+     [
+      true,
+      "13 remates (visitante)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1429,7 +1717,23 @@
      "ambos"
     ],
     "alternativa": "Córners Ipswich Menos 5.5 + remates Ipswich Menos 15.5 + tarjetas Ipswich Más 1.5: conjunto 7/5 y producto 2,68; las tres son de Ipswich y dos son «Ipswich contenido», pero Ipswich necesita ganar y empuja.",
-    "p_prudente": 0.334
+    "p_prudente": 0.334,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "5 tiros al arco"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1503,7 +1807,23 @@
      "ambos"
     ],
     "alternativa": "Saques de meta total Más 12,5 @1,28 (9 y 7 de 10, esperado 15,5, colchón 3,0) en lugar de tiros al arco; conjunto 6 y 6 de 10, p modelo 0,342; mayor colchón en saques de meta pero sin directos y cuota más baja.",
-    "p_prudente": 0.349
+    "p_prudente": 0.349,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "8 tiros al arco"
+     ],
+     [
+      true,
+      "3 goles"
+     ],
+     [
+      true,
+      "5 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1577,7 +1897,23 @@
      "ambos"
     ],
     "alternativa": "Córners Más 7.5 + goles Más 1.5 + tarjetas Panaitolikos Menos 4.5: conjunto 7/7 y producto 2,68, pero la pata de tarjetas choca con un árbitro de 7,2 amarillas por partido (9 partidos); solo si se descarta ese choque.",
-    "p_prudente": 0.299
+    "p_prudente": 0.299,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      true,
+      "4 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "3 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1651,7 +1987,23 @@
      "regularidad"
     ],
     "alternativa": "Remates Más 25,5 + tiros al arco Más 7,5 + Dundee marca: conjunto 8 y 5 de 10, p modelo 0,439, producto 2,59; pero las tres patas son el mismo guion (partido abierto) y caen juntas si el partido se cierra.",
-    "p_prudente": 0.351
+    "p_prudente": 0.351,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "22 remates"
+     ],
+     [
+      true,
+      "1 goles (visitante)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1725,7 +2077,23 @@
      "regularidad"
     ],
     "alternativa": "Córners totales Menos 11.5 + remates de Cercle Más 10.5 + tiros al arco de Cercle Más 3.5: p modelo 0,365 (la más alta), conjunto 4/6 y 2,71; dos patas dependen de Cercle y los córners Menos chocan algo con un Cercle ofensivo; Beveren sube en córners (14,3 en los últimos 3).",
-    "p_prudente": 0.29
+    "p_prudente": 0.29,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "34 remates"
+     ],
+     [
+      false,
+      "2 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "3 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1799,7 +2167,23 @@
      "ambos"
     ],
     "alternativa": "Tiros al arco totales Más 7.5 + goles totales Más 1.5 + tarjetas de Le Mans Más 1.5: reparte el guion (tarjetas por faltas tácticas, árbitro 4,7) y p modelo 0,368, pero conjunto 5/6 y colchón de tarjetas 0,75.",
-    "p_prudente": 0.365
+    "p_prudente": 0.365,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "24 remates"
+     ],
+     [
+      true,
+      "8 tiros al arco"
+     ],
+     [
+      false,
+      "0 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1873,7 +2257,23 @@
      "ambos"
     ],
     "alternativa": "Cambia tarjetas por saques de meta Más 12,5 (9/10 y 8/10, colchón 3,2, 3/6 en directos): p modelo 0,319 y conjunto 7/10 y 6/10, más ligado a partido cerrado pero sin respaldo del árbitro.",
-    "p_prudente": 0.306
+    "p_prudente": 0.306,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "4 fueras de juego"
+     ],
+     [
+      false,
+      "16 remates (local)"
+     ],
+     [
+      true,
+      "8 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1947,7 +2347,23 @@
      "regularidad"
     ],
     "alternativa": "Remates de Leeds Más 9,5 + tiros al arco de Leeds Más 2,5 + menos de 3,5 goles: conjunto 6 y 6 de 10, p modelo 0,343, producto 2,66 (dentro del rango), pero dos patas dependen de que Leeds ataque mucho.",
-    "p_prudente": 0.324
+    "p_prudente": 0.324,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "9 fueras de juego"
+     ],
+     [
+      true,
+      "12 remates (visitante)"
+     ],
+     [
+      true,
+      "0 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2021,7 +2437,23 @@
      "ambos"
     ],
     "alternativa": "Cambia la tarjeta por tiros al arco Barcelona Menos 9,5 (10 de 10 y 8 de 10, esperado 6,5, +3,0): paga 2,82, conjunto 8/7, pero es una pata de Menos de un equipo que con Barcelona goleando puede caer.",
-    "p_prudente": 0.353
+    "p_prudente": 0.353,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2 córners (local)"
+     ],
+     [
+      true,
+      "7 remates (local)"
+     ],
+     [
+      false,
+      "0 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2095,7 +2527,23 @@
      "ambos"
     ],
     "alternativa": "Cambia saques de meta por Chelsea marca (goles Chelsea Más 0,5, 9 y 8 de 10 pero directos 2 de 6): p modelo 0,381 y 2,59, conjunto 8/7; la pata de gol de Chelsea tiene directos pobres (no marcó en 4 de 6).",
-    "p_prudente": 0.312
+    "p_prudente": 0.312,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "2 saques de meta (visitante)"
+     ],
+     [
+      true,
+      "15 remates (local)"
+     ],
+     [
+      true,
+      "3 tiros al arco (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2169,7 +2617,23 @@
      "regularidad"
     ],
     "alternativa": "Córners de Lens Menos 6.5 + tiros al arco totales Más 7.5 + tarjetas de Lens Menos 2.5: p modelo 0,337, conjunto 5/6; repite la pata de tarjetas y los directos de córners de Lens son 2 de 6.",
-    "p_prudente": 0.353
+    "p_prudente": 0.353,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 córners"
+     ],
+     [
+      true,
+      "8 tiros al arco"
+     ],
+     [
+      true,
+      "1 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2243,7 +2707,23 @@
      "ambos"
     ],
     "alternativa": "Sustituye remates PSG Menos por remates Paris FC Más 7,5 (8/10 y 8/10, colchón 5,4) con tiros al arco Paris FC Más: dos patas del mismo equipo; p 0,396 y conjunto 6/10 y 8/10, pero 1/3 en directos.",
-    "p_prudente": 0.368
+    "p_prudente": 0.368,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "9 córners (local)"
+     ],
+     [
+      true,
+      "19 remates (local)"
+     ],
+     [
+      true,
+      "3 tiros al arco (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2317,7 +2797,23 @@
      "ambos"
     ],
     "alternativa": "Córners totales Más 7,5 + remates Más 23,5 + tiros al arco Más 7,5: p 0,42 pero tres patas del mismo guion de volumen y córners con 1 de 4 en directos.",
-    "p_prudente": 0.371
+    "p_prudente": 0.371,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "39 remates"
+     ],
+     [
+      true,
+      "16 tiros al arco"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2391,7 +2887,23 @@
      "ambos"
     ],
     "alternativa": "Córners Menos 11,5 + menos de 3,5 goles + tarjetas de Portsmouth Más 1,5: conjunto 6 y 3 de 10, p modelo 0,348, producto 2,60; guion más cerrado y coherente, pero el conjunto del visitante es bajo.",
-    "p_prudente": 0.346
+    "p_prudente": 0.346,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "7 córners"
+     ],
+     [
+      true,
+      "1 goles (visitante)"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2465,7 +2977,23 @@
      "ambos"
     ],
     "alternativa": "Cambia tiros al arco Más 7,5 por «remates de Antwerp Más 15,5» (8/8, directos 2/3, esperado 12,75): mismo guion abierto; conjunto 6/6 contra 6/7 del principal.",
-    "p_prudente": 0.367
+    "p_prudente": 0.367,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "9 tiros al arco"
+     ],
+     [
+      true,
+      "4 goles"
+     ],
+     [
+      true,
+      "8 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2539,7 +3067,23 @@
      "ambos"
     ],
     "alternativa": "Remates Racing Más 9,5 (10 de 10, colchón 6,6) + tiros al arco Menos 13,5 + goles Menos 4,5; p 0,35; guion menos de Betis dominando.",
-    "p_prudente": 0.361
+    "p_prudente": 0.361,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "23 remates (local)"
+     ],
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "2 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2613,7 +3157,23 @@
      "ambos"
     ],
     "alternativa": "Cambia los tiros al arco por córners de Go Ahead Más 3,5 (7 y 8 de 10, directos 5 de 6, esperado 5,2): paga 2,81, p modelo 0,349 y conjunto 4/6; comparte guion con las otras dos.",
-    "p_prudente": 0.347
+    "p_prudente": 0.347,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "26 remates"
+     ],
+     [
+      true,
+      "9 tiros al arco"
+     ],
+     [
+      true,
+      "3 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2687,7 +3247,23 @@
      "ambos"
     ],
     "alternativa": "Corners Más 8,5 + remates totales Más 23,5 + tiros al arco totales Más 7,5: p modelo 0,366 pero remates con colchón 0,45 y las tres patas del mismo guion abierto; conjunto 5/5.",
-    "p_prudente": 0.29
+    "p_prudente": 0.29,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "12 córners"
+     ],
+     [
+      true,
+      "15 remates (local)"
+     ],
+     [
+      true,
+      "9 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2761,7 +3337,23 @@
      "ambos"
     ],
     "alternativa": "Cambia remates de Brest por goles de Troyes Menos 1,5 (previa: Brest sin recibir gol; Troyes marca poco), pero el colchón es 0,55 y conjunto 6/6.",
-    "p_prudente": 0.365
+    "p_prudente": 0.365,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "2 córners (local)"
+     ],
+     [
+      true,
+      "13 remates (local)"
+     ],
+     [
+      true,
+      "7 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2835,7 +3427,23 @@
      "ambos"
     ],
     "alternativa": "Corners totales Más 8,5 (esperado 11,1) con goles Menos 3,5 y tarjetas Menos 5,5; mayor p del modelo (0,39) pero conjunto 5 y 4 de 10 y la combinación córners Más + goles Menos pide cuidado.",
-    "p_prudente": 0.368
+    "p_prudente": 0.368,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "13 remates (local)"
+     ],
+     [
+      false,
+      "6 goles"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2909,7 +3517,23 @@
      "regularidad"
     ],
     "alternativa": "«Córners de Sassuolo Menos 5,5» (7/10 y 10/10, esperado 4,1) + «fueras Sassuolo Menos 4,5» (8/9, directos 6/6) + goles Menos 3,5: conjunto 7/6 (mejor), pero dos de tres patas apuestan a un Sassuolo apagado, contra el contexto (Sassuolo necesita ganar).",
-    "p_prudente": 0.363
+    "p_prudente": 0.363,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "5 tiros al arco"
+     ],
+     [
+      true,
+      "1 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -2983,7 +3607,23 @@
      "ambos"
     ],
     "alternativa": "Mismo guion cerrado pero con goles Menos 4.5 (esperado 2,9, colchón 1,6) y tiros al arco total Menos 11.5 (colchón 1,5, el más corto); conjunto 6/7 y producto 2,64: menos colchón en remates/córners de Stuttgart, pero no depende de que Stuttgart se contenga.",
-    "p_prudente": 0.373
+    "p_prudente": 0.373,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "9 córners (local)"
+     ],
+     [
+      false,
+      "27 remates (local)"
+     ],
+     [
+      true,
+      "7 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -3057,7 +3697,23 @@
      "ambos"
     ],
     "alternativa": "Córners Más 8,5 + fueras de juego total Menos 4,5 (9 y 7 de 10, colchón 0,75) + goles de Villarreal Menos 2,5 (7 y 7 de 10, colchón 0,6); conjunto 6 y 6 de 10 mayor, pero goles local Menos choca con el guion abierto de 3,2 goles y la previa de victoria clara.",
-    "p_prudente": 0.329
+    "p_prudente": 0.329,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "14 córners"
+     ],
+     [
+      false,
+      "23 remates (local)"
+     ],
+     [
+      true,
+      "0 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -3131,7 +3787,23 @@
      "contexto"
     ],
     "alternativa": "Tiros al arco de West Ham Menos 7,5 + West Ham Menos 2,5 goles + tarjetas Menos 4,5: conjunto 5 y 4 de 10, producto 2,98; misma lógica con la pata de tiros al arco (8 y 9 de 10) en lugar de remates.",
-    "p_prudente": 0.293
+    "p_prudente": 0.293,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "20 remates (local)"
+     ],
+     [
+      true,
+      "2 goles (local)"
+     ],
+     [
+      true,
+      "1 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -3205,7 +3877,23 @@
      "regularidad"
     ],
     "alternativa": "Cambia goles total Menos 3,5 por goles de Wolves Menos 2,5 @1,50 (7 y 8 de 10, colchón 0,7, conjunto 5 y 6 de 10); mayor conjunto de Millwall pero el colchón es menor y deja dos patas Menos del mismo equipo (tiros al arco y goles de Wolves), el mismo guion.",
-    "p_prudente": 0.353
+    "p_prudente": 0.353,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 córners"
+     ],
+     [
+      true,
+      "3 tiros al arco (local)"
+     ],
+     [
+      true,
+      "2 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -3277,7 +3965,23 @@
      "**Tiros al arco Chelsea Más 3,5 @1,91** (7/10 · 8/10, directos 2/6, esperado 5,2, colchón +1,7): Chelsea hizo ≥ 4 en 8 de 10 y City concede ≥ 4 en 7 de 10; contra: directos pobres, sin João Pedro ni James, y su media de 6,1 está inflada por tres partidos de 10.",
      "**Goles City Menos 2,5 @1,53** (9/10 · 8/10, directos 4/6, esperado 1,4, colchón +1,1): City ≤ 2 goles en 9 de 10 y Chelsea concede ≤ 2 en 8 de 10; contra: el guion «ritmo abierto ≈ 3,1» y que la cuota está a 0,03 del mínimo."
     ],
-    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)"
+    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "6 tiros al arco (City)"
+     ],
+     [
+      false,
+      "3 tiros al arco (Chelsea)"
+     ],
+     [
+      false,
+      "3 goles (City)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3334,7 +4038,23 @@
      "**Tiros al arco Chelsea Más 3,5 @1,91:** igual que en A.",
      "**Goles City Menos 2,5 @1,53:** igual que en A."
     ],
-    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)"
+    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "15 remates (City)"
+     ],
+     [
+      false,
+      "3 tiros al arco (Chelsea)"
+     ],
+     [
+      false,
+      "3 goles (City)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3391,7 +4111,23 @@
      "**Tiros al arco Chelsea Más 3,5 @1,91:** igual que en A.",
      "**Goles City Menos 2,5 @1,53:** igual que en A."
     ],
-    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)"
+    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "15 remates (City)"
+     ],
+     [
+      false,
+      "3 tiros al arco (Chelsea)"
+     ],
+     [
+      false,
+      "3 goles (City)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3448,7 +4184,23 @@
      "**Tiros al arco Chelsea Más 3,5 @1,91:** igual que en A.",
      "**Tarjetas total Más 3,5 @1,57** (City 5/10 NO cumple · Chelsea 10/10, directos 5/6, colchón +1,6): la sostiene Chelsea (6,7 puntos por partido); contra: City tiene 1,3 y el árbitro es neutro (3,45)."
     ],
-    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)"
+    "modo": "pedido 12-dic 10:17: BB Boost de Manchester City–Chelsea FC solo con el Dash (sin lectura de Betano)",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "15 remates (City)"
+     ],
+     [
+      false,
+      "3 tiros al arco (Chelsea)"
+     ],
+     [
+      true,
+      "6 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -3520,7 +4272,27 @@
     "ev_sin_boost": -0.252,
     "ev_con_boost": -0.097,
     "cumple": true,
-    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)"
+    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "32 remates"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (Rosario Central)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3588,7 +4360,27 @@
     ],
     "contexto_breve": "Final del Clausura en La Plata (sede neutral; Central 1º con 34 pts, River 4º con 26). Si empatan a los 90 hay alargue y penales (los mercados cuentan los 90). Mercado hoy 14:33: Central 3,65 · X 3,10 · River 2,20 (se movió hacia River desde 2,85/2,62 de la 1 a.m.). Central: Di María juega con pubalgia, Campaz es duda real (tobillo), zaga con Ovando/Ávila tocados. River repite el once del 6-1. Árbitro Yael Falcón Pérez (VAR Novelli): ≈5,1–5,6 tarjetas por partido. Once PROBABLE, oficial ≈16:00.",
     "rompe_breve": "Un partido caliente de entrada (4+ puntos de tarjetas de Central o 8+ en total) tumba las dos patas de tarjetas a la vez; un partido muy cerrado (menos de 8 tiros al arco o 9 córners) tumba las otras dos. Campaz fuera cambia el volumen de Central.",
-    "alternativa": "C5: tiros al arco Más 7,5 + remates Más 23,5 + córners Más 8,5 + tarjetas Menos 7,5 a 5,20 real (conjunto 4·5, p modelo 0,148, la más alta de las sólidas) pero River solo cumple 6/10 en remates. Sin tarjetas: goles River Menos 1,5 + tiros al arco + remates 23,5 + córners a 5,50 (conjunto 4·2, no recomendado)."
+    "alternativa": "C5: tiros al arco Más 7,5 + remates Más 23,5 + córners Más 8,5 + tarjetas Menos 7,5 a 5,20 real (conjunto 4·5, p modelo 0,148, la más alta de las sólidas) pero River solo cumple 6/10 en remates. Sin tarjetas: goles River Menos 1,5 + tiros al arco + remates 23,5 + córners a 5,50 (conjunto 4·2, no recomendado).",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (Rosario Central)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3639,7 +4431,23 @@
     "ev_sin_boost": -0.261,
     "ev_con_boost": -0.109,
     "cumple": true,
-    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)"
+    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3696,7 +4504,27 @@
     "ev_sin_boost": -0.194,
     "ev_con_boost": -0.028,
     "cumple": true,
-    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)"
+    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "32 remates"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (Rosario Central)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3753,7 +4581,27 @@
     "ev_sin_boost": -0.23,
     "ev_con_boost": -0.075,
     "cumple": true,
-    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)"
+    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "32 remates"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3810,7 +4658,27 @@
     "ev_sin_boost": -0.197,
     "ev_con_boost": -0.033,
     "cumple": true,
-    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)"
+    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "0 goles (River)"
+     ],
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "32 remates"
+     ],
+     [
+      true,
+      "9 córners"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -3867,7 +4735,27 @@
     "ev_sin_boost": -0.274,
     "ev_con_boost": -0.12,
     "cumple": true,
-    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)"
+    "modo": "pedido 12-dic 14:33: «la mejor combinada tipo BB Boost, con el mejor conjunto y las mejores patas en conjunto» (final del Clausura, 17:00)",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "32 remates"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }
