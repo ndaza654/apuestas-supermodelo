@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Serie A, jornada 15: Inter 3º (33 pts, 40-21) contra Torino 13º (15 pts, 18-22) de 20 equipos.",
+ "tabla": "Inter 3º (33 pts, 40-21) · Torino 13º (15 pts, 18-22)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "3º con 33 pts en 14 partidos (40-21)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "13º con 15 pts en 14 partidos (18-22)"
+ },
+ "arbitro": "Zufferli L. (ValueStats: 87 partidos; 3.75 amarillas y 0.17 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:24 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Inter: Yann Bisseck, Alessandro Bastoni, Carlos Augusto, Hakan Çalhanoğlu, Piotr Zieliński; Torino: Alessio Cacciamani, Rafik Belghali",
+ "previa": "Previa de Flashscore (Ryan Fisher): Inter con hándicap -2 (dominio histórico frente al Torino).",
+ "guion": {
+  "resumen": "Serie A, jornada 15: Inter 3º (33 pts, 40-21) contra Torino 13º (15 pts, 18-22) de 20 equipos. · Inter 3º (33 pts, 40-21) · Torino 13º (15 pts, 18-22) · Modelo: local 79% · empate 14% · visitante 7%; goles esperados ≈ 3.3 · Árbitro: Zufferli L. (ValueStats: 87 partidos; 3.75 amarillas y 0.17 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "corners_menos",
+    "linea": 11.5,
+    "cuota": 1.39
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

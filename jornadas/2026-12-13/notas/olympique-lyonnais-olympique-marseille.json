@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Ligue 1, jornada 14: Olympique Lyonnais 4º (23 pts, 19-13) contra Olympique de Marseille 2º (24 pts, 27-17) de 18 equipos.",
+ "tabla": "Olympique Lyonnais 4º (23 pts, 19-13) · Olympique de Marseille 2º (24 pts, 27-17)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "4º con 23 pts en 13 partidos (19-13)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "2º con 24 pts en 13 partidos (27-17)"
+ },
+ "arbitro": "Turpin C. (ValueStats: 164 partidos; 3.38 amarillas y 0.15 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:24 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Olympique Lyonnais: Alejandro Gomes Rodriguez, Mohamed Ouédraogo, Pavel Šulc, Tyler Morton; Olympique de Marseille: Derek Cornelius, Emerson, Pierre-Emile Højbjerg",
+ "previa": "Previa de Flashscore (Matt Jones): Victoria del Marsella (buena forma visitante; Lyon no encadena victorias).",
+ "guion": {
+  "resumen": "Ligue 1, jornada 14: Olympique Lyonnais 4º (23 pts, 19-13) contra Olympique de Marseille 2º (24 pts, 27-17) de 18 equipos. · Olympique Lyonnais 4º (23 pts, 19-13) · Olympique de Marseille 2º (24 pts, 27-17) · Modelo: local 43% · empate 26% · visitante 30%; goles esperados ≈ 2.4 · Árbitro: Turpin C. (ValueStats: 164 partidos; 3.38 amarillas y 0.15 rojas por partido en su historial)",
+  "domina": "parejo",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 5.5,
+    "cuota": 1.47
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

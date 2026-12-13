@@ -1,0 +1,49 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Ligue 1, jornada 14: Stade Rennais 10º (20 pts, 28-28) contra AS Monaco 5º (23 pts, 19-14) de 18 equipos.",
+ "tabla": "Stade Rennais 10º (20 pts, 28-28) · AS Monaco 5º (23 pts, 19-14)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "10º con 20 pts en 13 partidos (28-28)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "5º con 23 pts en 13 partidos (19-14)"
+ },
+ "arbitro": "Lissorgue R. (ValueStats: 91 partidos; 3.92 amarillas y 0.14 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:26 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Stade Rennais: Brice Samba, Henrick Do Marcolino, Quentin Merlin; AS Monaco: Paris Brunner, Vanderson",
+ "previa": "Previa de Flashscore (Sridhar Bhamidi): Más de 3,5 goles (equipos goleadores).",
+ "guion": {
+  "resumen": "Ligue 1, jornada 14: Stade Rennais 10º (20 pts, 28-28) contra AS Monaco 5º (23 pts, 19-14) de 18 equipos. · Stade Rennais 10º (20 pts, 28-28) · AS Monaco 5º (23 pts, 19-14) · Modelo: local 40% · empate 26% · visitante 34%; goles esperados ≈ 3.5 · Árbitro: Lissorgue R. (ValueStats: 91 partidos; 3.92 amarillas y 0.14 rojas por partido en su historial)",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 11.5,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "ambos_si",
+    "cuota": 1.5
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

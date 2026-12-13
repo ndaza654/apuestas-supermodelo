@@ -1,0 +1,45 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "LaLiga, jornada 16: Real Sociedad 8º (22 pts, 26-34) contra Getafe 18º (13 pts, 8-24) de 20 equipos.",
+ "tabla": "Real Sociedad 8º (22 pts, 26-34) · Getafe 18º (13 pts, 8-24)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "8º con 22 pts en 16 partidos (26-34)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "18º con 13 pts en 15 partidos (8-24)"
+ },
+ "arbitro": "Bestard Servera L. (ValueStats: 35 partidos; 5.2 amarillas y 0.11 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:25 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Real Sociedad: Igor Zubeldia, Ander Barrenetxea; Getafe: Sebastián Boselli, Ramón Terrats, Abdel Abqar, Christantus Uche, Dani Carvajal, Djené",
+ "previa": "Previa de Flashscore (Aaron Murphy): Victoria de la Real Sociedad (pocas sorpresas de ambos en lo que va de temporada).",
+ "guion": {
+  "resumen": "LaLiga, jornada 16: Real Sociedad 8º (22 pts, 26-34) contra Getafe 18º (13 pts, 8-24) de 20 equipos. · Real Sociedad 8º (22 pts, 26-34) · Getafe 18º (13 pts, 8-24) · Modelo: local 64% · empate 22% · visitante 15%; goles esperados ≈ 3.0 · Árbitro: Bestard Servera L. (ValueStats: 35 partidos; 5.2 amarillas y 0.11 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_menos_que",
+    "linea": 6.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

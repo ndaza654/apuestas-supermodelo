@@ -1,0 +1,55 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Premier League, jornada 15: Crystal Palace 20º (8 pts, 18-35) contra Manchester United 19º (11 pts, 18-30) de 20 equipos.",
+ "tabla": "Crystal Palace 20º (8 pts, 18-35) · Manchester United 19º (11 pts, 18-30)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "20º con 8 pts en 14 partidos (18-35)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "19º con 11 pts en 14 partidos (18-30)"
+ },
+ "arbitro": "Hooper S. (ValueStats: 123 partidos; 4.22 amarillas y 0.04 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:22 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Crystal Palace: Chadi Riad, Ben Chilwell (duda), Jørgen Strand Larsen (duda), Tyrick Mitchell (duda); Manchester United: Benjamin Šeško, Carlos Baleba, Leny Yoro, Lisandro Martínez, Manuel Ugarte, Kobbie Mainoo (duda)",
+ "previa": "Previa de Flashscore (Ryan Fisher): Más de 3,5 goles (fragilidad defensiva de los dos).",
+ "guion": {
+  "resumen": "Premier League, jornada 15: Crystal Palace 20º (8 pts, 18-35) contra Manchester United 19º (11 pts, 18-30) de 20 equipos. · Crystal Palace 20º (8 pts, 18-35) · Manchester United 19º (11 pts, 18-30) · Modelo: local 31% · empate 23% · visitante 46%; goles esperados ≈ 3.7 · Árbitro: Hooper S. (ValueStats: 123 partidos; 4.22 amarillas y 0.04 rojas por partido en su historial)",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 11.5,
+    "cuota": 1.4
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.53
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.53
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

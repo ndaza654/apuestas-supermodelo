@@ -1,0 +1,43 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "VriendenLoterij Eredivisie, jornada 16: FC Groningen 12º (17 pts, 32-33) contra Feyenoord 6º (26 pts, 39-22) de 18 equipos.",
+ "tabla": "FC Groningen 12º (17 pts, 32-33) · Feyenoord 6º (26 pts, 39-22)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "12º con 17 pts en 15 partidos (32-33)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "6º con 26 pts en 15 partidos (39-22)"
+ },
+ "arbitro": "van der Eijk S. (ValueStats: 143 partidos; 3.42 amarillas y 0.16 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:22 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "FC Groningen: Márk Csinger; Feyenoord: Anis Hadj Moussa, Tijme Wessels",
+ "guion": {
+  "resumen": "VriendenLoterij Eredivisie, jornada 16: FC Groningen 12º (17 pts, 32-33) contra Feyenoord 6º (26 pts, 39-22) de 18 equipos. · FC Groningen 12º (17 pts, 32-33) · Feyenoord 6º (26 pts, 39-22) · Modelo: local 27% · empate 24% · visitante 49%; goles esperados ≈ 3.6 · Árbitro: van der Eijk S. (ValueStats: 143 partidos; 3.42 amarillas y 0.16 rojas por partido en su historial)",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 11.5,
+    "cuota": 1.36
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-12 | 21:20 | Selección y recolección del domingo 13-dic: 48 partidos (A 31 · B 14 · C 3), Betano 48/48 (lectura 19:10), Sofascore 48/48 con 1.147 jugadores, once probable 48/48, árbitros 44/48, 19 previas | 48 partidos del domingo | entregas/2026-12-12/2120_seleccion_y_recoleccion_13dic.md |
 | 2026-12-12 | 15:00 | BB Boost Rosario Central–River (final del Clausura, 17:00): principal tiros al arco Más 7,5 + córners Más 8,5 + tarjetas Menos 7,5 + Central Menos 3,5 a 5,70 real, conjunto 5·4 | Rosario Central–River | entregas/2026-12-12/1500_bb_boost_rosario_central_river.md |
 | 2026-12-12 | 10:30 | BB Boost de Manchester City–Chelsea (12:30) solo con el Dash: principal A = tiros al arco City Menos 6,5 + tiros al arco Chelsea Más 3,5 + goles City Menos 2,5 (producto 5,49 techo, X de 10 conjunto City 5 · Chelsea 8), alternativas B, C y variante D; 5 agentes; precio real sin leer | Manchester City–Chelsea | entregas/2026-12-12/1030_bbboost_city-chelsea.html; entregas/2026-12-12/1030_bbboost_city-chelsea.md |
 | 2026-12-12 | 08:30 | Mini BB (cuota27) de 9:00–15:00 en 2 documentos (8 am–12 m: 20 partidos; 12 m–4 pm: 16, Palmeiras «no se arma»); solo datos del Dash de la 1 a.m., precio = producto de cuotas, esperado/colchón/p/EV en cada pata, sin «efecto del once» | 36 partidos del sábado | entregas/2026-12-12/0830_mini_bb_doc1.html/.md y 0830_mini_bb_doc2.html/.md |

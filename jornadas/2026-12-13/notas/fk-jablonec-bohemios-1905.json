@@ -1,0 +1,42 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Czech First League, jornada 18: FK Jablonec 7º (27 pts, 20-22) contra Bohemians Praha 1905 8º (26 pts, 22-19) de 16 equipos.",
+ "tabla": "FK Jablonec 7º (27 pts, 20-22) · Bohemians Praha 1905 8º (26 pts, 22-19)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "7º con 27 pts en 17 partidos (20-22)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "8º con 26 pts en 17 partidos (22-19)"
+ },
+ "arbitro": "Radina M. (ValueStats: 107 partidos; 4.4 amarillas y 0.2 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:23 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "FK Jablonec: Kevin-Prince Milla; Bohemians Praha 1905: Mohamed Yasser, Vojtěch Smrž, Vladimir Zeman (duda), Václav Pilař (duda)",
+ "guion": {
+  "resumen": "Czech First League, jornada 18: FK Jablonec 7º (27 pts, 20-22) contra Bohemians Praha 1905 8º (26 pts, 22-19) de 16 equipos. · FK Jablonec 7º (27 pts, 20-22) · Bohemians Praha 1905 8º (26 pts, 22-19) · Modelo: local 48% · empate 27% · visitante 25%; goles esperados ≈ 2.5 · Árbitro: Radina M. (ValueStats: 107 partidos; 4.4 amarillas y 0.2 rojas por partido en su historial)",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.39
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

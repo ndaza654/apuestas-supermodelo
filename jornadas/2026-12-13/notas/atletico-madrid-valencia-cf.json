@@ -1,0 +1,45 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "LaLiga, jornada 16: Atlético Madrid 3º (34 pts, 35-20) contra Valencia 15º (16 pts, 13-21) de 20 equipos.",
+ "tabla": "Atlético Madrid 3º (34 pts, 35-20) · Valencia 15º (16 pts, 13-21)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "3º con 34 pts en 16 partidos (35-20)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "15º con 16 pts en 15 partidos (13-21)"
+ },
+ "arbitro": "Diaz I. (ValueStats: 97 partidos; 5.26 amarillas y 0.29 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:21 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Atlético Madrid: Ademola Lookman, Alex Baena, Alexander Sørloth, Julián Alvarez; Valencia: Aliou Dieng, Diego López, Jesús Vázquez",
+ "previa": "Previa de Flashscore (Alex Bowmer): Valencia marca después del minuto 60 (la defensa del Atlético ha concedido en la recta final).",
+ "guion": {
+  "resumen": "LaLiga, jornada 16: Atlético Madrid 3º (34 pts, 35-20) contra Valencia 15º (16 pts, 13-21) de 20 equipos. · Atlético Madrid 3º (34 pts, 35-20) · Valencia 15º (16 pts, 13-21) · Modelo: local 73% · empate 18% · visitante 9%; goles esperados ≈ 3.0 · Árbitro: Diaz I. (ValueStats: 97 partidos; 5.26 amarillas y 0.29 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.44
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

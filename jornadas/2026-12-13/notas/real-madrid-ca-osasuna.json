@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "LaLiga, jornada 16: Real Madrid 2º (37 pts, 39-14) contra Osasuna 11º (19 pts, 16-24) de 20 equipos.",
+ "tabla": "Real Madrid 2º (37 pts, 39-14) · Osasuna 11º (19 pts, 16-24)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "2º con 37 pts en 16 partidos (39-14)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "11º con 19 pts en 15 partidos (16-24)"
+ },
+ "arbitro": "Quintero Gonzalez A. (ValueStats: 98 partidos; 5.18 amarillas y 0.28 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:25 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Real Madrid: Aurélien Tchouaméni, Raúl Asencio, Rodrygo; Osasuna: Abel Bretones, Aitor Fernández, Moi Gómez",
+ "previa": "Previa de Flashscore (Matthew Billon): Real Madrid gana por 3 o más goles (Osasuna rinde mal de visitante).",
+ "guion": {
+  "resumen": "LaLiga, jornada 16: Real Madrid 2º (37 pts, 39-14) contra Osasuna 11º (19 pts, 16-24) de 20 equipos. · Real Madrid 2º (37 pts, 39-14) · Osasuna 11º (19 pts, 16-24) · Modelo: local 88% · empate 8% · visitante 3%; goles esperados ≈ 3.4 · Árbitro: Quintero Gonzalez A. (ValueStats: 98 partidos; 5.18 amarillas y 0.28 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.5
+   },
+   {
+    "tipo": "corners_mas",
+    "linea": 9.5,
+    "cuota": 1.57
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

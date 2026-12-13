@@ -1,0 +1,50 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Premier League, jornada 15: Sunderland 17º (12 pts, 10-21) contra Nottingham Forest 15º (14 pts, 13-18) de 20 equipos.",
+ "tabla": "Sunderland 17º (12 pts, 10-21) · Nottingham Forest 15º (14 pts, 13-18)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "17º con 12 pts en 14 partidos (10-21)"
+ },
+ "visitante": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "15º con 14 pts en 14 partidos (13-18)"
+ },
+ "arbitro": "Jones R. (ValueStats: 147 partidos; 4.2 amarillas y 0.05 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:26 Bogotá",
+  "ValueStats (árbitro)",
+  "Flashscore previa humana, 12-dic-2026 ≈ 19:40 Bogotá (releída; misma apuesta que el 11-dic)"
+ ],
+ "bajas_clave": "Sunderland: Thomas Meunier, Daniel Ballard, Enzo Le Fée, Granit Xhaka, Romaine Mundle, Noah Sadiki (duda); Nottingham Forest: James McAtee, Nicolás Domínguez, Nicolò Savona, Igor Jesus (duda)",
+ "previa": "Previa de Flashscore (Chris Wilson): Victoria del Forest (este cruce viene dando victorias visitantes).",
+ "guion": {
+  "resumen": "Premier League, jornada 15: Sunderland 17º (12 pts, 10-21) contra Nottingham Forest 15º (14 pts, 13-18) de 20 equipos. · Sunderland 17º (12 pts, 10-21) · Nottingham Forest 15º (14 pts, 13-18) · Modelo: local 27% · empate 29% · visitante 44%; goles esperados ≈ 2.3 · Árbitro: Jones R. (ValueStats: 147 partidos; 4.2 amarillas y 0.05 rojas por partido en su historial)",
+  "domina": "visitante",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 10.5,
+    "cuota": 1.44
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 1.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

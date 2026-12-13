@@ -41,6 +41,20 @@ def lado(nombre, r, ronda_pj):
             'animo': f'{ordinal(pos)} con {pts} pts en {pj} partidos ({gf}-{gc})'}
 
 
+OPC = {}
+
+
+def _hora(iso, manual=None):
+    """Hora de Bogotá de una lectura: la pasada con --betano=/--sofascore= o la del ISO UTC del archivo (nunca una fecha fija)."""
+    if manual:
+        return manual
+    if iso:
+        import datetime
+        d = datetime.datetime.fromisoformat(iso.replace('Z', '+00:00')) - datetime.timedelta(hours=5)
+        return d.strftime('%d-%m-%Y ≈ %H:%M Bogotá')
+    return 'hora sin registrar'
+
+
 def main(base, claves=None):
     T = _j(os.path.join(base, 'tablas', 'sofascore_tablas.json')) or {}
     os.makedirs(os.path.join(base, 'notas'), exist_ok=True)
@@ -91,7 +105,7 @@ def main(base, claves=None):
                 'decisivo': bool(decisivo), 'derbi': derbi, 'nada_en_juego': False, 'local': L, 'visitante': V,
                 'arbitro': arb or 'árbitro no anunciado', 'onces': 'once probable de Sofascore' + ('' if al else ' (sin publicar)') + '; sin oficial',
                 'flags': ' '.join(flags),
-                'fuentes': ['Betano (lectura 11-dic ≈ 18:25 Bogotá)', 'Sofascore standings/total y once probable, 11-dic ≈ 18:30 Bogotá'] + (['ValueStats (árbitro)'] if A.get('muestra_n') else []) + (['Flashscore previa humana, 11-dic ≈ 19:15 Bogotá'] if PV else []),
+                'fuentes': [f'Betano (lectura {_hora(None, OPC.get("betano"))})', f'Sofascore standings/total y once probable, {_hora(S.get("leido"), OPC.get("sofascore"))}'] + (['ValueStats (árbitro)'] if A.get('muestra_n') else []) + ([f'Flashscore previa humana, {PV.get("leido") or "sin hora"}'] if PV else []),
                 'bajas_clave': '; '.join(bajas) if bajas else 'sin ausentes leídos'}
         if PV.get('apuesta'):
             nota['previa'] = f"Previa de Flashscore ({PV.get('autor')}): {PV['apuesta'].get('texto')}"
@@ -101,4 +115,6 @@ def main(base, claves=None):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2:] or None)
+    args = [a for a in sys.argv[2:] if not a.startswith('--')]
+    OPC.update({a[2:].split('=', 1)[0]: a.split('=', 1)[1] for a in sys.argv[2:] if a.startswith('--') and '=' in a})
+    main(sys.argv[1], args or None)

@@ -1,0 +1,43 @@
+{
+ "generada": "notas_sofascore",
+ "se_juega": "Scottish Premiership, jornada 18: Heart of Midlothian 3º (32 pts, 46-24) contra Motherwell 11º (17 pts, 20-25) de 12 equipos.",
+ "tabla": "Heart of Midlothian 3º (32 pts, 46-24) · Motherwell 11º (17 pts, 20-25)",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "3º con 32 pts en 16 partidos (46-24)"
+ },
+ "visitante": {
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false,
+  "animo": "11º con 17 pts en 17 partidos (20-25)"
+ },
+ "arbitro": "Robertson D. (ValueStats: 133 partidos; 3.77 amarillas y 0.09 rojas por partido en su historial)",
+ "onces": "once probable de Sofascore; sin oficial",
+ "flags": "necesita_ganar sale de mi lectura de la posición (zona de descenso o a una posición de ella); no es un dato de la fuente. Tablas de Sofascore.",
+ "fuentes": [
+  "Betano (lectura 12-dic ≈ 19:10 Bogotá)",
+  "Sofascore standings/total y once probable, 12-12-2026 ≈ 19:24 Bogotá",
+  "ValueStats (árbitro)"
+ ],
+ "bajas_clave": "Heart of Midlothian: Ageu, Calvin Miller, Craig Halkett, Harry Milne, Stephen Kingsley; Motherwell: Alex Paulsen, Dylan Williams, Ibrahim Said, Stephen O'Donnell",
+ "guion": {
+  "resumen": "Scottish Premiership, jornada 18: Heart of Midlothian 3º (32 pts, 46-24) contra Motherwell 11º (17 pts, 20-25) de 12 equipos. · Heart of Midlothian 3º (32 pts, 46-24) · Motherwell 11º (17 pts, 20-25) · Modelo: local 63% · empate 20% · visitante 16%; goles esperados ≈ 3.5 · Árbitro: Robertson D. (ValueStats: 133 partidos; 3.77 amarillas y 0.09 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_menos",
+    "linea": 11.5,
+    "cuota": 1.5
+   }
+  ],
+  "escrito": "12:00 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}
