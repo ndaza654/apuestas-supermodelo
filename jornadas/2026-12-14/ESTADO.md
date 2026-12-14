@@ -75,3 +75,6 @@ Resultado (`recoleccion/cuotas_otras_casas.py`): 696 líneas con cuota; 124 de l
 
 - `flashscore/<clave>.json` (14): forma de los últimos 10 por equipo, h2h, árbitro, estadio, avisos.
 - `arbitros/<clave>.json` (14), `notas/<clave>.json` (14), `alineaciones/<clave>.json` (11), `previas_flashscore/` (5 + `_lista.json`).
+
+## BB Boost Hull City – Tottenham (13:55)
+Mejora Diaria 25 % Premier League. Principal 5,60 (conjunto 3/10 y 2/10; modelo 14,9 % contra 14,8 % con boost) y alternativa 5,30 (conjunto 4/10 y 0/10; modelo 19,7 % contra 15,7 %), precio real de Betano 13:53. Detalle en `entregas/2026-12-14/1355_bb_boost_hull_tottenham.md`; registro `hull-city-tottenham-hotspur__bbboost`.

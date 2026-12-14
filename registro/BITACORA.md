@@ -830,3 +830,6 @@ Pedido del usuario 11:22 (mini BB de todos los partidos de hoy, con Betano abier
 
 ## 2026-12-14 11:55 · Mini BB del 14-dic explicados pata por pata
 Pedido del usuario 11:39. Nuevo `recoleccion/mini_bb_explicado.py`: por pata, los valores de los últimos 10 de cada equipo con ✓/✗ y rival, y en qué partidos se dieron todas las patas juntas (y cuál falló). Enviado en el chat en tres mensajes (12:00; 12:30–13:00; tarde). Entrega `entregas/2026-12-14/1155_mini_bb_explicados.md`. No se apostó.
+
+## 2026-12-14 13:55 · BB Boost Hull City – Tottenham
+Pedido del usuario 13:45 (Mejora Diaria 25 % Premier League, total ≥ 5,00 y cada pata ≥ 1,50). Catálogo Bet Builder y precio real mc-leg leídos en su Chrome a las 13:53; 1.252 combinaciones de 3 y 4 patas probadas con precio real. Principal 5,60 (saques de meta total Menos 15,5, saques de Tottenham Menos 6,5, tarjetas Más 3,5, remates totales Más 23,5; conjunto 3/10 y 2/10; modelo 14,9 % contra 14,8 % con boost). Alternativa 5,30 (remates de Tottenham Más 12,5, al arco total Más 7,5, remates totales Más 23,5, goles de Tottenham Menos 1,5; conjunto 4/10 y 0/10; modelo 19,7 % contra 15,7 %). Registrado como `hull-city-tottenham-hotspur__bbboost` (formato bb_boost) en `bb/bb_boost_resumen.json`. Enviado en el chat antes del partido. No se apostó.

@@ -1453,5 +1453,136 @@
    }
   ]
  },
- "leido": "2026-12-14 11:30 (Bogotá): cuotas de Betano en el Chrome de Esteven (betano_extraer.js), catálogo Bet Builder y precio real mc-leg 11:32"
+ "leido": "2026-12-14 11:30 (Bogotá): cuotas de Betano en el Chrome de Esteven (betano_extraer.js), catálogo Bet Builder y precio real mc-leg 11:32",
+ "hull-city-tottenham-hotspur__bbboost": {
+  "partido": "Hull City - Tottenham Hotspur",
+  "cortos": [
+   "Hull City",
+   "Tottenham Hotspur"
+  ],
+  "hora_bogota": "15:00",
+  "formato": "bb_boost",
+  "leido_hora": "2026-12-14 13:53 (Bogotá): catálogo Bet Builder y precio real mc-leg de Betano en el Chrome de Esteven",
+  "promo": "Mejora Diaria 25 % Premier League: cuota total ≥ 5,00 y cada selección ≥ 1,50",
+  "veredicto": "BB Boost 5,60 (principal, regularidad, justa con boost) y 5,30 (alternativa, valor del modelo, 0 de 10 en Tottenham)",
+  "nota": "1.252 combinaciones de 3 y 4 patas probadas con precio real; solo las que pasan de 5,00 en el cupón. La de remates de Tottenham en lugar de remates totales (BCDG) bajó a 4,90 a las 13:53.",
+  "combos": [
+   {
+    "patas": [
+     "total saques meta 15.5 Menos",
+     "visitante saques meta 6.5 Menos",
+     "total tarjetas 3.5 Más",
+     "total remates 23.5 Más"
+    ],
+    "ids": [
+     11022169608,
+     11022169634,
+     10993448669,
+     11022169671
+    ],
+    "cuotas_catalogo": [
+     1.52,
+     1.6,
+     1.57,
+     1.57
+    ],
+    "cuotas_cupon": [
+     1.52,
+     1.6,
+     1.57,
+     1.57
+    ],
+    "precio_bb": 5.6,
+    "precio_estimado": false,
+    "p_modelo": 0.149,
+    "p_stress": 0.136,
+    "p_patas": [
+     0.61,
+     0.59,
+     0.56,
+     0.6
+    ],
+    "solidez_patas": [
+     1.0,
+     1.0,
+     1.0,
+     0.5
+    ],
+    "solidez": 0.88,
+    "boost_pct": 25,
+    "tipo": "principal",
+    "tag": "principal",
+    "nota": "La que más se ha repetido: pocos saques de meta, tarjetas y partido de muchos remates. El modelo la ve justa con el boost (14,9 % contra 14,8 %).",
+    "conjunto": "Hull City 3 de 10 · Tottenham Hotspur 2 de 10 juntos",
+    "x_de_10": "total saques_meta 15.5 Menos: 7 de 10 y 8 de 10; visitante saques_meta 6.5 Menos: 7 de 10 y 7 de 10; total tarjetas 3.5 Más: 7 de 10 y 7 de 10; total remates 23.5 Más: 8 de 10 y 5 de 10",
+    "monto_sugerido_u": 0,
+    "producto_cupon": 5.99,
+    "precio_producto": 5.99,
+    "pago_boost": 6.75,
+    "p_equilibrio_boost": 0.1481,
+    "p_prudente": 0.149,
+    "ev_sin_boost": -0.166,
+    "ev_con_boost": 0.006,
+    "cumple": true
+   },
+   {
+    "patas": [
+     "visitante remates 12.5 Más",
+     "total al arco 7.5 Más",
+     "total remates 23.5 Más",
+     "visitante goles 1.5 Menos"
+    ],
+    "ids": [
+     11022169687,
+     10993535417,
+     11022169671,
+     10932077397
+    ],
+    "cuotas_catalogo": [
+     1.5,
+     1.53,
+     1.57,
+     1.78
+    ],
+    "cuotas_cupon": [
+     1.5,
+     1.53,
+     1.57,
+     1.78
+    ],
+    "precio_bb": 5.3,
+    "precio_estimado": false,
+    "p_modelo": 0.197,
+    "p_stress": 0.18,
+    "p_patas": [
+     0.63,
+     0.62,
+     0.6,
+     0.59
+    ],
+    "solidez_patas": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "solidez": 0.5,
+    "boost_pct": 25,
+    "tipo": "alternativa",
+    "tag": "alternativa",
+    "nota": "La de mejor valor para el modelo (19,7 % contra 15,7 % con boost): Tottenham remata mucho pero marca 0 o 1. Contra la historia: 0 de 10 juntas en Tottenham.",
+    "conjunto": "Hull City 4 de 10 · Tottenham Hotspur 0 de 10 juntos",
+    "x_de_10": "visitante remates 12.5 Más: 7 de 10 y 6 de 10; total al_arco 7.5 Más: 8 de 10 y 6 de 10; total remates 23.5 Más: 8 de 10 y 5 de 10; visitante goles 1.5 Menos: 6 de 10 y 4 de 10",
+    "monto_sugerido_u": 0,
+    "producto_cupon": 6.41,
+    "precio_producto": 6.41,
+    "pago_boost": 6.38,
+    "p_equilibrio_boost": 0.1567,
+    "p_prudente": 0.179,
+    "ev_sin_boost": -0.051,
+    "ev_con_boost": 0.142,
+    "cumple": true
+   }
+  ]
+ }
 }
