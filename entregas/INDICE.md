@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-14 | 11:55 | Mini Bet Builder del lunes explicados pata por pata (regularidad partido a partido, contexto, patas juntas, p modelo contra la cuota) | todos (13) | entregas/2026-12-14/1155_mini_bb_explicados.md |
 | 2026-12-14 | 11:45 | Mini Bet Builder de los 13 partidos del lunes con precio real de Betano (solo Lokomotiva 1,70 y Teplice 2,95 llegan al precio justo) | todos | entregas/2026-12-14/1145_mini_bb_betano.md |
 | 2026-12-13 | 21:00 | Balance del domingo 13-dic (boletos, BB, combinadas y líneas de equipo y jugador) | todos | entregas/2026-12-13/2100_balance_13dic.md |
 | 2026-12-12 | 21:50 | Tabla explicada de la auditoría de filtros (qué exige cada filtro, antes/después) | todos | entregas/2026-12-12/2150_tabla_filtros_explicada.md |
