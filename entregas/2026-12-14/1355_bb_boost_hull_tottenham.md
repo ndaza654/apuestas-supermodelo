@@ -86,3 +86,10 @@ visitante K 4 / 10 1✓ 1✓ 2✗ 2✗ 0✓ 2✗ 2✗ 3✗ 1✓ 2✗
     2026-09-19 L Aston Villa falla K
 visitante juntas 0 / 10
 ```
+
+## 14:05 · Revisión de la combinada de Esteven (6,70 con boost)
+Remates totales Más 23,5 · Tzolakis (arquero de Hull) 4+ atajadas · Saques de meta totales Menos 15,5 · Tarjetas Más 3,5.
+- Atajadas de Tzolakis ≥ 4: 6 de 10 (8, 3, 2, 7, 9, 1, 5, 5, 4, 3). Arqueros rivales de Tottenham ≥ 4: 4 de 10.
+- Juntas: Hull 2 de 10 (Brighton, Arsenal) · Tottenham 1 de 10 (Ipswich).
+- Modelo sin mercado de atajadas; con tiros al arco de Tottenham Más 3,5 / 4,5 / 5,5 como aproximación: 16,8 % / 13,8 % / 10,1 %. Pide 1/6,70 = 14,9 %.
+- Recomendación: la principal 5,60 (6,75 con boost), algo más regular y justa para el modelo.
