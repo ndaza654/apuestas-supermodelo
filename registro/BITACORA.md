@@ -820,3 +820,7 @@ Pedido del usuario 22:22 (recolectar los 14 partidos de sus Favoritos de Flashsc
 
 ## 2026-12-13 23:30 · Líneas sin cuota del 14-dic
 Pedido del usuario 23:16 (recoger las líneas sin las cuotas). Nuevo `recoleccion/lineas_sin_cuota.py`: rejilla de líneas estándar de equipo alrededor del esperado, evaluada con `ficha.py` sobre la forma de `jornadas/2026-12-14/flashscore/`. 3.396 líneas en 14 partidos, 431 «cumplen»; p = frecuencia de la ficha y cuota justa = 1/p, sin EV ni modelo. Agregadas a `registro/lineas.csv` con cuota vacía y la marca «sin cuota (Betano no leído)». Si luego se lee Betano, `correr_jornada.py` reemplaza esas filas. No se apostó.
+
+## 2026-12-14 00:55 · Cuotas de otras casas para el 14-dic
+Pedido del usuario 23:32 (conseguir cuotas de cualquier otra casa que se pueda ver). Leídas en el navegador, sin cuenta: Oddschecker (24 casas del Reino Unido; goles, córners, tarjetas, remates al arco) en 12 partidos y Over/Under de goles de Flashscore (casas de EE. UU.) en los 14. Copia en bruto en `jornadas/2026-12-14/cuotas_otras_casas/`. Nuevo `recoleccion/cuotas_otras_casas.py`: cruza con las líneas sin cuota, toma la mejor cuota y la mediana, p_mercado sin margen y EV con la p de la ficha. 696 líneas con cuota; 124 de las 431 que cumplen; 65 con EV+ (47 también a la mediana). Actualizadas esas 696 filas de `registro/lineas.csv`. No se apostó nada.
+

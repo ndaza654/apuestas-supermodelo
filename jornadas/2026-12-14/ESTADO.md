@@ -17,6 +17,13 @@ Esteven pidió las líneas sin esperar las cuotas. `recoleccion/lineas_sin_cuota
 - Las líneas no son las que ofrece Betano: al leer Betano habrá que correr `correr_jornada.py` y esas filas reemplazan estas.
 - Sin mercados de jugador, resultado ni ambos marcan.
 
+## Cuotas de otras casas (pedido del usuario, 13-dic 23:32 Bogotá)
+Betano sigue sin leerse. Se tomaron cuotas de dos sitios que sí abren desde la nube, solo leyendo (sin cuenta), el 14-dic entre 04:34 y 05:47 UTC:
+- **Oddschecker (Reino Unido):** 24 casas, sin exchanges. Goles, córners, tarjetas y remates al arco (total y por equipo) donde existen; 12 de 14 partidos (no tiene Al Sadd–Al Rayyan; U. Católica–Everton da 404).
+- **Flashscore, pestaña Odds:** más/menos goles del partido en 14 de 14, con casas de EE. UU. (bet365.us, BetMGM.us, DraftKings, Fanatics); el navegador sale por EE. UU.
+- DraftKings no abre (bloqueado). Nadie ofrece faltas, fueras de juego ni saques.
+Resultado (`recoleccion/cuotas_otras_casas.py`): 696 líneas con cuota; 124 de las 431 que cumplen; 65 con EV positivo a la mejor cuota y 47 también a la mediana. El EV usa la p de la ficha, no el modelo SM-1.2. Detalle en `cuotas_otras_casas.md` y `.csv`; lo leído en bruto en `cuotas_otras_casas/`. En `registro/lineas.csv` esas 696 filas llevan la cuota, la casa en la nota y p_mercado sin margen.
+
 ## Qué se leyó
 
 | Dato | Fuente | Hora (Bogotá) | Cobertura |
