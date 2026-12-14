@@ -4,9 +4,18 @@ Pedido de Esteven (13-dic, 22:22 Bogotá): recolectar los datos de los 14 partid
 
 ## Lo que no se pudo leer (y por qué)
 
-- **Betano: sin leer.** El navegador en la nube recibe «Access restricted» por país y el Chrome del usuario no estaba conectado. Sin cuotas no hay `betano/`, `entradas/`, fichas ni líneas: `correr_jornada.py` **no se corrió** y `registro/lineas.csv` no tiene filas del 14-dic. Falta: leer Betano desde el PC del usuario (betano_extraer.js + betano.py) y luego `python3 recoleccion/correr_jornada.py jornadas/2026-12-14`.
+- **Betano: sin leer.** El navegador en la nube recibe «Access restricted» por país y el Chrome del usuario no estaba conectado. Sin cuotas no hay `betano/`, `entradas/`, fichas del pipeline ni modelo SM-1.2: `correr_jornada.py` **no se corrió**.
 - **Sofascore: bloqueado (403) desde la nube.** Por eso no hay `sofascore/<clave>.json` nuevos, ni tabla de posiciones, ni historial de jugadores (`jugadores_sofascore/`) para mercados de jugador. Las notas dejan `tabla` e `importancia` vacías.
 - **ValueStats: no abrió desde el navegador.** Los árbitros con historial salen de lecturas anteriores guardadas en el repo (fecha en cada archivo).
+
+## Líneas sin cuota (pedido del usuario, 13-dic 23:16 Bogotá)
+
+Esteven pidió las líneas sin esperar las cuotas. `recoleccion/lineas_sin_cuota.py` arma una rejilla de líneas estándar alrededor del esperado de cada mercado de equipo (córners, remates, al arco, faltas, fueras, saques de meta y de banda, tarjetas, goles; total, local y visitante) y la evalúa con las funciones de `ficha.py` (esperado, colchón, X de 10, «cumple» 7 de 10).
+
+- **3.396 líneas** en los 14 partidos; **431 cumplen**. Resumen en `lineas_sin_cuota.md`, todas en `lineas_sin_cuota.csv` y en `registro/lineas.csv` (cuota vacía, `cuotas_leidas` = «sin cuota (Betano no leído)»).
+- **Sin cuota de casa:** no hay EV, p_mercado ni modelo. La p es la frecuencia de la ficha (veces que se cumplió en los 20 partidos de los dos equipos) y la cuota justa es 1/p. Sirve para ordenar, no dice que haya valor.
+- Las líneas no son las que ofrece Betano: al leer Betano habrá que correr `correr_jornada.py` y esas filas reemplazan estas.
+- Sin mercados de jugador, resultado ni ambos marcan.
 
 ## Qué se leyó
 
