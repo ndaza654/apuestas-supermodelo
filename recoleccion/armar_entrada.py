@@ -230,8 +230,9 @@ def lineups_de(al):
     """alineaciones/<clave>.json (compacto) → la forma que lee jugadores_de(); None si Flashscore no tiene la pestaña."""
     if not al or al.get('sin_pestana') or not al.get('probables', {}).get('L'):
         return None
-    p = lambda a: [{'n': x[0], 'num': x[1], 'pid': x[2], 'gk': bool(x[3])} for x in a]
-    b = lambda a: [{'n': x[0], 'pid': x[1], 'motivo': x[2]} for x in a]
+    # Formato compacto [nombre, número, pid, portero] o, desde el 14-dic, solo el nombre (lectura de flashscore.com sin pid).
+    p = lambda a: [{'n': x, 'num': None, 'pid': None, 'gk': i == 0} if isinstance(x, str) else {'n': x[0], 'num': x[1], 'pid': x[2], 'gk': bool(x[3])} for i, x in enumerate(a)]
+    b = lambda a: [{'n': x.get('jugador'), 'pid': None, 'motivo': x.get('motivo')} if isinstance(x, dict) else {'n': x[0], 'pid': x[1], 'motivo': x[2]} for x in a]
     return {'tipo': al.get('tipo'), 'probables': {k: p(v) for k, v in al['probables'].items()},
             'bajas': {k: b(v) for k, v in al.get('bajas', {}).items()}}
 

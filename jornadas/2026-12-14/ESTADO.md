@@ -24,6 +24,12 @@ Betano sigue sin leerse. Se tomaron cuotas de dos sitios que sí abren desde la 
 - DraftKings no abre (bloqueado). Nadie ofrece faltas, fueras de juego ni saques.
 Resultado (`recoleccion/cuotas_otras_casas.py`): 696 líneas con cuota; 124 de las 431 que cumplen; 65 con EV positivo a la mejor cuota y 47 también a la mediana. El EV usa la p de la ficha, no el modelo SM-1.2. Detalle en `cuotas_otras_casas.md` y `.csv`; lo leído en bruto en `cuotas_otras_casas/`. En `registro/lineas.csv` esas 696 filas llevan la cuota, la casa en la nota y p_mercado sin margen.
 
+## Betano leído y mini Bet Builder (pedido del usuario, 14-dic 11:22 Bogotá)
+- **Betano leído en el Chrome de Esteven** (sesión abierta por él, solo lectura) el 14-dic a las 11:25–11:32 Bogotá: 13 de 14 partidos (Al Sadd–Al Rayyan no está en Betano). Se pasaron al repo solo las líneas Más/Menos de equipo y del partido completo (filtro cuota 1,20–3,20, sin líneas ,25/,75): `raw/bet_<slug>.txt` → `betano/`. **No se pasaron** resultado, ambos marcan ni jugadores (la herramienta del navegador corta y filtra la salida).
+- `correr_jornada.py` corrido: 13 fichas, modelo SM-1.2, 1.556 líneas en `registro/lineas.csv`. Estas filas **reemplazaron** las líneas sin cuota y las 696 de otras casas del 14-dic en `registro/lineas.csv` (siguen en `lineas_sin_cuota.csv` y `cuotas_otras_casas.csv`).
+- `armar_entrada.py` acepta ahora alineaciones con solo el nombre (lectura de Flashscore sin pid) y bajas como diccionario.
+- Mini BB: candidatos `bb/cand3o_<clave>.json` (`cuota3_offline.py`), precio real de cada combinada con el catálogo Bet Builder y `mc-leg` de Betano a las 11:32. Registrados con `recoleccion/registrar_mini_bb_betano.py` (spec `bb/mini_bb_1150.json`) en `bb/bb_boost_resumen.json`: 13 principales (10 de 3 patas, 3 de 2 patas) y 6 alternativas. Entrega `entregas/2026-12-14/1145_mini_bb_betano.md`. No se apostó ni se añadió nada a un cupón.
+
 ## Qué se leyó
 
 | Dato | Fuente | Hora (Bogotá) | Cobertura |
