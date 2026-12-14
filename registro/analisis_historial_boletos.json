@@ -1,16 +1,16 @@
 {
- "periodo": "2026-11-04 a 2026-12-10",
- "boletos": 308,
+ "periodo": "2026-11-04 a 2026-12-13",
+ "boletos": 316,
  "global": {
-  "boletos": 308,
+  "boletos": 316,
   "ganadas": 58,
   "cash_out": 10,
-  "perdidas": 240,
-  "acierto": 18.8,
-  "apostado": 5620344,
+  "perdidas": 248,
+  "acierto": 18.4,
+  "apostado": 5685344,
   "cobrado": 5695454,
-  "neto": 75110,
-  "roi": 1.3
+  "neto": 10110,
+  "roi": 0.2
  },
  "por_dia": {
   "2026-11-04": {
@@ -430,6 +430,17 @@
    "cobrado": 0,
    "neto": -117500,
    "roi": -100.0
+  },
+  "2026-12-13": {
+   "boletos": 8,
+   "ganadas": 0,
+   "cash_out": 0,
+   "perdidas": 8,
+   "acierto": 0.0,
+   "apostado": 65000,
+   "cobrado": 0,
+   "neto": -65000,
+   "roi": -100.0
   }
  },
  "por_npatas": {
@@ -456,57 +467,57 @@
    "roi": -15.6
   },
   "3": {
-   "boletos": 95,
+   "boletos": 97,
    "ganadas": 15,
    "cash_out": 5,
-   "perdidas": 75,
-   "acierto": 15.8,
+   "perdidas": 77,
+   "acierto": 15.5,
    "apostado": 1901413,
    "cobrado": 1861210,
    "neto": -40203,
    "roi": -2.1
   },
   "4": {
-   "boletos": 67,
+   "boletos": 71,
    "ganadas": 13,
    "cash_out": 2,
-   "perdidas": 52,
-   "acierto": 19.4,
+   "perdidas": 56,
+   "acierto": 18.3,
    "apostado": 1445935,
    "cobrado": 1609729,
    "neto": 163794,
    "roi": 11.3
   },
   "5+": {
-   "boletos": 88,
+   "boletos": 90,
    "ganadas": 10,
    "cash_out": 1,
-   "perdidas": 77,
-   "acierto": 11.4,
-   "apostado": 1332149,
+   "perdidas": 79,
+   "acierto": 11.1,
+   "apostado": 1397149,
    "cobrado": 1413744,
-   "neto": 81595,
-   "roi": 6.1
+   "neto": 16595,
+   "roi": 1.2
   }
  },
  "por_cuota": {
   "8+": {
-   "boletos": 62,
+   "boletos": 63,
    "ganadas": 4,
    "cash_out": 1,
-   "perdidas": 57,
-   "acierto": 6.5,
-   "apostado": 703214,
+   "perdidas": 58,
+   "acierto": 6.3,
+   "apostado": 768214,
    "cobrado": 620367,
-   "neto": -82847,
-   "roi": -11.8
+   "neto": -147847,
+   "roi": -19.2
   },
   "5–8": {
-   "boletos": 112,
+   "boletos": 115,
    "ganadas": 19,
    "cash_out": 6,
-   "perdidas": 87,
-   "acierto": 17.0,
+   "perdidas": 90,
+   "acierto": 16.5,
    "apostado": 2451337,
    "cobrado": 2780111,
    "neto": 328774,
@@ -524,11 +535,11 @@
    "roi": -4.0
   },
   "< 2": {
-   "boletos": 7,
+   "boletos": 11,
    "ganadas": 4,
    "cash_out": 0,
-   "perdidas": 3,
-   "acierto": 57.1,
+   "perdidas": 7,
+   "acierto": 36.4,
    "apostado": 126252,
    "cobrado": 85921,
    "neto": -40331,
@@ -559,15 +570,15 @@
    "roi": -16.0
   },
   "Bet Builder (varias patas, 1 partido)": {
-   "boletos": 149,
+   "boletos": 157,
    "ganadas": 33,
    "cash_out": 6,
-   "perdidas": 110,
-   "acierto": 22.1,
-   "apostado": 3210599,
+   "perdidas": 118,
+   "acierto": 21.0,
+   "apostado": 3275599,
    "cobrado": 3652516,
-   "neto": 441917,
-   "roi": 13.8
+   "neto": 376917,
+   "roi": 11.5
   },
   "simple de 1 pata": {
    "boletos": 17,
@@ -582,22 +593,22 @@
   }
  },
  "perdidas_por_patas_caidas": {
-  "2": 75,
-  "1": 113,
+  "2": 78,
+  "1": 118,
   "3+": 51,
-  "total": 239
+  "total": 247
  },
  "perdidas_una_pata_segun_npatas": {
   "4+ patas": {
-   "perdidas": 129,
-   "por_una_pata": 50
+   "perdidas": 135,
+   "por_una_pata": 55
   },
   "1 pata": {
    "perdidas": 11,
    "por_una_pata": 11
   },
   "3 patas": {
-   "perdidas": 74,
+   "perdidas": 76,
    "por_una_pata": 33
   },
   "2 patas": {
@@ -608,28 +619,28 @@
  "pata_que_tumba_cuando_cae_una": [
   {
    "mercado": "Córners Más",
-   "veces": 24,
-   "de_patas_apostadas": 241
+   "veces": 26,
+   "de_patas_apostadas": 249
   },
   {
    "mercado": "Remates Más",
+   "veces": 12,
+   "de_patas_apostadas": 85
+  },
+  {
+   "mercado": "Tarjetas Más",
    "veces": 10,
-   "de_patas_apostadas": 81
+   "de_patas_apostadas": 129
   },
   {
    "mercado": "Goles Más",
    "veces": 10,
-   "de_patas_apostadas": 158
-  },
-  {
-   "mercado": "Tarjetas Más",
-   "veces": 9,
-   "de_patas_apostadas": 125
+   "de_patas_apostadas": 162
   },
   {
    "mercado": "Goles Menos",
    "veces": 8,
-   "de_patas_apostadas": 75
+   "de_patas_apostadas": 77
   },
   {
    "mercado": "Córners Menos",
@@ -639,12 +650,12 @@
   {
    "mercado": "Tiros al arco Más",
    "veces": 6,
-   "de_patas_apostadas": 101
+   "de_patas_apostadas": 104
   },
   {
    "mercado": "Remates Menos",
    "veces": 5,
-   "de_patas_apostadas": 48
+   "de_patas_apostadas": 49
   },
   {
    "mercado": "Jugador anota ?",
@@ -654,7 +665,7 @@
   {
    "mercado": "Tarjetas Menos",
    "veces": 3,
-   "de_patas_apostadas": 43
+   "de_patas_apostadas": 47
   },
   {
    "mercado": "Asistencia ?",
@@ -678,8 +689,8 @@
   }
  ],
  "perdidas_una_pata_margen": {
-  "1 unidad": 45,
-  "2 unidades": 19,
+  "1 unidad": 49,
+  "2 unidades": 20,
   "3+ unidades": 30,
   "sin dato": 19
  },
@@ -702,15 +713,15 @@
  "patas_caidas_en_perdidas_multiples": [
   {
    "mercado": "Córners Más",
-   "veces": 81
+   "veces": 82
   },
   {
    "mercado": "Tarjetas Más",
-   "veces": 39
+   "veces": 40
   },
   {
    "mercado": "Goles Más",
-   "veces": 35
+   "veces": 37
   },
   {
    "mercado": "Tiros al arco Más",
@@ -726,7 +737,7 @@
   },
   {
    "mercado": "Remates Más",
-   "veces": 18
+   "veces": 19
   },
   {
    "mercado": "Remates Menos",
@@ -744,39 +755,39 @@
  "patas_por_mercado_lado": [
   {
    "mercado": "Córners Más",
-   "patas": 241,
-   "acertadas": 135,
-   "acierto": 56.0
+   "patas": 249,
+   "acertadas": 140,
+   "acierto": 56.2
   },
   {
    "mercado": "Goles Más",
-   "patas": 158,
-   "acertadas": 111,
-   "acierto": 70.3
+   "patas": 162,
+   "acertadas": 113,
+   "acierto": 69.8
   },
   {
    "mercado": "Tarjetas Más",
-   "patas": 125,
-   "acertadas": 76,
-   "acierto": 60.8
+   "patas": 129,
+   "acertadas": 78,
+   "acierto": 60.5
   },
   {
    "mercado": "Tiros al arco Más",
-   "patas": 101,
-   "acertadas": 63,
-   "acierto": 62.4
+   "patas": 104,
+   "acertadas": 66,
+   "acierto": 63.5
   },
   {
    "mercado": "Remates Más",
-   "patas": 81,
-   "acertadas": 52,
-   "acierto": 64.2
+   "patas": 85,
+   "acertadas": 53,
+   "acierto": 62.4
   },
   {
    "mercado": "Goles Menos",
-   "patas": 75,
-   "acertadas": 46,
-   "acierto": 61.3
+   "patas": 77,
+   "acertadas": 48,
+   "acierto": 62.3
   },
   {
    "mercado": "Córners Menos",
@@ -786,15 +797,15 @@
   },
   {
    "mercado": "Remates Menos",
-   "patas": 48,
-   "acertadas": 32,
-   "acierto": 66.7
+   "patas": 49,
+   "acertadas": 33,
+   "acierto": 67.3
   },
   {
    "mercado": "Tarjetas Menos",
-   "patas": 43,
-   "acertadas": 35,
-   "acierto": 81.4
+   "patas": 47,
+   "acertadas": 39,
+   "acierto": 83.0
   },
   {
    "mercado": "Resultado ?",
@@ -809,6 +820,12 @@
    "acierto": 46.2
   },
   {
+   "mercado": "Atajadas Más",
+   "patas": 24,
+   "acertadas": 17,
+   "acierto": 70.8
+  },
+  {
    "mercado": "Tiros al arco Menos",
    "patas": 23,
    "acertadas": 16,
@@ -821,12 +838,6 @@
    "acierto": 81.8
   },
   {
-   "mercado": "Atajadas Más",
-   "patas": 21,
-   "acertadas": 15,
-   "acierto": 71.4
-  },
-  {
    "mercado": "Faltas Menos",
    "patas": 18,
    "acertadas": 13,
@@ -834,9 +845,9 @@
   },
   {
    "mercado": "Fueras de juego Más",
-   "patas": 14,
-   "acertadas": 9,
-   "acierto": 64.3
+   "patas": 15,
+   "acertadas": 10,
+   "acierto": 66.7
   },
   {
    "mercado": "Resultado / hándicap Selección",
@@ -938,33 +949,33 @@
  "patas_por_mercado": [
   {
    "mercado": "Córners",
-   "patas": 308,
-   "acertadas": 174,
-   "acierto": 56.5
+   "patas": 316,
+   "acertadas": 179,
+   "acierto": 56.6
   },
   {
    "mercado": "Goles",
-   "patas": 236,
-   "acertadas": 158,
+   "patas": 242,
+   "acertadas": 162,
    "acierto": 66.9
   },
   {
    "mercado": "Tarjetas",
-   "patas": 170,
-   "acertadas": 111,
-   "acierto": 65.3
+   "patas": 178,
+   "acertadas": 117,
+   "acierto": 65.7
   },
   {
    "mercado": "Remates",
-   "patas": 129,
-   "acertadas": 84,
-   "acierto": 65.1
+   "patas": 134,
+   "acertadas": 86,
+   "acierto": 64.2
   },
   {
    "mercado": "Tiros al arco",
-   "patas": 124,
-   "acertadas": 79,
-   "acierto": 63.7
+   "patas": 127,
+   "acertadas": 82,
+   "acierto": 64.6
   },
   {
    "mercado": "Saques de meta",
@@ -992,15 +1003,15 @@
   },
   {
    "mercado": "Fueras de juego",
-   "patas": 25,
-   "acertadas": 15,
-   "acierto": 60.0
+   "patas": 26,
+   "acertadas": 16,
+   "acierto": 61.5
   },
   {
    "mercado": "Atajadas",
-   "patas": 21,
-   "acertadas": 15,
-   "acierto": 71.4
+   "patas": 24,
+   "acertadas": 17,
+   "acierto": 70.8
   },
   {
    "mercado": "Ambos marcan",
@@ -1059,8 +1070,8 @@
  ],
  "patas_por_lado": {
   "Más": {
-   "patas": 789,
-   "acierto": 62.6
+   "patas": 817,
+   "acierto": 62.5
   },
   "Selección": {
    "patas": 17,
@@ -1075,8 +1086,8 @@
    "acierto": 69.2
   },
   "Menos": {
-   "patas": 300,
-   "acierto": 66.3
+   "patas": 307,
+   "acierto": 67.1
   },
   "No": {
    "patas": 1,
@@ -1658,33 +1669,33 @@
  "presencia_en_boletos": [
   {
    "mercado": "Córners",
-   "boletos": 212,
+   "boletos": 219,
    "ganados": 36,
-   "acierto": 17.0
+   "acierto": 16.4
   },
   {
    "mercado": "Goles",
-   "boletos": 157,
+   "boletos": 163,
    "ganados": 29,
-   "acierto": 18.5
+   "acierto": 17.8
   },
   {
    "mercado": "Tarjetas",
-   "boletos": 130,
+   "boletos": 136,
    "ganados": 23,
-   "acierto": 17.7
+   "acierto": 16.9
   },
   {
    "mercado": "Remates",
-   "boletos": 92,
+   "boletos": 95,
    "ganados": 15,
-   "acierto": 16.3
+   "acierto": 15.8
   },
   {
    "mercado": "Tiros al arco",
-   "boletos": 88,
+   "boletos": 91,
    "ganados": 13,
-   "acierto": 14.8
+   "acierto": 14.3
   },
   {
    "mercado": "Saques de meta",
@@ -1705,28 +1716,28 @@
    "acierto": 20.0
   },
   {
+   "mercado": "Fueras de juego",
+   "boletos": 24,
+   "ganados": 4,
+   "acierto": 16.7
+  },
+  {
    "mercado": "Jugador anota",
    "boletos": 23,
    "ganados": 2,
    "acierto": 8.7
   },
   {
-   "mercado": "Fueras de juego",
-   "boletos": 23,
-   "ganados": 4,
-   "acierto": 17.4
+   "mercado": "Atajadas",
+   "boletos": 22,
+   "ganados": 2,
+   "acierto": 9.1
   },
   {
    "mercado": "Ambos marcan",
    "boletos": 19,
    "ganados": 3,
    "acierto": 15.8
-  },
-  {
-   "mercado": "Atajadas",
-   "boletos": 19,
-   "ganados": 2,
-   "acierto": 10.5
   },
   {
    "mercado": "Otro",
@@ -1789,6 +1800,12 @@
    "acierto": 0.0
   },
   {
+   "mercado": "Entradas",
+   "boletos": 3,
+   "ganados": 0,
+   "acierto": 0.0
+  },
+  {
    "mercado": "Fueras de lugar",
    "boletos": 2,
    "ganados": 0,
@@ -1796,12 +1813,6 @@
   },
   {
    "mercado": "Jugador: entradas",
-   "boletos": 2,
-   "ganados": 0,
-   "acierto": 0.0
-  },
-  {
-   "mercado": "Entradas",
    "boletos": 2,
    "ganados": 0,
    "acierto": 0.0
@@ -1819,13 +1830,13 @@
    "acierto": 100.0
   },
   {
-   "mercado": "Córners: equipo con más",
+   "mercado": "Tarjetas: ambos 2+",
    "boletos": 1,
    "ganados": 0,
    "acierto": 0.0
   },
   {
-   "mercado": "Tarjetas: ambos 2+",
+   "mercado": "Córners: equipo con más",
    "boletos": 1,
    "ganados": 0,
    "acierto": 0.0

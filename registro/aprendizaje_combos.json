@@ -1,39 +1,39 @@
 {
  "generado": "recoleccion/aprender_combos.py",
- "n_combinadas": 999,
+ "n_combinadas": 1007,
  "se_dieron": 336,
- "perdidas": 663,
- "perdidas_por_una_pata": 366,
+ "perdidas": 671,
+ "perdidas_por_una_pata": 371,
  "patas": {
-  "n": 3211,
+  "n": 3246,
   "hit": 0.656,
-  "con_dato_previo": 1834
+  "con_dato_previo": 1861
  },
  "pata_mas_floja": {
-  "combinadas_perdidas_por_una_pata_con_dato": 148,
+  "combinadas_perdidas_por_una_pata_con_dato": 151,
   "la_que_cayo_era_la_mas_floja": 60,
-  "por_azar_esperado": 57.0
+  "por_azar_esperado": 57.7
  },
  "por_banda_colchon": {
   "10–20 %": {
-   "n": 288,
-   "hit": 0.503
+   "n": 293,
+   "hit": 0.509
   },
   "5–10 %": {
    "n": 94,
    "hit": 0.723
   },
   "< 5 %": {
-   "n": 213,
-   "hit": 0.676
+   "n": 220,
+   "hit": 0.686
   },
   "sin dato": {
-   "n": 1377,
-   "hit": 0.654
+   "n": 1385,
+   "hit": 0.653
   },
   "≥ 20 %": {
-   "n": 1239,
-   "hit": 0.685
+   "n": 1254,
+   "hit": 0.684
   }
  },
  "por_cumple": {
@@ -48,44 +48,44 @@
  },
  "por_mercado_lado": {
   "corners Más": {
-   "n": 298,
-   "hit": 0.691
+   "n": 306,
+   "hit": 0.69
   },
   "goles Más": {
-   "n": 247,
-   "hit": 0.761
+   "n": 251,
+   "hit": 0.757
   },
   "goles Menos": {
-   "n": 207,
-   "hit": 0.614
+   "n": 209,
+   "hit": 0.617
   },
   "tarjetas Más": {
-   "n": 172,
-   "hit": 0.663
+   "n": 176,
+   "hit": 0.659
   },
   "al_arco Más": {
-   "n": 167,
-   "hit": 0.635
+   "n": 169,
+   "hit": 0.639
   },
   "corners Menos": {
    "n": 151,
    "hit": 0.477
   },
   "remates Menos": {
-   "n": 143,
-   "hit": 0.636
+   "n": 144,
+   "hit": 0.639
   },
   "remates Más": {
-   "n": 132,
-   "hit": 0.621
+   "n": 133,
+   "hit": 0.624
   },
   "al_arco Menos": {
    "n": 100,
    "hit": 0.62
   },
   "tarjetas Menos": {
-   "n": 78,
-   "hit": 0.808
+   "n": 82,
+   "hit": 0.817
   },
   "faltas Menos": {
    "n": 38,
@@ -100,8 +100,8 @@
    "hit": 0.44
   },
   "fueras Más": {
-   "n": 21,
-   "hit": 0.667
+   "n": 22,
+   "hit": 0.682
   },
   "saques_meta Más": {
    "n": 21,
@@ -129,18 +129,18 @@
    "si_independientes": 0.544
   },
   "3": {
-   "combinadas": 466,
+   "combinadas": 468,
    "se_dieron": 140,
-   "hit": 0.3,
-   "hit_pata": 0.645,
-   "si_independientes": 0.269
+   "hit": 0.299,
+   "hit_pata": 0.644,
+   "si_independientes": 0.267
   },
   "4+": {
-   "combinadas": 245,
+   "combinadas": 251,
    "se_dieron": 34,
-   "hit": 0.139,
-   "hit_pata": 0.63,
-   "si_independientes": 0.101
+   "hit": 0.135,
+   "hit_pata": 0.633,
+   "si_independientes": 0.104
   }
  },
  "por_fuente": {
@@ -163,10 +163,10 @@
    "hit_pata": 0.729
   },
   "tu boleto": {
-   "combinadas": 225,
+   "combinadas": 233,
    "se_dieron": 40,
    "patas_prom": 4.4,
-   "hit_pata": 0.64
+   "hit_pata": 0.642
   }
  },
  "por_cuota_pata": {
@@ -189,8 +189,8 @@
  },
  "causas": {
   "sin_cumplir": 214,
-  "atipico": 397,
-  "sin_datos": 455,
+  "atipico": 404,
+  "sin_datos": 459,
   "ambos": 15,
   "mediana": 15
  },
@@ -33323,6 +33323,453 @@
      "tipo": "atipico"
     }
    ]
+  },
+  {
+   "id": "boleto 309",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "Combinada de 4 $65.000 @8,11: BB Lazio–Roma (córners Más 8,5 + Soulé remates 2+) · BB Atlético–Valencia (Atlético remates Menos 22,5 + fueras Más 2,5) · BB Lorient–Lille (remates Más 20,5 + Mvogo atajadas 2+) · Mainz–Friburgo tarjetas Más 2,5",
+   "nombre": "Lazio–Roma (2-1), Atlético–Valencia (2-2), Lorient–Lille (2-0), Mainz–Friburgo (",
+   "cuota": 8.11,
+   "n_patas": 7,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Lazio–Roma córners Más 8,5",
+     "ok": true,
+     "real": "15",
+     "colchon_rel": 0.263,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Lazio–Roma Soulé remates 2+",
+     "ok": false,
+     "real": "1",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Atlético–Valencia Atlético remates Menos 22,5",
+     "ok": true,
+     "real": "12",
+     "colchon_rel": -0.223,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Atlético–Valencia fueras de juego Más 2,5",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": 1.35,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Lorient–Lille remates Más 20,5",
+     "ok": true,
+     "real": "41",
+     "colchon_rel": 0.245,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Lorient–Lille Mvogo atajadas 2+",
+     "ok": true,
+     "real": "2",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Mainz–Friburgo tarjetas Más 2,5",
+     "ok": true,
+     "real": "5 puntos",
+     "colchon_rel": 1.125,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Lazio–Roma Soulé remates 2+",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "boleto 310",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "BB Boost Crystal Palace–Man United (principal enviado): goles Más 2,5 + tarjetas Más 3,5 + tiros al arco Más 9,5 + córners Más 9,5",
+   "nombre": "Crystal Palace–Man United (2-1)",
+   "cuota": null,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Palace–United goles Más 2,5",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": 0.85,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United tarjetas Más 3,5",
+     "ok": false,
+     "real": "3 puntos",
+     "colchon_rel": 0.8,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United tiros al arco Más 9,5",
+     "ok": true,
+     "real": "12",
+     "colchon_rel": 0.217,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United córners Más 9,5",
+     "ok": true,
+     "real": "10",
+     "colchon_rel": 0.128,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Palace–United tarjetas Más 3,5",
+     "causa": "cumplía y tenía colchón (80 %) pero el partido salió atípico: real 3 puntos frente a esperado 5.4",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 311",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "BB Boost Crystal Palace–Man United (alternativa enviada): goles Más 3,5 + tarjetas Más 3,5 + tiros al arco Más 9,5",
+   "nombre": "Crystal Palace–Man United (2-1)",
+   "cuota": null,
+   "n_patas": 3,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Palace–United goles Más 3,5",
+     "ok": false,
+     "real": "3",
+     "colchon_rel": 0.233,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United tarjetas Más 3,5",
+     "ok": false,
+     "real": "3 puntos",
+     "colchon_rel": 0.8,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United tiros al arco Más 9,5",
+     "ok": true,
+     "real": "12",
+     "colchon_rel": 0.217,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Palace–United goles Más 3,5",
+     "causa": "cumplía y tenía colchón (23 %) pero el partido salió atípico: real 3 frente a esperado 3.7",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Palace–United tarjetas Más 3,5",
+     "causa": "cumplía y tenía colchón (80 %) pero el partido salió atípico: real 3 puntos frente a esperado 5.4",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 312",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "BB Crystal Palace–Man United versión del usuario (a) @6,30: córners Más 9,5 + Lammens atajadas 3+ + goles Más 3,5",
+   "nombre": "Crystal Palace–Man United (2-1)",
+   "cuota": 6.3,
+   "n_patas": 3,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Palace–United córners Más 9,5",
+     "ok": true,
+     "real": "10",
+     "colchon_rel": 0.128,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United Lammens atajadas 3+",
+     "ok": false,
+     "real": "2",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United goles Más 3,5",
+     "ok": false,
+     "real": "3",
+     "colchon_rel": 0.233,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Palace–United Lammens atajadas 3+",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    },
+    {
+     "pata": "Palace–United goles Más 3,5",
+     "causa": "cumplía y tenía colchón (23 %) pero el partido salió atípico: real 3 frente a esperado 3.7",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 313",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "BB Crystal Palace–Man United versión del usuario (b) @5,90: córners Más 9,5 + goles Más 2,5 + Bruno Fernandes remates 3+ + Dalot entradas 2+",
+   "nombre": "Crystal Palace–Man United (2-1)",
+   "cuota": 5.9,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Palace–United córners Más 9,5",
+     "ok": true,
+     "real": "10",
+     "colchon_rel": 0.128,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United goles Más 2,5",
+     "ok": true,
+     "real": "3",
+     "colchon_rel": 0.85,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United Bruno Fernandes remates 3+",
+     "ok": false,
+     "real": "2",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Palace–United Dalot entradas 2+",
+     "ok": true,
+     "real": "2",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Palace–United Bruno Fernandes remates 3+",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
+  },
+  {
+   "id": "boleto 314",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "BB Boost Napoli–Milan (principal enviado): goles Menos 2,5 + tarjetas Menos 4,5 + córners Más 8,5 + Milan tarjetas Menos 2,5",
+   "nombre": "Napoli–Milan (1-1)",
+   "cuota": null,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Napoli–Milan goles Menos 2,5",
+     "ok": true,
+     "real": "2",
+     "colchon_rel": -0.575,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Milan tarjetas Menos 4,5",
+     "ok": true,
+     "real": "3 puntos",
+     "colchon_rel": 0.013,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Milan córners Más 8,5",
+     "ok": false,
+     "real": "8",
+     "colchon_rel": 0.237,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Milan Milan tarjetas Menos 2,5",
+     "ok": true,
+     "real": "2 puntos",
+     "colchon_rel": -0.975,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Napoli–Milan córners Más 8,5",
+     "causa": "cumplía y tenía colchón (24 %) pero el partido salió atípico: real 8 frente a esperado 9.9",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 315",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "BB Boost Napoli–Milan (alternativa enviada): córners Más 9,5 en lugar de Más 8,5",
+   "nombre": "Napoli–Milan (1-1)",
+   "cuota": null,
+   "n_patas": 4,
+   "patas_falladas": 1,
+   "detalle": [
+    {
+     "pata": "Napoli–Milan goles Menos 2,5",
+     "ok": true,
+     "real": "2",
+     "colchon_rel": -0.575,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Milan tarjetas Menos 4,5",
+     "ok": true,
+     "real": "3 puntos",
+     "colchon_rel": 0.013,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Milan córners Más 9,5",
+     "ok": false,
+     "real": "8",
+     "colchon_rel": 0.1,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Napoli–Milan Milan tarjetas Menos 2,5",
+     "ok": true,
+     "real": "2 puntos",
+     "colchon_rel": -0.975,
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Napoli–Milan córners Más 9,5",
+     "causa": "cumplía y tenía colchón (10 %) pero el partido salió atípico: real 8 frente a esperado 9.9",
+     "tipo": "atipico"
+    }
+   ]
+  },
+  {
+   "id": "boleto 316",
+   "fuente": "tu boleto",
+   "jornada": "2026-12-13",
+   "tipo": "Combinada de 4 @7,36: BB Ajax–Cambuur (tarjetas Más 2,5 + córners Más 8,5) · De Lange atajadas 3+ · BB Real Madrid–Osasuna (córners Más 9,5 + Mbappé tiros al arco 2+) · Zvonarek remates 1+",
+   "nombre": "Ajax–Cambuur (2-1), Lyon–Marseille (1-2), Real Madrid–Osasuna (5-0), Porto–Estre",
+   "cuota": 7.36,
+   "n_patas": 6,
+   "patas_falladas": 2,
+   "detalle": [
+    {
+     "pata": "Ajax–Cambuur tarjetas Más 2,5",
+     "ok": true,
+     "real": "7 puntos",
+     "colchon_rel": 1.145,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Ajax–Cambuur córners Más 8,5",
+     "ok": false,
+     "real": "7",
+     "colchon_rel": 0.219,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Lyon–Marseille De Lange atajadas 3+",
+     "ok": true,
+     "real": "6",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Real Madrid–Osasuna córners Más 9,5",
+     "ok": true,
+     "real": "10",
+     "colchon_rel": 0.128,
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Real Madrid–Osasuna Mbappé tiros al arco 2+",
+     "ok": true,
+     "real": "2",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    },
+    {
+     "pata": "Porto–Estrela Zvonarek remates 1+",
+     "ok": false,
+     "real": "0 (87′)",
+     "colchon_rel": "",
+     "x10": "",
+     "cumple": ""
+    }
+   ],
+   "causas": [
+    {
+     "pata": "Ajax–Cambuur córners Más 8,5",
+     "causa": "cumplía y tenía colchón (22 %) pero el partido salió atípico: real 7 frente a esperado 9.75",
+     "tipo": "atipico"
+    },
+    {
+     "pata": "Porto–Estrela Zvonarek remates 1+",
+     "causa": "sin datos previos de la pata (no casó con lineas.csv)",
+     "tipo": "sin_datos"
+    }
+   ]
   }
  ],
  "reglas": [
@@ -33330,9 +33777,9 @@
    "id": "pata_mediana",
    "texto": "En una combinada, evitar la pata con colchón < 10 % de la línea (la «pata en la mediana»): es la que más se cae.",
    "umbral_colchon_rel": 0.1,
-   "n_baja": 307,
-   "hit_baja": 0.69,
-   "n_alta": 1527,
+   "n_baja": 314,
+   "hit_baja": 0.697,
+   "n_alta": 1547,
    "hit_alta": 0.651,
    "estado": "en observación"
   },
@@ -33355,18 +33802,18 @@
   {
    "id": "patas_max",
    "texto": "Máximo 2 patas por combinada (3 solo como lotería de stake mínimo); 4 o más patas casi nunca se dan.",
-   "n_4mas": 245,
-   "hit_4mas": 0.139,
+   "n_4mas": 251,
+   "hit_4mas": 0.135,
    "hit_2": 0.562,
-   "hit_3": 0.3,
+   "hit_3": 0.299,
    "estado": "activa"
   }
  ],
  "lecciones": [
-  "999 combinadas calificadas (las que te envié y las que jugaste): 336 se dieron (33 %). 366 de 663 perdidas (55 %) cayeron por una sola pata.",
-  "Tamaño: 2 patas se dieron 162 de 288, 3 patas 140 de 466, 4 o más 34 de 245. Cada pata extra pesa más de lo que parece.",
-  "La pata de menor colchón cayó 60 veces de 148 (por azar se esperarían ≈ 57.0): el colchón no predice cuál pata se cae.",
+  "1007 combinadas calificadas (las que te envié y las que jugaste): 336 se dieron (33 %). 371 de 671 perdidas (55 %) cayeron por una sola pata.",
+  "Tamaño: 2 patas se dieron 162 de 288, 3 patas 140 de 468, 4 o más 34 de 251. Cada pata extra pesa más de lo que parece.",
+  "La pata de menor colchón cayó 60 veces de 151 (por azar se esperarían ≈ 57.7): el colchón no predice cuál pata se cae.",
   "Patas que cumplían el 7 de 10 se dieron 72 % (n 1020) frente a 52 % de las que no (n 471): esta sí separa.",
-  "De las patas caídas con dato previo, 397 de 641 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 214 no cumplían el 7 de 10 y 15 estaban en la mediana."
+  "De las patas caídas con dato previo, 404 de 648 cumplían y tenían colchón: el partido salió fuera de lo normal (varianza), no fue una mala elección; 214 no cumplían el 7 de 10 y 15 estaban en la mediana."
  ]
 }
