@@ -1,0 +1,42 @@
+{
+ "se_juega": "Saudi Pro League, jornada 16. Al-Ahli (4.º, 31 pts) recibe a Al-Ettifaq (7.º, 22 pts) en King Abdullah Sports City.",
+ "tabla": "4.º Al-Ahli 31 pts (10G-1E-4P, 37-23; 7 victorias en casa) · 7.º Al-Ettifaq 22 pts (6G-4E-5P, 21-22). Líderes Hilal y Nassr 37.",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Ahli: 3G-1E-1P en los últimos 5 (E 1-1 en Ittihad el 11-dic); Ivan Toney 18 goles (7 en los últimos 5); mejor precisión de tiro de la liga (43 %).",
+  "necesita_ganar": true,
+  "le_sirve_empate": false
+ },
+ "visitante": {
+  "animo": "Ettifaq: 3G-2P en los últimos 5 oficiales (G 2-1 a Hazem el 12-dic; P 0-1 con Shabab y 1-3 con Hilal); marca 1,4 y recibe 1,2 en esa ventana; Kanté 6 amarillas en 9 partidos.",
+  "necesita_ganar": false,
+  "le_sirve_empate": true
+ },
+ "estadio": "King Abdullah Sports City (Yeda).",
+ "onces": "Once probable de Sofascore (no confirmado); Flashscore sin alineaciones. Árbitro no anunciado.",
+ "flags": "Árbitro sin anunciar. Directos: Ahli ganó 4-0 en casa la temporada pasada; en los últimos 5, 2G-2E-1P para Ahli.",
+ "arbitro": "No anunciado en Flashscore ni Sofascore (15-dic 04:30 Bogotá).",
+ "generada": "recoleccion_15dic",
+ "fuentes": [
+  "Flashscore 15-dic ≈ 04:20–04:40 Bogotá (páginas de partido y feeds)",
+  "Sofascore 15-dic ≈ 04:10–04:30 Bogotá (/api/v1: tabla, forma, onces probables, ausentes)",
+  "ValueStats 15-dic ≈ 04:15 Bogotá (árbitros)"
+ ],
+ "bajas_clave": "Sin bajas publicadas (Sofascore publica ausentes solo con alineación probable).",
+ "guion": {
+  "resumen": "Saudi Pro League, jornada 16. Al-Ahli (4.º, 31 pts) recibe a Al-Ettifaq (7.º, 22 pts) en King Abdullah Sports City. · 4.º Al-Ahli 31 pts (10G-1E-4P, 37-23; 7 victorias en casa) · 7.º Al-Ettifaq 22 pts (6G-4E-5P, 21-22). Líderes Hilal y Nassr 37. · Modelo: local 72% · empate 17% · visitante 11%; goles esperados ≈ 3.3 · Árbitro: No anunciado en Flashscore ni Sofascore (15-dic 04:30 Bogotá).",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.5
+   }
+  ],
+  "escrito": "04:55 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

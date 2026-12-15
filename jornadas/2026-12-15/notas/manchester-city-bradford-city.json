@@ -1,0 +1,49 @@
+{
+ "se_juega": "EFL Cup (Carabao Cup), cuartos de final, eliminación directa. Manchester City (campeón vigente de la copa; 9 victorias seguidas de local en esta copa) recibe a Bradford City (League One).",
+ "tabla": "Sin tabla (copa). City: 1 victoria en sus últimos 8 oficiales (E5, P2), 3-3 con Chelsea el 12-dic y 1-2 con Barcelona el 8-dic; Bradford: 9 partidos sin perder (G6 E3), no pierde de visitante desde fines de agosto. No se enfrentan desde marzo de 2002.",
+ "importancia": "normal",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "City: racha de 1 victoria en 8; rotación esperada (previa Flashscore: Foden podría volver); sin novedades de lesión salvo Kovačić (inactivo).",
+  "rotacion": true
+ },
+ "visitante": {
+  "animo": "Bradford: 9 sin perder; baja por lesión de Pointon y Sarcevic (expulsado el sábado); Wright (lesión muscular), Morgan (inactivo)."
+ },
+ "estadio": "Etihad Stadium (Mánchester, 61.038 según Flashscore).",
+ "onces": "Probables: Sofascore y Flashscore (PREDICTED LINEUPS) difieren en parte del once de City (Sofascore: Rulli, Nunes, Reis, Dias, O'Reilly, Lewis, Bouaddi, Foden, Cherki, Allan, Samba; Flashscore: Rulli, Lewis, Reis, Guehi, O'Reilly, Anderson, Bouaddi, Foden, Cherki, McAidoo, Oliver). Oficiales ≈ 1 h antes.",
+ "flags": "Previa humana de Flashscore (Chris Wilson): gana City y ambos marcan. Árbitro Herczeg A. (130–133 partidos; 3,56 amarillas y 0,05 rojas por partido en los últimos 20).",
+ "arbitro": "Herczeg A. (ValueStats /en/referee/36740-adam-herczeg; 133 partidos; 3.56 amarillas y 0.05 rojas por partido; muestra de 20)",
+ "generada": "recoleccion_15dic",
+ "fuentes": [
+  "Flashscore 15-dic ≈ 04:20–04:40 Bogotá (páginas de partido y feeds)",
+  "Sofascore 15-dic ≈ 04:10–04:30 Bogotá (/api/v1: tabla, forma, onces probables, ausentes)",
+  "ValueStats 15-dic ≈ 04:15 Bogotá (árbitros)"
+ ],
+ "bajas_clave": "Manchester City: Mateo Kovačić; Bradford City: Antoni Sarcevic, George Lapslie, Bobby Pointon, Kieran Morgan, Reece Welch, Tyreik Wright",
+ "guion": {
+  "resumen": "EFL Cup (Carabao Cup), cuartos de final, eliminación directa. Manchester City (campeón vigente de la copa; 9 victorias seguidas de local en esta copa) recibe a Bradford City (League One). · Sin tabla (copa). City: 1 victoria en sus últimos 8 oficiales (E5, P2), 3-3 con Chelsea el 12-dic y 1-2 con Barcelona el 8-dic; Bradford: 9 partidos sin perder (G6 E3), no pierde de visitante desde fines de agosto. No se enfrentan desde marzo de 2002. · Modelo: local 84% · empate 11% · visitante 5%; goles esperados ≈ 3.5 · Árbitro: Herczeg A. (ValueStats /en/referee/36740-adam-herczeg; 133 partidos; 3.56 amarillas y 0.05 rojas por partido; muestra de 20)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_mas",
+    "linea": 8.5,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.55
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 1.5,
+    "cuota": 1.42
+   }
+  ],
+  "escrito": "04:55 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

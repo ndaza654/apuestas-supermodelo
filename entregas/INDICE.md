@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-15 | 04:50 | Recolección completa de los 10 Favoritos (Betano, Flashscore, Sofascore, ValueStats, onces, contexto, guion, líneas); sin análisis | Hazem–Qadsiah, Ahli–Ettifaq, Europa–Málaga, Zamora–Betis, Antequera–Villarreal, Cartagena–Sevilla, Zaragoza–Barça, Man City–Bradford, Bologna–Palermo, América–Once Caldas | entregas/2026-12-15/0450_recoleccion_15dic.md |
 | 2026-12-14 | 13:55 | BB Boost Hull City – Tottenham (25 % Premier): principal 5,60 por regularidad y alternativa 5,30 por valor del modelo, precio real de Betano | Hull City – Tottenham | entregas/2026-12-14/1355_bb_boost_hull_tottenham.md |
 | 2026-12-14 | 11:55 | Mini Bet Builder del lunes explicados pata por pata (regularidad partido a partido, contexto, patas juntas, p modelo contra la cuota) | todos (13) | entregas/2026-12-14/1155_mini_bb_explicados.md |
 | 2026-12-14 | 11:45 | Mini Bet Builder de los 13 partidos del lunes con precio real de Betano (solo Lokomotiva 1,70 y Teplice 2,95 llegan al precio justo) | todos | entregas/2026-12-14/1145_mini_bb_betano.md |

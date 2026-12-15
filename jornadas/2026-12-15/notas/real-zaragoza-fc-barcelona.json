@@ -1,0 +1,48 @@
+{
+ "se_juega": "Copa del Rey, 1/16 de final (ronda de 32), eliminación directa. Zaragoza (Primera RFEF, Grupo 2) recibe a Barcelona (LaLiga y Champions) en La Romareda/Ibercaja Estadio.",
+ "tabla": "Sin tabla de copa. Barcelona: 10 victorias seguidas según Flashscore (6-0 al Málaga el 12-dic; 2-1 al Man City el 8-dic en Champions).",
+ "importancia": "normal",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Zaragoza: 4G-1E en los últimos 5 oficiales (G 2-0 al Real Madrid B el 12-dic; 5-0 a Burgos)."
+ },
+ "visitante": {
+  "animo": "Barcelona: 5 victorias en los últimos 5 de Flashscore; juega Champions entre semana (rotación no leída)."
+ },
+ "estadio": "Ibercaja Estadio (Zaragoza, 20.000).",
+ "onces": "Once probable de Sofascore (no confirmado). Flashscore y ESPN sin alineaciones.",
+ "flags": "Betano ofrece tarjetas de equipo y goleador (sin remates ni jugadores de estadística). Directos: último 14-abr-13 (Zaragoza 0-3).",
+ "arbitro": "Quintero A. (ValueStats /en/referee/50680-alejandro-quintero-gonzalez; 99 partidos; 5.17 amarillas y 0.26 rojas por partido; muestra de 20)",
+ "generada": "recoleccion_15dic",
+ "fuentes": [
+  "Flashscore 15-dic ≈ 04:20–04:40 Bogotá (páginas de partido y feeds)",
+  "Sofascore 15-dic ≈ 04:10–04:30 Bogotá (/api/v1: tabla, forma, onces probables, ausentes)",
+  "ValueStats 15-dic ≈ 04:15 Bogotá (árbitros)"
+ ],
+ "bajas_clave": "FC Barcelona: Andreas Christensen, Frenkie de Jong, Hamza Abdelkarim, Lamine Yamal, Pedri, Roony Bardghji, Xavi Espart",
+ "guion": {
+  "resumen": "Copa del Rey, 1/16 de final (ronda de 32), eliminación directa. Zaragoza (Primera RFEF, Grupo 2) recibe a Barcelona (LaLiga y Champions) en La Romareda/Ibercaja Estadio. · Sin tabla de copa. Barcelona: 10 victorias seguidas según Flashscore (6-0 al Málaga el 12-dic; 2-1 al Man City el 8-dic en Champions). · Modelo: local 4% · empate 10% · visitante 86%; goles esperados ≈ 3.6 · Árbitro: Quintero A. (ValueStats /en/referee/50680-alejandro-quintero-gonzalez; 99 partidos; 5.17 amarillas y 0.26 rojas por partido; muestra de 20)",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 5.5,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 2.5,
+    "cuota": 1.37
+   },
+   {
+    "tipo": "corners_menos",
+    "linea": 11.5,
+    "cuota": 1.53
+   }
+  ],
+  "escrito": "04:55 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "se_juega": "Saudi Pro League, jornada 16. Hazem (14.º, 13 pts, 4 por encima de la zona de descenso: Al-Taawoun 16.º con 9) recibe a Al-Qadsiah (3.º, 34 pts, a 3 del líder Hilal/Nassr con 37).",
+ "tabla": "14.º Al-Hazem 13 pts (3G-4E-8P, 21-25) · 3.º Al-Qadsiah 34 pts (11G-1E-3P, 36-14). Fuente: Sofascore; coincide con Flashscore.",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Hazem: 1G-1E-3P en los últimos 5 (P 1-2 en casa de Ettifaq el 12-dic); no gana en sus últimos 4 como local; peor liga en remates (9,4 por partido) y en xGA (2,12 por partido) según Flashscore.",
+  "necesita_ganar": true,
+  "le_sirve_empate": false
+ },
+ "visitante": {
+  "animo": "Qadsiah: 4G-1P en los últimos 5 oficiales (G 2-1 a Al-Fateh el 11-dic, P 0-1 con Nassr el 4-dic); 2,4 goles por partido; Retegui 8 goles (4 en los últimos 5).",
+  "necesita_ganar": true,
+  "le_sirve_empate": false
+ },
+ "estadio": "Al-Hazem Club Stadium (Ar Rass, 8.000).",
+ "onces": "Once probable de Sofascore (no confirmado); Flashscore no publica alineaciones de este partido. Árbitro no anunciado en Flashscore ni Sofascore.",
+ "flags": "Árbitro sin anunciar. Directos: Qadsiah ganó los últimos 2 (2-0 el 14-may-26; 5-1 fuera el 18-ene-26) y la copa 3-1 (oct-25).",
+ "arbitro": "No anunciado en Flashscore ni Sofascore (15-dic 04:30 Bogotá).",
+ "generada": "recoleccion_15dic",
+ "fuentes": [
+  "Flashscore 15-dic ≈ 04:20–04:40 Bogotá (páginas de partido y feeds)",
+  "Sofascore 15-dic ≈ 04:10–04:30 Bogotá (/api/v1: tabla, forma, onces probables, ausentes)",
+  "ValueStats 15-dic ≈ 04:15 Bogotá (árbitros)"
+ ],
+ "bajas_clave": "Sin bajas publicadas (Sofascore publica ausentes solo con alineación probable).",
+ "guion": {
+  "resumen": "Saudi Pro League, jornada 16. Hazem (14.º, 13 pts, 4 por encima de la zona de descenso: Al-Taawoun 16.º con 9) recibe a Al-Qadsiah (3.º, 34 pts, a 3 del líder Hilal/Nassr con 37). · 14.º Al-Hazem 13 pts (3G-4E-8P, 21-25) · 3.º Al-Qadsiah 34 pts (11G-1E-3P, 36-14). Fuente: Sofascore; coincide con Flashscore. · Modelo: local 12% · empate 16% · visitante 72%; goles esperados ≈ 3.5 · Árbitro: No anunciado en Flashscore ni Sofascore (15-dic 04:30 Bogotá).",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 2.5,
+    "cuota": 1.4
+   }
+  ],
+  "escrito": "04:55 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}
