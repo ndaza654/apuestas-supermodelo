@@ -1,0 +1,338 @@
+{
+ "generado": "backtest sobre todo lo calificado en registro/lineas.csv + archivo",
+ "criterios": {
+  "cuota": [
+   1.3,
+   1.6
+  ],
+  "min_familias": 3
+ },
+ "todas_en_cuota": {
+  "n": 20662,
+  "aciertos": 13525,
+  "tasa": 0.655,
+  "ic95": [
+   0.648,
+   0.661
+  ],
+  "precio_dice": 0.668,
+  "dif_pts": -1.4,
+  "cuota_media": 1.44,
+  "roi_plano": -0.061
+ },
+ "pasan_filtro": {
+  "n": 1758,
+  "aciertos": 1192,
+  "tasa": 0.678,
+  "ic95": [
+   0.656,
+   0.699
+  ],
+  "precio_dice": 0.682,
+  "dif_pts": -0.4,
+  "cuota_media": 1.41,
+  "roi_plano": -0.045
+ },
+ "sin_una_condicion": {
+  "cumple": {
+   "n": 4779,
+   "aciertos": 3132,
+   "tasa": 0.655,
+   "ic95": [
+    0.642,
+    0.669
+   ],
+   "precio_dice": 0.67,
+   "dif_pts": -1.4,
+   "cuota_media": 1.44,
+   "roi_plano": -0.062
+  },
+  "colchon": {
+   "n": 1758,
+   "aciertos": 1192,
+   "tasa": 0.678,
+   "ic95": [
+    0.656,
+    0.699
+   ],
+   "precio_dice": 0.682,
+   "dif_pts": -0.4,
+   "cuota_media": 1.41,
+   "roi_plano": -0.045
+  },
+  "contexto": {
+   "n": 5579,
+   "aciertos": 3848,
+   "tasa": 0.69,
+   "ic95": [
+    0.677,
+    0.702
+   ],
+   "precio_dice": 0.684,
+   "dif_pts": 0.6,
+   "cuota_media": 1.41,
+   "roi_plano": -0.03
+  },
+  "sin_alerta": {
+   "n": 1772,
+   "aciertos": 1201,
+   "tasa": 0.678,
+   "ic95": [
+    0.656,
+    0.699
+   ],
+   "precio_dice": 0.682,
+   "dif_pts": -0.4,
+   "cuota_media": 1.41,
+   "roi_plano": -0.045
+  }
+ },
+ "solo_cumple_y_colchon": {
+  "n": 5617,
+  "aciertos": 3875,
+  "tasa": 0.69,
+  "ic95": [
+   0.678,
+   0.702
+  ],
+  "precio_dice": 0.683,
+  "dif_pts": 0.6,
+  "cuota_media": 1.41,
+  "roi_plano": -0.03
+ },
+ "no_pasan": {
+  "n": 18904,
+  "aciertos": 12333,
+  "tasa": 0.652,
+  "ic95": [
+   0.646,
+   0.659
+  ],
+  "precio_dice": 0.667,
+  "dif_pts": -1.4,
+  "cuota_media": 1.44,
+  "roi_plano": -0.063
+ },
+ "preferida_135": {
+  "n": 1232,
+  "aciertos": 820,
+  "tasa": 0.666,
+  "ic95": [
+   0.639,
+   0.691
+  ],
+  "precio_dice": 0.661,
+  "dif_pts": 0.5,
+  "cuota_media": 1.45,
+  "roi_plano": -0.035
+ },
+ "130_134": {
+  "n": 526,
+  "aciertos": 372,
+  "tasa": 0.707,
+  "ic95": [
+   0.667,
+   0.744
+  ],
+  "precio_dice": 0.732,
+  "dif_pts": -2.5,
+  "cuota_media": 1.32,
+  "roi_plano": -0.068
+ },
+ "por_familia": {
+  "goles": {
+   "n": 290,
+   "aciertos": 191,
+   "tasa": 0.659,
+   "ic95": [
+    0.602,
+    0.711
+   ],
+   "precio_dice": 0.686,
+   "dif_pts": -2.8,
+   "cuota_media": 1.41,
+   "roi_plano": -0.077
+  },
+  "córners": {
+   "n": 306,
+   "aciertos": 200,
+   "tasa": 0.654,
+   "ic95": [
+    0.599,
+    0.705
+   ],
+   "precio_dice": 0.682,
+   "dif_pts": -2.8,
+   "cuota_media": 1.41,
+   "roi_plano": -0.082
+  },
+  "tarjetas": {
+   "n": 181,
+   "aciertos": 130,
+   "tasa": 0.718,
+   "ic95": [
+    0.649,
+    0.779
+   ],
+   "precio_dice": 0.676,
+   "dif_pts": 4.2,
+   "cuota_media": 1.42,
+   "roi_plano": 0.023
+  },
+  "tiros al arco": {
+   "n": 308,
+   "aciertos": 210,
+   "tasa": 0.682,
+   "ic95": [
+    0.628,
+    0.731
+   ],
+   "precio_dice": 0.68,
+   "dif_pts": 0.1,
+   "cuota_media": 1.42,
+   "roi_plano": -0.037
+  },
+  "remates": {
+   "n": 479,
+   "aciertos": 322,
+   "tasa": 0.672,
+   "ic95": [
+    0.629,
+    0.713
+   ],
+   "precio_dice": 0.68,
+   "dif_pts": -0.8,
+   "cuota_media": 1.42,
+   "roi_plano": -0.05
+  },
+  "fueras de juego": {
+   "n": 85,
+   "aciertos": 56,
+   "tasa": 0.659,
+   "ic95": [
+    0.553,
+    0.751
+   ],
+   "precio_dice": 0.696,
+   "dif_pts": -3.7,
+   "cuota_media": 1.39,
+   "roi_plano": -0.092
+  },
+  "saques de meta": {
+   "n": 104,
+   "aciertos": 80,
+   "tasa": 0.769,
+   "ic95": [
+    0.68,
+    0.84
+   ],
+   "precio_dice": 0.684,
+   "dif_pts": 8.5,
+   "cuota_media": 1.41,
+   "roi_plano": 0.08
+  },
+  "faltas": {
+   "n": 5,
+   "aciertos": 3,
+   "tasa": 0.6,
+   "ic95": [
+    0.231,
+    0.882
+   ],
+   "precio_dice": 0.628,
+   "dif_pts": -2.8,
+   "cuota_media": 1.52,
+   "roi_plano": -0.098
+  }
+ },
+ "por_lado": {
+  "Más": {
+   "n": 1011,
+   "aciertos": 704,
+   "tasa": 0.696,
+   "ic95": [
+    0.667,
+    0.724
+   ],
+   "precio_dice": 0.683,
+   "dif_pts": 1.3,
+   "cuota_media": 1.41,
+   "roi_plano": -0.021
+  },
+  "Menos": {
+   "n": 747,
+   "aciertos": 488,
+   "tasa": 0.653,
+   "ic95": [
+    0.618,
+    0.687
+   ],
+   "precio_dice": 0.68,
+   "dif_pts": -2.7,
+   "cuota_media": 1.42,
+   "roi_plano": -0.077
+  }
+ },
+ "por_banda": {
+  "1.30–1.40": {
+   "n": 859,
+   "aciertos": 596,
+   "tasa": 0.694,
+   "ic95": [
+    0.662,
+    0.724
+   ],
+   "precio_dice": 0.721,
+   "dif_pts": -2.7,
+   "cuota_media": 1.34,
+   "roi_plano": -0.073
+  },
+  "1.40–1.50": {
+   "n": 475,
+   "aciertos": 336,
+   "tasa": 0.707,
+   "ic95": [
+    0.665,
+    0.746
+   ],
+   "precio_dice": 0.668,
+   "dif_pts": 3.9,
+   "cuota_media": 1.44,
+   "roi_plano": 0.015
+  },
+  "1.50–1.60": {
+   "n": 424,
+   "aciertos": 260,
+   "tasa": 0.613,
+   "ic95": [
+    0.566,
+    0.658
+   ],
+   "precio_dice": 0.619,
+   "dif_pts": -0.6,
+   "cuota_media": 1.54,
+   "roi_plano": -0.055
+  }
+ },
+ "partidos_candidatos": {
+  "n": 152,
+  "jornadas_con_candidatos": 27,
+  "por_jornada_media": 5.6,
+  "jornadas_calificadas": 35
+ },
+ "tres_mejores_patas_juntas": {
+  "partidos": 152,
+  "las_3_se_dieron": 54,
+  "tasa": 0.355,
+  "ic95": [
+   0.284,
+   0.434
+  ],
+  "precio_dice_independiente": 0.333,
+  "cuota_media_producto": 2.69,
+  "roi_plano": -0.051,
+  "se_cayeron_por_una_pata": 59,
+  "dos_o_mas_fallaron": 39
+ },
+ "nota": "El precio dice = producto de las probabilidades sin margen (supone patas independientes; las del mismo partido se correlacionan, por eso el acierto conjunto suele salir algo mayor). ROI plano = apostar 1 unidad a cada pata/combo al precio mostrado, sin boost. Criterios de tipsters sin verificar; el contexto del histórico es el generado en su día."
+}

@@ -9,7 +9,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import datos
 
-SRC = ['core.js', 'charts.js', 'ui.js', 'pag_inicio.js', 'pag_partido.js', 'pag_estrategia.js', 'pag_cupon.js', 'pag_bb.js', 'pag_bbbalance.js', 'pag_pronosticos.js', 'pag_aprender.js', 'pag_historico.js', 'pag_datos.js', 'pag_backtest.js', 'app.js']
+SRC = ['core.js', 'charts.js', 'ui.js', 'pag_inicio.js', 'pag_partido.js', 'pag_estrategia.js', 'pag_cupon.js', 'pag_bb.js', 'pag_bbbalance.js', 'pag_pronosticos.js', 'pag_filtrobb.js', 'pag_aprender.js', 'pag_historico.js', 'pag_datos.js', 'pag_backtest.js', 'app.js']
 
 
 
@@ -107,6 +107,13 @@ def extras(d):
         if ent['previas'] or ent['noticias'] or ent['lista']:
             PRON[j] = ent
     d['PRON'] = PRON
+    FBB = {'hoy': {}, 'backtest': None}
+    for f in sorted(glob.glob(os.path.join(datos.RAIZ, 'jornadas', '*', 'filtro_bb.json'))):
+        FBB['hoy'][f.split(os.sep)[-2]] = json.load(open(f, encoding='utf8'))
+    fbt = os.path.join(datos.RAIZ, 'registro', 'filtro_bb_backtest.json')
+    if os.path.exists(fbt):
+        FBB['backtest'] = json.load(open(fbt, encoding='utf8'))
+    d['FBB'] = FBB
     d.update({'AN': AN, 'XI': XI, 'EST': EST, 'BB': BB, 'BBB': BBB, 'MIS': MIS})
     fca = os.path.join(datos.RAIZ, 'registro', 'aprendizaje_combos.json')
     d['CA'] = json.load(open(fca, encoding='utf8')) if os.path.exists(fca) else None
