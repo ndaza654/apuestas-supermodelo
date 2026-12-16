@@ -1,0 +1,49 @@
+{
+ "se_juega": "Final de vuelta del Clausura (Primera A, play-offs): Bucaramanga ganó la ida 2-0 (13-dic, Flashscore h2h); Santa Fe necesita remontar un 0-2 global. La tabla de 19 jornadas (Bucaramanga 13º, 23 pts; Santa Fe 7º, 29 pts) es la de la fase regular, no define esta final.",
+ "tabla": "Fase regular: Bucaramanga 13º (23 pts, 26-20) · Santa Fe 7º (29 pts, 29-22), 19 PJ cada uno",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Bucaramanga: ventaja 2-0 de la ida; le sirve cuidar el resultado",
+  "necesita_ganar": false,
+  "le_sirve_empate": true,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Santa Fe: necesita marcar al menos 2 para igualar el global; en la ida tuvo 62 % de posesión y 3 remates a puerta",
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "Bucaramanga: Leonardo Flores dudoso; Santa Fe: Omar Fernández fuera (Sofascore).",
+ "arbitro": "árbitro no anunciado",
+ "estadio": "Estadio Américo Montanini",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)"
+ ],
+ "guion": {
+  "resumen": "Final de vuelta del Clausura (Primera A, play-offs): Bucaramanga ganó la ida 2-0 (13-dic, Flashscore h2h); Santa Fe necesita remontar un 0-2 global. La tabla de 19 jornadas (Bucaramanga 13º, 23 pts; Santa Fe 7º, 29 pts) es la de la fase regular, no define esta final. · Fase regular: Bucaramanga 13º (23 pts, 26-20) · Santa Fe 7º (29 pts, 29-22), 19 PJ cada uno · Modelo: local 46% · empate 28% · visitante 27%; goles esperados ≈ 2.5 · Árbitro: árbitro no anunciado",
+  "domina": "local",
+  "ritmo": "cerrado",
+  "predicciones": [
+   {
+    "tipo": "goles_mas",
+    "linea": 1.5,
+    "cuota": 1.37
+   },
+   {
+    "tipo": "corners_mas",
+    "linea": 7.5,
+    "cuota": 1.37
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

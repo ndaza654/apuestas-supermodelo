@@ -1,0 +1,45 @@
+{
+ "se_juega": "EFL Cup, cuartos de final a partido único (eliminatoria: no hay empate; si hay igualdad va a prórroga/penales). Palace recibe a Sunderland.",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Palace: once probable con 3-4-2-1; Mitchell dudoso",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Sunderland: seis ausentes confirmados por lesión (Xhaka, Le Fée, Sadiki, Talbi, Isidor, Ballard)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "Sunderland: Talbi, Ballard, Le Fée, Xhaka, Sadiki, Isidor fuera (Sofascore); Palace: Mitchell dudoso (rodilla). Flashscore añade Riad y Mundle (rodilla) y Browne/Alderete en su lista conjunta.",
+ "arbitro": "Bramall T. (ValueStats: 124 partidos; 3.79 amarillas y 0.06 rojas por partido en su historial)",
+ "tabla": "sin tabla leída",
+ "estadio": "Selhurst Park",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "EFL Cup, cuartos de final a partido único (eliminatoria: no hay empate; si hay igualdad va a prórroga/penales). Palace recibe a Sunderland. · sin tabla leída · Modelo: local 48% · empate 28% · visitante 24%; goles esperados ≈ 3.0 · Árbitro: Bramall T. (ValueStats: 124 partidos; 3.79 amarillas y 0.06 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 2.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

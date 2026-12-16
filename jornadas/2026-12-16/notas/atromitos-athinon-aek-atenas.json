@@ -1,0 +1,45 @@
+{
+ "se_juega": "Super League de Grecia: Atromitos (13º de 14, 1G 4E 8P) recibe al 3º AEK (9G 2E 1P, 31-8). Atromitos pelea por no descender; AEK persigue a Panathinaikos (39 pts) y Olympiacos (32).",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Atromitos: 13º con 7 pts; forma P P P E E; 1 victoria en 13 partidos",
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "AEK: 3º con 29 pts; forma G G G G P; solo 8 goles encajados en 12 partidos",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "AEK: Arriaga (clavícula) y Zubkov (pierna) fuera; Varga dudoso (Sofascore/Flashscore).",
+ "arbitro": "Katsikogiannis A. (ValueStats: 30 partidos; 4.7 amarillas y 0.2 rojas por partido en su historial)",
+ "tabla": "APS Atromitos Athinon 13º (7 pts, 12-21, 13 PJ) · AEK Athens 3º (29 pts, 31-8, 12 PJ) de 14 equipos",
+ "estadio": "Peristeri Stadium",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "Super League de Grecia: Atromitos (13º de 14, 1G 4E 8P) recibe al 3º AEK (9G 2E 1P, 31-8). Atromitos pelea por no descender; AEK persigue a Panathinaikos (39 pts) y Olympiacos (32). · APS Atromitos Athinon 13º (7 pts, 12-21, 13 PJ) · AEK Athens 3º (29 pts, 31-8, 12 PJ) de 14 equipos · Modelo: local 13% · empate 20% · visitante 66%; goles esperados ≈ 3.1 · Árbitro: Katsikogiannis A. (ValueStats: 30 partidos; 4.7 amarillas y 0.2 rojas por partido en su historial)",
+  "domina": "visitante",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.42
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

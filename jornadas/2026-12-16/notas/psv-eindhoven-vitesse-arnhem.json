@@ -1,0 +1,39 @@
+{
+ "se_juega": "KNVB Beker, 1/16 de final a partido único (eliminatoria; prórroga/penales si hay empate).",
+ "tabla": "sin tabla (copa)",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "PSV: once probable sin publicar (rotación posible en copa, no confirmada)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Vitesse: once probable sin publicar",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "sin once publicado ni ausentes en Sofascore (se guardaron todos los jugadores).",
+ "arbitro": "Nagtegaal M. (ValueStats: 138 partidos; 2.78 amarillas y 0.02 rojas por partido en su historial)",
+ "estadio": "Philips Stadion",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "KNVB Beker, 1/16 de final a partido único (eliminatoria; prórroga/penales si hay empate). · sin tabla (copa) · Modelo: local 92% · empate 6% · visitante 2%; goles esperados ≈ 3.5 · Árbitro: Nagtegaal M. (ValueStats: 138 partidos; 2.78 amarillas y 0.02 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

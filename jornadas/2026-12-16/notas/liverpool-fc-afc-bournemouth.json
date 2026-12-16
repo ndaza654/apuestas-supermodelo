@@ -1,0 +1,49 @@
+{
+ "se_juega": "EFL Cup, cuartos de final a partido único en Anfield (eliminatoria: prórroga/penales si hay empate). Liverpool llega con un once probable muy rotado.",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Liverpool: once probable de Flashscore y Sofascore con 9-10 cambios de nombres que no son titulares habituales (Mamardashvili, Frimpong, Jacquet, Tsimikas, Nyoni, Ngumoha, Koumas…); Mac Allister, Wirtz y Barcola son los nombres de peso",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": true
+ },
+ "visitante": {
+  "animo": "Bournemouth: once probable con Evanilson, Kluivert, Christie, Tavernier; 4-1-4-1",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "Liverpool: Van Dijk, Ekitiké y Leoni fuera; Bournemouth: Tóth y Juanlu Sánchez fuera (Sofascore).",
+ "arbitro": "Tierney P. (ValueStats: 99 partidos; 3.87 amarillas y 0.06 rojas por partido en su historial)",
+ "tabla": "sin tabla leída",
+ "estadio": "Anfield",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "EFL Cup, cuartos de final a partido único en Anfield (eliminatoria: prórroga/penales si hay empate). Liverpool llega con un once probable muy rotado. · sin tabla leída · Modelo: local 50% · empate 26% · visitante 25%; goles esperados ≈ 2.9 · Árbitro: Tierney P. (ValueStats: 99 partidos; 3.87 amarillas y 0.06 rojas por partido en su historial)",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 2.5,
+    "cuota": 1.4
+   },
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.53
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

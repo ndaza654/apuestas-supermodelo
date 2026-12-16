@@ -1,0 +1,43 @@
+{
+ "se_juega": "Saudi Pro League, jornada 16: Al Shabab (8º, 20 pts) contra Neom (6º, 23 pts); 3 puntos separan a los equipos en la zona media.",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Al Shabab: forma P G G G G (4 victorias seguidas en liga)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Neom: forma E G P P P (3 derrotas seguidas)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "Al Shabab: Alobud ausente; Neom sin ausentes leídos (Sofascore).",
+ "arbitro": "árbitro no anunciado",
+ "tabla": "Al-Shabab 8º (20 pts, 23-17, 14 PJ) · Neom SC 6º (23 pts, 19-14, 15 PJ) de 18 equipos",
+ "estadio": "Al-Shabab Club Stadium",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)"
+ ],
+ "guion": {
+  "resumen": "Saudi Pro League, jornada 16: Al Shabab (8º, 20 pts) contra Neom (6º, 23 pts); 3 puntos separan a los equipos en la zona media. · Al-Shabab 8º (20 pts, 23-17, 14 PJ) · Neom SC 6º (23 pts, 19-14, 15 PJ) de 18 equipos · Modelo: local 49% · empate 25% · visitante 26%; goles esperados ≈ 2.6 · Árbitro: árbitro no anunciado",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.47
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

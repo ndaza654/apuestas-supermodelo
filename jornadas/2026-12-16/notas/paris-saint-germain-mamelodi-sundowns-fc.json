@@ -1,0 +1,44 @@
+{
+ "se_juega": "Final de la Copa Intercontinental FIFA a partido único en Doha (sede neutral, Estadio Ahmed bin Ali): PSG, campeón de Europa, contra el campeón africano Mamelodi Sundowns; si hay empate, prórroga y penales.",
+ "tabla": "sin tabla (final a partido único)",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "PSG: 17 partidos oficiales sin perder, 2+ goles en 13 de sus últimos 15 (previa de Flashscore); Doué y Kvaratskhelia ausentes, Beraldo dudoso",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Sundowns: ganó Challenger Cup a Palmeiras; 4 de sus últimos 5 con más de 2,5 goles; 5-4-1 probable",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "PSG: Doué y Kvaratskhelia fuera, Beraldo dudoso (Sofascore); Sundowns sin novedades.",
+ "arbitro": "Iván Barton (El Salvador; anunciado en Sofascore, Flashscore sin anunciar) · ValueStats: 31 partidos; 4.06 amarillas y 0.39 rojas por partido en su historial",
+ "estadio": "Ahmed bin Ali Stadium",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "Final de la Copa Intercontinental FIFA a partido único en Doha (sede neutral, Estadio Ahmed bin Ali): PSG, campeón de Europa, contra el campeón africano Mamelodi Sundowns; si hay empate, prórroga y penales. · sin tabla (final a partido único) · Modelo: local 90% · empate 8% · visitante 2%; goles esperados ≈ 2.7 · Árbitro: Iván Barton (El Salvador; anunciado en Sofascore, Flashscore sin anunciar) · ValueStats: 31 partidos; 4.06 amarillas y 0.39 rojas por partido en su historial",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 4.5,
+    "cuota": 1.45
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

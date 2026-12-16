@@ -1,0 +1,49 @@
+{
+ "se_juega": "Copa del Rey, 1/16 de final a partido único (Castellón contra Albacete; eliminatoria: prórroga/penales si hay empate).",
+ "tabla": "sin tabla (copa)",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Castellón: once probable sin publicar",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Albacete: once probable sin publicar",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "sin once ni ausentes publicados en Sofascore",
+ "arbitro": "Rafael Sánchez López (anunciado en Flashscore y Sofascore) · ValueStats: 100 partidos; 4.56 amarillas y 0.23 rojas por partido en su historial",
+ "estadio": "Estadio Municipal de Castalia",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "Copa del Rey, 1/16 de final a partido único (Castellón contra Albacete; eliminatoria: prórroga/penales si hay empate). · sin tabla (copa) · Modelo: local 64% · empate 22% · visitante 14%; goles esperados ≈ 2.6 · Árbitro: Rafael Sanchez Lopez (Sofascore; ValueStats sin leer)",
+  "domina": "local",
+  "predicciones": [
+   {
+    "tipo": "goles_menos",
+    "linea": 3.5,
+    "cuota": 1.45
+   },
+   {
+    "tipo": "tarjetas_mas_que",
+    "linea": 3.5,
+    "cuota": 1.65
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "se_juega": "Coppa Italia, octavos de final a partido único (eliminatoria; prórroga/penales si hay empate).",
+ "importancia": "alta",
+ "decisivo": true,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Napoli: cinco ausentes (Meret, Vergara, Neres, Beukema y De Bruyne según Sofascore; Flashscore pone a De Bruyne dudoso)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Fiorentina: cuatro ausentes (Parisi, Pongračić, Pedro Gonçalves, Valdepeñas)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "Napoli: Meret, Vergara, Neres, Beukema, De Bruyne (Sofascore: fuera; Flashscore: dudoso); Fiorentina: Parisi, Pongračić, Pedro Gonçalves, Valdepeñas.",
+ "arbitro": "Manganiello G. (ValueStats: 83 partidos; 3.71 amarillas y 0.12 rojas por partido en su historial)",
+ "tabla": "sin tabla leída",
+ "estadio": "Stadio Diego Armando Maradona",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "Coppa Italia, octavos de final a partido único (eliminatoria; prórroga/penales si hay empate). · sin tabla leída · Modelo: local 57% · empate 24% · visitante 19%; goles esperados ≈ 2.9 · Árbitro: Manganiello G. (ValueStats: 83 partidos; 3.71 amarillas y 0.12 rojas por partido en su historial)",
+  "domina": "local",
+  "ritmo": "abierto",
+  "predicciones": [],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

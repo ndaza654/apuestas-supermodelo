@@ -1,0 +1,53 @@
+{
+ "se_juega": "Saudi Pro League, jornada 16: Al Fateh (17º, 9 pts, 2G 3E 10P, 13-30) contra Al Kholood (9º, 20 pts). Fateh pelea por no descender. Las cuotas implican 34 % local, 40 % visitante; previa IA de Flashscore (sin apuesta) habla de 3,2 goles implícitos y 63 % de más de 2,5.",
+ "importancia": "normal",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Al Fateh: 17º, 1 victoria en los últimos 5; 0,8 goles marcados y 2,0 encajados por partido en ese tramo",
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Al Kholood: invicto en 4; Domingues lleva 10 goles (6 en los últimos 5)",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "sin ausentes leídos en Sofascore (once probable sin publicar oficial).",
+ "arbitro": "árbitro no anunciado",
+ "tabla": "Al-Fateh 17º (9 pts, 13-30, 15 PJ) · Al-Kholood 9º (20 pts, 25-31, 15 PJ) de 18 equipos",
+ "estadio": "Al Fateh club stadium",
+ "onces": "once probable de Flashscore/Sofascore; sin oficial (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar y le_sirve_empate son lectura mía de la posición/ida, no dato de la fuente; criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 15-dic 22:21–22:24 Bogotá, una sola lectura)",
+  "Flashscore, página del partido y pestaña Lineups (15-dic, ≈ 22:30–22:45 Bogotá)",
+  "Sofascore: standings, once probable y ausentes (15-dic ≈ 22:30–22:45 Bogotá)"
+ ],
+ "guion": {
+  "resumen": "Saudi Pro League, jornada 16: Al Fateh (17º, 9 pts, 2G 3E 10P, 13-30) contra Al Kholood (9º, 20 pts). Fateh pelea por no descender. Las cuotas implican 34 % local, 40 % visitante; previa IA de Flashscore (sin apuesta) habla de 3,2 goles implícitos y 63 % de más de 2,5. · Al-Fateh 17º (9 pts, 13-30, 15 PJ) · Al-Kholood 9º (20 pts, 25-31, 15 PJ) de 18 equipos · Modelo: local 34% · empate 25% · visitante 41%; goles esperados ≈ 3.8 · Árbitro: árbitro no anunciado",
+  "domina": "parejo",
+  "ritmo": "abierto",
+  "predicciones": [
+   {
+    "tipo": "corners_mas",
+    "linea": 8.5,
+    "cuota": 1.36
+   },
+   {
+    "tipo": "ambos_si",
+    "cuota": 1.5
+   },
+   {
+    "tipo": "goles_mas",
+    "linea": 2.5,
+    "cuota": 1.6
+   }
+  ],
+  "escrito": "23:40 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}
