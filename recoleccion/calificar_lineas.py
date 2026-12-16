@@ -74,7 +74,7 @@ def calificar_unico(res, mercado, lado):
 
 def main(jornada, ruta_res):
     res = json.load(open(ruta_res, encoding='utf8'))
-    ruta = os.path.join(RAIZ, 'registro', 'lineas.csv')
+    ruta = os.environ.get('LINEAS_CSV') or os.path.join(RAIZ, 'registro', 'lineas.csv')   # LINEAS_CSV: para calificar jornadas ya archivadas
     f = open(ruta, encoding='utf-8-sig', newline='')
     rd = csv.DictReader(f, delimiter=';')
     campos, filas = rd.fieldnames, list(rd)

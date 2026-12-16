@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-15 | 22:30 | Balance 13–15 dic sin plata + calificación de todo el registro (568.913 líneas, 0 sin resultado) | todos | `entregas/2026-12-15/2230_balance_13-15dic_sin_plata.md` |
 | 2026-12-15 | 19:25 | BB Boost América–Once Caldas (final de ida): principal 5,10 y alternativa 7,50 con precio real | América de Cali–Once Caldas | `entregas/2026-12-15/1925_bb_boost_america_once_caldas.md` |
 | 2026-12-15 | 05:10 | Filtro mini BB con más regularidad y colchón (8, 9, 10 de 10): backtest | — | `entregas/2026-12-15/0510_filtro_mini_bb_mas_rigor.md` |
 | 2026-12-15 | 04:55 | Filtro mini BB (patas cuota baja + regularidad + contexto): backtest y hoy | Man City–Bradford (candidato) | `entregas/2026-12-15/0455_filtro_mini_bb.md` |

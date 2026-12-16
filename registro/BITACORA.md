@@ -842,3 +842,6 @@ Pedido del usuario 04:42/04:45: un filtro que saque las patas de los mini BB (cu
 
 ## 2026-12-15 19:25 · BB Boost América–Once Caldas
 Pedido del usuario 19:11: análisis a fondo del partido con BB Boost. Once oficial, árbitro Ortiz J. (ValueStats 6,2 amarillas últimos 20) y precio real mc-leg leídos 19:12–19:17. Principal 3 patas 5,10 (Goles Menos 2,5 + Once o empate + Córners Más 9,5; conjunto 1 y 2 de 10, EV con boost +11 %) y alternativa 4 patas 7,50. Ninguna combinación ≥ 5,00 tiene buena regularidad conjunta. `bb_conjunto.py` ahora acepta `resultado` (1/X/2/1X/X2/12) y `ambos` (si/no). Entrega: `entregas/2026-12-15/1925_bb_boost_america_once_caldas.md`.
+
+## 2026-12-15 22:30 · Balance 13–15 dic (sin plata) y calificación de todo el registro
+Pedido del usuario 21:50: mantenimiento general, calificar todo lo pendiente desde el comienzo, sin balance de plata. Sofascore (54 partidos) + Flashscore/ČTK de respaldo; 568.913 líneas con resultado (0 vacías); Jablonec–Bohemians aplazado (791 líneas nula); Craiova–Dinamo sin asistencias en la fuente (nula). Filtro v1 después del 5-dic: 265 líneas, 50,9 % contra 53,2 % del precio (−2,3 pts): la ventaja de la muestra no se sostuvo; BB después del 5-dic 3 de 24. Detalle: `entregas/2026-12-15/2230_balance_13-15dic_sin_plata.md`, `jornadas/2026-12-15/balance/balance.html`.

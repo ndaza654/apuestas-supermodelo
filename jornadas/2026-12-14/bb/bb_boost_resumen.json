@@ -83,7 +83,23 @@
     "rompe": "Un partido roto con Besiktas volcado y muchas faltas.",
     "contexto_breve": "Liga turca, jornada 15. Besiktas viene sin Vlahovic, Trossard, Agbadou ni Murillo.",
     "rompe_breve": "Un partido roto con Besiktas volcado y muchas faltas.",
-    "alternativa": "Cambia remates por goles de Besiktas Menos 2.5 (EV del modelo +11 %), conjunto 5 y 6."
+    "alternativa": "Cambia remates por goles de Besiktas Menos 2.5 (EV del modelo +11 %), conjunto 5 y 6.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "29 remates"
+     ],
+     [
+      false,
+      "8 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -151,7 +167,23 @@
     "p_prudente": 0.355,
     "ev_sin_boost": -0.059,
     "p_equilibrio": 0.377,
-    "nota": "Cambia remates por goles de Besiktas Menos 2.5 (EV del modelo +11 %), conjunto 5 y 6."
+    "nota": "Cambia remates por goles de Besiktas Menos 2.5 (EV del modelo +11 %), conjunto 5 y 6.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "8 tiros al arco (visitante)"
+     ],
+     [
+      false,
+      "3 goles (visitante)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -239,7 +271,23 @@
     "rompe": "OFI obligado a atacar si se pone abajo temprano.",
     "contexto_breve": "Liga griega, jornada 14; árbitro Fotias con 4,55 amarillas por partido.",
     "rompe_breve": "OFI obligado a atacar si se pone abajo temprano.",
-    "alternativa": "Faltas y fueras de Kifisia con tarjetas de OFI; conjunto 6 y 7, pero faltas no tiene ficha de directos."
+    "alternativa": "Faltas y fueras de Kifisia con tarjetas de OFI; conjunto 6 y 7, pero faltas no tiene ficha de directos.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "8 remates (visitante)"
+     ],
+     [
+      false,
+      "11 tiros al arco"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -307,7 +355,23 @@
     "p_prudente": 0.346,
     "ev_sin_boost": -0.066,
     "p_equilibrio": 0.37,
-    "nota": "Faltas y fueras de Kifisia con tarjetas de OFI; conjunto 6 y 7, pero faltas no tiene ficha de directos."
+    "nota": "Faltas y fueras de Kifisia con tarjetas de OFI; conjunto 6 y 7, pero faltas no tiene ficha de directos.",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "11 faltas (local)"
+     ],
+     [
+      true,
+      "1 fueras de juego (local)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -385,7 +449,19 @@
     "rompe": "Una goleada de Dinamo (4+) o un partido de muchos córners.",
     "contexto_breve": "Derbi de Zagreb en el Maksimir; Betano solo ofrece goles y córners, por eso va de 2 patas.",
     "rompe_breve": "Una goleada de Dinamo (4+) o un partido de muchos córners.",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "4 goles (visitante)"
+     ],
+     [
+      false,
+      "13 córners"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -473,7 +549,23 @@
     "rompe": "Atalanta encerrando a Genoa todo el partido (muchos córners y remates).",
     "contexto_breve": "Serie A, jornada 15. Atalanta sin Carnesecchi, Hien ni Raspadori; árbitro Pairetto con 4,6 amarillas.",
     "rompe_breve": "Atalanta encerrando a Genoa todo el partido (muchos córners y remates).",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "5 córners (local)"
+     ],
+     [
+      false,
+      "20 remates (local)"
+     ],
+     [
+      true,
+      "3 tiros al arco (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -561,7 +653,23 @@
     "rompe": "Petrolul sin llegar (sin gol y pocos tiros).",
     "contexto_breve": "Liga rumana, jornada 19; árbitro Fesnic con 5,4 amarillas por partido.",
     "rompe_breve": "Petrolul sin llegar (sin gol y pocos tiros).",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "7 córners"
+     ],
+     [
+      false,
+      "2 tiros al arco (visitante)"
+     ],
+     [
+      false,
+      "0 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -639,7 +747,19 @@
     "rompe": "Nordsjælland sin puntería o un partido muerto por la serie ya resuelta.",
     "contexto_breve": "Vuelta de cuartos de la copa danesa; Lyngby ganó la ida 4-0, Nordsjælland tiene que atacar. Betano solo ofrece goles, córners y tarjetas.",
     "rompe_breve": "Nordsjælland sin puntería o un partido muerto por la serie ya resuelta.",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "5 goles"
+     ],
+     [
+      true,
+      "7 córners"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -727,7 +847,23 @@
     "rompe": "Una goleada de Sparta (3+).",
     "contexto_breve": "Liga checa, jornada 18. Teplice con 8 bajas; árbitro Volek con 4,4 amarillas.",
     "rompe_breve": "Una goleada de Sparta (3+).",
-    "alternativa": "Cambia al arco por tarjetas Más 2.5 (9 de 10 y 9 de 10), conjunto 6 y 7."
+    "alternativa": "Cambia al arco por tarjetas Más 2.5 (9 de 10 y 9 de 10), conjunto 6 y 7.",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "1 fueras de juego (local)"
+     ],
+     [
+      true,
+      "14 tiros al arco"
+     ],
+     [
+      true,
+      "1 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -795,7 +931,23 @@
     "p_prudente": 0.356,
     "ev_sin_boost": -0.023,
     "p_equilibrio": 0.375,
-    "nota": "Cambia al arco por tarjetas Más 2.5 (9 de 10 y 9 de 10), conjunto 6 y 7."
+    "nota": "Cambia al arco por tarjetas Más 2.5 (9 de 10 y 9 de 10), conjunto 6 y 7.",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "1 fueras de juego (local)"
+     ],
+     [
+      true,
+      "1 goles (visitante)"
+     ],
+     [
+      true,
+      "6 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -873,7 +1025,19 @@
     "rompe": "Un 0-0 o 1-0 cerrado.",
     "contexto_breve": "Segunda española, jornada 18. Betano solo ofrece goles, córners y tarjetas: va de 2 patas.",
     "rompe_breve": "Un 0-0 o 1-0 cerrado.",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "16 córners"
+     ],
+     [
+      true,
+      "3 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -961,7 +1125,23 @@
     "rompe": "Juve muy superior y con muchos tiros, o Juve sin amarillas.",
     "contexto_breve": "Serie A, jornada 15. Juve sin Yildiz, Thuram, Locatelli, Milik ni Kolo Muani.",
     "rompe_breve": "Juve muy superior y con muchos tiros, o Juve sin amarillas.",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "18 remates"
+     ],
+     [
+      true,
+      "3 tiros al arco (local)"
+     ],
+     [
+      true,
+      "1 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1049,7 +1229,23 @@
     "rompe": "Espanyol perdiendo y obligado a cargar el área.",
     "contexto_breve": "LaLiga, jornada 16. Celta sin Aspas; árbitro Soto Grado con 4,9 amarillas.",
     "rompe_breve": "Espanyol perdiendo y obligado a cargar el área.",
-    "alternativa": "La de mejor p del modelo (45 %), pero Betano la paga 2,02 porque remates y al arco van juntos."
+    "alternativa": "La de mejor p del modelo (45 %), pero Betano la paga 2,02 porque remates y al arco van juntos.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "11 córners (local)"
+     ],
+     [
+      false,
+      "21 remates (local)"
+     ],
+     [
+      true,
+      "2 goles"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1117,7 +1313,23 @@
     "p_prudente": 0.449,
     "ev_sin_boost": -0.093,
     "p_equilibrio": 0.495,
-    "nota": "La de mejor p del modelo (45 %), pero Betano la paga 2,02 porque remates y al arco van juntos."
+    "nota": "La de mejor p del modelo (45 %), pero Betano la paga 2,02 porque remates y al arco van juntos.",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "34 remates"
+     ],
+     [
+      true,
+      "10 tiros al arco"
+     ],
+     [
+      true,
+      "1 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1205,7 +1417,23 @@
     "rompe": "Tottenham dominando sin dejar tirar a Hull.",
     "contexto_breve": "Hull con 7 bajas; árbitro Harrington con 4 amarillas por partido.",
     "rompe_breve": "Tottenham dominando sin dejar tirar a Hull.",
-    "alternativa": "Conjunto 7 y 6, pero lleva tarjetas, la familia que más falló el 13-dic."
+    "alternativa": "Conjunto 7 y 6, pero lleva tarjetas, la familia que más falló el 13-dic.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "14 saques de meta (local)"
+     ],
+     [
+      true,
+      "5 tiros al arco (local)"
+     ],
+     [
+      true,
+      "2 goles"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1273,7 +1501,23 @@
     "p_prudente": 0.327,
     "ev_sin_boost": -0.16,
     "p_equilibrio": 0.389,
-    "nota": "Conjunto 7 y 6, pero lleva tarjetas, la familia que más falló el 13-dic."
+    "nota": "Conjunto 7 y 6, pero lleva tarjetas, la familia que más falló el 13-dic.",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "21 saques de meta"
+     ],
+     [
+      true,
+      "11 remates (local)"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1361,7 +1605,23 @@
     "rompe": "Benfica dominando y Braga sin llegar.",
     "contexto_breve": "Liga portuguesa, jornada 14. Braga sin Niakaté, Lagerbielke ni Wind; árbitro sin historial.",
     "rompe_breve": "Benfica dominando y Braga sin llegar.",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "12 córners"
+     ],
+     [
+      true,
+      "5 tiros al arco (visitante)"
+     ],
+     [
+      true,
+      "2 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1449,7 +1709,23 @@
     "rompe": "Una final tranquila con pocas tarjetas.",
     "contexto_breve": "Final del play-off por la Libertadores en cancha neutral (Rancagua); sin árbitro ni onces publicados.",
     "rompe_breve": "Una final tranquila con pocas tarjetas.",
-    "alternativa": ""
+    "alternativa": "",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "12 córners"
+     ],
+     [
+      true,
+      "1 goles (local)"
+     ],
+     [
+      true,
+      "9 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1523,7 +1799,27 @@
     "p_prudente": 0.149,
     "ev_sin_boost": -0.166,
     "ev_con_boost": 0.006,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "21 saques de meta"
+     ],
+     [
+      false,
+      "7 saques de meta (visitante)"
+     ],
+     [
+      true,
+      "7 puntos de tarjetas"
+     ],
+     [
+      true,
+      "32 remates"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1581,7 +1877,27 @@
     "p_prudente": 0.179,
     "ev_sin_boost": -0.051,
     "ev_con_boost": 0.142,
-    "cumple": true
+    "cumple": true,
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "21 remates (visitante)"
+     ],
+     [
+      true,
+      "11 tiros al arco"
+     ],
+     [
+      true,
+      "32 remates"
+     ],
+     [
+      true,
+      "0 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

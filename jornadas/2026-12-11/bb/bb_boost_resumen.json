@@ -95,8 +95,8 @@
       "1 fueras de juego (visitante)"
      ],
      [
-      true,
-      "6 entradas (Agoumé)"
+      null,
+      "sin resultado"
      ]
     ],
     "jugada": false
@@ -274,8 +274,8 @@
       "2 goles (local)"
      ],
      [
-      true,
-      "5 faltas (Masini)"
+      null,
+      "sin resultado"
      ]
     ],
     "jugada": false
@@ -361,8 +361,8 @@
       "5 goles"
      ],
      [
-      false,
-      "Udinese 2 y Frosinone 5 puntos: ambos con 2+"
+      null,
+      "sin resultado"
      ]
     ],
     "jugada": false
@@ -1149,7 +1149,23 @@
      "ambos"
     ],
     "alternativa": "Cambia tarjetas totales Menos 5,5 por remates totales Menos 30,5 @1,36: córners totales Menos 11,5 + tiros al arco Auckland Menos 5,5 + remates totales Menos 30,5. Precio real 2,22 (producto 2,68), conjunto 7/10 y 7/10 (el más regular de los 29 trios), p modelo 0,299 contra 1/2,22 = 0,45: «media, precio bajo» y por debajo del rango 2,5-3,2. La pata de remates es la más holgada (8/10 y 9/10, esperado 25,7, colchón +4,8, 5 de 5 de ambos en casa, directos 3/6 con media 29,7) pero las tres patas son el mismo guion de volumen bajo, que se rompe junto como en los directos. Cuándo usarla: si sale un árbitro tarjetero (> 4,5 amarillas por partido) y se quiere quitar la pata de tarjetas, aceptando el precio menor. Otra opción: córners Sydney Más 3,5 @1,32 + tiros al arco Auckland Menos 5,5 + remates totales Menos 30,5, precio real 2,45, conjunto 5/10 y 5/10, p modelo 0,292 (precio bajo): cambia el guion a «Sydney con la pelota».",
-    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación"
+    "sin_modelo": "p_modelo = producto de las p por pata (sin correlación); no es la simulación",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "8 córners"
+     ],
+     [
+      false,
+      "6 puntos de tarjetas"
+     ],
+     [
+      true,
+      "3 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

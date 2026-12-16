@@ -125,7 +125,7 @@ def valor(r, mercado, tarj):
 
 def main(jornada, ruta):
     P, T = leer(ruta)
-    rc = os.path.join(RAIZ, 'registro', 'lineas.csv')
+    rc = os.environ.get('LINEAS_CSV') or os.path.join(RAIZ, 'registro', 'lineas.csv')   # LINEAS_CSV: para calificar jornadas ya archivadas
     f = open(rc, encoding='utf-8-sig', newline=''); rd = csv.DictReader(f, delimiter=';')
     campos, filas = rd.fieldnames, list(rd); f.close()
     n = ok = nulas = 0
