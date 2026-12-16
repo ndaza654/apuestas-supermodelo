@@ -68,6 +68,7 @@ Orden y fuente de cada dato (todo se guarda en `jornadas/AAAA-MM-DD/` apenas se 
 **Ritmo:** con el panel del navegador oculto, los iframes de Flashscore van lentos (~1 min por partido); repartir la cola en 3 pestañas (módulo 3 por pestaña, cola en `localStorage`).
 
 ## Árbitro y goleador (regla desde el 19-nov-2026)
+- **Contexto de Sofascore (16-dic):** `recoleccion/sofascore_contexto.js` (`sfContexto(claves)`) lee evento, tabla y forma previa de cada partido ya cargado en `window.__sf` y deja `window.__SFCTX`. Equipos femeninos en Sofascore se llaman «X F» (no «X W»): pasar el id de evento como 7.º elemento de `sfCorrer`.
 - **Árbitro, SIEMPRE y en todos los partidos:** Flashscore `df_sui_1_<mid>` (árbitro anunciado; ya sale en `flashscore/<clave>.json`) + ValueStats (`/en/referees?name=<apellido>` → `/en/referee/<id-slug>`; hace falta `request_access` a valuestats.com una vez).
   De la página se guardan: partidos registrados, amarillas y rojas por partido (historial total), y del texto «Frequently asked questions» la muestra de los últimos 20: amarillas/rojas por partido, penales, % de superar 3,5/4,5/5,5 tarjetas. Va a `arbitros/<clave>.json`; `armar_entrada.arbitro_de` lo pasa a `ficha.arbitro` y `contexto_mercado.texto_arbitro` lo muestra en el Resumen y en los factores de tarjetas.
   Límites: faltas por partido y penales por partido (tabla) requieren cuenta de ValueStats; árbitras de torneos femeninos pueden tener muestra corta (3–5 partidos). Si no se anuncia, se dice.

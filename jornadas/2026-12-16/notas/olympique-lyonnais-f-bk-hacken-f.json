@@ -1,0 +1,38 @@
+{
+ "se_juega": "Champions League femenina, fase de liga, jornada 6 (última): Lyon (2º, 13 pts, 4G 1E, 22-0) contra Häcken (16º, 2 pts, 2E 3P, 1-7). La leyenda de la tabla de Flashscore marca promoción a cuartos de final y a playoffs de octavos; el corte exacto no figura en el texto leído (el formato habitual es top 4 a cuartos y 5º–12º a playoffs: confirmar).",
+ "tabla": "OL Lyonnes 2º (13 pts, 22-0, 5 PJ) · BK Häcken FF 16º (2 pts, 1-7, 5 PJ) de 18 equipos",
+ "importancia": "alta",
+ "decisivo": false,
+ "derbi": false,
+ "nada_en_juego": false,
+ "local": {
+  "animo": "Lyon: 22 goles a favor y 0 en contra en 5 partidos; forma G E G G G",
+  "necesita_ganar": false,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "visitante": {
+  "animo": "Häcken: 2 empates y 3 derrotas, 1 gol a favor; forma P P E E P",
+  "necesita_ganar": true,
+  "le_sirve_empate": false,
+  "rotacion": false
+ },
+ "bajas_clave": "sin once ni ausentes publicados en Flashscore ni Sofascore (16-dic ≈ 03:50–03:55 Bogotá; se guardó el historial de todas las jugadoras)",
+ "arbitro": "Rasa Grigone (Flashscore y Sofascore) · ValueStats: 4 partidos en su ficha; 3.25 amarillas y 0.0 rojas por partido (la ficha puede incluir partidos masculinos y de otras competiciones)",
+ "estadio": "Parc Olympique Lyonnais (Flashscore) / Groupama Stadium (Sofascore)",
+ "onces": "sin publicar (salen ≈ 1 h antes)",
+ "generada": "manual_16dic",
+ "flags": "necesita_ganar es lectura mía de la posición (peor clasificadas); decisivo=False porque el corte de clasificación no se leyó. Criterios de tipsters sin resultados verificados.",
+ "fuentes": [
+  "Betano (lectura 16-dic ≈ 03:47 Bogotá, una sola lectura)",
+  "Flashscore: página del partido, tabla, feeds de estadísticas (16-dic ≈ 03:48–03:55 Bogotá)",
+  "Sofascore: standings y forma previa (16-dic ≈ 03:51–03:53 Bogotá)",
+  "ValueStats (árbitro)"
+ ],
+ "guion": {
+  "resumen": "Champions League femenina, fase de liga, jornada 6 (última): Lyon (2º, 13 pts, 4G 1E, 22-0) contra Häcken (16º, 2 pts, 2E 3P, 1-7). La leyenda de la tabla de Flashscore marca promoción a cuartos de final y a playoffs de octavos; el corte exacto no figura en el texto leído (el formato habitual es top 4 a cuartos y 5º–12º a playoffs: confirmar). · OL Lyonnes 2º (13 pts, 22-0, 5 PJ) · BK Häcken FF 16º (2 pts, 1-7, 5 PJ) de 18 equipos · Modelo: local 95% · empate 4% · visitante 1% · Árbitro: Rasa Grigone (Flashscore y Sofascore) · ValueStats: 4 partidos en su ficha; 3.25 amarillas y 0.0 rojas por partido (la ficha puede incluir partidos masculinos y de otras competiciones)",
+  "domina": "local",
+  "predicciones": [],
+  "escrito": "04:10 Bogotá, antes del partido; derivado de la ficha de 10 (Sofascore), cuotas Betano y notas del repo (guion_base.py); sin onces oficiales"
+ }
+}

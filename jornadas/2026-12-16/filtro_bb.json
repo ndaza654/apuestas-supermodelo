@@ -10,6 +10,19 @@
  },
  "partidos": [
   {
+   "partido": "AS Roma (F) - Real Madrid (F)",
+   "candidato": false,
+   "familias": [],
+   "patas_en_cuota": 8,
+   "patas_que_pasan": 0,
+   "mejor_por_familia": [],
+   "por_que_caen": {
+    "cumple": 5,
+    "contexto": 8,
+    "colchon": 2
+   }
+  },
+  {
    "partido": "Al-Fateh SC - Al-Kholood Club",
    "candidato": true,
    "familias": [
@@ -277,6 +290,38 @@
    }
   },
   {
+   "partido": "FC Bayern Munchen (F) - FC Barcelona (F)",
+   "candidato": false,
+   "familias": [
+    "goles"
+   ],
+   "patas_en_cuota": 9,
+   "patas_que_pasan": 1,
+   "mejor_por_familia": [
+    {
+     "mercado": "goles",
+     "ambito": "total",
+     "lado": "Más",
+     "linea": "2.5",
+     "cuota": "1.3",
+     "preferida": false,
+     "x_local": "8 de 10",
+     "x_visit": "8 de 10",
+     "directos": "4 de 5",
+     "esperado": "4.15",
+     "colchon": "1.65",
+     "p_modelo": "0.7201",
+     "ev": "-0.0639",
+     "contexto_a_favor": 2
+    }
+   ],
+   "por_que_caen": {
+    "cumple": 7,
+    "contexto": 5,
+    "colchon": 1
+   }
+  },
+  {
    "partido": "Girona FC - Deportivo Alavés",
    "candidato": false,
    "familias": [
@@ -309,6 +354,87 @@
    }
   },
   {
+   "partido": "HB Koge (F) - SL Benfica (F)",
+   "candidato": false,
+   "familias": [
+    "corners",
+    "goles"
+   ],
+   "patas_en_cuota": 5,
+   "patas_que_pasan": 2,
+   "mejor_por_familia": [
+    {
+     "mercado": "córners",
+     "ambito": "total",
+     "lado": "Más",
+     "linea": "8.5",
+     "cuota": "1.52",
+     "preferida": true,
+     "x_local": "8 de 10",
+     "x_visit": "8 de 10",
+     "directos": "",
+     "esperado": "10.95",
+     "colchon": "2.45",
+     "p_modelo": "0.6221",
+     "ev": "-0.0544",
+     "contexto_a_favor": 3
+    },
+    {
+     "mercado": "goles",
+     "ambito": "total",
+     "lado": "Más",
+     "linea": "2.5",
+     "cuota": "1.47",
+     "preferida": true,
+     "x_local": "7 de 10",
+     "x_visit": "8 de 10",
+     "directos": "",
+     "esperado": "4.0",
+     "colchon": "1.5",
+     "p_modelo": "0.6426",
+     "ev": "-0.0553",
+     "contexto_a_favor": 2
+    }
+   ],
+   "por_que_caen": {
+    "cumple": 3,
+    "colchon": 1,
+    "contexto": 3
+   }
+  },
+  {
+   "partido": "Inter de Milán (F) - Arsenal FC (F)",
+   "candidato": false,
+   "familias": [
+    "corners"
+   ],
+   "patas_en_cuota": 8,
+   "patas_que_pasan": 1,
+   "mejor_por_familia": [
+    {
+     "mercado": "córners",
+     "ambito": "total",
+     "lado": "Más",
+     "linea": "8.5",
+     "cuota": "1.52",
+     "preferida": true,
+     "x_local": "7 de 10",
+     "x_visit": "8 de 10",
+     "directos": "",
+     "esperado": "11.2",
+     "colchon": "2.7",
+     "p_modelo": "0.632",
+     "ev": "-0.0393",
+     "contexto_a_favor": 3
+    }
+   ],
+   "por_que_caen": {
+    "cumple": 5,
+    "colchon": 1,
+    "contexto": 7
+   }
+  },
+  {
    "partido": "Liverpool FC - AFC Bournemouth",
    "candidato": false,
    "familias": [],
@@ -322,6 +448,47 @@
    }
   },
   {
+   "partido": "Manchester City (F) - FK Austria Vienna (F)",
+   "candidato": false,
+   "familias": [],
+   "patas_en_cuota": 8,
+   "patas_que_pasan": 0,
+   "mejor_por_familia": [],
+   "por_que_caen": {
+    "cumple": 4,
+    "colchon": 3,
+    "contexto": 6
+   }
+  },
+  {
+   "partido": "Olympique Lyonnais (F) - BK Hacken (F)",
+   "candidato": false,
+   "familias": [],
+   "patas_en_cuota": 6,
+   "patas_que_pasan": 0,
+   "mejor_por_familia": [],
+   "por_que_caen": {
+    "cumple": 6,
+    "colchon": 3,
+    "contexto": 6,
+    "sin_alerta": 1
+   }
+  },
+  {
+   "partido": "Oud-Heverlee Leuven (F) - Chelsea LFC (F)",
+   "candidato": false,
+   "familias": [],
+   "patas_en_cuota": 8,
+   "patas_que_pasan": 0,
+   "mejor_por_familia": [],
+   "por_que_caen": {
+    "sin_alerta": 1,
+    "cumple": 6,
+    "contexto": 6,
+    "colchon": 3
+   }
+  },
+  {
    "partido": "PSV Eindhoven - Vitesse Arnhem",
    "candidato": false,
    "familias": [],
@@ -332,6 +499,54 @@
     "cumple": 8,
     "contexto": 8,
     "colchon": 4
+   }
+  },
+  {
+   "partido": "Paris Saint-Germain (F) - Juventus FC (F)",
+   "candidato": false,
+   "familias": [
+    "corners",
+    "goles"
+   ],
+   "patas_en_cuota": 10,
+   "patas_que_pasan": 3,
+   "mejor_por_familia": [
+    {
+     "mercado": "córners",
+     "ambito": "total",
+     "lado": "Más",
+     "linea": "7.5",
+     "cuota": "1.34",
+     "preferida": false,
+     "x_local": "8 de 10",
+     "x_visit": "7 de 10",
+     "directos": "",
+     "esperado": "10.2",
+     "colchon": "2.7",
+     "p_modelo": "0.7209",
+     "ev": "-0.0341",
+     "contexto_a_favor": 1
+    },
+    {
+     "mercado": "goles",
+     "ambito": "local",
+     "lado": "Menos",
+     "linea": "2.5",
+     "cuota": "1.55",
+     "preferida": true,
+     "x_local": "9 de 10",
+     "x_visit": "7 de 10",
+     "directos": "2 de 2",
+     "esperado": "1.7",
+     "colchon": "0.8",
+     "p_modelo": "0.6156",
+     "ev": "-0.0458",
+     "contexto_a_favor": 2
+    }
+   ],
+   "por_que_caen": {
+    "cumple": 7,
+    "contexto": 6
    }
   },
   {
@@ -430,6 +645,38 @@
     "sin_alerta": 1,
     "colchon": 11,
     "contexto": 20
+   }
+  },
+  {
+   "partido": "Servette FC Chenois (F) - Paris FC (F)",
+   "candidato": false,
+   "familias": [
+    "goles"
+   ],
+   "patas_en_cuota": 10,
+   "patas_que_pasan": 2,
+   "mejor_por_familia": [
+    {
+     "mercado": "goles",
+     "ambito": "total",
+     "lado": "Más",
+     "linea": "2.5",
+     "cuota": "1.37",
+     "preferida": true,
+     "x_local": "10 de 10",
+     "x_visit": "8 de 10",
+     "directos": "",
+     "esperado": "4.4",
+     "colchon": "1.9",
+     "p_modelo": "0.7017",
+     "ev": "-0.0386",
+     "contexto_a_favor": 2
+    }
+   ],
+   "por_que_caen": {
+    "cumple": 8,
+    "contexto": 6,
+    "colchon": 1
    }
   }
  ]

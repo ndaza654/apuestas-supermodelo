@@ -2,7 +2,7 @@
 
 Pedido de Esteven (15-dic, 22:20 Bogotá): selección de partidos y recolección de datos para mañana (16-dic). **Sin análisis con agentes ni combinadas todavía**: solo etapa 1 + `correr_jornada.py` (fichas, ranking, líneas, informe base).
 
-## Cómo se escogieron los 13 partidos
+## Cómo se escogieron los partidos (13 el 15-dic + 9 de Champions femenina el 16-dic)
 
 1. Calendario de Betano del 16-dic (día Bogotá): **193 eventos** (`pool_betano.json`).
 2. Se pasó a **32 candidatos** con ≥ 150 mercados en Betano y su `mid` de Flashscore (`pool_candidatos.json`); se leyeron todos sus mercados antes de decidir (regla: primero leer qué ofrece Betano).
@@ -10,7 +10,9 @@ Pedido de Esteven (15-dic, 22:20 Bogotá): selección de partidos y recolección
 
 **Recolectados (13):** Atromitos–AEK, Crystal Palace–Sunderland, Liverpool–Bournemouth, Napoli–Fiorentina, Al-Fateh–Al-Kholood, Al-Shabab–Neom, Al-Fayha–Al-Nassr (con mercados de jugador de estadística); Bucaramanga–Santa Fe, PSG–Mamelodi Sundowns, PSV–Vitesse, Girona–Alavés, Arosa–Atlético, Castellón–Albacete (solo goles/córners/tarjetas/resultado y goleador o tarjeta de jugador).
 
-**No recolectados, 19 de los 32 candidatos** (Betano los ofrece con ≥ 150 mercados; no pasaron el filtro de familias o no se incluyeron): Gamba Osaka–Kashiwa, Kashima–Machida (J1 solo goles/córners), GVVV–Feyenoord, Hoek–AZ (KNVB), FC Reddis–Real Sociedad, Sant Andreu–Valencia, Rayo Majadahonda–Osasuna, Mirandés–Deportivo (Copa del Rey), Marítimo–Lusitânia (Taça de Portugal), Jagiellonia–Pogoń (Ekstraklasa) y **los 9 partidos de la Champions femenina** (Roma–Real Madrid, Bayern–Barcelona, Køge–Benfica, Inter–Arsenal, PSG–Juventus, Servette–Paris FC, Man City–Austria, Lyon–Hacken, Leuven–Chelsea; Betano solo ofrece goles, córners y tarjetas + jugador). **Si quieres alguno (por ejemplo la Champions femenina con goleadoras), se recolecta aparte.** Los otros 161 eventos del día tienen menos de 150 mercados y no se leyeron.
+**Recolectados el 16-dic (03:47–04:10 Bogotá), a pedido del usuario (9):** la jornada 6 de la fase de liga de la Champions femenina, todos a las 15:00 Bogotá: Roma–Real Madrid, Bayern–Barcelona, Køge–Benfica, Inter–Arsenal, PSG–Juventus, Servette–Paris FC, Man City–Austria Wien, Lyon–Häcken, Leuven–Chelsea. Betano solo ofrece goles, córners, tarjetas (equipo) y goleadora (`anota`), 27–55 líneas de equipo y 36–47 de jugadora por partido; no hay remates, tiros al arco ni faltas.
+
+**No recolectados, 10 de los 32 candidatos** (no pasaron el filtro de familias o no se incluyeron): Gamba Osaka–Kashiwa, Kashima–Machida, GVVV–Feyenoord, Hoek–AZ, FC Reddis–Real Sociedad, Sant Andreu–Valencia, Rayo Majadahonda–Osasuna, Mirandés–Deportivo, Marítimo–Lusitânia, Jagiellonia–Pogoń (su página de Flashscore no se leyó: no se sabe si traen PREVIEW).
 
 ## Qué se leyó
 
@@ -43,7 +45,7 @@ Crudo en el PC del usuario: `Documents\Claude-Apuestas\recoleccion\` (`pool_16di
 | 15:00 | Napoli – Fiorentina | Coppa Italia, octavos | equipo (7 fam.) + jugador | Manganiello G. | probable | no | sí (15 de 22) |
 | 19:30 | Bucaramanga – Santa Fe | Clausura Primera A, **final (vuelta)** | goles, córners, tarjetas, resultado, goleador | no anunciado | probable | no | no necesita (solo goleador/tarjeta) |
 
-Líneas guardadas en `registro/lineas.csv`: 9.117 filas de esta jornada (437 con «cumple» 7 de 10 en ambos). Fichas, `ranking.md`, `analisis.json`, `informe.html`, `informe_final.md`, `seleccion.md`, `filtro_bb.md` generados con lo leído; guion de los 13 (`notas/<clave>.json → guion`; 14 predicciones con cuota de Betano ≥ 1,35).
+Líneas guardadas en `registro/lineas.csv`: 10.183 filas de esta jornada con los 22 partidos (519 líneas con «cumple» 7 de 10 en ambos en `analisis.json`). Fichas, `ranking.md`, `analisis.json`, `informe.html`, `informe_final.md`, `seleccion.md`, `filtro_bb.md` generados con lo leído; guion de los 13 (`notas/<clave>.json → guion`; 14 predicciones con cuota de Betano ≥ 1,35).
 
 ## Hechos del contexto que cambian la lectura
 
@@ -52,6 +54,21 @@ Líneas guardadas en `registro/lineas.csv`: 9.117 filas de esta jornada (437 con
 - **Eliminatorias a partido único** (EFL Cup, Coppa Italia, KNVB, Copa del Rey, Intercontinental): si hay empate hay prórroga/penales; los mercados de Betano se liquidan en 90 minutos (verificar la regla en el cupón).
 - **Napoli sin De Bruyne** según Sofascore («fuera»), pero Flashscore lo pone como dudoso: releer con los onces oficiales.
 - **PSG–Sundowns**: Flashscore sin árbitro, Sofascore con Iván Barton (Salvador; 4,06 amarillas y 0,39 rojas por partido en 20 partidos de ValueStats); Doué y Kvaratskhelia ausentes, Beraldo dudoso (Sofascore).
+
+
+## Champions femenina 16-dic (9 partidos, añadidos a las 04:10 Bogotá)
+
+| Dato | Fuente | Hora (Bogotá, 16-dic) | Cobertura |
+|---|---|---|---|
+| Mercados y cuotas | Betano | ≈ 03:47 (una sola lectura) | 9 de 9 |
+| Últimos 10 por equipo, directos, árbitro anunciado, estadio | Flashscore | ≈ 03:48–03:55 | 9 de 9 (10/10 en ambos lados; directos: Roma 1, Bayern 5, PSG 2, Servette 1, resto 0; Servette y Leuven con 2 partidos sin estadísticas) |
+| Lo mismo + jugadoras + once + ausentes | Sofascore | ≈ 03:51–03:53 | 9 de 9 (10/10); Roma–Real Madrid y Køge–Benfica con id de evento explícito (nombres «W» vs «F») |
+| Árbitras | ValueStats | ≈ 03:55 | 8 de 9. **Pesu A. (Roma–Real Madrid): sin candidato en ValueStats.** Gasperotti (10 partidos), Martinčić (9), Antoniou (9), Georgieva (3), Grigonė (4), Cvetković (5): muestras cortas; Huerta de Aza y Ferrieri Caputi (82 partidos cada una) probablemente incluyen partidos masculinos |
+| Tabla (5 PJ) y qué se juega | Sofascore + Flashscore | ≈ 03:51–03:55 | 9 de 9; última jornada de la fase de liga; la leyenda de Flashscore marca «Promotion – QF» y «Promotion – Play Offs 1/8» sin decir los cortes exactos |
+| Historial de goleadoras | Flashscore incidentes (`df_su`), 147 partidos de los últimos 10 de cada equipo | ≈ 04:05 | 18 de 18 equipos (10 de 10 partidos); cruce con la línea `anota` de Betano 11–18 de 18–25 por equipo (el resto, por nombre no coincide: jugadoras sin gol en los últimos 10 o nombre distinto) |
+| Previas / noticias Flashscore | Flashscore | ≈ 03:55 | Ninguno de los 9 trae PREVIEW; noticias no revisadas |
+
+**Límites de la Champions femenina:** onces y ausentes sin publicar (se guardaron todas las jugadoras: no hay filtro de once); una sola lectura de cuotas; estadios con discrepancias entre Flashscore y Sofascore en Bayern, Køge, Inter, PSG, City, Lyon y Leuven; goleadoras sin minutos ni titularidad («sin gol» no prueba que jugó); cortes de clasificación sin confirmar.
 
 ## Lo que NO se pudo leer (y por qué)
 
