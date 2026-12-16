@@ -854,3 +854,6 @@ Pedido del usuario 03:45. 9 partidos de la jornada 6 de la fase de liga recolect
 
 ## 2026-12-16 14:20 · BB Boost Liverpool–Bournemouth
 Pedido del usuario 14:09. Once oficial (Sofascore 14:10), catálogo BB 14:09 y mc-leg 14:16; 5 agentes por mercado; ≈ 50 combinaciones con precio real. Principal: goles Menos 3,5 + remates Bournemouth Más 11,5 + fueras Liverpool Más 1,5, precio 5,50, p modelo 16,6 %, X de 10 conjunto 4 y 3. Detalle: `entregas/2026-12-16/1420_bb_boost_liverpool_bournemouth.md`.
+
+## 2026-12-16 14:35 · Mini BB Palace y Napoli + BB Boost Champions femenina
+Pedido del usuario 14:19. Onces oficiales 14:20, catálogos 14:20, mc-leg 14:24/14:29. Mini BB Palace 2,87 (conjunto 8 y 6) y Napoli 2,82 (6 y 7); BB Boost City F–Austria F 5,00 justo (córners Menos 11,5 + tarjetas City Más 0,5 + goles City Menos 3,5; conjunto 6 y 3; p modelo 20,2 %). Detalle: `entregas/2026-12-16/1435_mini_bb_palace_napoli_y_bb_champions_femenina.md`.
