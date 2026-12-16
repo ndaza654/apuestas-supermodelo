@@ -1,0 +1,8 @@
+# Onces oficiales · Liverpool–Bournemouth (EFL Cup, 15:00 Bogotá) — leídos 14:10 Bogotá, Sofascore `/event/17434377/lineups` (confirmed = true)
+
+**Liverpool 4-2-3-1:** Mamardashvili; Frimpong, Araújo, Gomez, Tsimikas; Mac Allister, Nyoni; Muñoz, McConnell, Ngumoha; Barcola. Banca: Alisson, Jacquet, Wirtz, Szoboszlai, Gakpo, Chambers, Isak, Koumas, Chiesa. Ausentes: Van Dijk, Ekitiké, Leoni, Endo.
+**Bournemouth 4-2-3-1:** Di Gregorio; Smith, Hill, Diakité, Soler; Adams, Christie; Rayan, Kroupi, Tavernier; Evanilson. Banca: Petrović, Truffert, Silva, Brooks, Cook, Gannon-Doak, Adli, Kluivert, Scott. Ausentes: Tóth, Juanlu Sánchez.
+
+**Cambios frente al probable guardado (15-dic):** Liverpool: salen del once Wirtz, Jacquet y Koumas (los tres a la banca) y entran Gomez, Muñoz y McConnell; Wirtz, Szoboszlai, Gakpo e Isak quedan en banca (pueden entrar en la 2ª parte). Bournemouth: Kluivert (probable) pasa a banca y entra Rayan/Kroupi/Christie.
+**Jugadores del once SIN historial en el repo (se filtró con el probable):** Liverpool Mamardashvili, Gomez, Muñoz, McConnell; Bournemouth Christie, Rayan, Kroupi. Sus líneas de jugador no se recomiendan.
+**Qué cambia en el guion:** Liverpool de 2ª fila (juveniles Nyoni, McConnell, Ngumoha) con Barcola y Mac Allister como únicos nombres de peso: menos remates/tiros al arco esperados de Liverpool que lo que decía su historial con titulares; Bournemouth con base (Evanilson, Tavernier, Christie, Adams) y sin Tóth: más posesión/iniciativa posible del visitante en 1ª parte. Cambios masivos desde el banquillo en el 60' (Wirtz, Szoboszlai, Gakpo, Isak) pueden subir el ritmo y los remates del local en la 2ª parte. Eliminatoria a partido único: prórroga/penales posibles (los mercados de Betano cuentan 90').

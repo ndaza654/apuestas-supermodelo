@@ -851,3 +851,6 @@ Pedido del usuario 22:20: selección de partidos y recolección de datos para ma
 
 ## 2026-12-16 04:11 · Recolección de la Champions femenina (etapa 1)
 Pedido del usuario 03:45. 9 partidos de la jornada 6 de la fase de liga recolectados (Betano ≈ 03:47; Flashscore y Sofascore 10/10; árbitras ValueStats 8/9, Pesu sin datos; tabla; historial de goleadoras de 18 equipos con hash verificado). Selección rehecha con 22 partidos (A 9 · B 6 · C 7). Sin onces ni previas. Detalle: `entregas/2026-12-16/0411_champions_femenina_recoleccion_16dic.md`.
+
+## 2026-12-16 14:20 · BB Boost Liverpool–Bournemouth
+Pedido del usuario 14:09. Once oficial (Sofascore 14:10), catálogo BB 14:09 y mc-leg 14:16; 5 agentes por mercado; ≈ 50 combinaciones con precio real. Principal: goles Menos 3,5 + remates Bournemouth Más 11,5 + fueras Liverpool Más 1,5, precio 5,50, p modelo 16,6 %, X de 10 conjunto 4 y 3. Detalle: `entregas/2026-12-16/1420_bb_boost_liverpool_bournemouth.md`.
