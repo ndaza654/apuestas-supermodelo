@@ -23,6 +23,22 @@ def conjunto(entrada, patas, n=10):
             st = m.get('stats') or {}
             ok = valid = True
             for mer, amb, lin, lado in patas:
+                if mer in ('resultado', 'ambos'):   # 1/X/2/1X/X2/12 y ambos marcan: desde el papel que tiene el equipo de HOY (local = como equipo; visitante = papel invertido)
+                    g = st.get('g')
+                    if not g or g[0] is None or g[1] is None:
+                        valid = False
+                        break
+                    if mer == 'ambos':
+                        hit_b = g[0] > 0 and g[1] > 0
+                        ok &= hit_b if str(lado).lower() in ('si', 'sí') else not hit_b
+                        continue
+                    a, b = (g[0], g[1]) if team == 'local' else (g[1], g[0])   # a = el «local» de la selección
+                    res = {'1': a > b, 'X': a == b, '2': a < b, '1X': a >= b, 'X2': a <= b, '12': a != b}.get(str(lado).upper())
+                    if res is None:
+                        valid = False
+                        break
+                    ok &= res
+                    continue
                 p = st.get(KEY.get(mer, ''))
                 if not p or p[0] is None or p[1] is None:
                     valid = False

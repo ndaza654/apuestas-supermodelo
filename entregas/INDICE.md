@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-15 | 19:25 | BB Boost América–Once Caldas (final de ida): principal 5,10 y alternativa 7,50 con precio real | América de Cali–Once Caldas | `entregas/2026-12-15/1925_bb_boost_america_once_caldas.md` |
 | 2026-12-15 | 05:10 | Filtro mini BB con más regularidad y colchón (8, 9, 10 de 10): backtest | — | `entregas/2026-12-15/0510_filtro_mini_bb_mas_rigor.md` |
 | 2026-12-15 | 04:55 | Filtro mini BB (patas cuota baja + regularidad + contexto): backtest y hoy | Man City–Bradford (candidato) | `entregas/2026-12-15/0455_filtro_mini_bb.md` |
 | 2026-12-15 | 04:50 | Recolección completa de los 10 Favoritos (Betano, Flashscore, Sofascore, ValueStats, onces, contexto, guion, líneas); sin análisis | Hazem–Qadsiah, Ahli–Ettifaq, Europa–Málaga, Zamora–Betis, Antequera–Villarreal, Cartagena–Sevilla, Zaragoza–Barça, Man City–Bradford, Bologna–Palermo, América–Once Caldas | entregas/2026-12-15/0450_recoleccion_15dic.md |

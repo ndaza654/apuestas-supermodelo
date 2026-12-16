@@ -839,3 +839,6 @@ Pedido del usuario 04:01: solo recolección completa (cuotas, estadísticas, ár
 
 ## 2026-12-15 04:55 · Filtro mini BB
 Pedido del usuario 04:42/04:45: un filtro que saque las patas de los mini BB (cuota ≈ 1,30–1,60 con regularidad y contexto). `recoleccion/filtro_bb.py` (hoy + backtest) y página «Filtro mini BB» del dashboard. Backtest en 20.662 patas calificadas: el filtro completo acierta 67,8 % contra 68,2 % del precio (ROI plano −4,5 %): ordena, no supera al precio; bolsillos pequeños en tarjetas, saques de meta y banda 1,40–1,50. 15-dic: 1 candidato de 10 (Man City–Bradford, 5 familias). Entrega: `entregas/2026-12-15/0455_filtro_mini_bb.md`.
+
+## 2026-12-15 19:25 · BB Boost América–Once Caldas
+Pedido del usuario 19:11: análisis a fondo del partido con BB Boost. Once oficial, árbitro Ortiz J. (ValueStats 6,2 amarillas últimos 20) y precio real mc-leg leídos 19:12–19:17. Principal 3 patas 5,10 (Goles Menos 2,5 + Once o empate + Córners Más 9,5; conjunto 1 y 2 de 10, EV con boost +11 %) y alternativa 4 patas 7,50. Ninguna combinación ≥ 5,00 tiene buena regularidad conjunta. `bb_conjunto.py` ahora acepta `resultado` (1/X/2/1X/X2/12) y `ambos` (si/no). Entrega: `entregas/2026-12-15/1925_bb_boost_america_once_caldas.md`.
