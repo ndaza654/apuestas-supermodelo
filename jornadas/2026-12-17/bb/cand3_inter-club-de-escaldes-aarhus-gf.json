@@ -1,0 +1,640 @@
+{
+ "partido": "Inter Club de Escaldes - Aarhus GF",
+ "hora": 1797537600000,
+ "leida": "2026-12-17T18:32:10.955Z",
+ "n_patas_cumple": 5,
+ "pool": [
+  {
+   "id": "11027448392",
+   "mercado": "corners",
+   "ambito": "total",
+   "linea": 7.5,
+   "lado": "Más",
+   "precio": 1.34,
+   "x_local": [
+    8,
+    10
+   ],
+   "x_visit": [
+    9,
+    10
+   ],
+   "cumple": true,
+   "ok": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "9.5",
+   "colchon": "2.0",
+   "p_modelo": "0.7128",
+   "alerta": "",
+   "nombre": "Más de 7.5"
+  },
+  {
+   "id": "11028203246",
+   "mercado": "corners",
+   "ambito": "local",
+   "linea": 2.5,
+   "lado": "Más",
+   "precio": 1.36,
+   "x_local": [
+    9,
+    10
+   ],
+   "x_visit": [
+    8,
+    10
+   ],
+   "cumple": true,
+   "ok": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "4.9",
+   "colchon": "2.4",
+   "p_modelo": "0.6885",
+   "alerta": "",
+   "nombre": "Más de 2.5"
+  },
+  {
+   "id": "11018817135",
+   "mercado": "al_arco",
+   "ambito": "local",
+   "linea": 2.5,
+   "lado": "Más",
+   "precio": 1.33,
+   "x_local": [
+    9,
+    10
+   ],
+   "x_visit": [
+    9,
+    10
+   ],
+   "cumple": true,
+   "ok": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "4.7",
+   "colchon": "2.2",
+   "p_modelo": "0.7032",
+   "alerta": "",
+   "nombre": "Más de 2.5"
+  },
+  {
+   "id": "11018811746",
+   "mercado": "tarjetas",
+   "ambito": "local",
+   "linea": 1.5,
+   "lado": "Más",
+   "precio": 1.35,
+   "x_local": [
+    7,
+    10
+   ],
+   "x_visit": [
+    8,
+    9
+   ],
+   "cumple": true,
+   "ok": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "2.67",
+   "colchon": "1.17",
+   "p_modelo": "0.7417",
+   "alerta": "",
+   "nombre": "Más de 1.5"
+  },
+  {
+   "id": "11018817154",
+   "mercado": "remates",
+   "ambito": "visitante",
+   "linea": 17.5,
+   "lado": "Menos",
+   "precio": 1.52,
+   "x_local": [
+    8,
+    10
+   ],
+   "x_visit": [
+    7,
+    10
+   ],
+   "cumple": true,
+   "ok": true,
+   "directos": [
+    0,
+    0
+   ],
+   "esperado": "14.5",
+   "colchon": "3.0",
+   "p_modelo": "0.6137",
+   "alerta": "",
+   "nombre": "Menos 17.5"
+  }
+ ],
+ "trios": [
+  {
+   "patas": [
+    {
+     "id": "11028203246",
+     "mercado": "corners",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Más",
+     "precio": 1.36,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.9",
+     "colchon": "2.4",
+     "p_modelo": "0.6885",
+     "alerta": "",
+     "nombre": "Más de 2.5"
+    },
+    {
+     "id": "11018817135",
+     "mercado": "al_arco",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Más",
+     "precio": 1.33,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.7",
+     "colchon": "2.2",
+     "p_modelo": "0.7032",
+     "alerta": "",
+     "nombre": "Más de 2.5"
+    },
+    {
+     "id": "11018817154",
+     "mercado": "remates",
+     "ambito": "visitante",
+     "linea": 17.5,
+     "lado": "Menos",
+     "precio": 1.52,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "14.5",
+     "colchon": "3.0",
+     "p_modelo": "0.6137",
+     "alerta": "",
+     "nombre": "Menos 17.5"
+    }
+   ],
+   "producto": 2.75,
+   "conjunto": {
+    "local": [
+     7,
+     10
+    ],
+    "visitante": [
+     7,
+     10
+    ]
+   },
+   "suma": 14,
+   "minimo": 7,
+   "p_modelo": 0.297
+  },
+  {
+   "patas": [
+    {
+     "id": "11027448392",
+     "mercado": "corners",
+     "ambito": "total",
+     "linea": 7.5,
+     "lado": "Más",
+     "precio": 1.34,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.5",
+     "colchon": "2.0",
+     "p_modelo": "0.7128",
+     "alerta": "",
+     "nombre": "Más de 7.5"
+    },
+    {
+     "id": "11018817135",
+     "mercado": "al_arco",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Más",
+     "precio": 1.33,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.7",
+     "colchon": "2.2",
+     "p_modelo": "0.7032",
+     "alerta": "",
+     "nombre": "Más de 2.5"
+    },
+    {
+     "id": "11018817154",
+     "mercado": "remates",
+     "ambito": "visitante",
+     "linea": 17.5,
+     "lado": "Menos",
+     "precio": 1.52,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "14.5",
+     "colchon": "3.0",
+     "p_modelo": "0.6137",
+     "alerta": "",
+     "nombre": "Menos 17.5"
+    }
+   ],
+   "producto": 2.71,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     7,
+     10
+    ]
+   },
+   "suma": 13,
+   "minimo": 6,
+   "p_modelo": 0.308
+  },
+  {
+   "patas": [
+    {
+     "id": "11027448392",
+     "mercado": "corners",
+     "ambito": "total",
+     "linea": 7.5,
+     "lado": "Más",
+     "precio": 1.34,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "9.5",
+     "colchon": "2.0",
+     "p_modelo": "0.7128",
+     "alerta": "",
+     "nombre": "Más de 7.5"
+    },
+    {
+     "id": "11018811746",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 1.5,
+     "lado": "Más",
+     "precio": 1.35,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      8,
+      9
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.67",
+     "colchon": "1.17",
+     "p_modelo": "0.7417",
+     "alerta": "",
+     "nombre": "Más de 1.5"
+    },
+    {
+     "id": "11018817154",
+     "mercado": "remates",
+     "ambito": "visitante",
+     "linea": 17.5,
+     "lado": "Menos",
+     "precio": 1.52,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "14.5",
+     "colchon": "3.0",
+     "p_modelo": "0.6137",
+     "alerta": "",
+     "nombre": "Menos 17.5"
+    }
+   ],
+   "producto": 2.75,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     6,
+     9
+    ]
+   },
+   "suma": 12,
+   "minimo": 6,
+   "p_modelo": 0.324
+  },
+  {
+   "patas": [
+    {
+     "id": "11018817135",
+     "mercado": "al_arco",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Más",
+     "precio": 1.33,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      9,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.7",
+     "colchon": "2.2",
+     "p_modelo": "0.7032",
+     "alerta": "",
+     "nombre": "Más de 2.5"
+    },
+    {
+     "id": "11018811746",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 1.5,
+     "lado": "Más",
+     "precio": 1.35,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      8,
+      9
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.67",
+     "colchon": "1.17",
+     "p_modelo": "0.7417",
+     "alerta": "",
+     "nombre": "Más de 1.5"
+    },
+    {
+     "id": "11018817154",
+     "mercado": "remates",
+     "ambito": "visitante",
+     "linea": 17.5,
+     "lado": "Menos",
+     "precio": 1.52,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "14.5",
+     "colchon": "3.0",
+     "p_modelo": "0.6137",
+     "alerta": "",
+     "nombre": "Menos 17.5"
+    }
+   ],
+   "producto": 2.73,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     6,
+     9
+    ]
+   },
+   "suma": 12,
+   "minimo": 6,
+   "p_modelo": 0.32
+  },
+  {
+   "patas": [
+    {
+     "id": "11028203246",
+     "mercado": "corners",
+     "ambito": "local",
+     "linea": 2.5,
+     "lado": "Más",
+     "precio": 1.36,
+     "x_local": [
+      9,
+      10
+     ],
+     "x_visit": [
+      8,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "4.9",
+     "colchon": "2.4",
+     "p_modelo": "0.6885",
+     "alerta": "",
+     "nombre": "Más de 2.5"
+    },
+    {
+     "id": "11018811746",
+     "mercado": "tarjetas",
+     "ambito": "local",
+     "linea": 1.5,
+     "lado": "Más",
+     "precio": 1.35,
+     "x_local": [
+      7,
+      10
+     ],
+     "x_visit": [
+      8,
+      9
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "2.67",
+     "colchon": "1.17",
+     "p_modelo": "0.7417",
+     "alerta": "",
+     "nombre": "Más de 1.5"
+    },
+    {
+     "id": "11018817154",
+     "mercado": "remates",
+     "ambito": "visitante",
+     "linea": 17.5,
+     "lado": "Menos",
+     "precio": 1.52,
+     "x_local": [
+      8,
+      10
+     ],
+     "x_visit": [
+      7,
+      10
+     ],
+     "cumple": true,
+     "ok": true,
+     "directos": [
+      0,
+      0
+     ],
+     "esperado": "14.5",
+     "colchon": "3.0",
+     "p_modelo": "0.6137",
+     "alerta": "",
+     "nombre": "Menos 17.5"
+    }
+   ],
+   "producto": 2.79,
+   "conjunto": {
+    "local": [
+     6,
+     10
+    ],
+    "visitante": [
+     6,
+     9
+    ]
+   },
+   "suma": 12,
+   "minimo": 6,
+   "p_modelo": 0.313
+  }
+ ]
+}

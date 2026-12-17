@@ -4,20 +4,20 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 
 | # | Partido | Situación | Estado | Córners (datos · cumplen) | Partido (datos · cumplen) | Jugadores (datos · cumplen) | Motivo |
 |---|---|---|---|---|---|---|---|
-| 1 | AS Mónaco - Lincoln Red Imps FC | 76 | apto | apto (100 · 8) | apto (89 · 22) | apto (97 · 7) |  |
-| 2 | Fleetwood Town - Everton FC | 69 | apto | apto (96 · 1) | apto (80 · 28) | apto (95 · 6) |  |
-| 3 | Pafos FC - Heart of Midlothian FC | 71 | apto | apto (100 · 5) | apto (89 · 13) | apto (88 · 14) |  |
+| 1 | AS Mónaco - Lincoln Red Imps FC | 76 | apto | apto (100 · 9) | apto (89 · 22) | apto (97 · 7) |  |
+| 2 | Pafos FC - Heart of Midlothian FC | 71 | apto | apto (100 · 5) | apto (89 · 13) | apto (88 · 14) |  |
+| 3 | Fleetwood Town - Everton FC | 69 | apto | apto (96 · 1) | apto (80 · 28) | apto (95 · 3) |  |
 | 4 | FC Lugano - Sint-Truidense VV | 74 | apto | apto (100 · 6) | apto (86 · 12) | apto (98 · 10) |  |
 | 5 | FK Kauno Zalgiris - SC Friburgo | 82 | apto | apto (100 · 7) | apto (88 · 13) | apto (100 · 8) |  |
-| 6 | Nordsjælland - Kuopio PS | 76 | apto | apto (100 · 7) | apto (88 · 13) | apto (93 · 6) |  |
-| 7 | FC Twente Enschede - FC Kairat | 76 | apto | apto (100 · 3) | apto (89 · 12) | apto (91 · 11) |  |
+| 6 | FC Twente Enschede - FC Kairat | 76 | apto | apto (100 · 4) | apto (89 · 13) | apto (91 · 11) |  |
+| 7 | Nordsjælland - Kuopio PS | 76 | apto | apto (100 · 7) | apto (88 · 13) | apto (93 · 6) |  |
 | 8 | Atalanta - Mjallby AIF | 82 | apto | apto (100 · 6) | apto (89 · 13) | apto (87 · 7) |  |
 | 9 | FC Midtjylland - HNK Hajduk Split | 76 | apto | apto (100 · 8) | apto (88 · 10) | apto (91 · 7) |  |
 | 10 | FK Jablonec - Iberia 1999 | 79 | apto | apto (100 · 6) | apto (86 · 11) | apto (98 · 6) |  |
-| 11 | KAA Gent - SK Brann | 66 | apto | apto (100 · 5) | apto (87 · 10) | apto (94 · 8) |  |
+| 11 | KAA Gent - SK Brann | 66 | apto | apto (100 · 4) | apto (87 · 10) | apto (94 · 8) |  |
 | 12 | SC Braga - KF Egnatia | 76 | apto | apto (100 · 3) | apto (90 · 10) | apto (90 · 8) |  |
-| 13 | Red Star de Belgrado - Trabzonspor | 66 | apto | apto (100 · 4) | apto (88 · 8) | apto (82 · 9) |  |
-| 14 | Panathinaikos - Brighton & Hove Albion | 72 | apto | apto (100 · 4) | apto (89 · 8) | apto (89 · 8) |  |
+| 13 | Panathinaikos - Brighton & Hove Albion | 72 | apto | apto (100 · 4) | apto (89 · 8) | apto (89 · 8) |  |
+| 14 | Red Star de Belgrado - Trabzonspor | 66 | apto | apto (100 · 4) | apto (88 · 8) | apto (82 · 8) |  |
 | 15 | Inter Club de Escaldes - Aarhus GF | 76 | apto | apto (100 · 4) | apto (86 · 12) | apto (97 · 3) |  |
 | 16 | Universitatea Craiova - FC Copenhagen | 71 | apto | apto (100 · 9) | apto (88 · 7) | apto (84 · 2) |  |
 | 17 | PFC CSKA Sofia - FC Thun | 72 | apto | apto (100 · 1) | apto (88 · 3) | apto (93 · 12) |  |
@@ -35,18 +35,11 @@ Apto = datos ≥ 60 **y** situación ≥ 45; reserva = datos suficientes y situa
 | 29 | Crewe Alexandra - Salford City | sin leer | reserva | reserva (96 · 1) | no lo ofrece | no apto (49 · 0) | situación sin leer; partido: Betano no lo ofrece; jugadores: datos 49 < 60 |
 
 ## AS Mónaco - Lincoln Red Imps FC (UEFA Conference League Conference League)
-Datos 100 · Situación 76 · por mercado: {'Córners': 8, 'Faltas': 1, 'Remates': 5, 'Tiros al arco': 5, 'Goles': 8, 'Tarjetas': 3}
+Datos 100 · Situación 76 · por mercado: {'Córners': 9, 'Faltas': 1, 'Remates': 5, 'Tiros al arco': 5, 'Goles': 8, 'Tarjetas': 3}
 
 **Datos:** Córners: 36 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 21 con línea, 94% con ≥7 partidos de historial, 100% titulares probables → 97 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (90%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
-
-## Fleetwood Town - Everton FC (Inglaterra EFL Cup)
-Datos 95 · Situación 69 · por mercado: {'Córners': 1, 'Fueras de juego': 1, 'Remates': 14, 'Tiros al arco': 5, 'Goles': 6, 'Tarjetas': 2}
-
-**Datos:** Córners: 39 líneas, muestra de 10 al 95% → 96 | Partido: 3/6 familias ofrecidas, muestra al 93% → 80 | Jugadores: 22 con línea, 90% con ≥7 partidos de historial, 100% titulares probables → 95 | Árbitro con promedio: +5; directos con estadística: 1 (0)
-
-**Situación:** +15 importancia alta; +10 favorito claro (72%, según cuotas); -6 2 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (91%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
 ## Pafos FC - Heart of Midlothian FC (UEFA Conference League Conference League)
 Datos 97 · Situación 71 · por mercado: {'Córners': 5, 'Remates': 5, 'Tiros al arco': 1, 'Goles': 1, 'Tarjetas': 6}
@@ -54,6 +47,13 @@ Datos 97 · Situación 71 · por mercado: {'Córners': 5, 'Remates': 5, 'Tiros a
 **Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 21 con línea, 76% con ≥7 partidos de historial, 100% titulares probables → 88 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; +5 partido parejo (según cuotas); -9 4 duda(s) abierta(s) en la ficha
+
+## Fleetwood Town - Everton FC (Inglaterra EFL Cup)
+Datos 95 · Situación 69 · por mercado: {'Córners': 1, 'Fueras de juego': 1, 'Remates': 14, 'Tiros al arco': 5, 'Goles': 6, 'Tarjetas': 2}
+
+**Datos:** Córners: 39 líneas, muestra de 10 al 95% → 96 | Partido: 3/6 familias ofrecidas, muestra al 93% → 80 | Jugadores: 22 con línea, 90% con ≥7 partidos de historial, 100% titulares probables → 95 | Árbitro con promedio: +5; directos con estadística: 1 (0)
+
+**Situación:** +15 importancia alta; +10 favorito claro (73%, según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## FC Lugano - Sint-Truidense VV (UEFA Conference League Conference League)
 Datos 100 · Situación 74 · por mercado: {'Córners': 6, 'Remates': 2, 'Tiros al arco': 2, 'Goles': 5, 'Tarjetas': 3}
@@ -67,7 +67,14 @@ Datos 100 · Situación 82 · por mercado: {'Córners': 7, 'Remates': 3, 'Tiros 
 
 **Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 98% → 88 | Jugadores: 22 con línea, 100% con ≥7 partidos de historial, 100% titulares probables → 100 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (79%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (80%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
+
+## FC Twente Enschede - FC Kairat (UEFA Conference League Conference League)
+Datos 98 · Situación 76 · por mercado: {'Córners': 4, 'Remates': 1, 'Tiros al arco': 3, 'Goles': 6, 'Tarjetas': 3}
+
+**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 20 con línea, 82% con ≥7 partidos de historial, 100% titulares probables → 91 | Árbitro con promedio: +5; directos con estadística: 0 (0)
+
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (81%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
 ## Nordsjælland - Kuopio PS (UEFA Conference League Conference League)
 Datos 99 · Situación 76 · por mercado: {'Córners': 7, 'Remates': 4, 'Tiros al arco': 3, 'Goles': 3, 'Tarjetas': 3}
@@ -76,19 +83,12 @@ Datos 99 · Situación 76 · por mercado: {'Córners': 7, 'Remates': 4, 'Tiros a
 
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (87%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
-## FC Twente Enschede - FC Kairat (UEFA Conference League Conference League)
-Datos 98 · Situación 76 · por mercado: {'Córners': 3, 'Remates': 1, 'Tiros al arco': 3, 'Goles': 5, 'Tarjetas': 3}
-
-**Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 20 con línea, 82% con ≥7 partidos de historial, 100% titulares probables → 91 | Árbitro con promedio: +5; directos con estadística: 0 (0)
-
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (81%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
-
 ## Atalanta - Mjallby AIF (UEFA Conference League Conference League)
 Datos 97 · Situación 82 · por mercado: {'Córners': 6, 'Remates': 6, 'Tiros al arco': 1, 'Goles': 4, 'Tarjetas': 2}
 
 **Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 22 con línea, 74% con ≥7 partidos de historial, 100% titulares probables → 87 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (83%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (82%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
 
 ## FC Midtjylland - HNK Hajduk Split (UEFA Conference League Conference League)
 Datos 93 · Situación 76 · por mercado: {'Córners': 8, 'Remates': 4, 'Tiros al arco': 1, 'Goles': 2, 'Tarjetas': 3}
@@ -105,7 +105,7 @@ Datos 100 · Situación 79 · por mercado: {'Córners': 6, 'Remates': 4, 'Tiros 
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (72%, según cuotas); -6 2 duda(s) abierta(s) en la ficha
 
 ## KAA Gent - SK Brann (UEFA Conference League Conference League)
-Datos 99 · Situación 66 · por mercado: {'Córners': 5, 'Remates': 2, 'Tiros al arco': 4, 'Goles': 2, 'Tarjetas': 2}
+Datos 99 · Situación 66 · por mercado: {'Córners': 4, 'Remates': 2, 'Tiros al arco': 4, 'Goles': 2, 'Tarjetas': 2}
 
 **Datos:** Córners: 40 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 96% → 87 | Jugadores: 21 con línea, 88% con ≥7 partidos de historial, 100% titulares probables → 94 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
@@ -116,14 +116,7 @@ Datos 98 · Situación 76 · por mercado: {'Córners': 3, 'Tiros al arco': 2, 'G
 
 **Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 100% → 90 | Jugadores: 21 con línea, 81% con ≥7 partidos de historial, 100% titulares probables → 90 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (77%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
-
-## Red Star de Belgrado - Trabzonspor (UEFA Conference League Conference League)
-Datos 95 · Situación 66 · por mercado: {'Córners': 4, 'Faltas': 1, 'Tiros al arco': 1, 'Goles': 3, 'Tarjetas': 3}
-
-**Datos:** Córners: 38 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 98% → 88 | Jugadores: 21 con línea, 64% con ≥7 partidos de historial, 100% titulares probables → 82 | Árbitro con promedio: +5; directos con estadística: 2 (0)
-
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (76%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
 ## Panathinaikos - Brighton & Hove Albion (UEFA Conference League Conference League)
 Datos 98 · Situación 72 · por mercado: {'Córners': 4, 'Tiros al arco': 1, 'Goles': 3, 'Tarjetas': 4}
@@ -131,6 +124,13 @@ Datos 98 · Situación 72 · por mercado: {'Córners': 4, 'Tiros al arco': 1, 'G
 **Datos:** Córners: 36 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 99% → 89 | Jugadores: 22 con línea, 77% con ≥7 partidos de historial, 100% titulares probables → 89 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
 **Situación:** +15 importancia alta; +10 un equipo necesita ganar; -3 1 duda(s) abierta(s) en la ficha
+
+## Red Star de Belgrado - Trabzonspor (UEFA Conference League Conference League)
+Datos 95 · Situación 66 · por mercado: {'Córners': 4, 'Faltas': 1, 'Tiros al arco': 1, 'Goles': 3, 'Tarjetas': 3}
+
+**Datos:** Córners: 37 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 98% → 88 | Jugadores: 21 con línea, 64% con ≥7 partidos de historial, 100% titulares probables → 82 | Árbitro con promedio: +5; directos con estadística: 2 (0)
+
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; -9 3 duda(s) abierta(s) en la ficha
 
 ## Inter Club de Escaldes - Aarhus GF (UEFA Conference League Conference League)
 Datos 99 · Situación 76 · por mercado: {'Córners': 4, 'Faltas': 1, 'Remates': 2, 'Tiros al arco': 3, 'Goles': 4, 'Tarjetas': 2}
@@ -158,7 +158,7 @@ Datos 97 · Situación 82 · por mercado: {'Córners': 3, 'Remates': 2, 'Goles':
 
 **Datos:** Córners: 39 líneas, muestra de 10 al 100% → 100 | Partido: 4/6 familias ofrecidas, muestra al 100% → 90 | Jugadores: 22 con línea, 71% con ≥7 partidos de historial, 100% titulares probables → 85 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (63%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 un equipo necesita ganar; +10 favorito claro (64%, según cuotas); -3 1 duda(s) abierta(s) en la ficha
 
 ## Borac Banja Luka - Riga FC (UEFA Conference League Conference League)
 Datos 91 · Situación 66 · por mercado: {'Córners': 3, 'Goles': 2, 'Tarjetas': 1}
@@ -221,14 +221,14 @@ Datos 90 · Situación 66 · por mercado: {'Goles': 4}
 
 **Datos:** Córners: 12 líneas, muestra de 10 al 95% → 96 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: 17 con línea, 53% con ≥7 partidos de historial, 100% titulares probables → 73 | Árbitro con promedio: +5; directos con estadística: 0 (0)
 
-**Situación:** +15 importancia alta; +10 favorito claro (90%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 favorito claro (91%, según cuotas); -9 3 duda(s) abierta(s) en la ficha
 
 ## SL Benfica - CD Tondela (Portugal Taca de Portugal)
 Datos 100 · Situación 66 · por mercado: {'Córners': 1, 'Goles': 2}
 
 **Datos:** Córners: 12 líneas, muestra de 10 al 95% → 96 | Partido: Betano no ofrece faltas, fueras, saques, remates ni tiros al arco | Jugadores: Betano no ofrece líneas de jugadores | Árbitro con promedio: +5; directos con estadística: 4 (+5)
 
-**Situación:** +15 importancia alta; +10 favorito claro (84%, según cuotas); -9 4 duda(s) abierta(s) en la ficha
+**Situación:** +15 importancia alta; +10 favorito claro (85%, según cuotas); -9 4 duda(s) abierta(s) en la ficha
 
 ## Crewe Alexandra - Salford City (Inglaterra League Two)
 Datos 82 · Situación sin leer · por mercado: {'Córners': 1, 'Goles': 4, 'Tarjetas': 2}
