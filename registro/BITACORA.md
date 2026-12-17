@@ -863,3 +863,6 @@ Pedido del usuario 11:29. Betano 11:33–11:35 (una lectura), Sofascore 29/29, F
 
 ## 2026-12-17 14:10 · Mini BB Conference/Copa/EFL/Taça
 22 mini BB (formato cuota27) a pedido del usuario; precios reales mc-leg (catálogo 13:35, precios 13:40–13:44); onces oficiales leídos 13:52 y 14:00 (`jornadas/2026-12-17/onces_oficiales_1400.md`). Calidad: buena (Atalanta, Braga, Pafos, Estrella Roja), media la mayoría, media-floja Leiria–Porto, Benfica–Tondela, Escaldes–Aarhus. EV por p del modelo negativo en casi todos (−0,2 % a −26 %): el precio ya descuenta lo que ve la ficha. Partido BB Boost pendiente de indicar por el usuario.
+
+## 2026-12-17 14:45 · BB Boost Panathinaikos–Brighton
+Elegido por el usuario (14:32). Combo principal 4 patas, precio real 5,30 (cada pata ≥ 1,50), las 4 «cumplen» 7 de 10; conjunto 5/10 y 5/10; p modelo 18 %, EV sin boost −5 %. Alternativa con tarjetas total Más 3,5 (5,00 justo). Once oficial de Brighton rotado. Sin patas de jugador.
