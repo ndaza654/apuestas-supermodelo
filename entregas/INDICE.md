@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-17 | 13:00 | Recolección completa de 29 partidos (18 Conference, 4 Copa del Rey, EFL Cup, Taça, otros): Betano, Sofascore, Flashscore, árbitros, previas, contexto | 29 partidos | `entregas/2026-12-17/1300_recoleccion_17dic.md` |
 | 2026-12-16 | 14:35 | Mini BB Palace–Sunderland y Napoli–Fiorentina + BB Boost Champions femenina City–Austria (precio real 5,00) | Palace–Sunderland, Napoli–Fiorentina, City F–Austria F | `entregas/2026-12-16/1435_mini_bb_palace_napoli_y_bb_champions_femenina.md` |
 | 2026-12-16 | 14:20 | BB Boost Liverpool–Bournemouth: principal 3 patas, precio real 5,50, once oficial y 5 agentes | Liverpool–Bournemouth | `entregas/2026-12-16/1420_bb_boost_liverpool_bournemouth.md` |
 | 2026-12-16 | 04:11 | Recolección de la Champions femenina (9 partidos, 15:00): Betano, Flashscore, Sofascore, árbitras, tabla, goleadoras; selección con 22 partidos | Roma–Real Madrid, Bayern–Barça, Køge–Benfica, Inter–Arsenal, PSG–Juventus, Servette–Paris FC, City–Austria, Lyon–Häcken, Leuven–Chelsea | `entregas/2026-12-16/0411_champions_femenina_recoleccion_16dic.md` |

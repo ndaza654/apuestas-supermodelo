@@ -857,3 +857,6 @@ Pedido del usuario 14:09. Once oficial (Sofascore 14:10), catálogo BB 14:09 y m
 
 ## 2026-12-16 14:35 · Mini BB Palace y Napoli + BB Boost Champions femenina
 Pedido del usuario 14:19. Onces oficiales 14:20, catálogos 14:20, mc-leg 14:24/14:29. Mini BB Palace 2,87 (conjunto 8 y 6) y Napoli 2,82 (6 y 7); BB Boost City F–Austria F 5,00 justo (córners Menos 11,5 + tarjetas City Más 0,5 + goles City Menos 3,5; conjunto 6 y 3; p modelo 20,2 %). Detalle: `entregas/2026-12-16/1435_mini_bb_palace_napoli_y_bb_champions_femenina.md`.
+
+## 2026-12-17 13:00 · Recolección de 29 partidos
+Pedido del usuario 11:29. Betano 11:33–11:35 (una lectura), Sofascore 29/29, Flashscore 29/29, ValueStats 28/28, previas Flashscore 19. Conference League última fecha (18), Copa del Rey (4), EFL Cup, Taça, Crewe, Kongsvinger, Excelsior, Wisla. Límites: Excelsior casi sin estadísticas (9 de 10 sin datos en Sofascore y Flashscore; ESPN solo cubre su copa), BB Boost no identificable en la API de Betano, onces oficiales y relectura de cuotas pendientes, sin guion. Detalle: `entregas/2026-12-17/1300_recoleccion_17dic.md` y `jornadas/2026-12-17/ESTADO.md`.
