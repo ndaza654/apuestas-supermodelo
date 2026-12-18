@@ -866,3 +866,6 @@ Pedido del usuario 11:29. Betano 11:33–11:35 (una lectura), Sofascore 29/29, F
 
 ## 2026-12-17 14:45 · BB Boost Panathinaikos–Brighton
 Elegido por el usuario (14:32). Combo principal 4 patas, precio real 5,30 (cada pata ≥ 1,50), las 4 «cumplen» 7 de 10; conjunto 5/10 y 5/10; p modelo 18 %, EV sin boost −5 %. Alternativa con tarjetas total Más 3,5 (5,00 justo). Once oficial de Brighton rotado. Sin patas de jugador.
+
+## 2026-12-17 19:45 · Balance 16 y 17-dic (sin plata)
+51 partidos calificados (Sofascore + Flashscore; Leiria–Porto completado con Flashscore; prórroga de Andorra–Tenerife y Cádiz–Gijón recalculada a los 90). 8.220 líneas de equipo y 14.356 de jugador calificadas, 0 sin resultado (6.401 nulas = no jugó). BB Boost: Panathinaikos–Brighton (córners Brighton 6), Liverpool–Bournemouth (6 goles) y City F–Austria F (0 puntos de tarjetas City) cayeron cada uno por una pata; acumulado 84 partidos, 16 ganados (19,0 %), ROI con boost +24,4 % (IC cruza 0). Mini BB 17-dic 6 de 22 (27 % frente a 34,6 % del precio); «cuota27» acumulado 130 partidos 36,2 % frente a 36,5 %, ROI −0,2 %. «Cumple» no supera al precio (77,9 % frente a 81,6 %); modelo de jugador inflado 8–14 puntos. Detalle: `entregas/2026-12-17/1945_balance_17dic.md`, `jornadas/2026-12-17/balance/`.

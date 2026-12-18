@@ -63,7 +63,23 @@
     "contexto_breve": "Última fecha de la fase de liga: Ajax 10º (9 pts) pelea el top 8; Getafe 25º (4 pts) necesita sumar. Once probable. Árbitro Bandić (6,08 pts de tarjetas por partido): por eso no entra tarjetas Menos.",
     "rompe_breve": "Getafe se adelanta pronto y el partido se abre (Getafe 2+ goles o 12+ córners).",
     "alternativa": "córners Menos 11,5 + tarjetas total Menos 6,5 + remates Getafe Más 8,5: precio real 2,82 (tarjetas Menos 6,5 choca con el árbitro).",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "8 córners"
+     ],
+     [
+      false,
+      "2 goles (visitante)"
+     ],
+     [
+      true,
+      "30 remates (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -130,7 +146,23 @@
     "contexto_breve": "Mónaco 1º (13 pts) contra Lincoln 34º (3 pts, el Gibraltar de la Conference). Las series de Lincoln vienen de una liga flojísima (infladas); el contexto de Mónaco dominador se apoya en 1X2 ≈ 1,04.",
     "rompe_breve": "Goleada de Mónaco (6+ goles) o un partido de muchos córners (12+) por dominio total.",
     "alternativa": "córners Mónaco Más 6,5 + tarjetas Más 2,5 + goles Menos 5,5: precio real 2,52 (el córners de Mónaco Más no cumple 7 de 10 pero lo apoya el contexto).",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "14 córners"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas"
+     ],
+     [
+      false,
+      "6 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -197,7 +229,23 @@
     "contexto_breve": "Última fecha: Atalanta 6º (10 pts) contra Mjällby 20º (7 pts, necesita sumar). Once probable. Árbitro Lukjancukas leído.",
     "rompe_breve": "Atalanta abre el marcador temprano y remata con insistencia (9+ al arco).",
     "alternativa": "córners Mjällby Más 2,5 + goles Atalanta Menos 3,5 + remates Mjällby Más 6,5: precio real 2,95.",
-    "calidad": "buena"
+    "calidad": "buena",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "4 goles"
+     ],
+     [
+      true,
+      "3 córners (visitante)"
+     ],
+     [
+      false,
+      "10 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -264,7 +312,23 @@
     "contexto_breve": "Ambos equipos con 3 pts (30º y 33º): la tabla dice «necesitan sumar», no que tengan ventaja. Ligas débiles: las series no viajan bien.",
     "rompe_breve": "Riga marca 2 goles (cae la pata 3) o el partido se cierra (menos de 8 córners).",
     "alternativa": "córners Más 7,5 + Borac o empate (@1,29) + Riga goles Menos 1,5: precio real 2,22 (bajo).",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "11 córners"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (visitante)"
+     ],
+     [
+      false,
+      "6 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -331,7 +395,23 @@
     "contexto_breve": "Lugano 7º (10 pts) contra Sint-Truiden 2º (13 pts, podría rotar). Once probable; el portero de Lugano a confirmar. Árbitro Fotias leído.",
     "rompe_breve": "Un partido cerrado que termina 1-0/1-1 (falla goles Más 2,5).",
     "alternativa": "goles Más 2,5 + córners Sint-Truiden Más 3,5 + tarjetas Más 2,5: precio real 2,82 (depende de que STVV no rote).",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "2 goles"
+     ],
+     [
+      false,
+      "12 córners"
+     ],
+     [
+      true,
+      "9 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -398,7 +478,23 @@
     "contexto_breve": "Midtjylland 21º (7 pts) contra Hajduk 22º (6 pts): se juegan el playoff. Hajduk llega con 6 bajas; previa: gana Midtjylland y Hajduk a cero. Once probable (Livaja a confirmar).",
     "rompe_breve": "Midtjylland domina y supera 10,5 al arco, o Hajduk se queda con 10 hombres.",
     "alternativa": "la misma con remates Midtjylland Menos 17,5 en vez de tiros al arco: precio real 3,25.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      true,
+      "3 tiros al arco"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -465,7 +561,23 @@
     "contexto_breve": "Twente 12º (9 pts) favorito claro (1,18) contra Kairat 24º (5 pts). Twente sin Weghorst; once probable. Los Menos de goles y córners corren contra un Twente que centra 24,5 por partido.",
     "rompe_breve": "Twente golea con muchos córners (5+ goles o 12+ córners).",
     "alternativa": "córners Menos 11,5 + tarjetas Más 3,5 + goles Twente Menos 3,5: precio real 3,35.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "7 córners"
+     ],
+     [
+      true,
+      "7 puntos de tarjetas"
+     ],
+     [
+      true,
+      "1 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -532,7 +644,23 @@
     "contexto_breve": "Jablonec 23º (5 pts) contra Iberia 27º (4 pts): ambos en la zona baja. Árbitro Stegemann (4,10 pts). Once probable.",
     "rompe_breve": "Jablonec se vuelca con muchos tiros y anota 3+.",
     "alternativa": "goles Menos 3,5 + córners Jablonec Menos 7,5 + al arco Jablonec Menos 6,5: precio real 2,47.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "1 goles"
+     ],
+     [
+      false,
+      "12 córners"
+     ],
+     [
+      true,
+      "5 tiros al arco (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -599,7 +727,23 @@
     "contexto_breve": "Zalgiris 35º (3 pts) contra Friburgo 4º (12 pts): Friburgo puede rotar con el cupo ya casi seguro. Once probable; árbitro Schnyder leído.",
     "rompe_breve": "Friburgo con rotación y partido abierto: más de 7 córners suyos o 4+ goles.",
     "alternativa": "córners Friburgo Menos 7,5 + tarjetas Más 3,5 + tiros al arco Zalgiris Más 1,5: precio real 2,60.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "7 córners (visitante)"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas"
+     ],
+     [
+      true,
+      "3 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -666,7 +810,23 @@
     "contexto_breve": "EFL Cup, cuartos de final a partido único. El once de Everton es la incógnita (rotación en copa); las alertas del modelo de este partido son 9, no se usa. Árbitro Ricardo con 3 partidos de Carabao Cup.",
     "rompe_breve": "Everton mete un once titular y domina con 8+ tiros al arco; o expulsión.",
     "alternativa": "tiros al arco Fleetwood Más 1,5 + tarjetas Everton Más 0,5 + remates Everton Menos 18,5: precio real 2,65.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "6 tiros al arco (visitante)"
+     ],
+     [
+      false,
+      "0 puntos de tarjetas (visitante)"
+     ],
+     [
+      false,
+      "6 remates (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -733,7 +893,23 @@
     "contexto_breve": "Escaldes 32º (3 pts) contra Aarhus 14º (8 pts): Aarhus favorito y dominador. Previa: gana Aarhus y portería a cero.",
     "rompe_breve": "Aarhus domina de verdad y remata más de 17,5 veces.",
     "alternativa": "sin alternativa limpia: lo que cumple choca con el contexto.",
-    "calidad": "media-floja"
+    "calidad": "media-floja",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "7 córners"
+     ],
+     [
+      false,
+      "0 puntos de tarjetas (local)"
+     ],
+     [
+      true,
+      "17 remates (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -800,7 +976,23 @@
     "contexto_breve": "Gent 18º (8 pts) contra Brann 9º (10 pts, pelea el top 8). La previa pide Más 2,5 goles (no cumple en la ficha). Gent sin Burgess, El Ngom ni De Vlieger; Brann sin 4. Once probable.",
     "rompe_breve": "Gent adelantado y Brann que dispara menos, o partido abierto con Gent atacando.",
     "alternativa": "goles Gent Menos 2,5 + tiros al arco Gent Menos 6,5 + tarjetas Gent Menos 2,5: precio real 2,32.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "6 córners (local)"
+     ],
+     [
+      false,
+      "9 tiros al arco (local)"
+     ],
+     [
+      true,
+      "12 remates (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -867,7 +1059,23 @@
     "contexto_breve": "Nordsjælland 13º (8 pts) contra KuPS 36º (1 pt, último): la previa da hándicap −2 a Nordsjælland. Los tres «Menos» van juntos: caen si hay un partido abierto con goleada local.",
     "rompe_breve": "Nordsjælland golea (5+ goles) o el árbitro reparte tarjetas (6+ pts).",
     "alternativa": "córners Nordsjælland Menos 8,5 + goles Nordsjælland Menos 4,5 + tarjetas Nordsjælland Menos 2,5: precio real 2,75.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "10 córners"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas"
+     ],
+     [
+      false,
+      "5 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -934,7 +1142,23 @@
     "contexto_breve": "Pafos 29º (4 pts) contra Hearts 28º (4 pts): los dos se juegan el playoff, partido abierto. Hearts con 4 bajas, once probable (Lelê, Kerjota). Se apoya en un partido de llegadas.",
     "rompe_breve": "Un partido muy trabado con pocas llegadas, o Hearts con tarjetas por un partido áspero.",
     "alternativa": "córners Hearts Más 3,5 + tarjetas total Menos 7,5 + remates Hearts Más 11,5: precio real 2,60.",
-    "calidad": "buena"
+    "calidad": "buena",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "5 córners (visitante)"
+     ],
+     [
+      true,
+      "11 tiros al arco"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1001,7 +1225,23 @@
     "contexto_breve": "Panathinaikos 11º (9 pts) contra Brighton 5º (11 pts): Brighton ya casi dentro del top 8 podría rotar. Partido flojo en jugadores. Once probable. Árbitro Milanović leído.",
     "rompe_breve": "Brighton rota y Panathinaikos domina los córners, o expulsión de uno.",
     "alternativa": "córners Brighton Menos 6,5 + goles Brighton Menos 2,5 + tarjetas total Menos 5,5: precio real 2,60.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "6 córners (visitante)"
+     ],
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1068,7 +1308,23 @@
     "contexto_breve": "CSKA Sofía 26º (4 pts) contra Thun 31º (3 pts): ambos necesitan ganar. Thun con 6 bajas. Combo de calidad media-baja: ninguna pata «cumple» en ambos equipos con holgura.",
     "rompe_breve": "Un partido de muchas tarjetas (6+) o CSKA que dispara más de 8 al arco.",
     "alternativa": "córners Más 8,5 + goles Más 2,5 + tiros al arco CSKA Menos 7,5: precio real 3,35 (córners 6 de 10 y 8 de 10).",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "5 goles"
+     ],
+     [
+      false,
+      "10 tiros al arco (local)"
+     ],
+     [
+      true,
+      "3 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1135,7 +1391,23 @@
     "contexto_breve": "Copa del Rey, 16avos a partido único: Madrid favorito 1,03 contra un Real Ávila de categoría inferior. Rotación de Madrid sin confirmar; el modelo de este partido trae 15 alertas, no se usa.",
     "rompe_breve": "Madrid con suplentes y partido de pocas llegadas (menos de 9 córners) o goleada de 6+.",
     "alternativa": "córners Más 8,5 + goles Menos 5,5 + ambos reciben una tarjeta Sí (@1,28): precio real 2,47 (por debajo de 2,5).",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "15 córners"
+     ],
+     [
+      false,
+      "2 puntos de tarjetas"
+     ],
+     [
+      true,
+      "4 goles"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1202,7 +1474,23 @@
     "contexto_breve": "Estrella Roja 16º (8 pts) contra Trabzonspor 3º (12 pts); Estrella Roja local y necesita ganar. Previa: ambos marcan No. Once probable. Árbitro Godinho leído.",
     "rompe_breve": "Estrella Roja se vuelca y abre el partido (4+ goles), o expulsión.",
     "alternativa": "córners Trabzonspor Menos 5,5 + goles Menos 3,5 + Estrella Roja o Trabzonspor (@1,30): precio real 2,77.",
-    "calidad": "buena"
+    "calidad": "buena",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "2 córners (visitante)"
+     ],
+     [
+      true,
+      "3 goles"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1269,7 +1557,23 @@
     "contexto_breve": "Braga 19º (7 pts) contra Egnatia 17º (8 pts): los dos necesitan ganar. Once probable. Árbitro Matoša (4,85 pts; 5,60 últimos 10).",
     "rompe_breve": "Un partido trabado que no pasa de 7 córners, o un 4-1 de Braga.",
     "alternativa": "córners Más 7,5 + goles Braga Menos 3,5 + tarjetas Egnatia Menos 3,5: precio real 2,77.",
-    "calidad": "buena"
+    "calidad": "buena",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "11 córners"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas"
+     ],
+     [
+      false,
+      "4 goles (local)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1336,7 +1640,23 @@
     "contexto_breve": "Taça a partido único, 15:45: Benfica favorito 1,10 contra Tondela. Rotación de Benfica a confirmar con el once oficial. El modelo de este partido trae 3 alertas, no se usa.",
     "rompe_breve": "Tondela marca (cae Ambos No) o Benfica rota y el partido termina 1-0.",
     "alternativa": "goles Más 2,5 + córners Más 9,5 + Benfica goles Menos 4,5: precio real 2,90.",
-    "calidad": "media-floja"
+    "calidad": "media-floja",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "4 goles"
+     ],
+     [
+      true,
+      "9 córners"
+     ],
+     [
+      false,
+      "3-1"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1403,7 +1723,23 @@
     "contexto_breve": "Taça a partido único, 14:00. Once OFICIAL leído a las 13:44: Porto con Pietuszewski, Fofana, Varela, Sainz y Bednarek (ausente Giménez), Leiria con el once publicado. Sin previa de Flashscore ni árbitro leído en este partido.",
     "rompe_breve": "Leiria cierra bien y el partido termina 1-0 o 2-0 (falla goles Más 2,5) o Porto golea 4+ (falla Menos 3,5).",
     "alternativa": "córners Más 8,5 + Porto goles Más 1,5 (@1,33) + Porto goles Menos 3,5: precio real 2,67 (Porto Más 1,5 no cumple 7 de 10).",
-    "calidad": "media-floja"
+    "calidad": "media-floja",
+    "resultado": "falló",
+    "patas_real": [
+     [
+      false,
+      "3 córners"
+     ],
+     [
+      false,
+      "2 goles"
+     ],
+     [
+      true,
+      "2 goles (visitante)"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1470,7 +1806,23 @@
     "contexto_breve": "Craiova 8º (10 pts) contra Copenhague 15º (8 pts). La previa dice que gana Craiova y Menos 2,5 @1,91 (no cumple). Partido flojo en jugadores. Once probable.",
     "rompe_breve": "Un 0-0 o 1-0 (cae Más 1,5), o Craiova con muchos córners.",
     "alternativa": "córners Craiova Menos 5,5 + tarjetas Más 3,5 + goles Copenhague Menos 1,5: precio real 3,10.",
-    "calidad": "media"
+    "calidad": "media",
+    "resultado": "cumplió",
+    "patas_real": [
+     [
+      true,
+      "3 goles"
+     ],
+     [
+      true,
+      "3 córners (local)"
+     ],
+     [
+      true,
+      "5 puntos de tarjetas"
+     ]
+    ],
+    "jugada": false
    }
   ]
  },
@@ -1543,7 +1895,27 @@
     "p_prudente": 0.179,
     "ev_sin_boost": -0.051,
     "ev_con_boost": 0.142,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      false,
+      "6 córners (visitante)"
+     ],
+     [
+      true,
+      "2 puntos de tarjetas (visitante)"
+     ],
+     [
+      true,
+      "8 tiros al arco"
+     ]
+    ],
+    "jugada": false
    },
    {
     "patas": [
@@ -1601,7 +1973,27 @@
     "p_prudente": 0.182,
     "ev_sin_boost": -0.09,
     "ev_con_boost": 0.092,
-    "cumple": true
+    "cumple": true,
+    "resultado": "falló",
+    "patas_real": [
+     [
+      true,
+      "2 goles"
+     ],
+     [
+      false,
+      "6 córners (visitante)"
+     ],
+     [
+      true,
+      "4 puntos de tarjetas"
+     ],
+     [
+      true,
+      "8 tiros al arco"
+     ]
+    ],
+    "jugada": false
    }
   ]
  }

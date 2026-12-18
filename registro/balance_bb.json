@@ -24,12 +24,12 @@
  ],
  "agregados": {
   "todos": {
-   "partidos": 81,
+   "partidos": 84,
    "ganados": 16,
-   "acierto": 0.198,
-   "con_precio": 77,
-   "retorno_por_unidad": 1.292,
-   "roi": 0.292
+   "acierto": 0.19,
+   "con_precio": 80,
+   "retorno_por_unidad": 1.244,
+   "roi": 0.244
   },
   "por_dia": {
    "2026-11-19": {
@@ -263,42 +263,58 @@
     "con_precio": 1,
     "retorno_por_unidad": 0.0,
     "roi": -1.0
+   },
+   "2026-12-16": {
+    "partidos": 2,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 2,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
+   },
+   "2026-12-17": {
+    "partidos": 1,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 1,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
    }
   },
   "por_patas": {
    "3": {
-    "partidos": 52,
+    "partidos": 54,
     "ganados": 11,
-    "acierto": 0.212,
-    "con_precio": 49,
-    "retorno_por_unidad": 1.347,
-    "roi": 0.347
+    "acierto": 0.204,
+    "con_precio": 51,
+    "retorno_por_unidad": 1.294,
+    "roi": 0.294
    },
    "4": {
-    "partidos": 29,
+    "partidos": 30,
     "ganados": 5,
-    "acierto": 0.172,
-    "con_precio": 28,
-    "retorno_por_unidad": 1.196,
-    "roi": 0.196
+    "acierto": 0.167,
+    "con_precio": 29,
+    "retorno_por_unidad": 1.155,
+    "roi": 0.155
    }
   },
   "por_precio": {
    "5,0–5,4": {
-    "partidos": 36,
+    "partidos": 38,
     "ganados": 8,
-    "acierto": 0.222,
-    "con_precio": 36,
-    "retorno_por_unidad": 1.368,
-    "roi": 0.368
+    "acierto": 0.211,
+    "con_precio": 38,
+    "retorno_por_unidad": 1.296,
+    "roi": 0.296
    },
    "5,5–5,9": {
-    "partidos": 25,
+    "partidos": 26,
     "ganados": 5,
-    "acierto": 0.2,
-    "con_precio": 25,
-    "retorno_por_unidad": 1.375,
-    "roi": 0.375
+    "acierto": 0.192,
+    "con_precio": 26,
+    "retorno_por_unidad": 1.322,
+    "roi": 0.322
    },
    "6,0+": {
     "partidos": 16,
@@ -311,54 +327,54 @@
   },
   "patas": {
    "Córners": {
-    "ok": 27,
-    "n": 59,
-    "acierto": 0.458
+    "ok": 28,
+    "n": 61,
+    "acierto": 0.459
    },
    "Goles": {
-    "ok": 24,
-    "n": 43,
-    "acierto": 0.558
+    "ok": 26,
+    "n": 46,
+    "acierto": 0.565
    },
    "Tarjetas": {
-    "ok": 30,
-    "n": 43,
-    "acierto": 0.698
+    "ok": 31,
+    "n": 45,
+    "acierto": 0.689
+   },
+   "Remates": {
+    "ok": 24,
+    "n": 36,
+    "acierto": 0.667
    },
    "Córners · Más": {
     "ok": 20,
     "n": 36,
     "acierto": 0.556
    },
-   "Remates": {
-    "ok": 23,
-    "n": 35,
-    "acierto": 0.657
-   },
    "Tiros al arco": {
-    "ok": 18,
-    "n": 31,
-    "acierto": 0.581
+    "ok": 19,
+    "n": 32,
+    "acierto": 0.594
    },
    "Tarjetas · Más": {
-    "ok": 17,
-    "n": 30,
-    "acierto": 0.567
+    "ok": 18,
+    "n": 32,
+    "acierto": 0.562
    },
    "Goles · Menos": {
-    "ok": 9,
-    "n": 23,
-    "acierto": 0.391
+    "ok": 11,
+    "n": 26,
+    "acierto": 0.423
    },
    "Córners · Menos": {
-    "ok": 7,
-    "n": 23,
-    "acierto": 0.304
+    "ok": 8,
+    "n": 25,
+    "acierto": 0.32
    },
    "Remates · Más": {
-    "ok": 14,
-    "n": 20,
-    "acierto": 0.7
+    "ok": 15,
+    "n": 21,
+    "acierto": 0.714
    },
    "Tiros al arco · Más": {
     "ok": 12,
@@ -380,20 +396,20 @@
     "n": 15,
     "acierto": 0.4
    },
+   "Tiros al arco · Menos": {
+    "ok": 7,
+    "n": 13,
+    "acierto": 0.538
+   },
+   "Fueras de juego": {
+    "ok": 11,
+    "n": 13,
+    "acierto": 0.846
+   },
    "Tarjetas · Menos": {
     "ok": 13,
     "n": 13,
     "acierto": 1.0
-   },
-   "Tiros al arco · Menos": {
-    "ok": 6,
-    "n": 12,
-    "acierto": 0.5
-   },
-   "Fueras de juego": {
-    "ok": 10,
-    "n": 12,
-    "acierto": 0.833
    },
    "Faltas": {
     "ok": 8,
@@ -435,15 +451,15 @@
     "n": 7,
     "acierto": 0.857
    },
+   "Fueras de juego · Más": {
+    "ok": 5,
+    "n": 7,
+    "acierto": 0.714
+   },
    "Fueras de juego · Menos": {
     "ok": 6,
     "n": 6,
     "acierto": 1.0
-   },
-   "Fueras de juego · Más": {
-    "ok": 4,
-    "n": 6,
-    "acierto": 0.667
    },
    "Goles · Otro": {
     "ok": 1,
@@ -467,19 +483,19 @@
    }
   },
   "patas_total": {
-   "ok": 155,
-   "n": 267
+   "ok": 162,
+   "n": 277
   },
   "perdidos": {
-   "n": 65,
-   "una_pata": 29,
+   "n": 68,
+   "una_pata": 32,
    "dos_patas": 26,
    "tres_mas": 10,
    "familia_de_la_unica_pata": {
-    "Córners": 9,
+    "Córners": 10,
     "Tiros al arco": 7,
-    "Goles": 3,
-    "Tarjetas": 3,
+    "Goles": 4,
+    "Tarjetas": 4,
     "Faltas": 2,
     "Ambos marcan": 2,
     "Otro": 2,
@@ -487,19 +503,19 @@
    }
   },
   "calibracion": {
-   "n": 76,
-   "p_prudente_media": 0.158,
+   "n": 79,
+   "p_prudente_media": 0.159,
    "ganados": 13,
-   "acierto": 0.171,
+   "acierto": 0.165,
    "p_equilibrio_media": 0.149
   },
   "recomendados": {
-   "partidos": 70,
+   "partidos": 73,
    "ganados": 14,
-   "acierto": 0.2,
-   "con_precio": 69,
-   "retorno_por_unidad": 1.332,
-   "roi": 0.332
+   "acierto": 0.192,
+   "con_precio": 72,
+   "retorno_por_unidad": 1.276,
+   "roi": 0.276
   },
   "no_recomendados": {
    "partidos": 11,
@@ -518,7 +534,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 244,
+   "combos": 249,
    "ganados": 47
   }
  },
@@ -5762,6 +5778,174 @@
      "tag": "alternativa",
      "res": "falló",
      "precio": 7.5
+    }
+   ]
+  },
+  {
+   "j": "2026-12-16",
+   "slug": "liverpool-fc-afc-bournemouth__bbboost",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 1,
+   "precio": 5.5,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total goles 3.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": false,
+     "real": "6 goles",
+     "cuota": 1.65
+    },
+    {
+     "t": "remates Bournemouth 11.5 Más",
+     "fam": "Remates",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": true,
+     "real": "22 remates (visitante)",
+     "cuota": 1.55
+    },
+    {
+     "t": "fueras de juego Liverpool 1.5 Más",
+     "fam": "Fueras de juego",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": true,
+     "real": "3 fueras de juego (local)",
+     "cuota": 1.93
+    }
+   ],
+   "n": 3,
+   "ok": 2,
+   "fal": 1,
+   "p_prud": 0.166,
+   "p_mod": 0.166,
+   "eq": 0.1511,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 3 patas 5,50 (principal): las 3 patas cumplen el 7 de 10 en ambos equip",
+   "alt": []
+  },
+  {
+   "j": "2026-12-16",
+   "slug": "manchester-city-f-fk-austria-vienna-f__bbboost",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.0,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "córners total 11.5 Menos",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "7 córners",
+     "cuota": 1.53
+    },
+    {
+     "t": "tarjetas Manchester City 0.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": false,
+     "real": "0 puntos de tarjetas (local)",
+     "cuota": 1.5
+    },
+    {
+     "t": "goles Manchester City 3.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": true,
+     "real": "3 goles (local)",
+     "cuota": 2.07
+    }
+   ],
+   "n": 3,
+   "ok": 2,
+   "fal": 1,
+   "p_prud": 0.19,
+   "p_mod": 0.202,
+   "eq": 0.1667,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 3 patas 5,00 justo (principal): las 3 patas cumplen el 7 de 10 en ambos",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 5.1
+    }
+   ]
+  },
+  {
+   "j": "2026-12-17",
+   "slug": "panathinaikos-brighton-hove-albion__bbboost",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 5.3,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total goles 3.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "2 goles",
+     "cuota": 1.5
+    },
+    {
+     "t": "córners Brighton 5.5 Menos",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": false,
+     "real": "6 córners (visitante)",
+     "cuota": 1.75
+    },
+    {
+     "t": "tarjetas Brighton 1.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": true,
+     "real": "2 puntos de tarjetas (visitante)",
+     "cuota": 1.6
+    },
+    {
+     "t": "tiros al arco total 10.5 Menos",
+     "fam": "Tiros al arco",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "8 tiros al arco",
+     "cuota": 1.5
+    }
+   ],
+   "n": 4,
+   "ok": 3,
+   "fal": 1,
+   "p_prud": 0.179,
+   "p_mod": 0.181,
+   "eq": 0.1567,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 4 patas 5,30 (principal): las 4 patas cumplen el 7 de 10 en ambos equip",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 5.0
     }
    ]
   }
