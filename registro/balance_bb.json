@@ -24,12 +24,12 @@
  ],
  "agregados": {
   "todos": {
-   "partidos": 84,
+   "partidos": 85,
    "ganados": 16,
-   "acierto": 0.19,
-   "con_precio": 80,
-   "retorno_por_unidad": 1.244,
-   "roi": 0.244
+   "acierto": 0.188,
+   "con_precio": 81,
+   "retorno_por_unidad": 1.228,
+   "roi": 0.228
   },
   "por_dia": {
    "2026-11-19": {
@@ -279,6 +279,14 @@
     "con_precio": 1,
     "retorno_por_unidad": 0.0,
     "roi": -1.0
+   },
+   "2026-12-18": {
+    "partidos": 1,
+    "ganados": 0,
+    "acierto": 0.0,
+    "con_precio": 1,
+    "retorno_por_unidad": 0.0,
+    "roi": -1.0
    }
   },
   "por_patas": {
@@ -291,12 +299,12 @@
     "roi": 0.294
    },
    "4": {
-    "partidos": 30,
+    "partidos": 31,
     "ganados": 5,
-    "acierto": 0.167,
-    "con_precio": 29,
-    "retorno_por_unidad": 1.155,
-    "roi": 0.155
+    "acierto": 0.161,
+    "con_precio": 30,
+    "retorno_por_unidad": 1.117,
+    "roi": 0.117
    }
   },
   "por_precio": {
@@ -317,59 +325,59 @@
     "roi": 0.322
    },
    "6,0+": {
-    "partidos": 16,
+    "partidos": 17,
     "ganados": 2,
-    "acierto": 0.125,
-    "con_precio": 16,
-    "retorno_por_unidad": 0.992,
-    "roi": -0.008
+    "acierto": 0.118,
+    "con_precio": 17,
+    "retorno_por_unidad": 0.934,
+    "roi": -0.066
    }
   },
   "patas": {
    "Córners": {
     "ok": 28,
-    "n": 61,
-    "acierto": 0.459
+    "n": 63,
+    "acierto": 0.444
    },
    "Goles": {
-    "ok": 26,
-    "n": 46,
-    "acierto": 0.565
+    "ok": 27,
+    "n": 47,
+    "acierto": 0.574
    },
    "Tarjetas": {
     "ok": 31,
-    "n": 45,
-    "acierto": 0.689
+    "n": 46,
+    "acierto": 0.674
+   },
+   "Córners · Más": {
+    "ok": 20,
+    "n": 37,
+    "acierto": 0.541
    },
    "Remates": {
     "ok": 24,
     "n": 36,
     "acierto": 0.667
    },
-   "Córners · Más": {
-    "ok": 20,
-    "n": 36,
-    "acierto": 0.556
+   "Tarjetas · Más": {
+    "ok": 18,
+    "n": 33,
+    "acierto": 0.545
    },
    "Tiros al arco": {
     "ok": 19,
     "n": 32,
     "acierto": 0.594
    },
-   "Tarjetas · Más": {
-    "ok": 18,
-    "n": 32,
-    "acierto": 0.562
-   },
    "Goles · Menos": {
-    "ok": 11,
-    "n": 26,
-    "acierto": 0.423
+    "ok": 12,
+    "n": 27,
+    "acierto": 0.444
    },
    "Córners · Menos": {
     "ok": 8,
-    "n": 25,
-    "acierto": 0.32
+    "n": 26,
+    "acierto": 0.308
    },
    "Remates · Más": {
     "ok": 15,
@@ -483,14 +491,14 @@
    }
   },
   "patas_total": {
-   "ok": 162,
-   "n": 277
+   "ok": 163,
+   "n": 281
   },
   "perdidos": {
-   "n": 68,
+   "n": 69,
    "una_pata": 32,
    "dos_patas": 26,
-   "tres_mas": 10,
+   "tres_mas": 11,
    "familia_de_la_unica_pata": {
     "Córners": 10,
     "Tiros al arco": 7,
@@ -503,19 +511,19 @@
    }
   },
   "calibracion": {
-   "n": 79,
-   "p_prudente_media": 0.159,
+   "n": 80,
+   "p_prudente_media": 0.158,
    "ganados": 13,
-   "acierto": 0.165,
+   "acierto": 0.163,
    "p_equilibrio_media": 0.149
   },
   "recomendados": {
-   "partidos": 73,
+   "partidos": 74,
    "ganados": 14,
-   "acierto": 0.192,
-   "con_precio": 72,
-   "retorno_por_unidad": 1.276,
-   "roi": 0.276
+   "acierto": 0.189,
+   "con_precio": 73,
+   "retorno_por_unidad": 1.259,
+   "roi": 0.259
   },
   "no_recomendados": {
    "partidos": 11,
@@ -534,7 +542,7 @@
    "roi": 1.042
   },
   "todas_las_variantes": {
-   "combos": 249,
+   "combos": 251,
    "ganados": 47
   }
  },
@@ -5946,6 +5954,70 @@
      "tag": "alternativa",
      "res": "falló",
      "precio": 5.0
+    }
+   ]
+  },
+  {
+   "j": "2026-12-18",
+   "slug": "fc-bayern-munchen-werder-bremen__bbboost",
+   "tag": "principal",
+   "como": "tipo principal",
+   "n_combos": 2,
+   "precio": 7.5,
+   "res": "falló",
+   "jugada": false,
+   "patas": [
+    {
+     "t": "total goles 4.5 Menos",
+     "fam": "Goles",
+     "lado": "Menos",
+     "amb": "total",
+     "ok": true,
+     "real": "2 goles",
+     "cuota": 1.57
+    },
+    {
+     "t": "córners Bayern 7.5 Menos",
+     "fam": "Córners",
+     "lado": "Menos",
+     "amb": "equipo",
+     "ok": false,
+     "real": "8 córners (local)",
+     "cuota": 1.7
+    },
+    {
+     "t": "córners Werder 2.5 Más",
+     "fam": "Córners",
+     "lado": "Más",
+     "amb": "equipo",
+     "ok": false,
+     "real": "1 córners (visitante)",
+     "cuota": 1.65
+    },
+    {
+     "t": "tarjetas total 2.5 Más",
+     "fam": "Tarjetas",
+     "lado": "Más",
+     "amb": "total",
+     "ok": false,
+     "real": "0 puntos de tarjetas",
+     "cuota": 1.62
+    }
+   ],
+   "n": 4,
+   "ok": 1,
+   "fal": 3,
+   "p_prud": 0.112,
+   "p_mod": 0.112,
+   "eq": 0.1096,
+   "elegible": true,
+   "rec": true,
+   "nota": "BB Boost 4 patas 7,50 (principal): cumple; 2 patas sólidas y 2 aceptables; once ",
+   "alt": [
+    {
+     "tag": "alternativa",
+     "res": "falló",
+     "precio": 6.1
     }
    ]
   }

@@ -1,77 +1,77 @@
 {
  "min_cuota": 3.0,
  "boost": 0.25,
- "n_combos": 269,
- "n_partidos": 104,
+ "n_combos": 271,
+ "n_partidos": 105,
  "agregados": {
   "combos": {
-   "n": 269,
+   "n": 271,
    "ganados": 51,
-   "acierto": 0.19,
+   "acierto": 0.188,
    "ic95": [
-    0.147,
-    0.241
+    0.146,
+    0.239
    ],
    "acierto_que_dice_el_precio": 0.184,
-   "cuota_media": 5.6,
+   "cuota_media": 5.61,
    "p_media_de_Claude": 0.162,
-   "con_plata": 233,
-   "roi_sin_boost": 0.087,
+   "con_plata": 235,
+   "roi_sin_boost": 0.078,
    "ic95_roi_sin_boost": [
-    -0.188,
-    0.387
+    -0.204,
+    0.376
    ],
-   "roi_con_boost": 0.229,
+   "roi_con_boost": 0.219,
    "ic95_roi_con_boost": [
-    -0.084,
-    0.573
+    -0.103,
+    0.554
    ]
   },
   "partidos_principal": {
-   "n": 104,
+   "n": 105,
    "ganados": 22,
-   "acierto": 0.212,
+   "acierto": 0.21,
    "ic95": [
-    0.144,
-    0.3
+    0.143,
+    0.297
    ],
-   "acierto_que_dice_el_precio": 0.193,
-   "cuota_media": 5.36,
+   "acierto_que_dice_el_precio": 0.192,
+   "cuota_media": 5.38,
    "p_media_de_Claude": 0.17,
-   "con_plata": 82,
-   "roi_sin_boost": 0.051,
+   "con_plata": 83,
+   "roi_sin_boost": 0.039,
    "ic95_roi_sin_boost": [
     -0.404,
-    0.55
+    0.553
    ],
-   "roi_con_boost": 0.173,
+   "roi_con_boost": 0.159,
    "ic95_roi_con_boost": [
     -0.333,
-    0.723
+    0.739
    ]
   },
   "por_fuente_combos": {
    "bb": {
-    "n": 238,
+    "n": 240,
     "ganados": 46,
-    "acierto": 0.193,
+    "acierto": 0.192,
     "ic95": [
-     0.148,
-     0.248
+     0.147,
+     0.246
     ],
     "acierto_que_dice_el_precio": 0.177,
-    "cuota_media": 5.75,
+    "cuota_media": 5.76,
     "p_media_de_Claude": 0.155,
-    "con_plata": 233,
-    "roi_sin_boost": 0.087,
+    "con_plata": 235,
+    "roi_sin_boost": 0.078,
     "ic95_roi_sin_boost": [
-     -0.188,
-     0.387
+     -0.204,
+     0.376
     ],
-    "roi_con_boost": 0.229,
+    "roi_con_boost": 0.219,
     "ic95_roi_con_boost": [
-     -0.084,
-     0.573
+     -0.103,
+     0.554
     ]
    },
    "manual": {
@@ -111,26 +111,26 @@
   },
   "por_fuente_partidos": {
    "bb": {
-    "n": 85,
+    "n": 86,
     "ganados": 17,
-    "acierto": 0.2,
+    "acierto": 0.198,
     "ic95": [
-     0.129,
-     0.297
+     0.127,
+     0.294
     ],
     "acierto_que_dice_el_precio": 0.181,
-    "cuota_media": 5.58,
+    "cuota_media": 5.61,
     "p_media_de_Claude": 0.16,
-    "con_plata": 82,
-    "roi_sin_boost": 0.051,
+    "con_plata": 83,
+    "roi_sin_boost": 0.039,
     "ic95_roi_sin_boost": [
      -0.404,
-     0.55
+     0.553
     ],
-    "roi_con_boost": 0.173,
+    "roi_con_boost": 0.159,
     "ic95_roi_con_boost": [
      -0.333,
-     0.723
+     0.739
     ]
    },
    "manual": {
@@ -169,26 +169,26 @@
    }
   },
   "bb_solo_precio_real": {
-   "n": 82,
+   "n": 83,
    "ganados": 16,
-   "acierto": 0.195,
+   "acierto": 0.193,
    "ic95": [
-    0.124,
-    0.294
+    0.122,
+    0.29
    ],
-   "acierto_que_dice_el_precio": 0.182,
-   "cuota_media": 5.56,
+   "acierto_que_dice_el_precio": 0.181,
+   "cuota_media": 5.59,
    "p_media_de_Claude": 0.161,
-   "con_plata": 82,
-   "roi_sin_boost": 0.051,
+   "con_plata": 83,
+   "roi_sin_boost": 0.039,
    "ic95_roi_sin_boost": [
     -0.404,
-    0.55
+    0.553
    ],
-   "roi_con_boost": 0.173,
+   "roi_con_boost": 0.159,
    "ic95_roi_con_boost": [
     -0.333,
-    0.723
+    0.739
    ]
   },
   "por_banda_de_cuota_partidos": {
@@ -262,17 +262,17 @@
     ]
    },
    "7,0+": {
-    "n": 4,
+    "n": 5,
     "ganados": 0,
     "acierto": 0.0,
     "ic95": [
      0,
-     0.49
+     0.434
     ],
-    "acierto_que_dice_el_precio": 0.137,
-    "cuota_media": 7.3,
-    "p_media_de_Claude": 0.124,
-    "con_plata": 3,
+    "acierto_que_dice_el_precio": 0.136,
+    "cuota_media": 7.34,
+    "p_media_de_Claude": 0.121,
+    "con_plata": 4,
     "roi_sin_boost": -1.0,
     "ic95_roi_sin_boost": [
      -1.0,
@@ -310,26 +310,26 @@
     ]
    },
    "4": {
-    "n": 33,
+    "n": 34,
     "ganados": 6,
-    "acierto": 0.182,
+    "acierto": 0.176,
     "ic95": [
-     0.086,
-     0.344
+     0.083,
+     0.335
     ],
-    "acierto_que_dice_el_precio": 0.179,
-    "cuota_media": 5.69,
-    "p_media_de_Claude": 0.148,
-    "con_plata": 29,
-    "roi_sin_boost": -0.041,
+    "acierto_que_dice_el_precio": 0.178,
+    "cuota_media": 5.74,
+    "p_media_de_Claude": 0.147,
+    "con_plata": 30,
+    "roi_sin_boost": -0.073,
     "ic95_roi_sin_boost": [
-     -0.783,
-     0.766
+     -0.79,
+     0.707
     ],
-    "roi_con_boost": 0.034,
+    "roi_con_boost": 0.0,
     "ic95_roi_con_boost": [
-     -0.783,
-     0.921
+     -0.771,
+     0.838
     ]
    }
   },
@@ -398,50 +398,50 @@
     ]
    },
    "1–3 dic": {
-    "n": 42,
+    "n": 43,
     "ganados": 7,
-    "acierto": 0.167,
+    "acierto": 0.163,
     "ic95": [
-     0.083,
-     0.306
+     0.081,
+     0.3
     ],
-    "acierto_que_dice_el_precio": 0.183,
-    "cuota_media": 5.52,
-    "p_media_de_Claude": 0.162,
-    "con_plata": 40,
-    "roi_sin_boost": -0.188,
+    "acierto_que_dice_el_precio": 0.182,
+    "cuota_media": 5.57,
+    "p_media_de_Claude": 0.161,
+    "con_plata": 41,
+    "roi_sin_boost": -0.207,
     "ic95_roi_sin_boost": [
-     -0.733,
-     0.475
+     -0.739,
+     0.439
     ],
-    "roi_con_boost": -0.051,
+    "roi_con_boost": -0.074,
     "ic95_roi_con_boost": [
-     -0.694,
-     0.731
+     -0.701,
+     0.687
     ]
    }
   },
   "bb_perdidos": {
-   "n": 68,
+   "n": 69,
    "una_pata": 33,
    "dos_patas": 25,
-   "tres_mas": 10
+   "tres_mas": 11
   },
   "bb_patas": {
    "Córners": {
     "ok": 28,
-    "n": 59,
-    "acierto": 0.475
+    "n": 61,
+    "acierto": 0.459
    },
    "Goles": {
-    "ok": 28,
-    "n": 48,
-    "acierto": 0.583
+    "ok": 29,
+    "n": 49,
+    "acierto": 0.592
    },
    "Tarjetas": {
     "ok": 33,
-    "n": 47,
-    "acierto": 0.702
+    "n": 48,
+    "acierto": 0.688
    },
    "Remates": {
     "ok": 24,
@@ -450,8 +450,8 @@
    },
    "Córners · Más": {
     "ok": 20,
-    "n": 35,
-    "acierto": 0.571
+    "n": 36,
+    "acierto": 0.556
    },
    "Tiros al arco": {
     "ok": 19,
@@ -460,18 +460,18 @@
    },
    "Tarjetas · Más": {
     "ok": 18,
-    "n": 32,
-    "acierto": 0.562
+    "n": 33,
+    "acierto": 0.545
    },
    "Goles · Menos": {
-    "ok": 11,
-    "n": 26,
-    "acierto": 0.423
+    "ok": 12,
+    "n": 27,
+    "acierto": 0.444
    },
    "Córners · Menos": {
     "ok": 8,
-    "n": 24,
-    "acierto": 0.333
+    "n": 25,
+    "acierto": 0.32
    },
    "Remates · Más": {
     "ok": 14,
@@ -585,9 +585,9 @@
    }
   },
   "bb_patas_total": {
-   "ok": 166,
-   "n": 280,
-   "acierto": 0.593,
+   "ok": 167,
+   "n": 284,
+   "acierto": 0.588,
    "que_dice_el_precio_de_cada_pata": 0.588
   },
   "bb_distribucion_patas_dadas": {
@@ -599,34 +599,34 @@
    "0 de 3": 7,
    "4 de 4": 5,
    "0 de 4": 1,
-   "1 de 4": 3
+   "1 de 4": 4
   },
   "cuota27": {
    "min_cuota": 2.5,
    "nota": "Formato «cuota ~2,7 sin boost» (desde el 4-dic-2026): precio = producto de cuotas (estimado, el real suele ser menor); todavía sin partidos calificados.",
-   "combos_registrados": 155,
-   "partidos_registrados": 130,
+   "combos_registrados": 157,
+   "partidos_registrados": 131,
    "calificados": {
-    "n": 130,
+    "n": 131,
     "ganados": 47,
-    "acierto": 0.362,
+    "acierto": 0.359,
     "ic95": [
-     0.284,
-     0.447
+     0.282,
+     0.444
     ],
     "acierto_que_dice_el_precio": 0.365,
     "cuota_media": 2.75,
-    "p_media_de_Claude": 0.328,
-    "con_plata": 130,
-    "roi_sin_boost": -0.002,
+    "p_media_de_Claude": 0.327,
+    "con_plata": 131,
+    "roi_sin_boost": -0.009,
     "ic95_roi_sin_boost": [
-     -0.223,
-     0.231
+     -0.231,
+     0.22
     ],
-    "roi_con_boost": -0.002,
+    "roi_con_boost": -0.009,
     "ic95_roi_con_boost": [
-     -0.223,
-     0.231
+     -0.231,
+     0.22
     ]
    }
   }
@@ -4201,6 +4201,36 @@
    "p": 0.182,
    "ok": 3,
    "fal": 1,
+   "tag": "alternativa"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-18",
+   "partido": "fc-bayern-munchen-werder-bremen__bbboost",
+   "principal": true,
+   "n": 4,
+   "cuota": 7.5,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "falló",
+   "p": 0.112,
+   "ok": 1,
+   "fal": 3,
+   "tag": "principal"
+  },
+  {
+   "fuente": "bb",
+   "j": "2026-12-18",
+   "partido": "fc-bayern-munchen-werder-bremen__bbboost",
+   "principal": false,
+   "n": 3,
+   "cuota": 6.1,
+   "precio_tipo": "real",
+   "boost": true,
+   "res": "falló",
+   "p": 0.139,
+   "ok": 1,
+   "fal": 2,
    "tag": "alternativa"
   },
   {
