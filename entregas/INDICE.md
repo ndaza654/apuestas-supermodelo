@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-18 | 14:10 | Misión fin de semana (combinada ≥3,00) | Lecce – Inter | entregas/2026-12-18/1410_mision_fin_de_semana_lecce_inter.md |
 | 2026-12-18 | 13:35 | BB Boost | Bayern München – Werder Bremen | entregas/2026-12-18/1335_bb_boost_bayern_werder.md |
 | 2026-12-17 | 23:35 | Selección y recolección del 18-dic: 16 partidos con Betano, Sofascore, Flashscore, árbitros, previas y contexto | 16 partidos (Sydney–Perth … Wellington–Auckland) | `entregas/2026-12-18/2335_seleccion_y_recoleccion_18dic.md` |
 | 2026-12-17 | 19:45 | Balance 16 y 17-dic (sin plata): 3 BB Boost caídos por una pata, mini BB 6 de 22, líneas de equipo y jugador calificadas, 0 sin resultado | 51 partidos | `entregas/2026-12-17/1945_balance_17dic.md` |
