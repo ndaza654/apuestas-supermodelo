@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-22 | 13:40 | Mini BB (cuota27) precio real 2,52 y 2,62 | SC Braga – Académico Viseu · Sporting CP – GD Estoril Praia | entregas/2026-12-22/1340_mini_bb_braga_sporting.md |
 | 2026-12-18 | 17:45 | Balance 18-dic (sin plata) | 15 partidos (Wellington pendiente) | entregas/2026-12-18/1745_balance_18dic.md |
 | 2026-12-18 | 14:10 | Misión fin de semana (combinada ≥3,00) | Lecce – Inter | entregas/2026-12-18/1410_mision_fin_de_semana_lecce_inter.md |
 | 2026-12-18 | 13:35 | BB Boost | Bayern München – Werder Bremen | entregas/2026-12-18/1335_bb_boost_bayern_werder.md |
