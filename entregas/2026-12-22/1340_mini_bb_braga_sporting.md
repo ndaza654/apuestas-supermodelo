@@ -23,3 +23,6 @@ Contexto: Sporting 3º (30 pts) contra Estoril 18º y último (6 pts, perdió su
 p modelo 35,5 % contra 38,2 % que exige el precio (EV −7 %).
 Lo rompe: goleada local (4+ goles) o un Sporting que se encierre y suba los córners (>12).
 Alternativa **3,05**: córners Menos 11,5 @1,53 (7/9 y 7/9, directos 2/6); p 30,3 %, conjunto Sporting 6 de 9 · Estoril 4 de 9.
+
+## Actualización 14:55 · Sporting–Estoril
+Precio real releído 14:47: principal **2,57** (1,32 / 1,44 / 1,27; p modelo 35,5 % contra 38,9 % que exige; EV −8,8 %), alternativa **3,00** (1,53 / 1,44 / 1,27). Once OFICIAL leído 14:55 (ver `jornadas/2026-12-22/onces_oficiales_1408.md`): Sporting con Blopa por Vagiannidis; Estoril pasa a 3-5-2 con dos delanteros. Sin cambio en las patas.
