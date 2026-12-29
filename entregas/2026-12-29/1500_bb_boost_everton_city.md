@@ -24,3 +24,8 @@ Cambiar «Everton marca» por **tarjetas Más 3,5** @1,75 (Kavanagh pasó de 3,5
 - p del modelo SM (falta instalar scipy; pendiente de su decisión).
 
 Registro: `jornadas/2026-12-29/bb/bb_boost_resumen.json` (formato `bbboost_offline`, tipo principal).
+
+## 15:05 · Lectura de tu cupón (Betano 5,60 con BB Boost +25 %)
+Haaland 2+ al arco (4 de 4 con tabla) · tarjetas Más 3,5 (5 de 9 · 4 de 8, Kavanagh 15 de 20) · goles Más 2,5 (7 de 10 · 8 de 10) · córners Más 9,5 (4 de 10 · 5 de 10).
+X de 10 conjunto de las patas de equipo: Everton 1 de 9 · City 1 de 8. La pata floja son los córners, que además van contra «córners City Menos 5,5».
+Recomendado: cambiar córners Más 9,5 por **Everton marca** @1,50 → conjunto Everton 3 de 9 · City 4 de 8; revisar en el cupón que el precio siga ≥ 5,00.
