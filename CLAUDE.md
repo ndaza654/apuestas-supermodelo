@@ -11,6 +11,9 @@ Responder siempre en **español**; horas en **Bogotá (UTC−5)**.
 4. Usar el navegador para visitar las páginas (Betano, Sofascore); no trabajar de memoria con datos que cambian.
 5. Todo informe abre con un bloque **«Enfoque de mercados»** (qué mercados pesan en este partido y por qué).
 
+## Todo lo que pida va al repo y al dashboard (regla del usuario, 29-dic-2026 13:29; vale para CUALQUIER chat, cuenta o sesión)
+«Toda esta info tiene que estar subida en el repo y en el Dash como todo lo que te pida de ahora en adelante que te quede como regla.» Cada recolección, cuota, análisis, línea sugerida, balance o lectura que el usuario pida se guarda en el repo en la misma tarea, sin que lo repita: datos en `jornadas/AAAA-MM-DD/` (crudo + `ESTADO.md`), líneas con cuota en `registro/lineas.csv`, lo enviado en `jornadas/AAAA-MM-DD/sugerencias.json` y `entregas/` + `INDICE.md`, línea en `registro/BITACORA.md`; luego `python3 dashboard/construir_v2.py /tmp/d.html`, commit y push a `main` (el push actualiza el dashboard). Si una sesión no puede hacer push, lo dice y deja todo listo en la carpeta del proyecto.
+
 ## Regla de recolección: historial de jugadores obligatorio (desde el 14-nov-2026, vale para CUALQUIER chat, cuenta o sesión)
 La recolección de una jornada **no se da por completa** sin el historial por jugador de los partidos que lo necesitan:
 1. **Qué partidos lo necesitan:** los que en Betano ofrecen al menos un mercado de jugador de **estadística** (`sh` remates, `sot` tiros al arco, `tk` entradas, `fc` faltas cometidas, faltas recibidas, `sv` atajadas, `as` asistencias, anota-o-asiste con estadística). Los que no traen mercado de jugador, o solo goleador (`an`/`aoa`) y/o tarjeta (`tj`), **no** necesitan historial (el usuario no los apuesta).

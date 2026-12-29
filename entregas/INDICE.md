@@ -5,6 +5,10 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-29 | 13:30 | Onces oficiales: Maddison suplente → Kostoulas 1+ al arco | Hull – Leeds · Tottenham – Brighton | entregas/2026-12-29/1330_onces_oficiales_hull_tottenham.md |
+| 2026-12-29 | 13:15 | Mejores líneas 15:00–15:45 | Birmingham–Cardiff · Everton–Man City · Southampton–West Ham · Benfica–Sporting | entregas/2026-12-29/1315_mejores_lineas_1500_1545.md |
+| 2026-12-29 | 13:13 | Mejores líneas 14:30–14:45 | Hull–Leeds · Tottenham–Brighton · 9 de Championship | entregas/2026-12-29/1313_mejores_lineas_1430_1445.md |
+| 2026-12-29 | 12:27 | Mejores líneas | Wrexham – Blackburn | entregas/2026-12-29/1227_mejores_lineas_wrexham_blackburn.md |
 | 2026-12-22 | 14:15 | BB Boost principal 5,40 y alternativa 5,90 (3 patas, once oficial) | Inter de Milán – SS Lazio (Supercoppa) | entregas/2026-12-22/1415_bb_boost_inter_lazio.md |
 | 2026-12-22 | 13:40 | Mini BB (cuota27) precio real 2,52 y 2,62 | SC Braga – Académico Viseu · Sporting CP – GD Estoril Praia | entregas/2026-12-22/1340_mini_bb_braga_sporting.md |
 | 2026-12-18 | 17:45 | Balance 18-dic (sin plata) | 15 partidos (Wellington pendiente) | entregas/2026-12-18/1745_balance_18dic.md |
