@@ -11,6 +11,13 @@ Responder siempre en **español**; horas en **Bogotá (UTC−5)**.
 4. Usar el navegador para visitar las páginas (Betano, Sofascore); no trabajar de memoria con datos que cambian.
 5. Todo informe abre con un bloque **«Enfoque de mercados»** (qué mercados pesan en este partido y por qué).
 
+## Trabajar siempre como dice el repo (regla del usuario, 29-dic-2026 14:08; vale para CUALQUIER chat, cuenta o sesión)
+«Necesito que todo tenga la regularidad… mirar los últimos 10 partidos de cada equipo, los últimos 6 partidos directos… hacer la recolección de datos como hice en el repo, hacer los análisis de los partidos como hice en el repo, el tipo de análisis como hice en el repo, si es BB Boost, si es mini Bet Builder, si es combinada, si es sencilla, todo como diga en el repo.»
+1. **Recolección:** siempre la de este archivo (últimos 10 oficiales de cada equipo + hasta 6 directos con estadísticas, árbitro, onces, bajas, jugadores), guardada en `jornadas/AAAA-MM-DD/` con el formato de las carpetas `betano/`, `flashscore/` (o `sofascore/`), `jugadores/`…, para que `armar_entrada.py` la lea.
+2. **Análisis:** siempre con el pipeline (`python3 recoleccion/correr_jornada.py jornadas/AAAA-MM-DD`): fichas con regularidad «X de 10» y directos, `registro/lineas.csv`, ranking, contexto e informe. Nunca líneas «a mano» sin regularidad: el dashboard las muestra «sin serie».
+3. **Tipo de apuesta:** BB Boost, Mini BB (cuota27), combinada o sencilla según sus secciones de este archivo (reglas activas de combinadas, filtro de Mi estrategia).
+4. **Sin Betano** (el navegador en la nube lo tiene bloqueado): las cuotas de otra casa (Oddschecker, Flashscore) se guardan en `betano/<clave>.json` con el mismo formato y `meta.fuente` diciendo de dónde salieron; el informe lo declara.
+
 ## Todo lo que pida va al repo y al dashboard (regla del usuario, 29-dic-2026 13:29; vale para CUALQUIER chat, cuenta o sesión)
 «Toda esta info tiene que estar subida en el repo y en el Dash como todo lo que te pida de ahora en adelante que te quede como regla.» Cada recolección, cuota, análisis, línea sugerida, balance o lectura que el usuario pida se guarda en el repo en la misma tarea, sin que lo repita: datos en `jornadas/AAAA-MM-DD/` (crudo + `ESTADO.md`), líneas con cuota en `registro/lineas.csv`, lo enviado en `jornadas/AAAA-MM-DD/sugerencias.json` y `entregas/` + `INDICE.md`, línea en `registro/BITACORA.md`; luego `python3 dashboard/construir_v2.py /tmp/d.html`, commit y push a `main` (el push actualiza el dashboard). Si una sesión no puede hacer push, lo dice y deja todo listo en la carpeta del proyecto.
 

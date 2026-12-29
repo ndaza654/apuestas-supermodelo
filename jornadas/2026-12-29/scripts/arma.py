@@ -46,7 +46,7 @@ for line in open(B+'/partidos.txt'):
     h=json.load(open(f'{B}/h2h/h2h_{mid}.json'))
     lo,vi=[x.strip() for x in par.split(' - ',1)]
     fl=forma(h.get('local',lo),h['ultimos_local']); fv=forma(h.get('visitante',vi),h['ultimos_visitante'])
-    dd=[ent(h.get('local',lo),m) for m in h.get('h2h',[])[:3]]
+    dd=[ent(h.get('local',lo),m) for m in h.get('h2h',[])[:6]]
     out[mid]=dict(partido=par,liga=liga,hora=hora,local=fl,visitante=fv,h2h=dd,x12=h.get('cuota_1x2_1xbet'),previa=h.get('previa'))
 json.dump(out,open(B+'/forma.json','w'),ensure_ascii=False,indent=0)
 for mid,o in out.items():
