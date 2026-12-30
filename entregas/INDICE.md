@@ -5,6 +5,7 @@ Regla completa en `CLAUDE.md` → «Entregas».
 
 | Fecha | Hora | Tema | Partido(s) | Archivo |
 |---|---|---|---|---|
+| 2026-12-30 | 12:55 | BB Boost: United–Sunderland (Sunderland marca + córners Más 8,5 + córners Sunderland Más 3,5, 5,34) y Villa–Liverpool (tarjetas Más 4,5 + córners Más 9,5 + córners Villa Más 4,5, 5,27) | Man Utd – Sunderland · Aston Villa – Liverpool | entregas/2026-12-30/1255_bb_boost_united_sunderland_villa_liverpool.md |
 | 2026-12-29 | 15:00 | BB Boost: Más 2,5 goles + Everton marca + córners City Menos 5,5 (producto 5,47, conjunto 5/10) | Everton – Man City | entregas/2026-12-29/1500_bb_boost_everton_city.md |
 | 2026-12-29 | 13:30 | Onces oficiales: Maddison suplente → Kostoulas 1+ al arco | Hull – Leeds · Tottenham – Brighton | entregas/2026-12-29/1330_onces_oficiales_hull_tottenham.md |
 | 2026-12-29 | 13:15 | Mejores líneas 15:00–15:45 | Birmingham–Cardiff · Everton–Man City · Southampton–West Ham · Benfica–Sporting | entregas/2026-12-29/1315_mejores_lineas_1500_1545.md |

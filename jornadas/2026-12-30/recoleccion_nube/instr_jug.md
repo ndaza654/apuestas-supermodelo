@@ -1,0 +1,5 @@
+# Estadísticas por jugador 30-dic-2026
+Sigue /mnt/project-files/.task-notes/cmsg_01NVVPdywmGUCmr99M2Cn7ZXW3DDHh9GxMUY47gPH9kA7d/dia_2026-12-29/instr_jug.md (reglas, herramientas y formato), con B=/mnt/project-files/.task-notes/cmsg_01NVVPdywmGUCmr99M2Cn7ZXAQtfx8j4HgCs7vWaNJbnmu/dia_2026-12-30 . Eres el ÚNICO que usa el navegador.
+No hace falta el paso 1: los mids ya están en B/h2h/h2h_zgn0s2Cm.json y B/h2h/h2h_2kB3CsDD.json (ultimos_local y ultimos_visitante). Orden: Manchester Utd, Sunderland, Aston Villa, Liverpool.
+Para cada mid: si ya existe B/jug/j_<mid>.json o /mnt/project-files/.task-notes/cmsg_01NVVPdywmGUCmr99M2Cn7ZXW3DDHh9GxMUY47gPH9kA7d/dia_2026-12-29/jug/j_<mid>.json, sáltalo. Si no, abre https://www.flashscore.com/match/football/<mid>/#/match-summary/player-statistics/0 y guarda B/jug/j_<mid>.json. Lo importante: minutos, remates (Total shots), remates a puerta (Shots on target), y si hay subpestaña Defense: entradas (tackles) y faltas cometidas. Lee ambos equipos.
+Al terminar escribe B/jug/_resumen.txt y responde con ese resumen, corto.
